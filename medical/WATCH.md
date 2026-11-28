@@ -1,59 +1,42 @@
 # 자동 감시 결과 (자동 생성 — 직접 수정 금지)
 
-- 실행일: 2026-11-27  /  감시 url 2334개  /  자료 2334건  /  이번에 확인 2070개(연속 실패로 쉼 264개, 시간 초과로 넘김 0개)
+- 실행일: 2026-11-28  /  감시 url 2334개  /  자료 2334건  /  이번에 확인 2074개(연속 실패로 쉼 260개, 시간 초과로 넘김 0개)
 - 이 파일은 **감지만** 한다. 원문 내용 확인·자료 갱신은 Claude Code가 한다.
 
-## 원문 변경 확정 (47건)
+## 원문 변경 확정 (30건)
 
-- MED-0260 — https://kcdcode.kr/mobile/index/33?type=list&code=C78&firstLevel=0&flag=0
-- MED-0261 — https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8268158/
-- MED-0281 — https://pmc.ncbi.nlm.nih.gov/articles/PMC13277410/
-- MED-0601 — https://www.who.int/news-room/fact-sheets/detail/hypertension
-- MED-0776 — https://www.nice.org.uk/guidance/ng133
-- MED-0809 — https://medlineplus.gov/alzheimerscaregivers.html
-- MED-0811 — https://medlineplus.gov/analcancer.html
-- MED-0815 — https://medlineplus.gov/anxiety.html
-- MED-0838 — https://medlineplus.gov/cancerchemotherapy.html
-- MED-0840 — https://medlineplus.gov/cancerlivingwithcancer.html
-- MED-0864 — https://medlineplus.gov/ctscans.html
-- MED-0867 — https://medlineplus.gov/dementia.html
-- MED-0872 — https://medlineplus.gov/diabetescomplications.html
-- MED-0874 — https://medlineplus.gov/diabetestype1.html
-- MED-0897 — https://medlineplus.gov/gout.html
-- MED-0917 — https://medlineplus.gov/highcholesterolinchildrenandteens.html
-- MED-0929 — https://medlineplus.gov/hypothyroidism.html
-- MED-0931 — https://medlineplus.gov/ischemicstroke.html
-- MED-0935 — https://medlineplus.gov/kaposisarcoma.html
-- MED-0947 — https://medlineplus.gov/mentaldisorders.html
-- MED-0952 — https://medlineplus.gov/mriscans.html
-- MED-0956 — https://medlineplus.gov/myalgicencephalomyelitischronicfatiguesyndrome.html
-- MED-0958 — https://medlineplus.gov/nauseaandvomiting.html
-- MED-0959 — https://medlineplus.gov/neuroblastoma.html
-- MED-0961 — https://medlineplus.gov/obesity.html
-- MED-0968 — https://medlineplus.gov/oxygentherapy.html
-- MED-0970 — https://medlineplus.gov/pain.html
-- MED-0981 — https://medlineplus.gov/prenataltesting.html
-- MED-1002 — https://medlineplus.gov/sjogrenssyndrome.html
-- MED-1005 — https://medlineplus.gov/spinalmuscularatrophy.html
-- MED-1007 — https://medlineplus.gov/stress.html
-- MED-1013 — https://medlineplus.gov/teendepression.html
-- MED-1021 — https://medlineplus.gov/urinaryincontinence.html
-- MED-1116 — https://pmc.ncbi.nlm.nih.gov/articles/PMC10323161/
-- MED-1117 — https://pmc.ncbi.nlm.nih.gov/articles/PMC6424832/
-- MED-1118 — https://pmc.ncbi.nlm.nih.gov/articles/PMC13427683/
-- MED-1264 — https://pmc.ncbi.nlm.nih.gov/articles/PMC13430407/
-- MED-1265 — https://pmc.ncbi.nlm.nih.gov/articles/PMC7160350/
-- MED-1266 — https://pmc.ncbi.nlm.nih.gov/articles/PMC10079515/
-- MED-1267 — https://pmc.ncbi.nlm.nih.gov/articles/PMC12620694/
-- MED-1268 — https://pmc.ncbi.nlm.nih.gov/articles/PMC6435847/
-- MED-1269 — https://pmc.ncbi.nlm.nih.gov/articles/PMC11261187/
-- MED-1270 — https://pmc.ncbi.nlm.nih.gov/articles/PMC6901690/
-- MED-1852 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=286213
-- MED-1853 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=286217&part=amend21690
-- MED-1862 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64522&menuNo=201193&part=nttId64522
-- MED-1863 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64466&menuNo=201193&part=nttId64466
+- MED-0083 — https://www.cancer.go.kr/lay1/program/S1T211C219/cancer/view.do?cancer_seq=3749&menu_seq=3761
+- MED-0280 — https://pmc.ncbi.nlm.nih.gov/articles/PMC13285305/
+- MED-0571 — https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance
+- MED-0607 — https://www.who.int/news-room/fact-sheets/detail/measles
+- MED-0619 — https://www.who.int/news-room/fact-sheets/detail/patient-safety
+- MED-0643 — https://www.nice.org.uk/guidance/ng136
+- MED-0656 — https://www.nice.org.uk/guidance/ng89
+- MED-0658 — https://www.nice.org.uk/guidance/ng128
+- MED-0784 — https://www.nice.org.uk/guidance/ng156
+- MED-0814 — https://medlineplus.gov/antidepressants.html
+- MED-0819 — https://medlineplus.gov/arteriovenousmalformations.html
+- MED-0837 — https://medlineplus.gov/cancer.html
+- MED-0869 — https://medlineplus.gov/developmentaldisabilities.html
+- MED-0886 — https://medlineplus.gov/emphysema.html
+- MED-0892 — https://medlineplus.gov/flu.html
+- MED-0972 — https://medlineplus.gov/peripheralnervedisorders.html
+- MED-0974 — https://medlineplus.gov/pneumocystisinfections.html
+- MED-0978 — https://medlineplus.gov/posttraumaticstressdisorder.html
+- MED-1015 — https://medlineplus.gov/thyroidcancer.html
+- MED-1017 — https://medlineplus.gov/tremor.html
+- MED-1230 — https://www.data.go.kr/data/15144293/fileData.do
+- MED-1350 — https://pmc.ncbi.nlm.nih.gov/articles/PMC8811204/
+- MED-1351 — https://pmc.ncbi.nlm.nih.gov/articles/PMC11513862/
+- MED-1352 — https://pmc.ncbi.nlm.nih.gov/articles/PMC8650817/
+- MED-1353 — https://pmc.ncbi.nlm.nih.gov/articles/PMC10982054/
+- MED-1354 — https://pmc.ncbi.nlm.nih.gov/articles/PMC7354982/
+- MED-1355 — https://pmc.ncbi.nlm.nih.gov/articles/PMC7541973/
+- MED-1356 — https://pmc.ncbi.nlm.nih.gov/articles/PMC7840311/
+- MED-1357 — https://pmc.ncbi.nlm.nih.gov/articles/PMC7542002/
+- MED-2327 — https://fine.fss.or.kr/fine/main/contents.do?menuNo=900209&part=inherit-guide
 
-## 접속 3회 이상 연속 실패 (264건)
+## 접속 3회 이상 연속 실패 (260건)
 
 - MED-0010 — 25회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nhis.or.kr/renewal_popup/poster/20260608_poster_longdesc_1.html
 - MED-0014 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.hira.or.kr/bbsDummy.do?brdBltNo=45666&brdScnBltNo=4&pgmid=HIRAA030023080000
@@ -63,11 +46,7 @@
 - MED-0030 — 25회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nhis.or.kr/nhis/minwon/wbhapa01000m01.do?mode=view&articleNo=10946900
 - MED-0071 — 4회 — URLError: <urlopen error timed out> (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C212/cancer/view.do?cancer_seq=3341&menu_seq=3354
 - MED-0073 — 14회 — URLError: <urlopen error timed out> (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C212/cancer/view.do?cancer_seq=3341&menu_seq=3358
-- MED-0075 — 3회 — URLError: <urlopen error timed out> (마지막 시도 2026-11-21, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C221/cancer/view.do?cancer_seq=5117&menu_seq=5129
 - MED-0076 — 4회 — URLError: <urlopen error timed out> (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C221/cancer/view.do?cancer_seq=5117&menu_seq=5130
-- MED-0078 — 4회 — URLError: <urlopen error timed out> (마지막 시도 2026-11-21, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C221/cancer/view.do?cancer_seq=5117&menu_seq=5134
-- MED-0082 — 4회 — URLError: <urlopen error timed out> (마지막 시도 2026-11-21, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C219/cancer/view.do?cancer_seq=3749&menu_seq=3760
-- MED-0090 — 3회 — URLError: <urlopen error timed out> (마지막 시도 2026-11-21, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C220/cancer/view.do?cancer_seq=3773&menu_seq=3789
 - MED-0091 — 6회 — URLError: <urlopen error timed out> (마지막 시도 2026-11-24, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C220/cancer/view.do?cancer_seq=3773&menu_seq=3790
 - MED-0094 — 6회 — URLError: <urlopen error timed out> (마지막 시도 2026-11-24, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C214/cancer/view.do?cancer_seq=3797&menu_seq=3808
 - MED-0097 — 13회 — URLError: <urlopen error timed out> (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C216/cancer/view.do?cancer_seq=3317&menu_seq=3328
@@ -375,27 +354,17 @@
 - 2026-12-18 MED-1688 [verified] 초기(1·2세대) 실손 가입자 '선택형 할인 특약'·'계약전환 할인(재매입)' 2026년 11월 시행 예정(금융위원회 보도자료, 2026-05-06, 5세대 실손 출시) — 선택형 할인: 기존 계약 유지하며 ①비급여 물리치료(도수치료 등)·체외충격파·비급여 주사제 ②비급여 MRI·MRA 보장 제외 ③자기부담률 20% 선택 시 전체 기준 약 30~40% 할인 / 계약전환 할인: 5세대 전환 시 일정 기간 할인(예: 3년간 50%), 6개월 시행 후 연장 검토, 6개월 내 철회 허용(3개월 내 무조건)
 - 2026-12-18 MED-1689 [verified] 건강보험심사평가원 상병마스터(공공데이터포털 15067467, '상병마스터_20250930', 등록 2025-11-04, 47,798행) — 청구용 상병기호·한글명·영문명·완전코드구분·주상병사용구분·법정감염병구분·성별·상하한 연령·양한방구분 / 직접 확인 결과 9차 신설 코드(D37.60·I20.81·I50.10·J82.10·F32.21·K29.60·B34.20·U86.0) 없음, 8차 코드(I50.04·U22.2·U18.0) 있음 → 9차 반영 전 파일, 다음 등록 예정 2026-11-30
 
-## PubMed 신규 가이드라인·RCT·메타분석 (2026-11-26 이후)
+## PubMed 신규 가이드라인·RCT·메타분석 (2026-11-27 이후)
 
 **위암**
 - Comparative efficacy and safety of neoadjuvant and perioperative systemic therapies for resectable locally advanced gastric and gastroesophageal junction adenocarcinoma: a network meta analysis of randomized controlled trials. (2026 Sep 5) https://pubmed.ncbi.nlm.nih.gov/43099376/
-- Association between gallstones or cholecystectomy and upper gastrointestinal cancer risk: a systematic review and meta-analysis. (2026 Aug 29) https://pubmed.ncbi.nlm.nih.gov/43086735/
-**대장암**
-- Distribution and Cytotoxic Potential of NK Cell Subsets in Conventional and Immune-Protective Anesthetic Strategies: A Randomized Study in Colorectal Cancer Patients. (2026 Nov 18) https://pubmed.ncbi.nlm.nih.gov/43091981/
-- Perioperative Continuation Versus Discontinuation of Antiplatelet Therapy in Colorectal Surgery: A Systematic Review and Meta-Analysis of Bleeding and Thrombotic Events. (2026 Nov 3) https://pubmed.ncbi.nlm.nih.gov/43091385/
-- Comparative influence of opioid-free versus opioid-containing anesthetic techniques upon Th1/Th2 balance during laparoscopic colorectal cancer procedures: a randomized controlled trial. (2026 Sep 3) https://pubmed.ncbi.nlm.nih.gov/43086610/
 **폐암**
+- Hewei Yangxue Formula Alleviates Gastrointestinal Symptoms in NSCLC Patients Undergoing Chemotherapy: A Randomized Controlled Trial. (2026 Dec) https://pubmed.ncbi.nlm.nih.gov/43104228/
 - Long-term survival after sleeve lobectomy versus pneumonectomy for non-small cell lung cancer: a systematic review and meta-analysis. (2026 Nov 17) https://pubmed.ncbi.nlm.nih.gov/43099677/
 **유방암**
+- Is CIP2A a biomarker for poor prognosis in cancer? - A systematic review with meta-analysis. (2026) https://pubmed.ncbi.nlm.nih.gov/43105062/
+- Bayesian Network Meta-Analysis of Immunotherapy Combinations in Advanced Triple-Negative Breast Cancer: Efficacy and Safety Ranking Stratified by PD-L1 Expression. (2026 Dec) https://pubmed.ncbi.nlm.nih.gov/43104629/
 - AI-integrated versus Standard Mammography Screening Pathways: A Systematic Review and Network Meta-Analysis of Diagnostic Accuracy. (2026 Nov) https://pubmed.ncbi.nlm.nih.gov/43102378/
-- Long-term oncological outcomes, late side effects, and cosmesis of partial-breast versus whole-breast irradiation for early-stage breast cancer: a systematic review and meta-analysis of randomised controlled trials. (2026 Nov 26) https://pubmed.ncbi.nlm.nih.gov/43097223/
-- Gene-Diet Interactions Within the FADS Cluster Modulate n-3 PUFA Profiles in Postmenopausal Breast Cancer Survivors Receiving Aromatase Inhibitor Therapy: A Randomized Controlled Trial. (2026 Nov 17) https://pubmed.ncbi.nlm.nih.gov/43092936/
-**간암**
-- Liver resection, transplantation, and local therapies for hepatocellular carcinoma: a Brazilian multidisciplinary consensus. (2026) https://pubmed.ncbi.nlm.nih.gov/43097550/
-**전립선암**
-- Thymidine kinase 1 is elevated in prostate cancer and correlates with tumor aggressiveness: a systematic review and meta-analysis. (2026 Sep 4) https://pubmed.ncbi.nlm.nih.gov/43086749/
-**췌장암**
-- Circulating, Genetic, and Tissue-Based Prognostic Biomarkers for Overall Survival in Surgically Resected Pancreatic Cancer: A Systematic Review and Meta-Analysis. (2026 Nov 20) https://pubmed.ncbi.nlm.nih.gov/43091440/
 
 ## 아직 감시하지 않는 것
 
