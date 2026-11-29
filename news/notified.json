@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-29T16:06+09:00",
+"updated": "2026-11-29T17:06+09:00",
 "items": [
 {
 "kind": "속보",
@@ -11411,6 +11411,119 @@
 "마감",
 "마지막",
 "신청"
+]
+},
+{
+"kind": "단독",
+"link": "https://www.mt.co.kr/finance/2026/11/29/2026112613413480831",
+"t": "2026-11-29T17:06+09:00",
+"tok": [
+"늘린다",
+"많은",
+"오르면",
+"은행",
+"이상",
+"자본부담",
+"주담대",
+"집값",
+"최대"
+]
+},
+{
+"kind": "속보",
+"link": "https://www.yna.co.kr/view/AKR20261129041400001",
+"t": "2026-11-29T17:06+09:00",
+"tok": [
+"놀랄정도",
+"대통령",
+"떨어져",
+"부동산",
+"안정",
+"장기적",
+"전월세",
+"핵심지"
+],
+"g": "https://www.yna.co.kr/view/AKR20261129041400001"
+},
+{
+"kind": "속보",
+"link": "https://www.newsis.com/view/NISX20261129_0003887749",
+"t": "2026-11-29T17:06+09:00",
+"tok": [
+"놀라울",
+"대통령",
+"떨어져",
+"부동산",
+"안정될",
+"전월세",
+"정도로",
+"핵심지역"
+],
+"g": "https://www.yna.co.kr/view/AKR20261129041400001"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HUnM4LVFON1RVT09CcHlkamstNXA1MjJZUGxDdnBaWmVubW1pRGp3cVVveXFlMHpSeEpCaWdINkZPcTFFM2RqRFkzTnVKWTFvTTBqOWIzbWUzVXU4Z3c4SXdfdDdvNGc?oc=5",
+"t": "2026-11-29T17:06+09:00",
+"tok": [
+"놀랄정도",
+"대통령",
+"떨어져",
+"부동산",
+"안정",
+"장기적",
+"전월세",
+"핵심지"
+],
+"g": "https://www.yna.co.kr/view/AKR20261129041400001"
+},
+{
+"kind": "속보",
+"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008868794&plink=RSSLINK&cooper=RSSREADER",
+"t": "2026-11-29T17:06+09:00",
+"tok": [
+"놀랄",
+"대통령",
+"떨어져",
+"부동산",
+"안정",
+"장기적",
+"전월세",
+"정도",
+"핵심지"
+],
+"g": "https://www.yna.co.kr/view/AKR20261129041400001"
+},
+{
+"kind": "단독",
+"link": "https://www.khan.co.kr/article/202611291702001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+"t": "2026-11-29T17:06+09:00",
+"tok": [
+"1조원",
+"보상",
+"브랜드",
+"사용료",
+"상여금",
+"손실",
+"수준",
+"원가",
+"제외",
+"최고가격제",
+"최소화"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5xdUFWa0pXYUJPV1MyQnBUMXR3dVZZeFE2c3NUcnV5Um10NHk2ZVlFNlh3T1hQaUZkOXN2dGdfZ2ZhT0Y5UWlDTU55QmpfM0FJVm9TTTR6Ty1CRGo3SkFneXdDTlhkU0F4cVE?oc=5",
+"t": "2026-11-29T17:06+09:00",
+"tok": [
+"1만1640원",
+"공공부문",
+"내년",
+"생활임금",
+"시간당",
+"인상",
+"전주"
 ]
 }
 ]
