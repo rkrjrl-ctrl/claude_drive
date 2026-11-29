@@ -1,61 +1,6 @@
 {
-"updated": "2026-11-29T12:06+09:00",
+"updated": "2026-11-29T13:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBIOEtPRjRFdlMycHZqLVhQa01KNUNHb3ZWWGd1NlV6b3ZkeEFTLTBQTVlNcXhfV2x4OWUwSGNxUHdRRkt6S0pPM1hQQWQ5RDBtdEhFSWpwa2RaZHc?oc=5",
-"t": "2026-11-21T13:06+09:00",
-"tok": [
-"국민",
-"나경원",
-"무너지는데",
-"무책임엔",
-"바닥",
-"없어",
-"이재명",
-"자산",
-"정권",
-"코스피",
-"폭락"
-],
-"m": 1,
-"g": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBIOEtPRjRFdlMycHZqLVhQa01KNUNHb3ZWWGd1NlV6b3ZkeEFTLTBQTVlNcXhfV2x4OWUwSGNxUHdRRkt6S0pPM1hQQWQ5RDBtdEhFSWpwa2RaZHc?oc=5"
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5jYU9tQ3d4ZWw1NWoxcHpreWVQd0JFTEFtU09lTkktV29PZl9xNXpWdU80SUQwVjM3dWM1NHFJclpOVTNhSy16NFZZMmtNNjBfc0x5bjNORng3U0dQSHBIUVpLU1k2VXdHQnZTeHJrOGlrS2ZrLVotNtIBeEFVX3lxTE9IQm9FQ1FfTHRGZnR1S19QSnZsYTd3N2U4SXFaWVgybGh3LVRjZjQ1MXAzSEFVN1YtT0xQWndya1poZU9Kd1FMQzVRNjZNUG9zQm9mSHNCbWZ2UmVTd040QmwwYXpOZExCVUNuUk9oNEE3YTJpdzJGMA?oc=5",
-"t": "2026-11-21T13:06+09:00",
-"tok": [
-"나스닥",
-"뉴욕증시",
-"반납",
-"상승분",
-"폭락"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1VSzJsY3haTnRoaWRZX3g3djl0Q1h4UGhHX1l0THhhdkhuVVRWSjlkTTBJUEhoWDUtbG1hQjhnVXFaQW45U1BzQkJmT1QtcGhjU3FOOE1Oa21XX3Vqaks0MA?oc=5",
-"t": "2026-11-21T13:06+09:00",
-"tok": [
-"6조",
-"7주",
-"Numbers",
-"SEC",
-"The",
-"급락",
-"달러",
-"문제",
-"보도에",
-"부재에",
-"엔비디아",
-"젠슨",
-"조사",
-"주가",
-"증발",
-"회계"
-]
-},
 {
 "kind": "속보",
 "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE00aEdZU0M1eG9iXzdIaDZDbFFIV3J5UHo3QXVTLW9uWmZpbjdrb0M2bHZ4Vy1VMW1LMmZVNFhleldYRHhaRUpIRktBODBOVzNrYl9lZmJuQkVGUHk2S3p3RUpmamkwR3o2?oc=5",
@@ -11418,6 +11363,49 @@
 "반도체",
 "불리",
 "삼성전자"
+]
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5JRlFrUEVnRnNDaV9SdVIzOE1TM3g5QTAtZENwMUZ5U0JfOEdyX0d3RXF6VHpGUGMyQmx2YkhKTE5iYzFObGF6aGdqWTlIM3FnUUI3ejJIVVhldTFZc0xtQ2lUQmswVHJrYkhlSA?oc=5",
+"t": "2026-11-29T13:06+09:00",
+"tok": [
+"2037년부터",
+"65세",
+"가나",
+"정년"
+],
+"g": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5JRlFrUEVnRnNDaV9SdVIzOE1TM3g5QTAtZENwMUZ5U0JfOEdyX0d3RXF6VHpGUGMyQmx2YkhKTE5iYzFObGF6aGdqWTlIM3FnUUI3ejJIVVhldTFZc0xtQ2lUQmswVHJrYkhlSA?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9KenExTEdKeEZnTDJ1MjdJckwtZ0xtdnZveDZqaWF0ZVFyTlBiNXdNd295cmdQNW1QUVdaamg0eGFQV2l5ZDhSQmNXVm5ldnNWUVdySmlmWG1SQjVra0xlajc4bTlKeXZD?oc=5",
+"t": "2026-11-29T13:06+09:00",
+"tok": [
+"6만달러선",
+"93달러",
+"공포와",
+"리플",
+"비트코인",
+"지수",
+"탐욕",
+"하회"
+],
+"g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9KenExTEdKeEZnTDJ1MjdJckwtZ0xtdnZveDZqaWF0ZVFyTlBiNXdNd295cmdQNW1QUVdaamg0eGFQV2l5ZDhSQmNXVm5ldnNWUVdySmlmWG1SQjVra0xlajc4bTlKeXZD?oc=5"
+},
+{
+"kind": "주목",
+"link": "https://www.newsis.com/view/NISX20261129_0003887530",
+"t": "2026-11-29T13:06+09:00",
+"tok": [
+"144일",
+"18일",
+"단축",
+"대통령상",
+"보험금",
+"수령",
+"재난",
+"적극행정"
 ]
 }
 ]
