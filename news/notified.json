@@ -1,26 +1,6 @@
 {
-"updated": "2026-11-29T13:06+09:00",
+"updated": "2026-11-29T14:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE00aEdZU0M1eG9iXzdIaDZDbFFIV3J5UHo3QXVTLW9uWmZpbjdrb0M2bHZ4Vy1VMW1LMmZVNFhleldYRHhaRUpIRktBODBOVzNrYl9lZmJuQkVGUHk2S3p3RUpmamkwR3o2?oc=5",
-"t": "2026-11-21T14:06+09:00",
-"tok": [
-"1200원선",
-"215만원",
-"8000만원선",
-"리플",
-"비트코인",
-"시세",
-"시장",
-"이더리움",
-"주말",
-"코인",
-"하회",
-"향방은"
-],
-"g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE00aEdZU0M1eG9iXzdIaDZDbFFIV3J5UHo3QXVTLW9uWmZpbjdrb0M2bHZ4Vy1VMW1LMmZVNFhleldYRHhaRUpIRktBODBOVzNrYl9lZmJuQkVGUHk2S3p3RUpmamkwR3o2?oc=5"
-},
 {
 "kind": "주목",
 "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1GWFVRMUJMcmdnTndxNWgxSjlkZG1YOHdCdFBzUU5LaTh2VmdkaERTX2pWS013UFZyM1g1R19Rc2h1NTYwTkJCOEp3?oc=5",
@@ -11406,6 +11386,49 @@
 "수령",
 "재난",
 "적극행정"
+]
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HZy1SUjNzLWFWdERvUWQ4QXc0NmV2dE5mT0JZYnFKdHVRaldmQXVvU3RSTnl3YWgyclNJdEZtX1lTWDZQcTRTdTU5ZFdtUi0yMDVEdnB3aER2OVpOS0F6TkltbDlVSHBacm1EaQ?oc=5",
+"t": "2026-11-29T14:06+09:00",
+"tok": [
+"10년",
+"고정금리",
+"주담대",
+"추진",
+"확대"
+],
+"g": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HZy1SUjNzLWFWdERvUWQ4QXc0NmV2dE5mT0JZYnFKdHVRaldmQXVvU3RSTnl3YWgyclNJdEZtX1lTWDZQcTRTdTU5ZFdtUi0yMDVEdnB3aER2OVpOS0F6TkltbDlVSHBacm1EaQ?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5oTnBzUTFYYUlXQjAyYU5VUmlTY1pHN1NYUnFEMVRWWnEwVk14UkFqMmhkMjdxb1g3RlJoX2pZMmJGT08yTzh2YzI5LU9DMndVTko2Yi02enpmUzRwYzBrRmNB?oc=5",
+"t": "2026-11-29T14:06+09:00",
+"tok": [
+"10억",
+"30억",
+"기준",
+"면한다",
+"상폐",
+"소형주",
+"이익",
+"코스닥",
+"코스피",
+"흑자"
+],
+"g": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5oTnBzUTFYYUlXQjAyYU5VUmlTY1pHN1NYUnFEMVRWWnEwVk14UkFqMmhkMjdxb1g3RlJoX2pZMmJGT08yTzh2YzI5LU9DMndVTko2Yi02enpmUzRwYzBrRmNB?oc=5"
+},
+{
+"kind": "단독",
+"link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA0cmhpTzh6ZEZHbFRnN0dib3ZqU2hyb0RBZ1NKNFVrMDBCdG45MHZTS2ZCWUFpY3J3Q2FzMk5Sbm1rMDlYQ1lGXzUyUnhpd0N3SkE?oc=5",
+"t": "2026-11-29T14:06+09:00",
+"tok": [
+"가장",
+"국민연금",
+"높았다",
+"주주제안",
+"찬성률"
 ]
 }
 ]
