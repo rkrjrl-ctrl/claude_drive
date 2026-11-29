@@ -1,42 +1,110 @@
 # 자동 감시 결과 (자동 생성 — 직접 수정 금지)
 
-- 실행일: 2026-11-28  /  감시 url 2334개  /  자료 2334건  /  이번에 확인 2074개(연속 실패로 쉼 260개, 시간 초과로 넘김 0개)
+- 실행일: 2026-11-29  /  감시 url 2334개  /  자료 2334건  /  이번에 확인 2075개(연속 실패로 쉼 259개, 시간 초과로 넘김 0개)
 - 이 파일은 **감지만** 한다. 원문 내용 확인·자료 갱신은 Claude Code가 한다.
 
-## 원문 변경 확정 (30건)
+## 원문 변경 확정 (98건)
 
-- MED-0083 — https://www.cancer.go.kr/lay1/program/S1T211C219/cancer/view.do?cancer_seq=3749&menu_seq=3761
-- MED-0280 — https://pmc.ncbi.nlm.nih.gov/articles/PMC13285305/
-- MED-0571 — https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance
-- MED-0607 — https://www.who.int/news-room/fact-sheets/detail/measles
-- MED-0619 — https://www.who.int/news-room/fact-sheets/detail/patient-safety
-- MED-0643 — https://www.nice.org.uk/guidance/ng136
-- MED-0656 — https://www.nice.org.uk/guidance/ng89
-- MED-0658 — https://www.nice.org.uk/guidance/ng128
-- MED-0784 — https://www.nice.org.uk/guidance/ng156
-- MED-0814 — https://medlineplus.gov/antidepressants.html
-- MED-0819 — https://medlineplus.gov/arteriovenousmalformations.html
-- MED-0837 — https://medlineplus.gov/cancer.html
-- MED-0869 — https://medlineplus.gov/developmentaldisabilities.html
-- MED-0886 — https://medlineplus.gov/emphysema.html
-- MED-0892 — https://medlineplus.gov/flu.html
-- MED-0972 — https://medlineplus.gov/peripheralnervedisorders.html
-- MED-0974 — https://medlineplus.gov/pneumocystisinfections.html
-- MED-0978 — https://medlineplus.gov/posttraumaticstressdisorder.html
-- MED-1015 — https://medlineplus.gov/thyroidcancer.html
-- MED-1017 — https://medlineplus.gov/tremor.html
-- MED-1230 — https://www.data.go.kr/data/15144293/fileData.do
-- MED-1350 — https://pmc.ncbi.nlm.nih.gov/articles/PMC8811204/
-- MED-1351 — https://pmc.ncbi.nlm.nih.gov/articles/PMC11513862/
-- MED-1352 — https://pmc.ncbi.nlm.nih.gov/articles/PMC8650817/
-- MED-1353 — https://pmc.ncbi.nlm.nih.gov/articles/PMC10982054/
-- MED-1354 — https://pmc.ncbi.nlm.nih.gov/articles/PMC7354982/
-- MED-1355 — https://pmc.ncbi.nlm.nih.gov/articles/PMC7541973/
-- MED-1356 — https://pmc.ncbi.nlm.nih.gov/articles/PMC7840311/
-- MED-1357 — https://pmc.ncbi.nlm.nih.gov/articles/PMC7542002/
-- MED-2327 — https://fine.fss.or.kr/fine/main/contents.do?menuNo=900209&part=inherit-guide
+- MED-0075 — https://www.cancer.go.kr/lay1/program/S1T211C221/cancer/view.do?cancer_seq=5117&menu_seq=5129
+- MED-0078 — https://www.cancer.go.kr/lay1/program/S1T211C221/cancer/view.do?cancer_seq=5117&menu_seq=5134
+- MED-0082 — https://www.cancer.go.kr/lay1/program/S1T211C219/cancer/view.do?cancer_seq=3749&menu_seq=3760
+- MED-0281 — https://pmc.ncbi.nlm.nih.gov/articles/PMC13277410/
+- MED-0287 — https://pmc.ncbi.nlm.nih.gov/articles/PMC11790984/
+- MED-0288 — https://pmc.ncbi.nlm.nih.gov/articles/PMC13009686/
+- MED-0791 — https://www.nice.org.uk/guidance/ng208
+- MED-0805 — https://medlineplus.gov/acutelymphocyticleukemia.html
+- MED-0820 — https://medlineplus.gov/arthritis.html
+- MED-0822 — https://medlineplus.gov/asthmainchildren.html
+- MED-0826 — https://medlineplus.gov/bipolardisorder.html
+- MED-0827 — https://medlineplus.gov/birdflu.html
+- MED-0828 — https://medlineplus.gov/bloodclots.html
+- MED-0829 — https://medlineplus.gov/bloodglucose.html
+- MED-0830 — https://medlineplus.gov/bloodpressuremedicines.html
+- MED-0831 — https://medlineplus.gov/bloodthinners.html
+- MED-0832 — https://medlineplus.gov/bodyweight.html
+- MED-0833 — https://medlineplus.gov/bonedensity.html
+- MED-0834 — https://medlineplus.gov/breastcancer.html
+- MED-0839 — https://medlineplus.gov/cancerimmunotherapy.html
+- MED-0840 — https://medlineplus.gov/cancerlivingwithcancer.html
+- MED-0841 — https://medlineplus.gov/carpaltunnelsyndrome.html
+- MED-0846 — https://medlineplus.gov/chestinjuriesanddisorders.html
+- MED-0848 — https://medlineplus.gov/cholesterol.html
+- MED-0849 — https://medlineplus.gov/cholesterollevelswhatyouneedtoknow.html
+- MED-0850 — https://medlineplus.gov/cholesterolmedicines.html
+- MED-0852 — https://medlineplus.gov/chroniclymphocyticleukemia.html
+- MED-0853 — https://medlineplus.gov/chronicmyeloidleukemia.html
+- MED-0854 — https://medlineplus.gov/chronicpain.html
+- MED-0856 — https://medlineplus.gov/colorectalcancer.html
+- MED-0857 — https://medlineplus.gov/concussion.html
+- MED-0858 — https://medlineplus.gov/congenitalheartdefects.html
+- MED-0865 — https://medlineplus.gov/dehydration.html
+- MED-0868 — https://medlineplus.gov/depression.html
+- MED-0871 — https://medlineplus.gov/diabetesandpregnancy.html
+- MED-0872 — https://medlineplus.gov/diabetescomplications.html
+- MED-0875 — https://medlineplus.gov/diabetestype2.html
+- MED-0883 — https://medlineplus.gov/diverticulosisanddiverticulitis.html
+- MED-0887 — https://medlineplus.gov/encephalitis.html
+- MED-0888 — https://medlineplus.gov/endocarditis.html
+- MED-0894 — https://medlineplus.gov/gastroenteritis.html
+- MED-0897 — https://medlineplus.gov/gout.html
+- MED-0899 — https://medlineplus.gov/hdlthegoodcholesterol.html
+- MED-0900 — https://medlineplus.gov/headandneckcancer.html
+- MED-0901 — https://medlineplus.gov/healthysleep.html
+- MED-0904 — https://medlineplus.gov/heartdiseases.html
+- MED-0907 — https://medlineplus.gov/heartsurgery.html
+- MED-0908 — https://medlineplus.gov/heartvalvediseases.html
+- MED-0910 — https://medlineplus.gov/hemorrhagicstroke.html
+- MED-0912 — https://medlineplus.gov/hepatitis.html
+- MED-0913 — https://medlineplus.gov/hepatitisa.html
+- MED-0914 — https://medlineplus.gov/hepatitisb.html
+- MED-0915 — https://medlineplus.gov/hepatitisc.html
+- MED-0916 — https://medlineplus.gov/highbloodpressure.html
+- MED-0918 — https://medlineplus.gov/hodgkinlymphoma.html
+- MED-0921 — https://medlineplus.gov/howtolowercholesterol.html
+- MED-0925 — https://medlineplus.gov/howtopreventhighbloodpressure.html
+- MED-0927 — https://medlineplus.gov/hyperthyroidism.html
+- MED-0928 — https://medlineplus.gov/hypoglycemia.html
+- MED-0929 — https://medlineplus.gov/hypothyroidism.html
+- MED-0931 — https://medlineplus.gov/ischemicstroke.html
+- MED-0934 — https://medlineplus.gov/juvenilearthritis.html
+- MED-0937 — https://medlineplus.gov/kneereplacement.html
+- MED-0939 — https://medlineplus.gov/learningdisabilities.html
+- MED-0941 — https://medlineplus.gov/leukemia.html
+- MED-0946 — https://medlineplus.gov/menstruation.html
+- MED-0951 — https://medlineplus.gov/mitralvalveprolapse.html
+- MED-0953 — https://medlineplus.gov/multiplesclerosis.html
+- MED-0957 — https://medlineplus.gov/myastheniagravis.html
+- MED-0961 — https://medlineplus.gov/obesity.html
+- MED-0966 — https://medlineplus.gov/osteoporosis.html
+- MED-0973 — https://medlineplus.gov/personalitydisorders.html
+- MED-0981 — https://medlineplus.gov/prenataltesting.html
+- MED-0982 — https://medlineplus.gov/primaryovarianinsufficiency.html
+- MED-0983 — https://medlineplus.gov/progressivesupranuclearpalsy.html
+- MED-0985 — https://medlineplus.gov/prostatecancerscreening.html
+- MED-0988 — https://medlineplus.gov/pulmonaryrehabilitation.html
+- MED-0991 — https://medlineplus.gov/refluxinchildren.html
+- MED-0992 — https://medlineplus.gov/refluxininfants.html
+- MED-0993 — https://medlineplus.gov/respiratoryfailure.html
+- MED-0997 — https://medlineplus.gov/rotatorcuffinjuries.html
+- MED-0998 — https://medlineplus.gov/sarcoidosis.html
+- MED-1000 — https://medlineplus.gov/shingles.html
+- MED-1001 — https://medlineplus.gov/sicklecelldisease.html
+- MED-1002 — https://medlineplus.gov/sjogrenssyndrome.html
+- MED-1003 — https://medlineplus.gov/sleepdisorders.html
+- MED-1005 — https://medlineplus.gov/spinalmuscularatrophy.html
+- MED-1007 — https://medlineplus.gov/stress.html
+- MED-1008 — https://medlineplus.gov/stroke.html
+- MED-1009 — https://medlineplus.gov/strokerehabilitation.html
+- MED-1010 — https://medlineplus.gov/stuttering.html
+- MED-1014 — https://medlineplus.gov/testicularcancer.html
+- MED-1023 — https://medlineplus.gov/vasculardiseases.html
+- MED-1025 — https://medlineplus.gov/westnilevirus.html
+- MED-1026 — https://medlineplus.gov/whoopingcough.html
+- MED-1119 — https://pmc.ncbi.nlm.nih.gov/articles/PMC4691590/
+- MED-1120 — https://pmc.ncbi.nlm.nih.gov/articles/PMC4572036/
+- MED-1122 — https://pmc.ncbi.nlm.nih.gov/articles/PMC11106610/
 
-## 접속 3회 이상 연속 실패 (260건)
+## 접속 3회 이상 연속 실패 (354건)
 
 - MED-0010 — 25회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nhis.or.kr/renewal_popup/poster/20260608_poster_longdesc_1.html
 - MED-0014 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.hira.or.kr/bbsDummy.do?brdBltNo=45666&brdScnBltNo=4&pgmid=HIRAA030023080000
@@ -71,7 +139,6 @@
 - MED-0171 — 3회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-11-25, 7일마다 재시도) — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=18847&chapter=8-9
 - MED-0172 — 3회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-11-24, 7일마다 재시도) — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=18579
 - MED-0174 — 3회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-11-26, 7일마다 재시도) — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=10288
-- MED-0175 — 5회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-11-22, 7일마다 재시도) — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=10597
 - MED-0176 — 3회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-11-26, 7일마다 재시도) — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=18575
 - MED-0185 — 3회 — URLError: <urlopen error timed out> (마지막 시도 2026-11-26, 7일마다 재시도) — https://ksn.or.kr/bbs/skin/publication/download.php?code=guideline_k&number=2303
 - MED-0259 — 3회 — URLError: <urlopen error timed out> (마지막 시도 2026-11-26, 7일마다 재시도) — https://www.cancer.go.kr/lay1/S1T289C848/contents.do
@@ -298,6 +365,101 @@
 - MED-2217 — 16회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaea01600m01.do?mode=view&articleNo=11005254
 - MED-2255 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.hira.or.kr/dummy.do?pgmid=HIRAA020020000005
 - MED-2301 — 6회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-11-24, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaea01000m01.do?mode=view&articleNo=11008009
+- MED-0186 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1187&cate=A
+- MED-0187 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1132&cate=A
+- MED-0188 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1175&cate=A
+- MED-0189 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1172&cate=A
+- MED-0190 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1135&cate=A
+- MED-0191 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1145&cate=A
+- MED-0192 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1159&cate=A
+- MED-0193 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1154&cate=A
+- MED-0194 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1151&cate=A
+- MED-0195 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1178&cate=A
+- MED-0196 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1170&cate=A
+- MED-0197 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1160&cate=A
+- MED-0198 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1148&cate=A
+- MED-0199 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1161&cate=A
+- MED-0200 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1149&cate=A
+- MED-0201 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1108&cate=A
+- MED-0202 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1128&cate=A
+- MED-0203 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1124&cate=A
+- MED-0204 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1111&cate=A
+- MED-0205 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1087&cate=A
+- MED-0206 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1118&cate=A
+- MED-0207 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1140&cate=A
+- MED-0208 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1146&cate=A
+- MED-0209 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1171&cate=A
+- MED-0210 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1173&cate=A
+- MED-0213 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1112&cate=A
+- MED-0214 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1107&cate=A
+- MED-0215 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1095&cate=A
+- MED-0216 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1119&cate=A
+- MED-0217 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1117&cate=A
+- MED-0218 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1130&cate=A
+- MED-0219 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1076&cate=A
+- MED-0220 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1138&cate=A
+- MED-0221 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1150&cate=A
+- MED-0222 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1136&cate=A
+- MED-0223 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1129&cate=A
+- MED-0224 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1085&cate=A
+- MED-0225 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1113&cate=A
+- MED-0226 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1077&cate=A
+- MED-0227 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1082&cate=A
+- MED-0228 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1106&cate=A
+- MED-0229 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1092&cate=A
+- MED-0230 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1094&cate=A
+- MED-0231 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1084&cate=A
+- MED-0232 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/func/download_chronic.php?number=701
+- MED-0233 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1147&cate=A
+- MED-0234 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1067&cate=A
+- MED-0235 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1139&cate=A
+- MED-0236 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1126&cate=A
+- MED-0237 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1072&cate=A
+- MED-0238 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1068&cate=A
+- MED-0239 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1122&cate=A
+- MED-0240 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1177&cate=A
+- MED-0241 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=57&cate=A
+- MED-0242 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=44&cate=A
+- MED-0243 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=34&cate=A
+- MED-0244 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=36&cate=A
+- MED-0245 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=51&cate=B
+- MED-0246 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=42&cate=B
+- MED-0247 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=53&cate=B
+- MED-0248 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=52&cate=B
+- MED-0249 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=43&cate=B
+- MED-0250 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=50&cate=A
+- MED-0251 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=45&cate=A
+- MED-0252 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.gastrokorea.org/bbs2/index.php?code=guide2&number=2205&mode=view
+- MED-0253 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.gastrokorea.org/bbs2/index.php?code=guide2&number=2012&mode=view
+- MED-0254 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.gastrokorea.org/bbs2/index.php?code=guide2&number=2297&mode=view
+- MED-0255 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.gastrokorea.org/bbs2/index.php?code=guide2&number=2018&mode=view
+- MED-0256 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.gastrokorea.org/bbs2/index.php?code=guide2&number=2016&mode=view
+- MED-0257 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.gastrokorea.org/bbs2/index.php?code=guide2&number=2006&mode=view
+- MED-0258 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.gastrokorea.org/bbs2/index.php?code=guide2&number=2005&mode=view
+- MED-0476 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.gastrokorea.org/bbs2/index.php?code=guide2&number=2395&mode=view
+- MED-0482 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.gastrokorea.org/bbs2/index.php?code=guide2&number=2019&mode=view
+- MED-0483 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=56&cate=A
+- MED-0484 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=24&cate=A
+- MED-0485 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=47&cate=A
+- MED-1236 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1174&cate=A
+- MED-1237 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1188&cate=A
+- MED-1238 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1169&cate=A
+- MED-1360 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1189&cate=A
+- MED-1398 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1186&cate=A
+- MED-1524 — 3회 — URLError: <urlopen error [Errno -3] Temporary failure in name resolution> — https://kpub.knia.or.kr/etcDisc/inCompSale/longTermLossInsurance.do?part=nonlife-pay-summary
+- MED-1525 — 3회 — URLError: <urlopen error [Errno -3] Temporary failure in name resolution> — https://kpub.knia.or.kr/etcDisc/inCompSale/longTermLossInsurance.do?part=nonlife-unpaid-reason
+- MED-1526 — 3회 — URLError: <urlopen error [Errno -3] Temporary failure in name resolution> — https://kpub.knia.or.kr/etcDisc/medical/mdlcCnsut.do
+- MED-1527 — 3회 — URLError: <urlopen error [Errno -3] Temporary failure in name resolution> — https://kpub.knia.or.kr/etcDisc/suit/insuranceClaimPay.do
+- MED-1528 — 3회 — URLError: <urlopen error [Errno -3] Temporary failure in name resolution> — https://consumer.knia.or.kr/disclosure/item/01.do
+- MED-1529 — 3회 — URLError: <urlopen error [Errno -3] Temporary failure in name resolution> — https://consumer.knia.or.kr/disclosure/item/09.do
+- MED-1651 — 3회 — URLError: <urlopen error [Errno -3] Temporary failure in name resolution> — https://kpub.knia.or.kr/etcDisc/inCompSale/carInsurance.do?part=nonlife-car
+- MED-1660 — 3회 — URLError: <urlopen error [Errno -3] Temporary failure in name resolution> — https://kpub.knia.or.kr/etcDisc/inCompSale/compDiscInsSale.do?part=nonlife-missell
+- MED-1780 — 3회 — URLError: <urlopen error [Errno -3] Temporary failure in name resolution> — https://kpub.knia.or.kr/productDisc/lostHealth/lostHealthIncreaseRate.do?part=standard
+- MED-1781 — 3회 — URLError: <urlopen error [Errno -3] Temporary failure in name resolution> — https://kpub.knia.or.kr/productDisc/lostHealth/lostHealthIncreaseRate.do?part=retire
+- MED-1782 — 3회 — URLError: <urlopen error [Errno -3] Temporary failure in name resolution> — https://kpub.knia.or.kr/productDisc/lostHealth/lostHealthIncreaseRate.do?part=preexisting
+- MED-2303 — 3회 — URLError: <urlopen error [Errno -3] Temporary failure in name resolution> — https://consumer.knia.or.kr/disclosure/item/01.do?part=2026q3
+- MED-2304 — 3회 — URLError: <urlopen error [Errno -3] Temporary failure in name resolution> — https://consumer.knia.or.kr/disclosure/item/09.do?part=2026q3
+- MED-2334 — 3회 — URLError: <urlopen error [Errno -3] Temporary failure in name resolution> — https://kpub.knia.or.kr/etcDisc/cardPayment/cardPaymentIdx.do
 
 ## 재확인 기한 도래·30일 이내 (52건)
 
@@ -354,17 +516,13 @@
 - 2026-12-18 MED-1688 [verified] 초기(1·2세대) 실손 가입자 '선택형 할인 특약'·'계약전환 할인(재매입)' 2026년 11월 시행 예정(금융위원회 보도자료, 2026-05-06, 5세대 실손 출시) — 선택형 할인: 기존 계약 유지하며 ①비급여 물리치료(도수치료 등)·체외충격파·비급여 주사제 ②비급여 MRI·MRA 보장 제외 ③자기부담률 20% 선택 시 전체 기준 약 30~40% 할인 / 계약전환 할인: 5세대 전환 시 일정 기간 할인(예: 3년간 50%), 6개월 시행 후 연장 검토, 6개월 내 철회 허용(3개월 내 무조건)
 - 2026-12-18 MED-1689 [verified] 건강보험심사평가원 상병마스터(공공데이터포털 15067467, '상병마스터_20250930', 등록 2025-11-04, 47,798행) — 청구용 상병기호·한글명·영문명·완전코드구분·주상병사용구분·법정감염병구분·성별·상하한 연령·양한방구분 / 직접 확인 결과 9차 신설 코드(D37.60·I20.81·I50.10·J82.10·F32.21·K29.60·B34.20·U86.0) 없음, 8차 코드(I50.04·U22.2·U18.0) 있음 → 9차 반영 전 파일, 다음 등록 예정 2026-11-30
 
-## PubMed 신규 가이드라인·RCT·메타분석 (2026-11-27 이후)
+## PubMed 신규 가이드라인·RCT·메타분석 (2026-11-28 이후)
 
-**위암**
-- Comparative efficacy and safety of neoadjuvant and perioperative systemic therapies for resectable locally advanced gastric and gastroesophageal junction adenocarcinoma: a network meta analysis of randomized controlled trials. (2026 Sep 5) https://pubmed.ncbi.nlm.nih.gov/43099376/
 **폐암**
 - Hewei Yangxue Formula Alleviates Gastrointestinal Symptoms in NSCLC Patients Undergoing Chemotherapy: A Randomized Controlled Trial. (2026 Dec) https://pubmed.ncbi.nlm.nih.gov/43104228/
-- Long-term survival after sleeve lobectomy versus pneumonectomy for non-small cell lung cancer: a systematic review and meta-analysis. (2026 Nov 17) https://pubmed.ncbi.nlm.nih.gov/43099677/
 **유방암**
 - Is CIP2A a biomarker for poor prognosis in cancer? - A systematic review with meta-analysis. (2026) https://pubmed.ncbi.nlm.nih.gov/43105062/
 - Bayesian Network Meta-Analysis of Immunotherapy Combinations in Advanced Triple-Negative Breast Cancer: Efficacy and Safety Ranking Stratified by PD-L1 Expression. (2026 Dec) https://pubmed.ncbi.nlm.nih.gov/43104629/
-- AI-integrated versus Standard Mammography Screening Pathways: A Systematic Review and Network Meta-Analysis of Diagnostic Accuracy. (2026 Nov) https://pubmed.ncbi.nlm.nih.gov/43102378/
 
 ## 아직 감시하지 않는 것
 
