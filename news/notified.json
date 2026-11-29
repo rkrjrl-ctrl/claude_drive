@@ -1,40 +1,6 @@
 {
-"updated": "2026-11-29T14:06+09:00",
+"updated": "2026-11-29T15:06+09:00",
 "items": [
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1GWFVRMUJMcmdnTndxNWgxSjlkZG1YOHdCdFBzUU5LaTh2VmdkaERTX2pWS013UFZyM1g1R19Rc2h1NTYwTkJCOEp3?oc=5",
-"t": "2026-11-21T15:06+09:00",
-"tok": [
-"AI",
-"나스닥",
-"뉴스",
-"뉴욕증시",
-"셀링",
-"시애틀",
-"열풍",
-"패닉",
-"폭락",
-"핫이슈",
-"흔들리며"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1CSDRHS3RoTGJqZVd5bTA2MnRkWHZUZkVKc0JUNW56OW43Tll3c20xN3NuUTNMSk42bnpqWDdnb1hCVWUzNUhIRm4yVkdYVy1qVVJycElRNGo?oc=5",
-"t": "2026-11-21T15:06+09:00",
-"tok": [
-"14",
-"28",
-"AI",
-"급락",
-"나스닥",
-"식었나",
-"엔비디아",
-"열기",
-"투자"
-]
-},
 {
 "kind": "주목",
 "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8xajVlZXJ6YkIwdFlybHh6amZ5czVYLUo5aVVFUU14WkVoMHpMR0tXTG03SkdYelRvMUJNcl84Z1Y4Y2JjTnJtUGRSN1AzcFJ1dVN0aWR3WWxUUFgyb1VQbDdfU2VIVWFyOTVmb0gzVW3SAXRBVV95cUxNVVRzamhOeGNOU2JhbDZJQnpNZURGbjNtY1pKbTNNdXJqM1UzNThwck1GMGdJR2gxamt6OUVjSDJFaHhMRzZVVF9CMTVSMDgyR0FCQi1MSmJ1c0hlSnZPVTRvY2ZteTAwYUhGdHRqOEJWc3lzbQ?oc=5",
@@ -11429,6 +11395,37 @@
 "높았다",
 "주주제안",
 "찬성률"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1XRUFnVV9YQUQtOEV5ME9BYVV3a2Q3NjRaZDZWQzVtV093TmY2aXcxNVU0Y0hxM3pSNjJEaGRBUk9kdFBZdTJObkxTdzFwajJjN2l4YTN1bFhFSXpWOUUxRTlsWUgwdGJ5Q3czZGZHTdIBc0FVX3lxTE9WQmV3czVLSkpTdzBWV01SV2RTR3pzRVRvMGFVbU9aMF9CSHItRjZtRXVVaEhpLVl6RWE2V3EwQnpiTTgyZ01TS1pZUVprYUxXN3Nka3BOZjE3a1NLUGlZczFDS2xpRTNIalp6UEl3b0E5R1k?oc=5",
+"t": "2026-11-29T15:06+09:00",
+"tok": [
+"41초",
+"AI로",
+"독감",
+"만에",
+"바로",
+"보험금",
+"지급",
+"카카오페이손보"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9RT1VtaWhkbE1FTmFfWHRERmh2RmU5YS1TeDN1cS1OWFZZVDhCakdLU3pLWU1OMk4zc096YjJFbHdHQzdsZ0lJTDAxZEstcWItTm84RzgwM2JodndTRXptWmVIc3NjY1I4Z2NwNg?oc=5",
+"t": "2026-11-29T15:06+09:00",
+"tok": [
+"12월",
+"1일",
+"26만",
+"가구",
+"근로장려금",
+"기회",
+"마감",
+"마지막",
+"신청"
 ]
 }
 ]
