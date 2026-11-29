@@ -1,24 +1,6 @@
 {
-"updated": "2026-11-29T19:06+09:00",
+"updated": "2026-11-29T20:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE14WWcwN2dLbENyM0FaRndqelpWbkJjTTNKcVl1ckpNNGFCdE8tVVlvSVo2Tmo4ajFfQVlTVGc0UUduOUw5MUVDbGYwYUJPZw?oc=5",
-"t": "2026-11-21T20:06+09:00",
-"tok": [
-"2027년",
-"613만",
-"941루피아",
-"공식",
-"발표",
-"인상",
-"자카르타",
-"주지사",
-"최저임금",
-"확정"
-],
-"g": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE14WWcwN2dLbENyM0FaRndqelpWbkJjTTNKcVl1ckpNNGFCdE8tVVlvSVo2Tmo4ajFfQVlTVGc0UUduOUw5MUVDbGYwYUJPZw?oc=5"
-},
 {
 "kind": "속보",
 "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE55VTZhcGdDVVlrN2pocHl0UVV1Wk9DQk9faWIwWk5CTkFkcENHSmFtVFljNFlaM3VaMExtdFVrWjFMNFRkcFhJNy1sbWRHN0NTYTI3ZVpKUnM5SmFnZ0NSRUNMYXo?oc=5",
@@ -11578,6 +11560,23 @@
 "코스피",
 "하루만에",
 "한은"
+]
+},
+{
+"kind": "주목",
+"link": "https://www.mt.co.kr/politics/2026/11/29/2026112914363032973",
+"t": "2026-11-29T20:06+09:00",
+"tok": [
+"3대",
+"65세",
+"노사",
+"연장",
+"임금",
+"재고용",
+"쟁점",
+"정년",
+"청년",
+"평행선"
 ]
 }
 ]
