@@ -1,19 +1,6 @@
 {
-"updated": "2026-11-29T08:10+09:00",
+"updated": "2026-11-29T09:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9TWmNRZEJyMGotU2duZmxlWnYtWWtqSjF5YUM1dFBkNzV0NmZ2a0VGZ2VRcWRTNkFRVjVoQW5ubEdhMVJma3BkUHJMLV9ueTF1WE91bkxPVWVDN3g1WDZXQUdTZUtFRDZvUm1MVg?oc=5",
-"t": "2026-11-21T09:06+09:00",
-"tok": [
-"비트코인",
-"악재에",
-"연이은",
-"충격",
-"휘청"
-],
-"g": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9TWmNRZEJyMGotU2duZmxlWnYtWWtqSjF5YUM1dFBkNzV0NmZ2a0VGZ2VRcWRTNkFRVjVoQW5ubEdhMVJma3BkUHJMLV9ueTF1WE91bkxPVWVDN3g1WDZXQUdTZUtFRDZvUm1MVg?oc=5"
-},
 {
 "kind": "속보",
 "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBIOEtPRjRFdlMycHZqLVhQa01KNUNHb3ZWWGd1NlV6b3ZkeEFTLTBQTVlNcXhfV2x4OWUwSGNxUHdRRkt6S0pPM1hQQWQ5RDBtdEhFSWpwa2RaZHc?oc=5",
@@ -11363,6 +11350,31 @@
 "폭락"
 ],
 "g": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5tZkEzYkRMc2tJV01zVTE2eVUxN0tPWkxNVGFTc2lnZzNoRlNRM3hycmZxekJmdmdEV0dzSDJMWndjdEFDV1ZicDFBUXJpdw?oc=5"
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcHZlYi1lckg1TEFfZjBmMjE5NHRyMkgtaXd4dGIzZ3p2UzNLNl9naFd3ZmZGczN1bnV2VmpQMGx5c0ptV01tSHlBOHlvX0hTQW5fdldHMVhxRG43emdUV0Mya3pCZDBkSnBiSURHekFtTGtpQzNZRnRDREFWU3RYRU5CZjhQalFOcGNF?oc=5",
+"t": "2026-11-29T09:06+09:00",
+"tok": [
+"12월",
+"1일부터",
+"20",
+"K패스",
+"가이드",
+"고등학생도",
+"교통비",
+"돌려받습니다",
+"모두의카드",
+"발급",
+"신청방법",
+"완벽",
+"중학생",
+"지역별",
+"청소년",
+"카드",
+"혜택",
+"환급"
+]
 }
 ]
 }
