@@ -1,23 +1,6 @@
 {
-"updated": "2026-11-29T20:06+09:00",
+"updated": "2026-11-29T21:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE55VTZhcGdDVVlrN2pocHl0UVV1Wk9DQk9faWIwWk5CTkFkcENHSmFtVFljNFlaM3VaMExtdFVrWjFMNFRkcFhJNy1sbWRHN0NTYTI3ZVpKUnM5SmFnZ0NSRUNMYXo?oc=5",
-"t": "2026-11-21T21:06+09:00",
-"tok": [
-"CEO",
-"사임",
-"엔비디아",
-"임명",
-"임시",
-"전격",
-"젠슨",
-"콜레트",
-"크레스"
-],
-"g": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE55VTZhcGdDVVlrN2pocHl0UVV1Wk9DQk9faWIwWk5CTkFkcENHSmFtVFljNFlaM3VaMExtdFVrWjFMNFRkcFhJNy1sbWRHN0NTYTI3ZVpKUnM5SmFnZ0NSRUNMYXo?oc=5"
-},
 {
 "kind": "속보",
 "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE16M1h5UUNWV3ppWFpBdTctVW00MVF3NVFQZVNhNzhPWjU0OHNrUFhGODVKekotcEdKcURnLWNiNkw2WldILW9uc3FSaE5JUzV6TkIwVk82d0xyVW1ENThucFZfR1BPS3NTLW05MkVNVEZhSkkw?oc=5",
@@ -11577,6 +11560,19 @@
 "정년",
 "청년",
 "평행선"
+]
+},
+{
+"kind": "단독",
+"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008868862&plink=RSSLINK&cooper=RSSREADER",
+"t": "2026-11-29T21:06+09:00",
+"tok": [
+"4억",
+"강유정",
+"누락",
+"답할",
+"전세보증금",
+"청문회서"
 ]
 }
 ]
