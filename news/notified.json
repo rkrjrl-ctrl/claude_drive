@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-29T17:06+09:00",
+"updated": "2026-11-29T17:54+09:00",
 "items": [
 {
 "kind": "속보",
@@ -11524,6 +11524,38 @@
 "시간당",
 "인상",
 "전주"
+]
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBoSnBWdkdEanZRV2JVUGNOTnpvbWZocXA2VktSbUtIdmFXRk5mcUlIX1BQTmRZcGxHVXBVeUVBSnpVUU5CZ3hSbU9LdG5IeHlTSEtlR3BIVGJyaEtHOVhZa2hNYkFWcndvMVdON2dDUm1xRnoyYnhUbNIBeEFVX3lxTE5rQlR1Z1dIbl9UTjlONHYxaTk4d0ZkSlBZbF9xc210OVA1cWhLTUV3S0RMRGVvQ0k1cVpIMnJhWTdfMzgxeHc1THdySl90ME5KNC1vUEozSkZjbDJXVW5QZmkxYktjNkRlbHR6NnNDbnFnbURUcmdvag?oc=5",
+"t": "2026-11-29T17:54+09:00",
+"tok": [
+"놀랄정도",
+"대통령",
+"떨어져",
+"부동산",
+"안정",
+"장기적",
+"전월세",
+"핵심지"
+],
+"g": "https://www.yna.co.kr/view/AKR20261129041400001"
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5TZU12eE9DVTVMQW9lRHRwYUlwakdRWm1PSlVzVS1qRU9qVm9DT2ZRODQtU2NWOFh4UEhrdEMxQ1BMOUpXa2ZBMUIySmY1dHBJVEVWQWtfd1Rmb3kyRng5RDNYano3ZE1GN05jWEtB?oc=5",
+"t": "2026-11-29T17:54+09:00",
+"tok": [
+"FESTA",
+"IRP",
+"삼성증권",
+"앞두고",
+"연금저축",
+"연말",
+"이벤트",
+"절세",
+"진행"
 ]
 }
 ]
