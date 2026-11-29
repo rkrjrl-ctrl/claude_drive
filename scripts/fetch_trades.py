@@ -89,8 +89,9 @@ def load_sgg(key):
             code = str(r["region_cd"])[:5]
             sgg[code] = r.get("locatadd_nm", "").strip()
     # 구가 있는 시(예: 수원시 41110)는 빼고 구(41111 등)만 남긴다
+    # (11/30: 코드 앞자리만 보면 증평군 43745 때문에 영동군 43740이 빠져, 이름으로 본다)
     leaf = {c: n for c, n in sgg.items()
-            if not (c.endswith("0") and any(o != c and o[:4] == c[:4] for o in sgg))}
+            if not (c.endswith("0") and any(m.startswith(n + " ") for m in sgg.values()))}
     if len(leaf) < 200:
         raise RuntimeError(f"시군구 코드가 너무 적음 ({len(leaf)}개) — 법정동코드 응답 확인 필요")
     REF.parent.mkdir(parents=True, exist_ok=True)
