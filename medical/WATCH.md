@@ -1,137 +1,44 @@
 # 자동 감시 결과 (자동 생성 — 직접 수정 금지)
 
-- 실행일: 2026-11-29  /  감시 url 2334개  /  자료 2334건  /  이번에 확인 2075개(연속 실패로 쉼 259개, 시간 초과로 넘김 0개)
+- 실행일: 2026-11-30  /  감시 url 2334개  /  자료 2334건  /  이번에 확인 2200개(연속 실패로 쉼 134개, 시간 초과로 넘김 0개)
 - 이 파일은 **감지만** 한다. 원문 내용 확인·자료 갱신은 Claude Code가 한다.
 
-## 원문 변경 확정 (98건)
+## 원문 변경 확정 (24건)
 
-- MED-0075 — https://www.cancer.go.kr/lay1/program/S1T211C221/cancer/view.do?cancer_seq=5117&menu_seq=5129
-- MED-0078 — https://www.cancer.go.kr/lay1/program/S1T211C221/cancer/view.do?cancer_seq=5117&menu_seq=5134
-- MED-0082 — https://www.cancer.go.kr/lay1/program/S1T211C219/cancer/view.do?cancer_seq=3749&menu_seq=3760
-- MED-0281 — https://pmc.ncbi.nlm.nih.gov/articles/PMC13277410/
-- MED-0287 — https://pmc.ncbi.nlm.nih.gov/articles/PMC11790984/
-- MED-0288 — https://pmc.ncbi.nlm.nih.gov/articles/PMC13009686/
-- MED-0791 — https://www.nice.org.uk/guidance/ng208
-- MED-0805 — https://medlineplus.gov/acutelymphocyticleukemia.html
-- MED-0820 — https://medlineplus.gov/arthritis.html
-- MED-0822 — https://medlineplus.gov/asthmainchildren.html
-- MED-0826 — https://medlineplus.gov/bipolardisorder.html
-- MED-0827 — https://medlineplus.gov/birdflu.html
-- MED-0828 — https://medlineplus.gov/bloodclots.html
-- MED-0829 — https://medlineplus.gov/bloodglucose.html
-- MED-0830 — https://medlineplus.gov/bloodpressuremedicines.html
-- MED-0831 — https://medlineplus.gov/bloodthinners.html
-- MED-0832 — https://medlineplus.gov/bodyweight.html
-- MED-0833 — https://medlineplus.gov/bonedensity.html
-- MED-0834 — https://medlineplus.gov/breastcancer.html
-- MED-0839 — https://medlineplus.gov/cancerimmunotherapy.html
-- MED-0840 — https://medlineplus.gov/cancerlivingwithcancer.html
-- MED-0841 — https://medlineplus.gov/carpaltunnelsyndrome.html
-- MED-0846 — https://medlineplus.gov/chestinjuriesanddisorders.html
-- MED-0848 — https://medlineplus.gov/cholesterol.html
-- MED-0849 — https://medlineplus.gov/cholesterollevelswhatyouneedtoknow.html
-- MED-0850 — https://medlineplus.gov/cholesterolmedicines.html
-- MED-0852 — https://medlineplus.gov/chroniclymphocyticleukemia.html
-- MED-0853 — https://medlineplus.gov/chronicmyeloidleukemia.html
-- MED-0854 — https://medlineplus.gov/chronicpain.html
-- MED-0856 — https://medlineplus.gov/colorectalcancer.html
-- MED-0857 — https://medlineplus.gov/concussion.html
-- MED-0858 — https://medlineplus.gov/congenitalheartdefects.html
-- MED-0865 — https://medlineplus.gov/dehydration.html
-- MED-0868 — https://medlineplus.gov/depression.html
-- MED-0871 — https://medlineplus.gov/diabetesandpregnancy.html
-- MED-0872 — https://medlineplus.gov/diabetescomplications.html
-- MED-0875 — https://medlineplus.gov/diabetestype2.html
-- MED-0883 — https://medlineplus.gov/diverticulosisanddiverticulitis.html
-- MED-0887 — https://medlineplus.gov/encephalitis.html
-- MED-0888 — https://medlineplus.gov/endocarditis.html
-- MED-0894 — https://medlineplus.gov/gastroenteritis.html
-- MED-0897 — https://medlineplus.gov/gout.html
-- MED-0899 — https://medlineplus.gov/hdlthegoodcholesterol.html
-- MED-0900 — https://medlineplus.gov/headandneckcancer.html
-- MED-0901 — https://medlineplus.gov/healthysleep.html
-- MED-0904 — https://medlineplus.gov/heartdiseases.html
-- MED-0907 — https://medlineplus.gov/heartsurgery.html
-- MED-0908 — https://medlineplus.gov/heartvalvediseases.html
-- MED-0910 — https://medlineplus.gov/hemorrhagicstroke.html
-- MED-0912 — https://medlineplus.gov/hepatitis.html
-- MED-0913 — https://medlineplus.gov/hepatitisa.html
-- MED-0914 — https://medlineplus.gov/hepatitisb.html
-- MED-0915 — https://medlineplus.gov/hepatitisc.html
-- MED-0916 — https://medlineplus.gov/highbloodpressure.html
-- MED-0918 — https://medlineplus.gov/hodgkinlymphoma.html
-- MED-0921 — https://medlineplus.gov/howtolowercholesterol.html
-- MED-0925 — https://medlineplus.gov/howtopreventhighbloodpressure.html
-- MED-0927 — https://medlineplus.gov/hyperthyroidism.html
-- MED-0928 — https://medlineplus.gov/hypoglycemia.html
-- MED-0929 — https://medlineplus.gov/hypothyroidism.html
-- MED-0931 — https://medlineplus.gov/ischemicstroke.html
-- MED-0934 — https://medlineplus.gov/juvenilearthritis.html
-- MED-0937 — https://medlineplus.gov/kneereplacement.html
-- MED-0939 — https://medlineplus.gov/learningdisabilities.html
-- MED-0941 — https://medlineplus.gov/leukemia.html
-- MED-0946 — https://medlineplus.gov/menstruation.html
-- MED-0951 — https://medlineplus.gov/mitralvalveprolapse.html
-- MED-0953 — https://medlineplus.gov/multiplesclerosis.html
-- MED-0957 — https://medlineplus.gov/myastheniagravis.html
-- MED-0961 — https://medlineplus.gov/obesity.html
-- MED-0966 — https://medlineplus.gov/osteoporosis.html
-- MED-0973 — https://medlineplus.gov/personalitydisorders.html
-- MED-0981 — https://medlineplus.gov/prenataltesting.html
-- MED-0982 — https://medlineplus.gov/primaryovarianinsufficiency.html
-- MED-0983 — https://medlineplus.gov/progressivesupranuclearpalsy.html
-- MED-0985 — https://medlineplus.gov/prostatecancerscreening.html
-- MED-0988 — https://medlineplus.gov/pulmonaryrehabilitation.html
-- MED-0991 — https://medlineplus.gov/refluxinchildren.html
-- MED-0992 — https://medlineplus.gov/refluxininfants.html
-- MED-0993 — https://medlineplus.gov/respiratoryfailure.html
-- MED-0997 — https://medlineplus.gov/rotatorcuffinjuries.html
-- MED-0998 — https://medlineplus.gov/sarcoidosis.html
-- MED-1000 — https://medlineplus.gov/shingles.html
-- MED-1001 — https://medlineplus.gov/sicklecelldisease.html
-- MED-1002 — https://medlineplus.gov/sjogrenssyndrome.html
-- MED-1003 — https://medlineplus.gov/sleepdisorders.html
-- MED-1005 — https://medlineplus.gov/spinalmuscularatrophy.html
-- MED-1007 — https://medlineplus.gov/stress.html
-- MED-1008 — https://medlineplus.gov/stroke.html
-- MED-1009 — https://medlineplus.gov/strokerehabilitation.html
-- MED-1010 — https://medlineplus.gov/stuttering.html
-- MED-1014 — https://medlineplus.gov/testicularcancer.html
-- MED-1023 — https://medlineplus.gov/vasculardiseases.html
-- MED-1025 — https://medlineplus.gov/westnilevirus.html
-- MED-1026 — https://medlineplus.gov/whoopingcough.html
-- MED-1119 — https://pmc.ncbi.nlm.nih.gov/articles/PMC4691590/
-- MED-1120 — https://pmc.ncbi.nlm.nih.gov/articles/PMC4572036/
-- MED-1122 — https://pmc.ncbi.nlm.nih.gov/articles/PMC11106610/
+- MED-0120 — https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=7&idx=0
+- MED-0121 — https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=8&idx=0
+- MED-0122 — https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=2&idx=0
+- MED-0123 — https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=6&idx=0
+- MED-0141 — https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=26&idx=0
+- MED-0160 — https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=12&idx=0
+- MED-0161 — https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=4&idx=0
+- MED-0162 — https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=11&idx=0
+- MED-0163 — https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=15&idx=0
+- MED-0164 — https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=14&idx=0
+- MED-0165 — https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=10&idx=0
+- MED-1228 — https://www.data.go.kr/data/15104692/fileData.do
+- MED-1232 — https://www.data.go.kr/data/15117426/fileData.do
+- MED-1350 — https://pmc.ncbi.nlm.nih.gov/articles/PMC8811204/
+- MED-1351 — https://pmc.ncbi.nlm.nih.gov/articles/PMC11513862/
+- MED-1352 — https://pmc.ncbi.nlm.nih.gov/articles/PMC8650817/
+- MED-1353 — https://pmc.ncbi.nlm.nih.gov/articles/PMC10982054/
+- MED-1354 — https://pmc.ncbi.nlm.nih.gov/articles/PMC7354982/
+- MED-1355 — https://pmc.ncbi.nlm.nih.gov/articles/PMC7541973/
+- MED-1356 — https://pmc.ncbi.nlm.nih.gov/articles/PMC7840311/
+- MED-1357 — https://pmc.ncbi.nlm.nih.gov/articles/PMC7542002/
+- MED-1400 — https://www.ijthyroid.org/journal/view.html?doi=10.11106/ijt.2024.17.1.1
+- MED-1465 — https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=13&idx=0
+- MED-1466 — https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=16&idx=0
 
-## 접속 3회 이상 연속 실패 (354건)
+## 접속 3회 이상 연속 실패 (355건)
 
-- MED-0010 — 25회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nhis.or.kr/renewal_popup/poster/20260608_poster_longdesc_1.html
-- MED-0014 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.hira.or.kr/bbsDummy.do?brdBltNo=45666&brdScnBltNo=4&pgmid=HIRAA030023080000
 - MED-0016 — 5회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-24, 7일마다 재시도) — https://www.hira.or.kr/bbsDummy.do?brdBltNo=45655&brdScnBltNo=4&pgmid=HIRAA030023010000
-- MED-0017 — 25회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nhis.or.kr/lm/lmxsrv/law/lawFullContent.do?SEQ=477&SEQ_HISTORY=
-- MED-0029 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.hira.or.kr/bbsDummy.do?brdBltNo=45661&brdScnBltNo=4&pgmid=HIRAA030023010000
-- MED-0030 — 25회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nhis.or.kr/nhis/minwon/wbhapa01000m01.do?mode=view&articleNo=10946900
-- MED-0071 — 4회 — URLError: <urlopen error timed out> (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C212/cancer/view.do?cancer_seq=3341&menu_seq=3354
-- MED-0073 — 14회 — URLError: <urlopen error timed out> (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C212/cancer/view.do?cancer_seq=3341&menu_seq=3358
-- MED-0076 — 4회 — URLError: <urlopen error timed out> (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C221/cancer/view.do?cancer_seq=5117&menu_seq=5130
 - MED-0091 — 6회 — URLError: <urlopen error timed out> (마지막 시도 2026-11-24, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C220/cancer/view.do?cancer_seq=3773&menu_seq=3790
 - MED-0094 — 6회 — URLError: <urlopen error timed out> (마지막 시도 2026-11-24, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C214/cancer/view.do?cancer_seq=3797&menu_seq=3808
-- MED-0097 — 13회 — URLError: <urlopen error timed out> (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C216/cancer/view.do?cancer_seq=3317&menu_seq=3328
-- MED-0098 — 9회 — URLError: <urlopen error timed out> (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C218/cancer/view.do?cancer_seq=4949&menu_seq=4960
-- MED-0099 — 11회 — URLError: <urlopen error timed out> (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C212/cancer/view.do?cancer_seq=3341&menu_seq=3352
-- MED-0100 — 11회 — URLError: <urlopen error timed out> (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C221/cancer/view.do?cancer_seq=5117&menu_seq=5128
 - MED-0101 — 5회 — URLError: <urlopen error timed out> (마지막 시도 2026-11-24, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C220/cancer/view.do?cancer_seq=3773&menu_seq=3784
-- MED-0108 — 11회 — URLError: <urlopen error timed out> (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C213/cancer/view.do?cancer_seq=4661&menu_seq=4666
 - MED-0109 — 5회 — URLError: <urlopen error timed out> (마지막 시도 2026-11-24, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C214/cancer/view.do?cancer_seq=3797&menu_seq=3802
-- MED-0110 — 14회 — URLError: <urlopen error timed out> (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C215/cancer/view.do?cancer_seq=5237&menu_seq=5242
-- MED-0111 — 13회 — URLError: <urlopen error timed out> (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C217/cancer/view.do?cancer_seq=4757&menu_seq=4762
-- MED-0112 — 13회 — URLError: <urlopen error timed out> (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C216/cancer/view.do?cancer_seq=3317&menu_seq=3322
 - MED-0113 — 6회 — URLError: <urlopen error timed out> (마지막 시도 2026-11-24, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C218/cancer/view.do?cancer_seq=4949&menu_seq=4954
-- MED-0114 — 15회 — URLError: <urlopen error timed out> (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C212/cancer/view.do?cancer_seq=3341&menu_seq=3346
 - MED-0115 — 6회 — URLError: <urlopen error timed out> (마지막 시도 2026-11-24, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C221/cancer/view.do?cancer_seq=5117&menu_seq=5122
-- MED-0117 — 12회 — URLError: <urlopen error timed out> (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.cancer.go.kr/lay1/S1T648C650/contents.do
-- MED-0157 — 25회 — URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.seoulhp.com/seoul/cmmn/file/fileDown.do?atchFileId=79e740a49bff47a1aa20365c7d80153f&fileSn=4&menuNo=100136
 - MED-0167 — 6회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-11-24, 7일마다 재시도) — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=18847&chapter=2
 - MED-0168 — 6회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-11-24, 7일마다 재시도) — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=18847&chapter=3
 - MED-0169 — 3회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-11-25, 7일마다 재시도) — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=18847&chapter=4-6
@@ -141,45 +48,87 @@
 - MED-0174 — 3회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-11-26, 7일마다 재시도) — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=10288
 - MED-0176 — 3회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-11-26, 7일마다 재시도) — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=18575
 - MED-0185 — 3회 — URLError: <urlopen error timed out> (마지막 시도 2026-11-26, 7일마다 재시도) — https://ksn.or.kr/bbs/skin/publication/download.php?code=guideline_k&number=2303
+- MED-0186 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1187&cate=A
+- MED-0187 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1132&cate=A
+- MED-0188 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1175&cate=A
+- MED-0189 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1172&cate=A
+- MED-0190 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1135&cate=A
+- MED-0191 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1145&cate=A
+- MED-0192 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1159&cate=A
+- MED-0193 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1154&cate=A
+- MED-0194 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1151&cate=A
+- MED-0195 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1178&cate=A
+- MED-0196 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1170&cate=A
+- MED-0197 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1160&cate=A
+- MED-0198 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1148&cate=A
+- MED-0199 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1161&cate=A
+- MED-0200 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1149&cate=A
+- MED-0201 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1108&cate=A
+- MED-0202 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1128&cate=A
+- MED-0203 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1124&cate=A
+- MED-0204 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1111&cate=A
+- MED-0205 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1087&cate=A
+- MED-0206 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1118&cate=A
+- MED-0207 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1140&cate=A
+- MED-0208 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1146&cate=A
+- MED-0209 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1171&cate=A
+- MED-0210 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1173&cate=A
+- MED-0213 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1112&cate=A
+- MED-0214 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1107&cate=A
+- MED-0215 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1095&cate=A
+- MED-0216 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1119&cate=A
+- MED-0217 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1117&cate=A
+- MED-0218 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1130&cate=A
+- MED-0219 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1076&cate=A
+- MED-0220 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1138&cate=A
+- MED-0221 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1150&cate=A
+- MED-0222 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1136&cate=A
+- MED-0223 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1129&cate=A
+- MED-0224 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1085&cate=A
+- MED-0225 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1113&cate=A
+- MED-0226 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1077&cate=A
+- MED-0227 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1082&cate=A
+- MED-0228 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1106&cate=A
+- MED-0229 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1092&cate=A
+- MED-0230 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1094&cate=A
+- MED-0231 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1084&cate=A
+- MED-0232 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.guideline.or.kr/func/download_chronic.php?number=701
+- MED-0233 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1147&cate=A
+- MED-0234 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1067&cate=A
+- MED-0235 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1139&cate=A
+- MED-0236 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1126&cate=A
+- MED-0237 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1072&cate=A
+- MED-0238 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1068&cate=A
+- MED-0239 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1122&cate=A
+- MED-0240 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1177&cate=A
+- MED-0241 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=57&cate=A
+- MED-0242 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=44&cate=A
+- MED-0243 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=34&cate=A
+- MED-0244 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=36&cate=A
+- MED-0245 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=51&cate=B
+- MED-0246 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=42&cate=B
+- MED-0247 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=53&cate=B
+- MED-0248 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=52&cate=B
+- MED-0249 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=43&cate=B
+- MED-0250 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=50&cate=A
+- MED-0251 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=45&cate=A
+- MED-0252 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.gastrokorea.org/bbs2/index.php?code=guide2&number=2205&mode=view
+- MED-0253 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.gastrokorea.org/bbs2/index.php?code=guide2&number=2012&mode=view
+- MED-0254 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.gastrokorea.org/bbs2/index.php?code=guide2&number=2297&mode=view
+- MED-0255 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.gastrokorea.org/bbs2/index.php?code=guide2&number=2018&mode=view
+- MED-0256 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.gastrokorea.org/bbs2/index.php?code=guide2&number=2016&mode=view
+- MED-0257 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.gastrokorea.org/bbs2/index.php?code=guide2&number=2006&mode=view
+- MED-0258 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.gastrokorea.org/bbs2/index.php?code=guide2&number=2005&mode=view
 - MED-0259 — 3회 — URLError: <urlopen error timed out> (마지막 시도 2026-11-26, 7일마다 재시도) — https://www.cancer.go.kr/lay1/S1T289C848/contents.do
-- MED-1028 — 20회 — UnicodeEncodeError: 'ascii' codec can't encode characters in position 16-18: ordinal not in range(12 (마지막 시도 2026-11-23, 7일마다 재시도) — https://ilsan.m.chamc.co.kr/asset/file/유방암_진료권고안(2023).pdf?chapter=1
-- MED-1029 — 20회 — UnicodeEncodeError: 'ascii' codec can't encode characters in position 16-18: ordinal not in range(12 (마지막 시도 2026-11-23, 7일마다 재시도) — https://ilsan.m.chamc.co.kr/asset/file/유방암_진료권고안(2023).pdf?chapter=2
-- MED-1030 — 20회 — UnicodeEncodeError: 'ascii' codec can't encode characters in position 16-18: ordinal not in range(12 (마지막 시도 2026-11-23, 7일마다 재시도) — https://ilsan.m.chamc.co.kr/asset/file/유방암_진료권고안(2023).pdf?chapter=3
-- MED-1031 — 20회 — UnicodeEncodeError: 'ascii' codec can't encode characters in position 16-18: ordinal not in range(12 (마지막 시도 2026-11-23, 7일마다 재시도) — https://ilsan.m.chamc.co.kr/asset/file/유방암_진료권고안(2023).pdf?chapter=4
-- MED-1052 — 20회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nhis.or.kr/nhis/minwon/wbhapa01000m01.do?mode=view&articleNo=10946880
-- MED-1053 — 20회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=view&articleNo=10849366
-- MED-1054 — 20회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nhis.or.kr/nhis/minwon/wbhapa01000m01.do?mode=view&articleNo=10946938
-- MED-1058 — 20회 — UnicodeEncodeError: 'ascii' codec can't encode characters in position 37-40: ordinal not in range(12 (마지막 시도 2026-11-23, 7일마다 재시도) — https://common.health.kr/shared/docs/healthkr/boh_result/평가결과_여보이주((유)한국비엠에스제약).pdf
-- MED-1063 — 20회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=10849366&attachNo=369449
-- MED-1068 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=6&apndBrdBltNo=45661&apndBrdTyNo=6&apndBltNo=49
-- MED-1069 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=7&apndBrdTyNo=5&apndBltNo=487
-- MED-1070 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=7&apndBrdTyNo=5&apndBltNo=487&part=gastric-thyroid
-- MED-1071 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=7&apndBrdTyNo=5&apndBltNo=487&part=colorectal
+- MED-0476 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.gastrokorea.org/bbs2/index.php?code=guide2&number=2395&mode=view
+- MED-0482 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.gastrokorea.org/bbs2/index.php?code=guide2&number=2019&mode=view
+- MED-0483 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=56&cate=A
+- MED-0484 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=24&cate=A
+- MED-0485 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=47&cate=A
 - MED-1072 — 6회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-24, 7일마다 재시도) — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=7&apndBrdTyNo=5&apndBltNo=487&part=lung
-- MED-1073 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=7&apndBrdTyNo=5&apndBltNo=487&part=liver-biliary-prostate
-- MED-1074 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=7&apndBrdTyNo=5&apndBltNo=487&part=breast
-- MED-1214 — 19회 — HTTPError: HTTP Error 400: Bad Request (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.comwel.or.kr/comwel/info/laws/rule.jsp?mode=view&article_no=2239620&board_no=69
-- MED-1215 — 19회 — HTTPError: HTTP Error 400: Bad Request (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.comwel.or.kr/comwel/info/laws/rule.jsp?mode=view&article_no=995905&board_no=69
-- MED-1216 — 19회 — HTTPError: HTTP Error 400: Bad Request (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.comwel.or.kr/comwel/info/laws/rule.jsp?mode=view&article_no=1117539&board_no=69
-- MED-1217 — 19회 — HTTPError: HTTP Error 400: Bad Request (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.comwel.or.kr/comwel/info/laws/rule.jsp?mode=view&article_no=1191878&board_no=69
-- MED-1218 — 19회 — HTTPError: HTTP Error 400: Bad Request (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.comwel.or.kr/comwel/info/laws/rule.jsp?mode=view&article_no=861793&board_no=69
-- MED-1219 — 19회 — HTTPError: HTTP Error 400: Bad Request (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.comwel.or.kr/comwel/info/laws/rule.jsp?mode=view&article_no=848445&board_no=69
-- MED-1220 — 19회 — HTTPError: HTTP Error 400: Bad Request (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.comwel.or.kr/comwel/info/laws/rule.jsp?mode=view&article_no=1074128&board_no=69
-- MED-1221 — 19회 — HTTPError: HTTP Error 400: Bad Request (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.comwel.or.kr/comwel/info/laws/rule.jsp?mode=view&article_no=1008018&board_no=69
-- MED-1222 — 19회 — HTTPError: HTTP Error 400: Bad Request (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.comwel.or.kr/comwel/info/laws/rule.jsp?mode=view&article_no=2245893&board_no=69
-- MED-1223 — 19회 — HTTPError: HTTP Error 400: Bad Request (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.comwel.or.kr/comwel/info/laws/rule.jsp?mode=view&article_no=1074159&board_no=69
-- MED-1224 — 19회 — HTTPError: HTTP Error 400: Bad Request (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.comwel.or.kr/comwel/info/data/stat/stat.jsp?mode=view&article_no=2239962&board_no=219
-- MED-1226 — 19회 — HTTPError: HTTP Error 400: Bad Request (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.comwel.or.kr/comwel/info/laws/rule.jsp?mode=view&article_no=794538&board_no=69
-- MED-1245 — 19회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA030014050000&brdScnBltNo=4&brdBltNo=1710
-- MED-1246 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20260801&sno=1&mtgMtrRegSno=0001
-- MED-1247 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20240301&sno=1&mtgMtrRegSno=0004&part=pcsk9
-- MED-1248 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20260301&sno=1&mtgMtrRegSno=0001&part=osteoporosis
-- MED-1249 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20240701&sno=4&mtgMtrRegSno=0005&part=cgrp
-- MED-1250 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20240201&sno=4&mtgMtrRegSno=0002&part=finerenone
-- MED-1251 — 8회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20230701&sno=5&mtgMtrRegSno=0004&part=sacubitril
-- MED-1252 — 7회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20260601&sno=1&mtgMtrRegSno=0013&part=diabetes
-- MED-1253 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20260801&sno=1&mtgMtrRegSno=0007&part=sglt2
-- MED-1255 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA030023010000&brdScnBltNo=4&brdBltNo=45654
+- MED-1236 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1174&cate=A
+- MED-1237 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1188&cate=A
+- MED-1238 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1169&cate=A
 - MED-1256 — 6회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-24, 7일마다 재시도) — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=8&apndBrdTyNo=5&apndBltNo=487&part=gastric
 - MED-1257 — 6회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-24, 7일마다 재시도) — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=8&apndBrdTyNo=5&apndBltNo=487&part=colorectal
 - MED-1258 — 6회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-24, 7일마다 재시도) — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=8&apndBrdTyNo=5&apndBltNo=487&part=lung
@@ -188,278 +137,256 @@
 - MED-1261 — 6회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-24, 7일마다 재시도) — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=8&apndBrdTyNo=5&apndBltNo=487&part=thyroid
 - MED-1262 — 6회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-25, 7일마다 재시도) — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=8&apndBrdTyNo=5&apndBltNo=487&part=prostate
 - MED-1263 — 6회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-25, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20250201&sno=6&mtgMtrRegSno=0005&part=xgeva
-- MED-1291 — 19회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=10849366&attachNo=369449&part=rare-neuro
-- MED-1292 — 19회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=10849366&attachNo=369449&part=rare-immune
-- MED-1317 — 4회 — HTTPError: HTTP Error 403: Forbidden (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nice.org.uk/guidance/ng28
-- MED-1318 — 4회 — HTTPError: HTTP Error 403: Forbidden (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nice.org.uk/guidance/ng122
-- MED-1319 — 4회 — HTTPError: HTTP Error 403: Forbidden (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nice.org.uk/guidance/ng246
-- MED-1320 — 4회 — HTTPError: HTTP Error 403: Forbidden (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nice.org.uk/guidance/ng49
-- MED-1321 — 4회 — HTTPError: HTTP Error 403: Forbidden (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nice.org.uk/guidance/ng50
-- MED-1322 — 4회 — HTTPError: HTTP Error 403: Forbidden (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nice.org.uk/guidance/ng241
-- MED-1328 — 4회 — HTTPError: HTTP Error 403: Forbidden (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nice.org.uk/guidance/ng256
-- MED-1329 — 4회 — HTTPError: HTTP Error 403: Forbidden (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nice.org.uk/guidance/ng253
-- MED-1330 — 4회 — HTTPError: HTTP Error 403: Forbidden (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nice.org.uk/guidance/ng259
-- MED-1331 — 4회 — HTTPError: HTTP Error 403: Forbidden (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nice.org.uk/guidance/ng258
-- MED-1332 — 4회 — HTTPError: HTTP Error 403: Forbidden (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nice.org.uk/guidance/ng202
-- MED-1333 — 4회 — HTTPError: HTTP Error 403: Forbidden (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nice.org.uk/guidance/ng217
-- MED-1334 — 4회 — HTTPError: HTTP Error 403: Forbidden (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nice.org.uk/guidance/ng209
-- MED-1335 — 4회 — HTTPError: HTTP Error 403: Forbidden (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nice.org.uk/guidance/ng234
-- MED-1336 — 4회 — HTTPError: HTTP Error 403: Forbidden (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nice.org.uk/guidance/ng38
-- MED-1337 — 4회 — HTTPError: HTTP Error 403: Forbidden (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nice.org.uk/guidance/ng157
-- MED-1338 — 4회 — HTTPError: HTTP Error 403: Forbidden (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nice.org.uk/guidance/ng240
-- MED-1339 — 4회 — HTTPError: HTTP Error 403: Forbidden (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nice.org.uk/guidance/ng257
-- MED-1340 — 4회 — HTTPError: HTTP Error 403: Forbidden (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nice.org.uk/guidance/ng210
-- MED-1341 — 4회 — HTTPError: HTTP Error 403: Forbidden (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nice.org.uk/guidance/ng252
-- MED-1342 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20250501&sno=2&mtgMtrRegSno=0003&part=dementia
-- MED-1343 — 10회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20220801&sno=4&mtgMtrRegSno=0008&part=noac
-- MED-1344 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20241201&sno=3&mtgMtrRegSno=0011&part=antivegf
-- MED-1345 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20260901&sno=2&mtgMtrRegSno=0010&part=biologics
-- MED-1346 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20260701&sno=1&mtgMtrRegSno=0004&part=asthma
-- MED-1347 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20251101&sno=1&mtgMtrRegSno=0001&part=hbv
-- MED-1348 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20200501&sno=3&mtgMtrRegSno=0007&part=hyaluronate
-- MED-1349 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20210101&sno=15&mtgMtrRegSno=0001&part=zoledronic
-- MED-1358 — 5회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-11-23, 7일마다 재시도) — https://ksn.or.kr/bbs/skin/publication/download.php?code=g_guideline&number=2368
-- MED-1365 — 19회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nhis.or.kr/announce/wbhaec11503m01.do
-- MED-1382 — 4회 — HTTPError: HTTP Error 403: Forbidden (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nice.org.uk/guidance/ng254
-- MED-1383 — 4회 — HTTPError: HTTP Error 403: Forbidden (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nice.org.uk/guidance/ng255
-- MED-1384 — 4회 — HTTPError: HTTP Error 403: Forbidden (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nice.org.uk/guidance/ng37
-- MED-1385 — 4회 — HTTPError: HTTP Error 403: Forbidden (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nice.org.uk/guidance/ng16
-- MED-1386 — 5회 — HTTPError: HTTP Error 403: Forbidden (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nice.org.uk/guidance/ng237
-- MED-1387 — 5회 — HTTPError: HTTP Error 403: Forbidden (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nice.org.uk/guidance/ng47
-- MED-1388 — 5회 — HTTPError: HTTP Error 403: Forbidden (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nice.org.uk/guidance/ng211
-- MED-1389 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20240730&sno=4&mtgMtrRegSno=0006&part=mri
-- MED-1390 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20230701&sno=1&mtgMtrRegSno=0001&part=ultrasound
+- MED-1360 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1189&cate=A
 - MED-1391 — 6회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-25, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20260701&sno=4&mtgMtrRegSno=0001&part=manualtherapy
-- MED-1392 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20151029&sno=2&mtgMtrRegSno=0001&part=eswl
-- MED-1393 — 10회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20110124&sno=2&mtgMtrRegSno=0008&part=varicose
 - MED-1397 — 3회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-11-26, 7일마다 재시도) — https://ksn.or.kr/bbs/skin/publication/download.php?code=g_guideline&number=2293
-- MED-1401 — 19회 — UnicodeEncodeError: 'ascii' codec can't encode characters in position 25-30: ordinal not in range(12 (마지막 시도 2026-11-23, 7일마다 재시도) — https://cdn.medsoft.co.kr/309/data/recom/11/11차진료권고안.pdf
-- MED-1417 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.hira.or.kr/ebooksc/2026/02/BZ202602273023260.pdf?part=nonpay-procedures
-- MED-1418 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.hira.or.kr/ebooksc/2026/02/BZ202602273023260.pdf?part=cataract-drg
-- MED-1419 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.hira.or.kr/ebooksc/2026/02/BZ202602273023260.pdf?part=highcost-nonpay
+- MED-1398 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1186&cate=A
 - MED-1433 — 3회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-26, 7일마다 재시도) — https://www.hira.or.kr/ebooksc/2026/08/BZ202608113877543.pdf
-- MED-1434 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.hira.or.kr/ebooksc/2026/02/BZ202602273023260.pdf?part=ltc-hospital
-- MED-1435 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20210114&sno=3&mtgMtrRegSno=0001&part=chuna
-- MED-1436 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20210701&sno=9&mtgMtrRegSno=0001&part=fdgpet
-- MED-1437 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20231201&sno=7&mtgMtrRegSno=0001&part=ngs
-- MED-1443 — 10회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20210216&sno=1&mtgMtrRegSno=0005&part=ltc-select
 - MED-1444 — 4회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-24, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20240912&sno=1&mtgMtrRegSno=0009&part=er-qa
-- MED-1446 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.hira.or.kr/ebooksc/2026/02/BZ202602273023260.pdf?part=ward-fee
-- MED-1450 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20180628&sno=1&mtgMtrRegSno=0001&part=ward-history
-- MED-1461 — 19회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec07200m01.do?mode=view&articleNo=11012134
-- MED-1538 — 19회 — HTTPError: HTTP Error 400: Bad Request (마지막 시도 2026-11-23, 7일마다 재시도) — https://incos.kidi.or.kr:5443/insLife/selStattbleDetail.do?part=stattbl10150
-- MED-1539 — 19회 — HTTPError: HTTP Error 400: Bad Request (마지막 시도 2026-11-23, 7일마다 재시도) — https://incos.kidi.or.kr:5443/insLife/selStattbleDetail.do?part=stattbl10160
-- MED-1540 — 19회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaea01600m01.do?mode=view&articleNo=11008085
-- MED-1541 — 19회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaea01600m01.do?mode=view&articleNo=10848703
-- MED-1542 — 19회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec08200m01.do?mode=view&articleNo=11008082
-- MED-1543 — 19회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426
-- MED-1544 — 19회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=chronic13
-- MED-1545 — 19회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=severe-cancer-reg
-- MED-1546 — 19회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec08200m01.do?mode=view&articleNo=11008082&attachNo=364737&part=pancreas
-- MED-1547 — 19회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec08200m01.do?mode=view&articleNo=11008082&attachNo=364737&part=lung
-- MED-1548 — 19회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec08200m01.do?mode=view&articleNo=11008082&attachNo=364737&part=liver
-- MED-1549 — 19회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec08200m01.do?mode=view&articleNo=11008082&attachNo=364737&part=stomach
-- MED-1550 — 19회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec08200m01.do?mode=view&articleNo=11008082&attachNo=364737&part=colorectal
-- MED-1551 — 19회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec08200m01.do?mode=view&articleNo=11008082&attachNo=364737&part=breast
-- MED-1552 — 19회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec08200m01.do?mode=view&articleNo=11008082&attachNo=364737&part=prostate
-- MED-1553 — 19회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec08200m01.do?mode=view&articleNo=11008082&attachNo=364737&part=hematologic
-- MED-1554 — 19회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec08200m01.do?mode=view&articleNo=11008082&attachNo=364737&part=cerebrovascular
-- MED-1555 — 19회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec08200m01.do?mode=view&articleNo=11008082&attachNo=364737&part=heart
-- MED-1556 — 19회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec08200m01.do?mode=view&articleNo=11008082&attachNo=364737&part=dementia
-- MED-1557 — 19회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec08200m01.do?mode=view&articleNo=11008082&attachNo=364737&part=cancer-all
-- MED-1558 — 19회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=stomach
-- MED-1559 — 19회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=colorectal
-- MED-1560 — 19회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=liver
-- MED-1561 — 19회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=pancreas
-- MED-1562 — 19회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=lung
-- MED-1563 — 19회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=breast
-- MED-1564 — 19회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=thyroid
-- MED-1565 — 19회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=prostate
-- MED-1566 — 19회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=infarction
-- MED-1567 — 19회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=ami
-- MED-1568 — 19회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=dementia
-- MED-1569 — 19회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=diabetes
-- MED-1570 — 19회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=hypertension
-- MED-1571 — 19회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=cataract
-- MED-1572 — 19회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=kneeOA
-- MED-1573 — 19회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=disc
-- MED-1574 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-23, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=C16
+- MED-1524 — 3회 — URLError: <urlopen error [Errno -3] Temporary failure in name resolution> (마지막 시도 2026-11-29, 7일마다 재시도) — https://kpub.knia.or.kr/etcDisc/inCompSale/longTermLossInsurance.do?part=nonlife-pay-summary
+- MED-1525 — 3회 — URLError: <urlopen error [Errno -3] Temporary failure in name resolution> (마지막 시도 2026-11-29, 7일마다 재시도) — https://kpub.knia.or.kr/etcDisc/inCompSale/longTermLossInsurance.do?part=nonlife-unpaid-reason
+- MED-1526 — 3회 — URLError: <urlopen error [Errno -3] Temporary failure in name resolution> (마지막 시도 2026-11-29, 7일마다 재시도) — https://kpub.knia.or.kr/etcDisc/medical/mdlcCnsut.do
+- MED-1527 — 3회 — URLError: <urlopen error [Errno -3] Temporary failure in name resolution> (마지막 시도 2026-11-29, 7일마다 재시도) — https://kpub.knia.or.kr/etcDisc/suit/insuranceClaimPay.do
+- MED-1528 — 3회 — URLError: <urlopen error [Errno -3] Temporary failure in name resolution> (마지막 시도 2026-11-29, 7일마다 재시도) — https://consumer.knia.or.kr/disclosure/item/01.do
+- MED-1529 — 3회 — URLError: <urlopen error [Errno -3] Temporary failure in name resolution> (마지막 시도 2026-11-29, 7일마다 재시도) — https://consumer.knia.or.kr/disclosure/item/09.do
 - MED-1575 — 5회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-24, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=C18-C19-C20
-- MED-1576 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-23, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=C34
-- MED-1577 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-23, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=C50
-- MED-1578 — 8회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-23, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=C73
-- MED-1579 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-23, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=C22
 - MED-1580 — 6회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-25, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=C25
 - MED-1581 — 5회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-24, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=C61
 - MED-1582 — 5회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-24, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=I63
 - MED-1583 — 3회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-26, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=I21
-- MED-1584 — 6회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-23, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=F00-F01-F03-G30
-- MED-1598 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=ward-ABZ01-02
-- MED-1599 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=msk-MX122-SZ084-MY142-143
-- MED-1600 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=mri-HE1010-1090-1110-1150-1200-1260
-- MED-1601 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=us-EB414-421-423-441-442-455-EZ987
-- MED-1602 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=robot-QZ966
-- MED-1603 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=iol-BI0208EB-0209EB-0207LN-0208LN
-- MED-1653 — 18회 — HTTPError: HTTP Error 400: Bad Request (마지막 시도 2026-11-23, 7일마다 재시도) — https://incos.kidi.or.kr:5443/insLife/selStattbleDetail.do?part=stattbl10170
-- MED-1654 — 18회 — HTTPError: HTTP Error 400: Bad Request (마지막 시도 2026-11-23, 7일마다 재시도) — https://incos.kidi.or.kr:5443/insLife/selStattbleDetail.do?part=stattbl10080
-- MED-1655 — 18회 — HTTPError: HTTP Error 400: Bad Request (마지막 시도 2026-11-23, 7일마다 재시도) — https://incos.kidi.or.kr:5443/insLife/selStattbleDetail.do?part=stattbl10140
-- MED-1661 — 18회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=hemorrhage
-- MED-1662 — 18회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=angina
-- MED-1663 — 18회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=heartfailure
-- MED-1664 — 18회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=parkinson
-- MED-1665 — 18회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=depression
-- MED-1666 — 18회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=osteoporosis
-- MED-1667 — 18회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=spinalstenosis
-- MED-1668 — 18회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=shoulder
-- MED-1669 — 18회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=bladder
-- MED-1670 — 18회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=kidney
-- MED-1671 — 18회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=cervix
-- MED-1672 — 18회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=ovary
-- MED-1673 — 18회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=hematologic
-- MED-1674 — 18회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=ckd
-- MED-1675 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-23, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=E11-E14
-- MED-1676 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-23, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=I10
-- MED-1677 — 6회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-23, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=H25-H26
-- MED-1678 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-23, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=M17
-- MED-1679 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-23, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=M51-M50
-- MED-1680 — 6회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-23, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=C56
-- MED-1681 — 18회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec08200m01.do?mode=view&articleNo=11008082&attachNo=364737&part=top50-list
-- MED-1729 — 9회 — URLError: <urlopen error timed out> (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020041000100&brdScnBltNo=4&brdBltNo=11421
-- MED-1730 — 9회 — URLError: <urlopen error timed out> (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020041000100&brdScnBltNo=4&brdBltNo=10567
-- MED-1732 — 18회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaea01600m01.do?mode=view&articleNo=11013234
-- MED-1734 — 18회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=severe-copay
-- MED-1735 — 18회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec08200m01.do?mode=view&articleNo=11008082&attachNo=364737&part=age-sex
-- MED-1736 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-23, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=I61-I60-I62
-- MED-1737 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-23, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=I20
-- MED-1738 — 6회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-23, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=I50
-- MED-1739 — 6회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-23, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=G20
-- MED-1740 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-23, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=F32-F33
-- MED-1741 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-23, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=M81
-- MED-1742 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-23, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=C67
-- MED-1743 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-23, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=C64
-- MED-1744 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-23, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=C53
-- MED-1745 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-23, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=N18
-- MED-1786 — 18회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=age-cost
+- MED-1651 — 3회 — URLError: <urlopen error [Errno -3] Temporary failure in name resolution> (마지막 시도 2026-11-29, 7일마다 재시도) — https://kpub.knia.or.kr/etcDisc/inCompSale/carInsurance.do?part=nonlife-car
+- MED-1660 — 3회 — URLError: <urlopen error [Errno -3] Temporary failure in name resolution> (마지막 시도 2026-11-29, 7일마다 재시도) — https://kpub.knia.or.kr/etcDisc/inCompSale/compDiscInsSale.do?part=nonlife-missell
+- MED-1780 — 3회 — URLError: <urlopen error [Errno -3] Temporary failure in name resolution> (마지막 시도 2026-11-29, 7일마다 재시도) — https://kpub.knia.or.kr/productDisc/lostHealth/lostHealthIncreaseRate.do?part=standard
+- MED-1781 — 3회 — URLError: <urlopen error [Errno -3] Temporary failure in name resolution> (마지막 시도 2026-11-29, 7일마다 재시도) — https://kpub.knia.or.kr/productDisc/lostHealth/lostHealthIncreaseRate.do?part=retire
+- MED-1782 — 3회 — URLError: <urlopen error [Errno -3] Temporary failure in name resolution> (마지막 시도 2026-11-29, 7일마다 재시도) — https://kpub.knia.or.kr/productDisc/lostHealth/lostHealthIncreaseRate.do?part=preexisting
 - MED-1830 — 4회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-24, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olapDiagBhvInfoTab1.do?part=O7020
-- MED-1831 — 7회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-23, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olapDiagBhvInfoTab1.do?part=SZ084-R3505
-- MED-1991 — 18회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=varicose-I83
-- MED-1992 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=varicose-OY201-204-OZ303-305-308-EB489-EZ867
-- MED-1993 — 18회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=zoster-B02
-- MED-1994 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=zoster-vaccine-3Z52003
-- MED-1995 — 9회 — URLError: <urlopen error timed out> (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20130901&sno=1&mtgMtrRegSno=0433&part=zoster-antiviral
-- MED-1996 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20190901&sno=6&mtgMtrRegSno=0013&part=phn-pregabalin-gabapentin
-- MED-1999 — 18회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=skin-cancer-registration
 - MED-2000 — 6회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-25, 7일마다 재시도) — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=7&apndBrdTyNo=5&apndBltNo=487&part=melanoma
-- MED-2001 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20261001&sno=2&mtgMtrRegSno=0001&part=ruxolitinib-gvhd
-- MED-2002 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20261001&sno=2&mtgMtrRegSno=0002&part=cinnamon-gastritis
-- MED-2003 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=dental-crown-UW607-613-UZ001
-- MED-2004 — 8회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=dental-resin-inlay-U0239-0241-UZ004-005
-- MED-2005 — 6회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=dental-implant-scaling-UB001-UW3021
-- MED-2006 — 9회 — URLError: <urlopen error timed out> (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20250201&sno=5&mtgMtrRegSno=0003&part=implant-denture-65
 - MED-2007 — 6회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-24, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20171227&sno=1&mtgMtrRegSno=0001&part=scaling
-- MED-2008 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020041000100&brdScnBltNo=4&brdBltNo=10925
-- MED-2014 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=kmed-chuna-acupharm-4071-4073-4901-4902
-- MED-2016 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020041000100&brdScnBltNo=4&brdBltNo=11129
-- MED-2017 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020041000100&brdScnBltNo=4&brdBltNo=11711
-- MED-2216 — 16회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaea01600m01.do?mode=view&articleNo=11014123
-- MED-2217 — 16회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaea01600m01.do?mode=view&articleNo=11005254
-- MED-2255 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-23, 7일마다 재시도) — https://www.hira.or.kr/dummy.do?pgmid=HIRAA020020000005
 - MED-2301 — 6회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-11-24, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaea01000m01.do?mode=view&articleNo=11008009
-- MED-0186 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1187&cate=A
-- MED-0187 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1132&cate=A
-- MED-0188 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1175&cate=A
-- MED-0189 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1172&cate=A
-- MED-0190 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1135&cate=A
-- MED-0191 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1145&cate=A
-- MED-0192 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1159&cate=A
-- MED-0193 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1154&cate=A
-- MED-0194 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1151&cate=A
-- MED-0195 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1178&cate=A
-- MED-0196 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1170&cate=A
-- MED-0197 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1160&cate=A
-- MED-0198 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1148&cate=A
-- MED-0199 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1161&cate=A
-- MED-0200 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1149&cate=A
-- MED-0201 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1108&cate=A
-- MED-0202 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1128&cate=A
-- MED-0203 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1124&cate=A
-- MED-0204 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1111&cate=A
-- MED-0205 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1087&cate=A
-- MED-0206 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1118&cate=A
-- MED-0207 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1140&cate=A
-- MED-0208 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1146&cate=A
-- MED-0209 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1171&cate=A
-- MED-0210 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1173&cate=A
-- MED-0213 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1112&cate=A
-- MED-0214 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1107&cate=A
-- MED-0215 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1095&cate=A
-- MED-0216 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1119&cate=A
-- MED-0217 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1117&cate=A
-- MED-0218 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1130&cate=A
-- MED-0219 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1076&cate=A
-- MED-0220 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1138&cate=A
-- MED-0221 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1150&cate=A
-- MED-0222 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1136&cate=A
-- MED-0223 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1129&cate=A
-- MED-0224 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1085&cate=A
-- MED-0225 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1113&cate=A
-- MED-0226 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1077&cate=A
-- MED-0227 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1082&cate=A
-- MED-0228 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1106&cate=A
-- MED-0229 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1092&cate=A
-- MED-0230 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1094&cate=A
-- MED-0231 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1084&cate=A
-- MED-0232 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/func/download_chronic.php?number=701
-- MED-0233 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1147&cate=A
-- MED-0234 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1067&cate=A
-- MED-0235 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1139&cate=A
-- MED-0236 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1126&cate=A
-- MED-0237 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1072&cate=A
-- MED-0238 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1068&cate=A
-- MED-0239 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1122&cate=A
-- MED-0240 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1177&cate=A
-- MED-0241 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=57&cate=A
-- MED-0242 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=44&cate=A
-- MED-0243 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=34&cate=A
-- MED-0244 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=36&cate=A
-- MED-0245 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=51&cate=B
-- MED-0246 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=42&cate=B
-- MED-0247 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=53&cate=B
-- MED-0248 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=52&cate=B
-- MED-0249 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=43&cate=B
-- MED-0250 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=50&cate=A
-- MED-0251 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=45&cate=A
-- MED-0252 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.gastrokorea.org/bbs2/index.php?code=guide2&number=2205&mode=view
-- MED-0253 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.gastrokorea.org/bbs2/index.php?code=guide2&number=2012&mode=view
-- MED-0254 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.gastrokorea.org/bbs2/index.php?code=guide2&number=2297&mode=view
-- MED-0255 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.gastrokorea.org/bbs2/index.php?code=guide2&number=2018&mode=view
-- MED-0256 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.gastrokorea.org/bbs2/index.php?code=guide2&number=2016&mode=view
-- MED-0257 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.gastrokorea.org/bbs2/index.php?code=guide2&number=2006&mode=view
-- MED-0258 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.gastrokorea.org/bbs2/index.php?code=guide2&number=2005&mode=view
-- MED-0476 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.gastrokorea.org/bbs2/index.php?code=guide2&number=2395&mode=view
-- MED-0482 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.gastrokorea.org/bbs2/index.php?code=guide2&number=2019&mode=view
-- MED-0483 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=56&cate=A
-- MED-0484 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=24&cate=A
-- MED-0485 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=47&cate=A
-- MED-1236 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1174&cate=A
-- MED-1237 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1188&cate=A
-- MED-1238 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1169&cate=A
-- MED-1360 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1189&cate=A
-- MED-1398 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> — https://www.guideline.or.kr/guide/view.php?number=1186&cate=A
-- MED-1524 — 3회 — URLError: <urlopen error [Errno -3] Temporary failure in name resolution> — https://kpub.knia.or.kr/etcDisc/inCompSale/longTermLossInsurance.do?part=nonlife-pay-summary
-- MED-1525 — 3회 — URLError: <urlopen error [Errno -3] Temporary failure in name resolution> — https://kpub.knia.or.kr/etcDisc/inCompSale/longTermLossInsurance.do?part=nonlife-unpaid-reason
-- MED-1526 — 3회 — URLError: <urlopen error [Errno -3] Temporary failure in name resolution> — https://kpub.knia.or.kr/etcDisc/medical/mdlcCnsut.do
-- MED-1527 — 3회 — URLError: <urlopen error [Errno -3] Temporary failure in name resolution> — https://kpub.knia.or.kr/etcDisc/suit/insuranceClaimPay.do
-- MED-1528 — 3회 — URLError: <urlopen error [Errno -3] Temporary failure in name resolution> — https://consumer.knia.or.kr/disclosure/item/01.do
-- MED-1529 — 3회 — URLError: <urlopen error [Errno -3] Temporary failure in name resolution> — https://consumer.knia.or.kr/disclosure/item/09.do
-- MED-1651 — 3회 — URLError: <urlopen error [Errno -3] Temporary failure in name resolution> — https://kpub.knia.or.kr/etcDisc/inCompSale/carInsurance.do?part=nonlife-car
-- MED-1660 — 3회 — URLError: <urlopen error [Errno -3] Temporary failure in name resolution> — https://kpub.knia.or.kr/etcDisc/inCompSale/compDiscInsSale.do?part=nonlife-missell
-- MED-1780 — 3회 — URLError: <urlopen error [Errno -3] Temporary failure in name resolution> — https://kpub.knia.or.kr/productDisc/lostHealth/lostHealthIncreaseRate.do?part=standard
-- MED-1781 — 3회 — URLError: <urlopen error [Errno -3] Temporary failure in name resolution> — https://kpub.knia.or.kr/productDisc/lostHealth/lostHealthIncreaseRate.do?part=retire
-- MED-1782 — 3회 — URLError: <urlopen error [Errno -3] Temporary failure in name resolution> — https://kpub.knia.or.kr/productDisc/lostHealth/lostHealthIncreaseRate.do?part=preexisting
-- MED-2303 — 3회 — URLError: <urlopen error [Errno -3] Temporary failure in name resolution> — https://consumer.knia.or.kr/disclosure/item/01.do?part=2026q3
-- MED-2304 — 3회 — URLError: <urlopen error [Errno -3] Temporary failure in name resolution> — https://consumer.knia.or.kr/disclosure/item/09.do?part=2026q3
-- MED-2334 — 3회 — URLError: <urlopen error [Errno -3] Temporary failure in name resolution> — https://kpub.knia.or.kr/etcDisc/cardPayment/cardPaymentIdx.do
+- MED-2303 — 3회 — URLError: <urlopen error [Errno -3] Temporary failure in name resolution> (마지막 시도 2026-11-29, 7일마다 재시도) — https://consumer.knia.or.kr/disclosure/item/01.do?part=2026q3
+- MED-2304 — 3회 — URLError: <urlopen error [Errno -3] Temporary failure in name resolution> (마지막 시도 2026-11-29, 7일마다 재시도) — https://consumer.knia.or.kr/disclosure/item/09.do?part=2026q3
+- MED-2334 — 3회 — URLError: <urlopen error [Errno -3] Temporary failure in name resolution> (마지막 시도 2026-11-29, 7일마다 재시도) — https://kpub.knia.or.kr/etcDisc/cardPayment/cardPaymentIdx.do
+- MED-0010 — 26회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/renewal_popup/poster/20260608_poster_longdesc_1.html
+- MED-0014 — 10회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/bbsDummy.do?brdBltNo=45666&brdScnBltNo=4&pgmid=HIRAA030023080000
+- MED-0017 — 26회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/lm/lmxsrv/law/lawFullContent.do?SEQ=477&SEQ_HISTORY=
+- MED-0029 — 10회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/bbsDummy.do?brdBltNo=45661&brdScnBltNo=4&pgmid=HIRAA030023010000
+- MED-0030 — 26회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/minwon/wbhapa01000m01.do?mode=view&articleNo=10946900
+- MED-0071 — 5회 — URLError: <urlopen error timed out> — https://www.cancer.go.kr/lay1/program/S1T211C212/cancer/view.do?cancer_seq=3341&menu_seq=3354
+- MED-0073 — 15회 — URLError: <urlopen error timed out> — https://www.cancer.go.kr/lay1/program/S1T211C212/cancer/view.do?cancer_seq=3341&menu_seq=3358
+- MED-0084 — 3회 — URLError: <urlopen error timed out> — https://www.cancer.go.kr/lay1/program/S1T211C219/cancer/view.do?cancer_seq=3749&menu_seq=3762
+- MED-0085 — 3회 — URLError: <urlopen error timed out> — https://www.cancer.go.kr/lay1/program/S1T211C219/cancer/view.do?cancer_seq=3749&menu_seq=3765
+- MED-0086 — 3회 — URLError: <urlopen error timed out> — https://www.cancer.go.kr/lay1/program/S1T211C219/cancer/view.do?cancer_seq=3749&menu_seq=3766
+- MED-0088 — 3회 — URLError: <urlopen error timed out> — https://www.cancer.go.kr/lay1/program/S1T211C220/cancer/view.do?cancer_seq=3773&menu_seq=3785
+- MED-0089 — 3회 — URLError: <urlopen error timed out> — https://www.cancer.go.kr/lay1/program/S1T211C220/cancer/view.do?cancer_seq=3773&menu_seq=3786
+- MED-0093 — 3회 — URLError: <urlopen error timed out> — https://www.cancer.go.kr/lay1/program/S1T211C213/cancer/view.do?cancer_seq=4661&menu_seq=4672
+- MED-0095 — 3회 — URLError: <urlopen error timed out> — https://www.cancer.go.kr/lay1/program/S1T211C215/cancer/view.do?cancer_seq=5237&menu_seq=5248
+- MED-0097 — 14회 — URLError: <urlopen error timed out> — https://www.cancer.go.kr/lay1/program/S1T211C216/cancer/view.do?cancer_seq=3317&menu_seq=3328
+- MED-0098 — 10회 — URLError: <urlopen error timed out> — https://www.cancer.go.kr/lay1/program/S1T211C218/cancer/view.do?cancer_seq=4949&menu_seq=4960
+- MED-0099 — 12회 — URLError: <urlopen error timed out> — https://www.cancer.go.kr/lay1/program/S1T211C212/cancer/view.do?cancer_seq=3341&menu_seq=3352
+- MED-0100 — 12회 — URLError: <urlopen error timed out> — https://www.cancer.go.kr/lay1/program/S1T211C221/cancer/view.do?cancer_seq=5117&menu_seq=5128
+- MED-0108 — 12회 — URLError: <urlopen error timed out> — https://www.cancer.go.kr/lay1/program/S1T211C213/cancer/view.do?cancer_seq=4661&menu_seq=4666
+- MED-0110 — 15회 — URLError: <urlopen error timed out> — https://www.cancer.go.kr/lay1/program/S1T211C215/cancer/view.do?cancer_seq=5237&menu_seq=5242
+- MED-0111 — 14회 — URLError: <urlopen error timed out> — https://www.cancer.go.kr/lay1/program/S1T211C217/cancer/view.do?cancer_seq=4757&menu_seq=4762
+- MED-0112 — 14회 — URLError: <urlopen error timed out> — https://www.cancer.go.kr/lay1/program/S1T211C216/cancer/view.do?cancer_seq=3317&menu_seq=3322
+- MED-0114 — 16회 — URLError: <urlopen error timed out> — https://www.cancer.go.kr/lay1/program/S1T211C212/cancer/view.do?cancer_seq=3341&menu_seq=3346
+- MED-0117 — 13회 — URLError: <urlopen error timed out> — https://www.cancer.go.kr/lay1/S1T648C650/contents.do
+- MED-0157 — 26회 — URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl — https://www.seoulhp.com/seoul/cmmn/file/fileDown.do?atchFileId=79e740a49bff47a1aa20365c7d80153f&fileSn=4&menuNo=100136
+- MED-1028 — 21회 — UnicodeEncodeError: 'ascii' codec can't encode characters in position 16-18: ordinal not in range(12 — https://ilsan.m.chamc.co.kr/asset/file/유방암_진료권고안(2023).pdf?chapter=1
+- MED-1029 — 21회 — UnicodeEncodeError: 'ascii' codec can't encode characters in position 16-18: ordinal not in range(12 — https://ilsan.m.chamc.co.kr/asset/file/유방암_진료권고안(2023).pdf?chapter=2
+- MED-1030 — 21회 — UnicodeEncodeError: 'ascii' codec can't encode characters in position 16-18: ordinal not in range(12 — https://ilsan.m.chamc.co.kr/asset/file/유방암_진료권고안(2023).pdf?chapter=3
+- MED-1031 — 21회 — UnicodeEncodeError: 'ascii' codec can't encode characters in position 16-18: ordinal not in range(12 — https://ilsan.m.chamc.co.kr/asset/file/유방암_진료권고안(2023).pdf?chapter=4
+- MED-1052 — 21회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/minwon/wbhapa01000m01.do?mode=view&articleNo=10946880
+- MED-1053 — 21회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=view&articleNo=10849366
+- MED-1054 — 21회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/minwon/wbhapa01000m01.do?mode=view&articleNo=10946938
+- MED-1058 — 21회 — UnicodeEncodeError: 'ascii' codec can't encode characters in position 37-40: ordinal not in range(12 — https://common.health.kr/shared/docs/healthkr/boh_result/평가결과_여보이주((유)한국비엠에스제약).pdf
+- MED-1063 — 21회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=10849366&attachNo=369449
+- MED-1068 — 10회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=6&apndBrdBltNo=45661&apndBrdTyNo=6&apndBltNo=49
+- MED-1069 — 10회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=7&apndBrdTyNo=5&apndBltNo=487
+- MED-1070 — 10회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=7&apndBrdTyNo=5&apndBltNo=487&part=gastric-thyroid
+- MED-1071 — 10회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=7&apndBrdTyNo=5&apndBltNo=487&part=colorectal
+- MED-1073 — 10회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=7&apndBrdTyNo=5&apndBltNo=487&part=liver-biliary-prostate
+- MED-1074 — 10회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=7&apndBrdTyNo=5&apndBltNo=487&part=breast
+- MED-1214 — 20회 — HTTPError: HTTP Error 400: Bad Request — https://www.comwel.or.kr/comwel/info/laws/rule.jsp?mode=view&article_no=2239620&board_no=69
+- MED-1215 — 20회 — HTTPError: HTTP Error 400: Bad Request — https://www.comwel.or.kr/comwel/info/laws/rule.jsp?mode=view&article_no=995905&board_no=69
+- MED-1216 — 20회 — HTTPError: HTTP Error 400: Bad Request — https://www.comwel.or.kr/comwel/info/laws/rule.jsp?mode=view&article_no=1117539&board_no=69
+- MED-1217 — 20회 — HTTPError: HTTP Error 400: Bad Request — https://www.comwel.or.kr/comwel/info/laws/rule.jsp?mode=view&article_no=1191878&board_no=69
+- MED-1218 — 20회 — HTTPError: HTTP Error 400: Bad Request — https://www.comwel.or.kr/comwel/info/laws/rule.jsp?mode=view&article_no=861793&board_no=69
+- MED-1219 — 20회 — HTTPError: HTTP Error 400: Bad Request — https://www.comwel.or.kr/comwel/info/laws/rule.jsp?mode=view&article_no=848445&board_no=69
+- MED-1220 — 20회 — HTTPError: HTTP Error 400: Bad Request — https://www.comwel.or.kr/comwel/info/laws/rule.jsp?mode=view&article_no=1074128&board_no=69
+- MED-1221 — 20회 — HTTPError: HTTP Error 400: Bad Request — https://www.comwel.or.kr/comwel/info/laws/rule.jsp?mode=view&article_no=1008018&board_no=69
+- MED-1222 — 20회 — HTTPError: HTTP Error 400: Bad Request — https://www.comwel.or.kr/comwel/info/laws/rule.jsp?mode=view&article_no=2245893&board_no=69
+- MED-1223 — 20회 — HTTPError: HTTP Error 400: Bad Request — https://www.comwel.or.kr/comwel/info/laws/rule.jsp?mode=view&article_no=1074159&board_no=69
+- MED-1224 — 20회 — HTTPError: HTTP Error 400: Bad Request — https://www.comwel.or.kr/comwel/info/data/stat/stat.jsp?mode=view&article_no=2239962&board_no=219
+- MED-1226 — 20회 — HTTPError: HTTP Error 400: Bad Request — https://www.comwel.or.kr/comwel/info/laws/rule.jsp?mode=view&article_no=794538&board_no=69
+- MED-1245 — 20회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA030014050000&brdScnBltNo=4&brdBltNo=1710
+- MED-1246 — 10회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20260801&sno=1&mtgMtrRegSno=0001
+- MED-1247 — 10회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20240301&sno=1&mtgMtrRegSno=0004&part=pcsk9
+- MED-1248 — 10회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20260301&sno=1&mtgMtrRegSno=0001&part=osteoporosis
+- MED-1249 — 10회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20240701&sno=4&mtgMtrRegSno=0005&part=cgrp
+- MED-1250 — 10회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20240201&sno=4&mtgMtrRegSno=0002&part=finerenone
+- MED-1251 — 9회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20230701&sno=5&mtgMtrRegSno=0004&part=sacubitril
+- MED-1252 — 8회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20260601&sno=1&mtgMtrRegSno=0013&part=diabetes
+- MED-1253 — 10회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20260801&sno=1&mtgMtrRegSno=0007&part=sglt2
+- MED-1255 — 10회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA030023010000&brdScnBltNo=4&brdBltNo=45654
+- MED-1291 — 20회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=10849366&attachNo=369449&part=rare-neuro
+- MED-1292 — 20회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=10849366&attachNo=369449&part=rare-immune
+- MED-1317 — 5회 — HTTPError: HTTP Error 403: Forbidden — https://www.nice.org.uk/guidance/ng28
+- MED-1318 — 5회 — HTTPError: HTTP Error 403: Forbidden — https://www.nice.org.uk/guidance/ng122
+- MED-1319 — 5회 — HTTPError: HTTP Error 403: Forbidden — https://www.nice.org.uk/guidance/ng246
+- MED-1320 — 5회 — HTTPError: HTTP Error 403: Forbidden — https://www.nice.org.uk/guidance/ng49
+- MED-1321 — 5회 — HTTPError: HTTP Error 403: Forbidden — https://www.nice.org.uk/guidance/ng50
+- MED-1322 — 5회 — HTTPError: HTTP Error 403: Forbidden — https://www.nice.org.uk/guidance/ng241
+- MED-1328 — 5회 — HTTPError: HTTP Error 403: Forbidden — https://www.nice.org.uk/guidance/ng256
+- MED-1329 — 5회 — HTTPError: HTTP Error 403: Forbidden — https://www.nice.org.uk/guidance/ng253
+- MED-1330 — 5회 — HTTPError: HTTP Error 403: Forbidden — https://www.nice.org.uk/guidance/ng259
+- MED-1331 — 5회 — HTTPError: HTTP Error 403: Forbidden — https://www.nice.org.uk/guidance/ng258
+- MED-1332 — 5회 — HTTPError: HTTP Error 403: Forbidden — https://www.nice.org.uk/guidance/ng202
+- MED-1333 — 5회 — HTTPError: HTTP Error 403: Forbidden — https://www.nice.org.uk/guidance/ng217
+- MED-1334 — 5회 — HTTPError: HTTP Error 403: Forbidden — https://www.nice.org.uk/guidance/ng209
+- MED-1335 — 5회 — HTTPError: HTTP Error 403: Forbidden — https://www.nice.org.uk/guidance/ng234
+- MED-1336 — 5회 — HTTPError: HTTP Error 403: Forbidden — https://www.nice.org.uk/guidance/ng38
+- MED-1337 — 5회 — HTTPError: HTTP Error 403: Forbidden — https://www.nice.org.uk/guidance/ng157
+- MED-1338 — 5회 — HTTPError: HTTP Error 403: Forbidden — https://www.nice.org.uk/guidance/ng240
+- MED-1339 — 5회 — HTTPError: HTTP Error 403: Forbidden — https://www.nice.org.uk/guidance/ng257
+- MED-1340 — 5회 — HTTPError: HTTP Error 403: Forbidden — https://www.nice.org.uk/guidance/ng210
+- MED-1341 — 5회 — HTTPError: HTTP Error 403: Forbidden — https://www.nice.org.uk/guidance/ng252
+- MED-1342 — 10회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20250501&sno=2&mtgMtrRegSno=0003&part=dementia
+- MED-1343 — 11회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20220801&sno=4&mtgMtrRegSno=0008&part=noac
+- MED-1344 — 10회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20241201&sno=3&mtgMtrRegSno=0011&part=antivegf
+- MED-1345 — 10회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20260901&sno=2&mtgMtrRegSno=0010&part=biologics
+- MED-1346 — 10회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20260701&sno=1&mtgMtrRegSno=0004&part=asthma
+- MED-1347 — 10회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20251101&sno=1&mtgMtrRegSno=0001&part=hbv
+- MED-1348 — 10회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20200501&sno=3&mtgMtrRegSno=0007&part=hyaluronate
+- MED-1349 — 10회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20210101&sno=15&mtgMtrRegSno=0001&part=zoledronic
+- MED-1365 — 20회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/announce/wbhaec11503m01.do
+- MED-1382 — 5회 — HTTPError: HTTP Error 403: Forbidden — https://www.nice.org.uk/guidance/ng254
+- MED-1383 — 5회 — HTTPError: HTTP Error 403: Forbidden — https://www.nice.org.uk/guidance/ng255
+- MED-1384 — 5회 — HTTPError: HTTP Error 403: Forbidden — https://www.nice.org.uk/guidance/ng37
+- MED-1385 — 5회 — HTTPError: HTTP Error 403: Forbidden — https://www.nice.org.uk/guidance/ng16
+- MED-1386 — 6회 — HTTPError: HTTP Error 403: Forbidden — https://www.nice.org.uk/guidance/ng237
+- MED-1387 — 6회 — HTTPError: HTTP Error 403: Forbidden — https://www.nice.org.uk/guidance/ng47
+- MED-1388 — 6회 — HTTPError: HTTP Error 403: Forbidden — https://www.nice.org.uk/guidance/ng211
+- MED-1389 — 10회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20240730&sno=4&mtgMtrRegSno=0006&part=mri
+- MED-1390 — 10회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20230701&sno=1&mtgMtrRegSno=0001&part=ultrasound
+- MED-1392 — 10회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20151029&sno=2&mtgMtrRegSno=0001&part=eswl
+- MED-1393 — 11회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20110124&sno=2&mtgMtrRegSno=0008&part=varicose
+- MED-1401 — 20회 — UnicodeEncodeError: 'ascii' codec can't encode characters in position 25-30: ordinal not in range(12 — https://cdn.medsoft.co.kr/309/data/recom/11/11차진료권고안.pdf
+- MED-1417 — 10회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/ebooksc/2026/02/BZ202602273023260.pdf?part=nonpay-procedures
+- MED-1418 — 10회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/ebooksc/2026/02/BZ202602273023260.pdf?part=cataract-drg
+- MED-1419 — 10회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/ebooksc/2026/02/BZ202602273023260.pdf?part=highcost-nonpay
+- MED-1434 — 10회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/ebooksc/2026/02/BZ202602273023260.pdf?part=ltc-hospital
+- MED-1435 — 10회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20210114&sno=3&mtgMtrRegSno=0001&part=chuna
+- MED-1436 — 10회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20210701&sno=9&mtgMtrRegSno=0001&part=fdgpet
+- MED-1437 — 10회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20231201&sno=7&mtgMtrRegSno=0001&part=ngs
+- MED-1443 — 11회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20210216&sno=1&mtgMtrRegSno=0005&part=ltc-select
+- MED-1450 — 10회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20180628&sno=1&mtgMtrRegSno=0001&part=ward-history
+- MED-1461 — 20회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec07200m01.do?mode=view&articleNo=11012134
+- MED-1538 — 20회 — HTTPError: HTTP Error 400: Bad Request — https://incos.kidi.or.kr:5443/insLife/selStattbleDetail.do?part=stattbl10150
+- MED-1539 — 20회 — HTTPError: HTTP Error 400: Bad Request — https://incos.kidi.or.kr:5443/insLife/selStattbleDetail.do?part=stattbl10160
+- MED-1540 — 20회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaea01600m01.do?mode=view&articleNo=11008085
+- MED-1541 — 20회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaea01600m01.do?mode=view&articleNo=10848703
+- MED-1542 — 20회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec08200m01.do?mode=view&articleNo=11008082
+- MED-1543 — 20회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426
+- MED-1544 — 20회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=chronic13
+- MED-1545 — 20회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=severe-cancer-reg
+- MED-1546 — 20회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec08200m01.do?mode=view&articleNo=11008082&attachNo=364737&part=pancreas
+- MED-1547 — 20회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec08200m01.do?mode=view&articleNo=11008082&attachNo=364737&part=lung
+- MED-1548 — 20회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec08200m01.do?mode=view&articleNo=11008082&attachNo=364737&part=liver
+- MED-1549 — 20회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec08200m01.do?mode=view&articleNo=11008082&attachNo=364737&part=stomach
+- MED-1550 — 20회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec08200m01.do?mode=view&articleNo=11008082&attachNo=364737&part=colorectal
+- MED-1551 — 20회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec08200m01.do?mode=view&articleNo=11008082&attachNo=364737&part=breast
+- MED-1552 — 20회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec08200m01.do?mode=view&articleNo=11008082&attachNo=364737&part=prostate
+- MED-1553 — 20회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec08200m01.do?mode=view&articleNo=11008082&attachNo=364737&part=hematologic
+- MED-1554 — 20회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec08200m01.do?mode=view&articleNo=11008082&attachNo=364737&part=cerebrovascular
+- MED-1555 — 20회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec08200m01.do?mode=view&articleNo=11008082&attachNo=364737&part=heart
+- MED-1556 — 20회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec08200m01.do?mode=view&articleNo=11008082&attachNo=364737&part=dementia
+- MED-1557 — 20회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec08200m01.do?mode=view&articleNo=11008082&attachNo=364737&part=cancer-all
+- MED-1558 — 20회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=stomach
+- MED-1559 — 20회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=colorectal
+- MED-1560 — 20회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=liver
+- MED-1561 — 20회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=pancreas
+- MED-1562 — 20회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=lung
+- MED-1563 — 20회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=breast
+- MED-1564 — 20회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=thyroid
+- MED-1565 — 20회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=prostate
+- MED-1566 — 20회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=infarction
+- MED-1567 — 20회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=ami
+- MED-1568 — 20회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=dementia
+- MED-1569 — 20회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=diabetes
+- MED-1570 — 20회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=hypertension
+- MED-1571 — 20회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=cataract
+- MED-1572 — 20회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=kneeOA
+- MED-1573 — 20회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=disc
+- MED-1574 — 10회 — TimeoutError: The read operation timed out — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=C16
+- MED-1576 — 10회 — TimeoutError: The read operation timed out — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=C34
+- MED-1577 — 10회 — TimeoutError: The read operation timed out — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=C50
+- MED-1578 — 9회 — TimeoutError: The read operation timed out — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=C73
+- MED-1579 — 10회 — TimeoutError: The read operation timed out — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=C22
+- MED-1584 — 7회 — TimeoutError: The read operation timed out — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=F00-F01-F03-G30
+- MED-1598 — 10회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=ward-ABZ01-02
+- MED-1599 — 10회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=msk-MX122-SZ084-MY142-143
+- MED-1600 — 10회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=mri-HE1010-1090-1110-1150-1200-1260
+- MED-1601 — 10회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=us-EB414-421-423-441-442-455-EZ987
+- MED-1602 — 10회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=robot-QZ966
+- MED-1603 — 10회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=iol-BI0208EB-0209EB-0207LN-0208LN
+- MED-1653 — 19회 — HTTPError: HTTP Error 400: Bad Request — https://incos.kidi.or.kr:5443/insLife/selStattbleDetail.do?part=stattbl10170
+- MED-1654 — 19회 — HTTPError: HTTP Error 400: Bad Request — https://incos.kidi.or.kr:5443/insLife/selStattbleDetail.do?part=stattbl10080
+- MED-1655 — 19회 — HTTPError: HTTP Error 400: Bad Request — https://incos.kidi.or.kr:5443/insLife/selStattbleDetail.do?part=stattbl10140
+- MED-1661 — 19회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=hemorrhage
+- MED-1662 — 19회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=angina
+- MED-1663 — 19회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=heartfailure
+- MED-1664 — 19회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=parkinson
+- MED-1665 — 19회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=depression
+- MED-1666 — 19회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=osteoporosis
+- MED-1667 — 19회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=spinalstenosis
+- MED-1668 — 19회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=shoulder
+- MED-1669 — 19회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=bladder
+- MED-1670 — 19회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=kidney
+- MED-1671 — 19회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=cervix
+- MED-1672 — 19회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=ovary
+- MED-1673 — 19회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=hematologic
+- MED-1674 — 19회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=ckd
+- MED-1676 — 10회 — TimeoutError: The read operation timed out — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=I10
+- MED-1677 — 7회 — TimeoutError: The read operation timed out — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=H25-H26
+- MED-1678 — 10회 — TimeoutError: The read operation timed out — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=M17
+- MED-1679 — 10회 — TimeoutError: The read operation timed out — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=M51-M50
+- MED-1680 — 7회 — TimeoutError: The read operation timed out — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=C56
+- MED-1681 — 19회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec08200m01.do?mode=view&articleNo=11008082&attachNo=364737&part=top50-list
+- MED-1729 — 10회 — URLError: <urlopen error timed out> — https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020041000100&brdScnBltNo=4&brdBltNo=11421
+- MED-1730 — 10회 — URLError: <urlopen error timed out> — https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020041000100&brdScnBltNo=4&brdBltNo=10567
+- MED-1732 — 19회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaea01600m01.do?mode=view&articleNo=11013234
+- MED-1734 — 19회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=severe-copay
+- MED-1735 — 19회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec08200m01.do?mode=view&articleNo=11008082&attachNo=364737&part=age-sex
+- MED-1736 — 10회 — TimeoutError: The read operation timed out — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=I61-I60-I62
+- MED-1737 — 10회 — TimeoutError: The read operation timed out — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=I20
+- MED-1738 — 7회 — TimeoutError: The read operation timed out — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=I50
+- MED-1739 — 7회 — TimeoutError: The read operation timed out — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=G20
+- MED-1740 — 10회 — TimeoutError: The read operation timed out — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=F32-F33
+- MED-1741 — 10회 — TimeoutError: The read operation timed out — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=M81
+- MED-1742 — 10회 — TimeoutError: The read operation timed out — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=C67
+- MED-1743 — 10회 — TimeoutError: The read operation timed out — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=C64
+- MED-1744 — 10회 — TimeoutError: The read operation timed out — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=C53
+- MED-1786 — 19회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=age-cost
+- MED-1831 — 8회 — TimeoutError: The read operation timed out — https://opendata.hira.or.kr/op/opc/olapDiagBhvInfoTab1.do?part=SZ084-R3505
+- MED-1991 — 19회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=varicose-I83
+- MED-1992 — 10회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=varicose-OY201-204-OZ303-305-308-EB489-EZ867
+- MED-1993 — 19회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=zoster-B02
+- MED-1995 — 10회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20130901&sno=1&mtgMtrRegSno=0433&part=zoster-antiviral
+- MED-1996 — 10회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20190901&sno=6&mtgMtrRegSno=0013&part=phn-pregabalin-gabapentin
+- MED-1999 — 19회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=skin-cancer-registration
+- MED-2001 — 10회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20261001&sno=2&mtgMtrRegSno=0001&part=ruxolitinib-gvhd
+- MED-2002 — 10회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20261001&sno=2&mtgMtrRegSno=0002&part=cinnamon-gastritis
+- MED-2003 — 10회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=dental-crown-UW607-613-UZ001
+- MED-2004 — 9회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=dental-resin-inlay-U0239-0241-UZ004-005
+- MED-2005 — 7회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=dental-implant-scaling-UB001-UW3021
+- MED-2006 — 10회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20250201&sno=5&mtgMtrRegSno=0003&part=implant-denture-65
+- MED-2008 — 10회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020041000100&brdScnBltNo=4&brdBltNo=10925
+- MED-2014 — 10회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=kmed-chuna-acupharm-4071-4073-4901-4902
+- MED-2016 — 10회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020041000100&brdScnBltNo=4&brdBltNo=11129
+- MED-2017 — 10회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020041000100&brdScnBltNo=4&brdBltNo=11711
+- MED-2216 — 17회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaea01600m01.do?mode=view&articleNo=11014123
+- MED-2217 — 17회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaea01600m01.do?mode=view&articleNo=11005254
+- MED-2255 — 10회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/dummy.do?pgmid=HIRAA020020000005
 
 ## 재확인 기한 도래·30일 이내 (52건)
 
@@ -516,13 +443,10 @@
 - 2026-12-18 MED-1688 [verified] 초기(1·2세대) 실손 가입자 '선택형 할인 특약'·'계약전환 할인(재매입)' 2026년 11월 시행 예정(금융위원회 보도자료, 2026-05-06, 5세대 실손 출시) — 선택형 할인: 기존 계약 유지하며 ①비급여 물리치료(도수치료 등)·체외충격파·비급여 주사제 ②비급여 MRI·MRA 보장 제외 ③자기부담률 20% 선택 시 전체 기준 약 30~40% 할인 / 계약전환 할인: 5세대 전환 시 일정 기간 할인(예: 3년간 50%), 6개월 시행 후 연장 검토, 6개월 내 철회 허용(3개월 내 무조건)
 - 2026-12-18 MED-1689 [verified] 건강보험심사평가원 상병마스터(공공데이터포털 15067467, '상병마스터_20250930', 등록 2025-11-04, 47,798행) — 청구용 상병기호·한글명·영문명·완전코드구분·주상병사용구분·법정감염병구분·성별·상하한 연령·양한방구분 / 직접 확인 결과 9차 신설 코드(D37.60·I20.81·I50.10·J82.10·F32.21·K29.60·B34.20·U86.0) 없음, 8차 코드(I50.04·U22.2·U18.0) 있음 → 9차 반영 전 파일, 다음 등록 예정 2026-11-30
 
-## PubMed 신규 가이드라인·RCT·메타분석 (2026-11-28 이후)
+## PubMed 신규 가이드라인·RCT·메타분석 (2026-11-29 이후)
 
-**폐암**
-- Hewei Yangxue Formula Alleviates Gastrointestinal Symptoms in NSCLC Patients Undergoing Chemotherapy: A Randomized Controlled Trial. (2026 Dec) https://pubmed.ncbi.nlm.nih.gov/43104228/
-**유방암**
-- Is CIP2A a biomarker for poor prognosis in cancer? - A systematic review with meta-analysis. (2026) https://pubmed.ncbi.nlm.nih.gov/43105062/
-- Bayesian Network Meta-Analysis of Immunotherapy Combinations in Advanced Triple-Negative Breast Cancer: Efficacy and Safety Ranking Stratified by PD-L1 Expression. (2026 Dec) https://pubmed.ncbi.nlm.nih.gov/43104629/
+**대장암**
+- Application of Intelligent Digital Monitoring for Colorectal Cancer Nutrition: Systematic Review and Meta-Analysis. (2026 Nov 26) https://pubmed.ncbi.nlm.nih.gov/43108516/
 
 ## 아직 감시하지 않는 것
 
