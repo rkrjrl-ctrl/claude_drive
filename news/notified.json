@@ -1,38 +1,6 @@
 {
-"updated": "2026-11-30T12:06+09:00",
+"updated": "2026-11-30T13:10+09:00",
 "items": [
-{
-"kind": "gov",
-"link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156790196",
-"t": "2026-11-22T13:06+09:00",
-"tok": [
-"강화",
-"기준",
-"농가",
-"방안",
-"사후관리",
-"손실보상",
-"의결",
-"재정식",
-"토마토갈색주름과실바이러스",
-"피해",
-"허용"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9pRHNIYmpvdkhKb1NGMXI4VlU1QXRuZV9XU3I1TW1jUk41NnhUcUtyaXFQQjV5b1RGcldzRnFMczE1QjZ6RkZSS2twWjhnSmRPWGpKLTBZR1lsR19wTXJEVDhsaEh2LWxLYXB6ak1pbWs?oc=5",
-"t": "2026-11-22T13:06+09:00",
-"tok": [
-"5G",
-"900원부터",
-"SKT",
-"무신사",
-"블랙프라이데이서",
-"에어",
-"요금"
-]
-},
 {
 "kind": "속보",
 "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE56bXg1WU1QcDJkd0p0bVhZRUdJUFFvOVdFY3pzZnJQN1hGaWsydUJjMURDa19XXzY4Y1lsSFpUZ256R3VzYXFyaERYQm9rc1dXdDE0TjhVamF2WUR3NFR3MkwwMkJTVUxE?oc=5",
@@ -12049,6 +12017,83 @@
 "전세사기",
 "찾아가는",
 "피해"
+]
+},
+{
+"kind": "속보",
+"link": "https://www.edaily.co.kr/News/Read?newsId=02374726645650968",
+"t": "2026-11-30T13:10+09:00",
+"tok": [
+"방지법",
+"의결",
+"재경위",
+"조세소위",
+"주가누르기"
+],
+"g": "https://www.yna.co.kr/view/AKR20261130087000001"
+},
+{
+"kind": "속보",
+"link": "https://www.mt.co.kr/politics/2026/11/30/2026113012090430478",
+"t": "2026-11-30T13:10+09:00",
+"tok": [
+"1년",
+"국회",
+"방지법",
+"소위",
+"시행",
+"유예",
+"의결",
+"재경위",
+"주가누르기"
+],
+"g": "https://www.yna.co.kr/view/AKR20261130087000001"
+},
+{
+"kind": "속보",
+"link": "https://www.mt.co.kr/stock/2026/11/30/2026113010062651385",
+"t": "2026-11-30T13:10+09:00",
+"tok": [
+"30번째",
+"5100선",
+"매수",
+"발동",
+"사이드카",
+"코스피",
+"탈환하며"
+],
+"g": "https://www.mt.co.kr/stock/2026/11/30/2026113010062651385"
+},
+{
+"kind": "단독",
+"link": "https://www.edaily.co.kr/News/Read?newsId=02430486645650968",
+"t": "2026-11-30T13:10+09:00",
+"tok": [
+"990억",
+"SD바이오센서",
+"가처분",
+"금지",
+"받은",
+"배상",
+"생산",
+"수출",
+"신청",
+"판결",
+"프리시젼도"
+]
+},
+{
+"kind": "주목",
+"link": "https://www.edaily.co.kr/News/Read?newsId=02384566645650968",
+"t": "2026-11-30T13:10+09:00",
+"tok": [
+"고용부터",
+"말하라",
+"살린",
+"연장",
+"오세훈",
+"정년",
+"청년"
 ]
 }
 ]
