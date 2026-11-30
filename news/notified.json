@@ -1,92 +1,6 @@
 {
-"updated": "2026-11-30T10:17+09:00",
+"updated": "2026-11-30T11:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://www.mt.co.kr/politics/2026/11/22/2026112210352395034",
-"t": "2026-11-22T11:06+09:00",
-"tok": [
-"목표",
-"사유",
-"삼을",
-"연내",
-"조희대",
-"처리",
-"탄핵",
-"판결",
-"한덕수"
-],
-"g": "https://www.mt.co.kr/politics/2026/11/22/2026112210352395034"
-},
-{
-"kind": "속보",
-"link": "https://www.fnnews.com/news/202611221045225256",
-"t": "2026-11-22T11:06+09:00",
-"tok": [
-"12월",
-"국회서",
-"대법원장",
-"소추안",
-"의결",
-"조희대",
-"탄핵"
-],
-"g": "https://www.mt.co.kr/politics/2026/11/22/2026112210352395034"
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVdHIzS1ZPVlNoamhvVGgzUVBkWVFhdTM5WldCdmRrcWZTa3hzdkJYbkczUzJOZjkwMG1weTM3cFo0WlAzVzRqNlVUamFHdnpsTVJudkIyYS04cjdoZ1dZUFhXOW1kcDlU?oc=5",
-"t": "2026-11-22T11:06+09:00",
-"tok": [
-"SK하이닉스",
-"급락",
-"뉴욕증시까지",
-"대형주",
-"삼성전자",
-"이어",
-"충격",
-"코스닥",
-"코스피",
-"털썩",
-"향방은"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBRUU1kMmIzQ1g0dFQxNDNicm1TRWtMYlJNMWxxWUc5ZjB5bTZzbVpPakRFSmFkQmpVZ0RBbW1kSXFyNE5xV2FyRHF5RUdwaXViMWVMeA?oc=5",
-"t": "2026-11-22T11:06+09:00",
-"tok": [
-"4900선",
-"금통위",
-"다음주",
-"무너진",
-"물가",
-"반도체",
-"변동성",
-"주간증시전망",
-"주의보",
-"충격에",
-"코스피",
-"한은"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1tVTJ4VXM0T21NdGxvMVVWa3dHUzE2WXVKcGprUnFrM3hkekY4bEs1aHdIWFE5RGtncU01VVVxb0dhT25LLXMwOURPTHZOek03WUc0MTd0d0UtQWRWYlpFMGJYa0Q?oc=5",
-"t": "2026-11-22T11:06+09:00",
-"tok": [
-"경기도",
-"구별한다",
-"서비스",
-"스티커",
-"예방",
-"이용",
-"전세사기",
-"제공",
-"중개사",
-"참여"
-]
-},
 {
 "kind": "gov",
 "link": "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&list_no=1492621&act=view",
@@ -11935,6 +11849,117 @@
 "보험영업",
 "제휴",
 "지원"
+]
+},
+{
+"kind": "gov",
+"link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791414",
+"t": "2026-11-30T11:06+09:00",
+"tok": [
+"1조",
+"길을",
+"달러",
+"수출",
+"시대",
+"찾는다",
+"통상의"
+]
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBzN0hFLVVuYnUxMjd6V3FBV1hhcm1kMlRqSDZfaldPaXhULVF5VE81VS1yWEVCbWdsaGt4SkJUQVZSeHhlMHJ6S3NaT2F4WDRYWEp3dGRjTXbSAVhBVV95cUxQczdIRS1VbmJ1MTI3eldxQVdYYXJtZDJUakg2X2pXT2l4VC1ReVRPNVUtclhFQm1nbGhreEpCVEFWUnh4ZTByektzWk9heFg0WFhKd3RkY012?oc=5",
+"t": "2026-11-30T11:06+09:00",
+"tok": [
+"5천피",
+"급등해",
+"상승",
+"코스닥도",
+"코스피",
+"회복"
+],
+"m": 1,
+"g": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBzN0hFLVVuYnUxMjd6V3FBV1hhcm1kMlRqSDZfaldPaXhULVF5VE81VS1yWEVCbWdsaGt4SkJUQVZSeHhlMHJ6S3NaT2F4WDRYWEp3dGRjTXbSAVhBVV95cUxQczdIRS1VbmJ1MTI3eldxQVdYYXJtZDJUakg2X2pXT2l4VC1ReVRPNVUtclhFQm1nbGhreEpCVEFWUnh4ZTByektzWk9heFg0WFhKd3RkY012?oc=5"
+},
+{
+"kind": "단독",
+"link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE12b19FWk55SHpUWENxVFVsS2VRU1FMbTE4bVZGX0ctWVdMQlBSRFpndHJfTVFyYjRvM1FZTGxWXzVYNl9PazVqYjZIYWJ4M3ZncGNpMU9aYlE0MVE?oc=5",
+"t": "2026-11-30T11:06+09:00",
+"tok": [
+"1000억",
+"AI",
+"Club",
+"Global",
+"Money",
+"넘보는",
+"달러",
+"승부수",
+"아마존",
+"아성",
+"엔비디아",
+"외부",
+"자체",
+"판매로"
+]
+},
+{
+"kind": "단독",
+"link": "https://www.mt.co.kr/politics/2026/11/30/2026113010072646128",
+"t": "2026-11-30T11:06+09:00",
+"tok": [
+"12억",
+"14억",
+"가닥",
+"국회",
+"부동산세제",
+"실거주",
+"우대",
+"유지",
+"차등안"
+]
+},
+{
+"kind": "속보",
+"link": "https://www.mt.co.kr/politics/2026/11/30/2026113011032496775",
+"t": "2026-11-30T11:06+09:00",
+"tok": [
+"검토",
+"국민배당이나",
+"김민석",
+"반도체",
+"보너스로",
+"초과세수",
+"활용"
+],
+"g": "https://www.mt.co.kr/politics/2026/11/30/2026113011032496775"
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9jOE5BUDhQekNDejNETnBmT3Ewc2dVUUlHU0p6R2RXN3RkLVNXWWhvTGJqS0U0dHJPcVdQMnlTNVBoREtpd2pHOFBPRkRLRkUxeHg5N015azhRNTlocjI0aXJBWXlfWmM?oc=5",
+"t": "2026-11-30T11:06+09:00",
+"tok": [
+"000선",
+"SK하이닉스",
+"강세",
+"급등하며",
+"삼성전자",
+"코스피",
+"회복"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ETDRTNjg2eUhDdjdwUEJPY3ozUkdXZ3U2M2tqSzMxQ0ZPQ1RIRk1mTXIwMlJHMS16SnBIZEg4ZUU0RmJYNmszbWI3OWhhT2oxNkZFZDBoN3FtUdIBWEFVX3lxTFBDYmdYQ2t3THBKeGVYLTl3TkpnVzVTdkxENnIxeEYyRDV6eHNWU1cyTHlvWm5HY29WaFdtYjNOQ3dJSHpqbzNCUzZpY3Rsb3d3YW1kQWJLVjA?oc=5",
+"t": "2026-11-30T11:06+09:00",
+"tok": [
+"관계없이",
+"균일",
+"론칭",
+"무게",
+"배송거리",
+"올라잇",
+"요금",
+"이마트24",
+"택배"
 ]
 }
 ]
