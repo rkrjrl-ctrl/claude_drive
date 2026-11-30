@@ -1,23 +1,6 @@
 {
-"updated": "2026-11-30T17:06+09:00",
+"updated": "2026-11-30T18:06+09:00",
 "items": [
-{
-"kind": "단독",
-"link": "https://www.sedaily.com/article/20117415",
-"t": "2026-11-22T18:06+09:00",
-"tok": [
-"금융",
-"남미",
-"노린다",
-"북미까지",
-"슈퍼앱",
-"쓰는",
-"유럽",
-"이어",
-"전세계인",
-"토스"
-]
-},
 {
 "kind": "속보",
 "link": "https://www.khan.co.kr/article/202611221821001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
@@ -12512,6 +12495,185 @@
 "인천",
 "전기요금",
 "확충"
+]
+},
+{
+"kind": "속보",
+"link": "https://biz.chosun.com/topics/law_firm/2026/11/30/ASAEZM6MWZADNBDRSILORLLHLY/",
+"t": "2026-11-30T18:06+09:00",
+"tok": [
+"대법원장",
+"상정",
+"안건",
+"전국법관대표회의",
+"조희대",
+"탄핵"
+],
+"g": "https://www.mt.co.kr/society/2026/11/30/2026113016303819587"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE12TExEM2ZxVVItU21lNGVNUjVSN09zX0NucXVQbDVPeEZGbTVudkJtcWhYdG5GR2wtSzJZZklVTDZmd3pFdC1WR1ZhQ1hNeXJhVms4ZlZYVGlBZ9IBX0FVX3lxTE9XbzR3TEl6d0poZHRzZlRJcG5CVUhfQURxNHRPRWRLdnBFdGtVQTdNZU92SXBzY1FlU0V4ZnczRzFZazFUTW5ZVUhYQi1XZFg5VkVkekc3NnlaWVRNejcw?oc=5",
+"t": "2026-11-30T18:06+09:00",
+"tok": [
+"2건",
+"대법원장",
+"독립",
+"법관대표회의",
+"사법",
+"상정",
+"안건",
+"탄핵"
+],
+"g": "https://www.mt.co.kr/society/2026/11/30/2026113016303819587"
+},
+{
+"kind": "속보",
+"link": "https://biz.chosun.com/topics/law_firm/2026/11/30/YRLZADVTC5CQDJ2OZ3JPYLWYCU/",
+"t": "2026-11-30T18:06+09:00",
+"tok": [
+"대법원장",
+"의견",
+"전국법관대표회의",
+"조희대",
+"탄핵",
+"표명키로"
+],
+"g": "https://www.mt.co.kr/society/2026/11/30/2026113016303819587"
+},
+{
+"kind": "속보",
+"link": "https://www.fnnews.com/news/202611301714236000",
+"t": "2026-11-30T18:06+09:00",
+"tok": [
+"86",
+"낸다",
+"대법원장",
+"입장",
+"재적",
+"전국법관대표회의",
+"찬성",
+"탄핵"
+],
+"g": "https://www.mt.co.kr/society/2026/11/30/2026113016303819587"
+},
+{
+"kind": "속보",
+"link": "https://www.mt.co.kr/society/2026/11/30/2026113017182997709",
+"t": "2026-11-30T18:06+09:00",
+"tok": [
+"대법원장",
+"의견",
+"전국법관대표회의",
+"탄핵",
+"표명키로"
+],
+"g": "https://www.mt.co.kr/society/2026/11/30/2026113016303819587"
+},
+{
+"kind": "속보",
+"link": "https://view.asiae.co.kr/article/2026113017211609887",
+"t": "2026-11-30T18:06+09:00",
+"tok": [
+"109명",
+"94명",
+"대법원장",
+"법관대표회의",
+"의견",
+"재석",
+"찬성",
+"탄핵",
+"표명키로"
+],
+"g": "https://www.mt.co.kr/society/2026/11/30/2026113016303819587"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE56SG1SLWg5WDllcG4tM3R2LUJzQ1pNc3Q4Zkg1RDRpNnZrakI0T0xDblV6eW1ldEJlczM0d3FkbFNhR0RCSHlacHZab1RvcUlIMk11cG9GMFEtNTNqQkF1eA?oc=5",
+"t": "2026-11-30T18:06+09:00",
+"tok": [
+"200선",
+"2조",
+"가뿐",
+"급등",
+"기대감",
+"순매수",
+"외인",
+"증안펀드",
+"코스피"
+],
+"m": 1,
+"g": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE56SG1SLWg5WDllcG4tM3R2LUJzQ1pNc3Q4Zkg1RDRpNnZrakI0T0xDblV6eW1ldEJlczM0d3FkbFNhR0RCSHlacHZab1RvcUlIMk11cG9GMFEtNTNqQkF1eA?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://www.fnnews.com/news/202611301747264238",
+"t": "2026-11-30T18:06+09:00",
+"tok": [
+"국내생산세액공제",
+"방지법",
+"세법개정안",
+"재경위",
+"전기차",
+"주가누르기",
+"주도",
+"통과",
+"포함"
+],
+"g": "https://www.fnnews.com/news/202611301747264238"
+},
+{
+"kind": "속보",
+"link": "https://www.edaily.co.kr/News/Read?newsId=03696566645650968",
+"t": "2026-11-30T18:06+09:00",
+"tok": [
+"가업상속공제에",
+"세액공제",
+"재경위",
+"전기차",
+"추가",
+"통과",
+"필수의료"
+],
+"g": "https://www.fnnews.com/news/202611301747264238"
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBFY29DY1lKdmx5WlRvZG1iVk5UQlRYd042cFI0VlpTQ0g2NkpVM2tNWmZOeWRvY09FMUtReU8teHBVX3NGLVRZU1BVSEdDRnV3eEIxakpfLXN3dVFYdHFubXJ2UQ?oc=5",
+"t": "2026-11-30T18:06+09:00",
+"tok": [
+"경상남도의회",
+"고령층",
+"군별",
+"도민안전보험",
+"도의원",
+"박동철",
+"보험금",
+"실적",
+"요청",
+"지급",
+"지원",
+"청구",
+"촉구",
+"확인"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA0eFFWX3ZnT211TGtGaUUzYS1icTN0TkxmN0hSbjQyVVBpS0hHTTk4d3k4WW5TZzVmS1RKNjliakd2a0RTdGxKbms1Yk1ObzRndlE?oc=5",
+"t": "2026-11-30T18:06+09:00",
+"tok": [
+"개정안",
+"상임위",
+"시의회",
+"안전관리",
+"열린다",
+"의결",
+"인천",
+"전세사기",
+"조례",
+"지원",
+"피해주택"
 ]
 }
 ]
