@@ -1,20 +1,6 @@
 {
-"updated": "2026-11-30T14:06+09:00",
+"updated": "2026-11-30T15:06+09:00",
 "items": [
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5DRDRaQzEtLTZUbW9TOUNVNDNRdEh5Uk54b3dQeGNTR3FBYjliUlpQSUNLdXNUWE5wN2ltMW9ucWRqcUp6aGFvU3ZzMjNpNnZQcDNjcF9zUko?oc=5",
-"t": "2026-11-22T15:06+09:00",
-"tok": [
-"대구",
-"상담소",
-"수성구",
-"예방",
-"운영",
-"전세사기",
-"찾아가는"
-]
-},
 {
 "kind": "속보",
 "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBEQ2taV3oyaDhZdGRLZXNLWGRueVNJdnYyejhwbmpDb0ViQmphMmQwUTBwb0gxQ19sOVB4T3A5WTVtT0NHc19GSXVIR1BGRXpfZkhCdThpeTd6UHgwMTl5REFB?oc=5",
@@ -12197,6 +12183,51 @@
 "임산부",
 "정부24가",
 "출산축하금"
+]
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9TYk9kel9YQ09pTEp2VzJ0anM0a1FqeVdYTDB0a2hzbU9jUUUyVEVxemxyeFpFSHlULTkxVnBlTHBfRF9kckxqVlhhVnNFTzVpaGlDNEJGOXlvd00?oc=5",
+"t": "2026-11-30T15:06+09:00",
+"tok": [
+"SK하이닉스",
+"넘게",
+"매수",
+"발동",
+"사이드카",
+"삼성전자",
+"오르며",
+"코스피"
+],
+"g": "https://www.mt.co.kr/stock/2026/11/30/2026113010062651385"
+},
+{
+"kind": "주목",
+"link": "https://www.mt.co.kr/thebio/2026/11/30/2026113011301478347",
+"t": "2026-11-30T15:06+09:00",
+"tok": [
+"12월부터",
+"건강보험",
+"국산",
+"급여",
+"림카토주",
+"항암신약"
+]
+},
+{
+"kind": "주목",
+"link": "http://www.fins.co.kr/news/articleView.html?idxno=110748",
+"t": "2026-11-30T15:06+09:00",
+"tok": [
+"강화",
+"계약",
+"금감원",
+"보험료",
+"안내",
+"전세",
+"조기",
+"종료",
+"환급"
 ]
 }
 ]
