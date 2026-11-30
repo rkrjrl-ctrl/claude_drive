@@ -1,53 +1,6 @@
 {
-"updated": "2026-11-30T11:06+09:00",
+"updated": "2026-11-30T12:06+09:00",
 "items": [
-{
-"kind": "gov",
-"link": "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&list_no=1492621&act=view",
-"t": "2026-11-22T12:06+09:00",
-"tok": [
-"대체인력",
-"발달장애인지원사업",
-"보장한다",
-"사고도",
-"종합공제",
-"확대"
-]
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE80eXpTSk1mR0hxTWZYMXBFODNMbHlfYlU3MlAtS21fRUhiYkM2MzRTOEg2RGhDeVVfcVRYUmZ0UzBxSXlVMF9SQXB2aXRaYmxqT3dMekx2UmJ4UGg2WnVVblgxUG1pQW8yMG5lM0w2WnFQdFJBblZydNIBeEFVX3lxTE01cVIyVTRVbXZoSDRfbE5MYV9oS1lzRWFwX3lFdzNrY3A2OWt2b2dTc3c4QXZod1l0cTFFVWNYbUEzY0FaanB1ZnZXeXFVVWM2VzJRUFNHMVdnWUZpaWgzbllWbnhMeklsdExhYW9vYXI3b1dBdC1jVA?oc=5",
-"t": "2026-11-22T12:06+09:00",
-"tok": [
-"12월",
-"미포함",
-"민주",
-"사유에",
-"조희대",
-"추진",
-"탄핵",
-"판결은",
-"한덕수"
-],
-"g": "https://www.mt.co.kr/politics/2026/11/22/2026112210352395034"
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5aWlRrTHV5VDZ6VEpsNzZLR3VIUDBDeDhoVWtTZll6OThZVUctb1JxZldfQmpNNkItdmRsMWo5QllHZnFJOFlfVXFuSUo1RzdwT2N6enlqemJzblIwakp6cnhIZnROS0k?oc=5",
-"t": "2026-11-22T12:06+09:00",
-"tok": [
-"대비책",
-"마련해야",
-"먼데이",
-"블랙",
-"우려",
-"정부",
-"정점식",
-"증시",
-"폭락"
-],
-"g": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5aWlRrTHV5VDZ6VEpsNzZLR3VIUDBDeDhoVWtTZll6OThZVUctb1JxZldfQmpNNkItdmRsMWo5QllHZnFJOFlfVXFuSUo1RzdwT2N6enlqemJzblIwakp6cnhIZnROS0k?oc=5"
-},
 {
 "kind": "gov",
 "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156790196",
@@ -11960,6 +11913,142 @@
 "요금",
 "이마트24",
 "택배"
+]
+},
+{
+"kind": "gov",
+"link": "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&list_no=1492714&act=view",
+"t": "2026-11-30T12:06+09:00",
+"tok": [
+"번에",
+"신청",
+"에서",
+"정부24",
+"초등돌봄"
+]
+},
+{
+"kind": "gov",
+"link": "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&list_no=1492713&act=view",
+"t": "2026-11-30T12:06+09:00",
+"tok": [
+"12월",
+"1일부터",
+"개발",
+"건강보험",
+"국내",
+"난치질환",
+"림카토주",
+"적용",
+"치료제",
+"항암신약",
+"확대",
+"희귀"
+]
+},
+{
+"kind": "gov",
+"link": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250092&menuNo=200218&pageIndex=1",
+"t": "2026-11-30T12:06+09:00",
+"tok": [
+"광고에",
+"금융소비자보호법",
+"보험",
+"안내",
+"위반",
+"유의사항",
+"제재",
+"조치"
+]
+},
+{
+"kind": "gov",
+"link": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250089&menuNo=200218&pageIndex=1",
+"t": "2026-11-30T12:06+09:00",
+"tok": [
+"계약이",
+"보험료도",
+"전세",
+"조기",
+"종료되었다면",
+"환급받으세요"
+]
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE10YWVFcWJuMGVFQmlaWmgzUFJIdUlpb1c5ZkV0RzNlTHJyVkZqcXgtVEpUeHc1U3RCZXRYOF9iYUJCX2hUNzdxN29OSk50UFUwMFdwd1UwSnpwSnp3?oc=5",
+"t": "2026-11-30T12:06+09:00",
+"tok": [
+"5000선",
+"넘겨",
+"상승",
+"출발",
+"코스피"
+],
+"m": 1,
+"g": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE10YWVFcWJuMGVFQmlaWmgzUFJIdUlpb1c5ZkV0RzNlTHJyVkZqcXgtVEpUeHc1U3RCZXRYOF9iYUJCX2hUNzdxN29OSk50UFUwMFdwd1UwSnpwSnp3?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NSUZUczNGV1hXdHpvdzFaOFk4WUlOM29BUE5fVkdmczIyQWt1N3FzWUpDNUZsMDlhU3J3elNoWHJsLVI3SmhkTFFXa2l6NkFpYkVXV1dyc1A2bGV4V0FNdnNVSU10NUtt?oc=5",
+"t": "2026-11-30T12:06+09:00",
+"tok": [
+"5000선",
+"급등",
+"매수세",
+"반도체주",
+"초반",
+"코스피",
+"확대",
+"회복"
+],
+"m": 1,
+"g": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE10YWVFcWJuMGVFQmlaWmgzUFJIdUlpb1c5ZkV0RzNlTHJyVkZqcXgtVEpUeHc1U3RCZXRYOF9iYUJCX2hUNzdxN29OSk50UFUwMFdwd1UwSnpwSnp3?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://www.yna.co.kr/view/AKR20261130087000001",
+"t": "2026-11-30T12:06+09:00",
+"tok": [
+"누르기",
+"방지법",
+"소위",
+"의결",
+"재경위",
+"주가"
+],
+"g": "https://www.yna.co.kr/view/AKR20261130087000001"
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5fQzdfQkpvMEUyM3R2ZXdReW01MUFPTWtCbFFCaWVmNWlzeGo0eVRQSjJ3UXY1NDd0ME85SEFqSGhrQmZJcUpWTHZKRF9tbHdTSmVseVQ2QWxub0ZoQ3lIb19hMHh1RzRKV0pN0gFvQVVfeXFMUHVibG4xLWphTDQ2dm1nSjlDclh4QlBvbFZzNWdDa0dyMUZmajdXbUVqZkF1WTIzcS1OMWlIQlFYVHZHYW9PZFpMWWR5UjZzaTA5ZG5QT1B6TXMxeFMzTUN6bkowdnZ6VTJMcHBGNGdB?oc=5",
+"t": "2026-11-30T12:06+09:00",
+"tok": [
+"ELS",
+"PB",
+"감화",
+"금감원",
+"급락에",
+"들여다본다",
+"손실",
+"실손보험",
+"영업도",
+"점검",
+"증시"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5OYXRCQk9RZ1JLU0RwTy1KbWlsZG1ONjQ1WjgxVzRWX25fRzdjVFd3QmpMajdYSmJ5ZFplZ00wSVhoQW81Z3pyN2g3YS1SVjdndlQwVDRSRE1aMVViMVlkTk45ZExhWW8?oc=5",
+"t": "2026-11-30T12:06+09:00",
+"tok": [
+"교육",
+"실시",
+"양평군",
+"예방",
+"전세사기",
+"찾아가는",
+"피해"
 ]
 }
 ]
