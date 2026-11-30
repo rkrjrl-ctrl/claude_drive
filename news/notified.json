@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-30T09:06+09:00",
+"updated": "2026-11-30T10:06+09:00",
 "items": [
 {
 "kind": "속보",
@@ -11781,6 +11781,134 @@
 "암보험",
 "종신",
 "출시"
+]
+},
+{
+"kind": "gov",
+"link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791359",
+"t": "2026-11-30T10:06+09:00",
+"tok": [
+"개설",
+"관세청",
+"수출",
+"아카데미",
+"온라인",
+"위한",
+"초보기업"
+]
+},
+{
+"kind": "gov",
+"link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791349",
+"t": "2026-11-30T10:06+09:00",
+"tok": [
+"2026",
+"기간",
+"단축",
+"대통령상",
+"보험금",
+"수상",
+"우수사례",
+"재난",
+"적극행정",
+"청구",
+"행안부"
+]
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBaTWVXRmJNcWJjNnl3OTM1eEdBTWp2a1pqQmxobDVEUEJEak1Cc3QzSUlTWmlkR1gxcS1wekJRSXRuRGVkS2wxUlJmQ0NOODZYSEZCVmhDa3ZNVWI4SHZpOTZsaXFmSlhU?oc=5",
+"t": "2026-11-30T10:06+09:00",
+"tok": [
+"173",
+"1만9000원",
+"24",
+"42대",
+"89",
+"공모가",
+"기관",
+"상장",
+"수요예측",
+"유캐스트",
+"주가",
+"코스닥"
+],
+"g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBaTWVXRmJNcWJjNnl3OTM1eEdBTWp2a1pqQmxobDVEUEJEak1Cc3QzSUlTWmlkR1gxcS1wekJRSXRuRGVkS2wxUlJmQ0NOODZYSEZCVmhDa3ZNVWI4SHZpOTZsaXFmSlhU?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://www.yna.co.kr/view/AKR20261130030300008",
+"t": "2026-11-30T10:06+09:00",
+"tok": [
+"5천피",
+"오르며",
+"출발",
+"코스피",
+"탈환"
+],
+"m": 1,
+"g": "https://www.yna.co.kr/view/AKR20261130030300008"
+},
+{
+"kind": "단독",
+"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008869405&plink=RSSLINK&cooper=RSSREADER",
+"t": "2026-11-30T10:06+09:00",
+"tok": [
+"노동자",
+"빼앗겼던",
+"여권",
+"외국인",
+"인신매매",
+"정읍시에",
+"판정",
+"피해"
+]
+},
+{
+"kind": "속보",
+"link": "https://www.yna.co.kr/view/AKR20261130052800004",
+"t": "2026-11-30T10:06+09:00",
+"tok": [
+"개의",
+"규탄",
+"대법원장",
+"모으나",
+"의견",
+"전국법관대표회의",
+"탄핵"
+],
+"g": "https://www.yna.co.kr/view/AKR20261130052800004"
+},
+{
+"kind": "주목",
+"link": "https://view.asiae.co.kr/article/2026113008532796886",
+"t": "2026-11-30T10:06+09:00",
+"tok": [
+"26",
+"기업형",
+"수수료",
+"신한은행",
+"인하",
+"최대",
+"퇴직연금"
+]
+},
+{
+"kind": "주목",
+"link": "https://www.fnnews.com/news/202611300921175880",
+"t": "2026-11-30T10:06+09:00",
+"tok": [
+"12월부터",
+"경기",
+"경기도",
+"네이버부동산에",
+"뜬다",
+"부동산",
+"안심",
+"예방",
+"전세사기",
+"중개소",
+"표기"
 ]
 }
 ]
