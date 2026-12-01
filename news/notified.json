@@ -1,49 +1,6 @@
 {
-"updated": "2026-12-01T18:06+09:00",
+"updated": "2026-12-01T19:06+09:00",
 "items": [
-{
-"kind": "단독",
-"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4wTFVzVHNDUTB3LUhtaWd0RGFzX2x5X0V3aThiOWpzVjFJZ0NvTFFvaTZuWHB4bUdQemVjRE9UM2pBV0ZkVTFBSUhkeldEN0hteExUR1M4MzM4eUdYbEJraWZFa3diLWhjdE5RZtIBcEFVX3lxTE44N0Rvd1lNZWdPZnhmTFFzNHM5SDc4UXo4NVhkX3VpQ09jZ3ptYzRkWFVPeGNkb21IcXA3OXhpZmpUZENrTmtYZUNROGdiUno5RDItdWhtbWhiWUFFQmZJdTFuRmZSWmllQlk5cXM3blU?oc=5",
-"t": "2026-11-23T19:06+09:00",
-"tok": [
-"10개",
-"고객정보",
-"보험사",
-"보험중개사",
-"예별손보",
-"유출",
-"잇단",
-"해킹"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9RblJFOV9Ca2JVTVIzWHJOSXcxczVyQ2lpbHpfYkxqQXhGMXdhQ0NNaVBlYllUM3dQalRFYmY4cENwal9MUXlxTlVFUmZCLUdUdWZKQjRIVnAwbFBVamlSV1h5ekt5REhB?oc=5",
-"t": "2026-11-23T19:06+09:00",
-"tok": [
-"기관표창",
-"기초연금사업",
-"보건복지부장관",
-"선정",
-"영암군",
-"우수기관"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE54eFlWSTVtSUQydXZQQ05KTmZaZU0yMGFBZ3JjQlNfX1VFeTh3MW9NSTU3blcwUUJQM2FsQ3dNVDVyTkhLUDc3N2hjbmxxZzlNbHUw?oc=5",
-"t": "2026-11-23T19:06+09:00",
-"tok": [
-"15세",
-"개정",
-"공백메운다",
-"미만",
-"보험금",
-"상법",
-"참사",
-"추진"
-]
-},
 {
 "kind": "단독",
 "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE15emM4VlF1T3ZvNHc5c3pxcGNuSFp1MHAzdGJlMERZc1dJT0JGYVFKUHRpSVJsWFU5RGFyQ0NGdEp3ME1WeWRCSjRLbzNfWnZkYlhic2tKcGNvMVU4VmFKQnF4X3RNNkJPQ1HSAWxBVV95cUxPcW1BMFFyNWp5R19LRVg1Z25lMkF5QXFxVDh0R25uWk0zLUhwbmlKTjJ3OEJ3LUtqTHBQOTZYWDlkdWdqaVIyankzNTc5eVgxV2o4T3NkdUZvMjBuSzEta0dkZUVZcWlfMzBGbDQ?oc=5",
@@ -12432,6 +12389,79 @@
 "지급",
 "치매",
 "항암보험"
+]
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5jM0l2WFRvSFFDcnRCUExNRTkxbEM4N2p5UEhEV24yZ3A2LTEyM2FScU9BY2V0eWNPOFpVdzloMk1mZ3ZwMm9oM3JIWENjZnJ5Nlp6WWgtdW50NEU0YzM0OUhfMTg1aE1QTDBSNw?oc=5",
+"t": "2026-12-01T19:06+09:00",
+"tok": [
+"19년",
+"만에",
+"엔화값",
+"최저"
+],
+"g": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5jM0l2WFRvSFFDcnRCUExNRTkxbEM4N2p5UEhEV24yZ3A2LTEyM2FScU9BY2V0eWNPOFpVdzloMk1mZ3ZwMm9oM3JIWENjZnJ5Nlp6WWgtdW50NEU0YzM0OUhfMTg1aE1QTDBSNw?oc=5"
+},
+{
+"kind": "단독",
+"link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBYMmY4a3N6TEQtTUlUVDBCNlJnelAzeHM5VzM5Z0Y4S2JnRGxtel9kbjZrZERWYkJsOXNNRzhQekw0U0g2TUtPbUhTbmFWVzBDUmRTLXNDWUlGbGRxMmVZU3ZyVQ?oc=5",
+"t": "2026-12-01T19:06+09:00",
+"tok": [
+"급감",
+"돌리는",
+"로펌",
+"범죄",
+"보이스피싱",
+"성범죄로",
+"전문",
+"형사"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA0RHJIWkFzTFg3cllXUDdaR290ZkxWc2p6WUZtRk9wVmpjLW5DcEZDWUJlQVdKLTlCU2xKMlhVQk9kSzFIRzZtLXFlS3R6VkJvY2QxQnR5M0JwWUgyQ0xCNTlNUDdwNUJzSG9ZUW5Ed2jSAXBBVV95cUxQNERySFpBc0xYN3JZV1A3WkdvdGZMVnNqellGbUZPcFZqYy1uQ3BGQ1lCZUFXSi05QlNsSjJYVUJPZEsxSEc2bS1xZUt0elZCb2NkMUJ0eTNCcFlIMkNMQjU5TVA3cDVCc0hvWVFuRHdo?oc=5",
+"t": "2026-12-01T19:06+09:00",
+"tok": [
+"보험금",
+"수정",
+"신한라이프",
+"안내",
+"위험",
+"자료",
+"지급",
+"투자"
+]
+},
+{
+"kind": "주목",
+"link": "https://view.asiae.co.kr/article/2026120118371678661",
+"t": "2026-12-01T19:06+09:00",
+"tok": [
+"국민연금",
+"늘린다",
+"대체투자",
+"비중서",
+"여력",
+"위탁",
+"제외",
+"펀드",
+"프로젝트"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1rejdFRkNNTVp3dzMtX1hEUXMwMmdRVmJuOVNvdTVpQVpqNkJ3MlVoWTJzUzBZZHl3OEloSS1Da29LaVdYQ1ViX0ZGS0taNVhtb0xYakJ4aWFoVl95SFRzSzlqaVU?oc=5",
+"t": "2026-12-01T19:06+09:00",
+"tok": [
+"3사",
+"부담",
+"안내",
+"의무화",
+"이달부터",
+"최적요금제",
+"통신",
+"통신비"
 ]
 }
 ]
