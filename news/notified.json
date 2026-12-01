@@ -1,216 +1,6 @@
 {
-"updated": "2026-12-01T10:06+09:00",
+"updated": "2026-12-01T11:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://www.hankyung.com/article/2026112332227",
-"t": "2026-11-23T10:16+09:00",
-"tok": [
-"101",
-"11월",
-"20일",
-"774억달러",
-"95",
-"수출",
-"일평균",
-"증가"
-],
-"g": "https://www.fnnews.com/news/202611230837302434"
-},
-{
-"kind": "속보",
-"link": "https://www.mt.co.kr/politics/2026/11/23/2026112310075337414",
-"t": "2026-11-23T10:16+09:00",
-"tok": [
-"간담회서",
-"경제부총리",
-"미국",
-"불안정",
-"설명할",
-"연동",
-"증시",
-"증시와",
-"증안펀드",
-"측면"
-],
-"g": "https://www.mt.co.kr/politics/2026/11/23/2026112310075337414"
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBhbkNpb0Z6VmhNaDh2ZWNnMUJ6eFZHd3Y5eExJVzZZYUV5WllENTByQnNqVVZ6TXgtZ3ZNNlR1STV0RlM1UWxjZElZZTFyRFB0MWd2Y2hZRVdYR3NrRndTX2lKdTI2ZWly?oc=5",
-"t": "2026-11-23T10:16+09:00",
-"tok": [
-"11",
-"VI",
-"급등",
-"눈길",
-"동반",
-"발동",
-"주가",
-"코스닥",
-"코스피",
-"코오롱티슈진",
-"하락"
-],
-"g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBIMUlzZDdSd1lhZWhUUzhPQTlkc004RE41LTNiNkhCNFZjaUZFR2lqTUMzSlQyai1xX0NJNWFhY2VTbWt5MElkaTY4SWkwdmViT2RKeU53dk5FSnpUdmtPbFhDdDhQMW5M?oc=5"
-},
-{
-"kind": "속보",
-"link": "https://www.yna.co.kr/view/AKR20261123054700008",
-"t": "2026-11-23T10:16+09:00",
-"tok": [
-"깨져",
-"대로",
-"연저점",
-"장중",
-"커진",
-"코스닥",
-"하락폭"
-],
-"m": 1,
-"g": "https://www.yna.co.kr/view/AKR20261123054700008"
-},
-{
-"kind": "속보",
-"link": "https://www.mt.co.kr/politics/2026/11/23/2026112310091249017",
-"t": "2026-11-23T10:16+09:00",
-"tok": [
-"국회에서",
-"논의할",
-"대법원장",
-"문제",
-"사안",
-"어려워",
-"언급은",
-"이상의",
-"조희대",
-"탄핵"
-],
-"g": "https://www.mt.co.kr/politics/2026/11/23/2026112310091249017"
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ieFlGOGNBOV9SdktKRzJpaUxrMXZsR0kxY2NEQkx4YUExcVowSTJ4XzB6cWdLT0lqczV6Z2E1U1YxanZlRUxRc0hMSlpJbTlYY2d6aU1Id05sRkVxMVJjX2dnUkNua1U?oc=5",
-"t": "2026-11-23T10:16+09:00",
-"tok": [
-"5만원",
-"끝내겠다",
-"리트",
-"만점자",
-"보험사기",
-"의혹",
-"이진우",
-"제기",
-"주면"
-]
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5STDNZS2NLS1F5clg0Z3MtcDlwVzJKbXlJU2psVXN4dzFtZEo5T2pGcE1aRHBfUGxQZktXWjJtYVRUVGJha2xkcmlwU3dNUTQ?oc=5",
-"t": "2026-11-23T11:06+09:00",
-"tok": [
-"4700선",
-"77",
-"검은",
-"월요일",
-"일단",
-"출발",
-"코스피",
-"피해",
-"하락"
-],
-"m": 1,
-"g": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5STDNZS2NLS1F5clg0Z3MtcDlwVzJKbXlJU2psVXN4dzFtZEo5T2pGcE1aRHBfUGxQZktXWjJtYVRUVGJha2xkcmlwU3dNUTQ?oc=5"
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBMbmJzbkJUMUVHNGpFbXJacF90UW9vbUR5anRBaHQ2MU1qdmJ4VlNoOXU1STBlbEFDX1Jfa2NjNTJla2JsQzRad3paQmZUUWVyeFhIRUpXcTY2SUN3d3dra2xEbmV4azhvQmc?oc=5",
-"t": "2026-11-23T11:06+09:00",
-"tok": [
-"경신",
-"급락",
-"연중",
-"장중",
-"최저치",
-"코스닥"
-],
-"m": 1,
-"g": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5STDNZS2NLS1F5clg0Z3MtcDlwVzJKbXlJU2psVXN4dzFtZEo5T2pGcE1aRHBfUGxQZktXWjJtYVRUVGJha2xkcmlwU3dNUTQ?oc=5"
-},
-{
-"kind": "속보",
-"link": "https://www.mt.co.kr/stock/2026/11/23/2026112310215876538",
-"t": "2026-11-23T11:06+09:00",
-"tok": [
-"630선",
-"장중",
-"최저치",
-"코스닥",
-"하회"
-],
-"m": 1,
-"g": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5STDNZS2NLS1F5clg0Z3MtcDlwVzJKbXlJU2psVXN4dzFtZEo5T2pGcE1aRHBfUGxQZktXWjJtYVRUVGJha2xkcmlwU3dNUTQ?oc=5"
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5vYzg3eVhJdVM0QzF4OXE1V21UakZDOFkxYnNVSEh6MjVTUTAwOWFMN05NMGM0eHJ5cXlMUE93aTlNTVlYX2NfRWhZa1drTEtfNlMyZWxDZW0wS2JjWFRDWDFIb0tNMTRL0gFuQVVfeXFMUDM4OVN6X3lCXzFTMEpBV3c4NFdONHZaNTQ2X21mV3JDZG5ZblVpOENuMGpaUjFvY1ZUT0RTWWVyb3FvakFITEhIWV9yaGZOalFlZnlrcjZnQW5IUXFxcDYxSTVtMTVkQ0JQNURVdnc?oc=5",
-"t": "2026-11-23T11:06+09:00",
-"tok": [
-"630선",
-"장중",
-"최저치",
-"코스닥",
-"하회"
-],
-"m": 1,
-"g": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5STDNZS2NLS1F5clg0Z3MtcDlwVzJKbXlJU2psVXN4dzFtZEo5T2pGcE1aRHBfUGxQZktXWjJtYVRUVGJha2xkcmlwU3dNUTQ?oc=5"
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5TVW9sWGhUdmVyRXcxaVc3OUJrN0hNNEJJR3oySnhJN0RkbDYtWjYtOFFPZ3Nabjl5T1pVMkxWa1l3Y1ZQcG9sSDFuVHRBZmFY?oc=5",
-"t": "2026-11-23T11:06+09:00",
-"tok": [
-"4600선",
-"깨졌다",
-"낙폭",
-"대로",
-"연저점",
-"장중",
-"코스닥도",
-"코스피",
-"확대"
-],
-"m": 1,
-"g": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5STDNZS2NLS1F5clg0Z3MtcDlwVzJKbXlJU2psVXN4dzFtZEo5T2pGcE1aRHBfUGxQZktXWjJtYVRUVGJha2xkcmlwU3dNUTQ?oc=5"
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBxMGRNVnlWTDFPS2twcGFDOC1VSUdsNFRQd0E1ajZmYVFYU01JMlhZcWdwbXlDOVFtX1ZmSERwLUwzcHRSenlrdmozcjQ0MzhBZTdBbnZqQldyX3BUa3QwTUoxdGZGenN4ZF9zRWFRYkUzNFUx?oc=5",
-"t": "2026-11-23T11:06+09:00",
-"tok": [
-"경험자",
-"동양생명",
-"우리WON하는다시온암보험",
-"위한",
-"출시",
-"치료"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5lRklSclBFOXRicEVFTC1VZWx4cVc0REdHbG42d3RtWExya3dJLXQ3UE9jQ2hmekxIajZWeVZGOFpjSlNjN3FnTlh5MEF0TW5qNmRTSDhkSQ?oc=5",
-"t": "2026-11-23T11:06+09:00",
-"tok": [
-"10",
-"4700선",
-"급락",
-"반도체지수",
-"위태",
-"코스피",
-"투자360",
-"폭락에"
-]
-},
 {
 "kind": "속보",
 "link": "https://www.mt.co.kr/politics/2026/11/23/2026112311085414009",
@@ -12805,6 +12595,121 @@
 "유출",
 "인터넷우체국",
 "주의"
+]
+},
+{
+"kind": "단독",
+"link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE45Y1B3N2ZWNUxlbE9aamJqUTA4XzhVMzZ2LWFqQUdjRmFrSzUwUV9hNkF6MmNpZlNab1NTWlJnOVY4V0RJc01MMlFnNXdOdjg0Qm1nRVBB?oc=5",
+"t": "2026-12-01T11:06+09:00",
+"tok": [
+"185억",
+"등기까지",
+"부동산360",
+"신고가",
+"실거래가엔",
+"압구정",
+"없다",
+"쳤는데",
+"현대"
+]
+},
+{
+"kind": "속보",
+"link": "https://www.mt.co.kr/politics/2026/12/01/2026120110100337316",
+"t": "2026-12-01T11:06+09:00",
+"tok": [
+"강구",
+"고금리",
+"금리조정",
+"대책",
+"대통령",
+"물가안정",
+"불가피",
+"적극",
+"최소화",
+"파장"
+],
+"g": "https://www.mt.co.kr/politics/2026/12/01/2026120110100337316"
+},
+{
+"kind": "속보",
+"link": "https://www.newsis.com/view/NISX20261201_0003890192",
+"t": "2026-12-01T11:06+09:00",
+"tok": [
+"강구",
+"금리조정",
+"내수에",
+"대책",
+"대통령",
+"물가안정",
+"부정적",
+"불가피",
+"최소화",
+"파장"
+],
+"g": "https://www.mt.co.kr/politics/2026/12/01/2026120110100337316"
+},
+{
+"kind": "주목",
+"link": "https://www.nocutnews.co.kr/news/6615004",
+"t": "2026-12-01T11:06+09:00",
+"tok": [
+"1710억원",
+"7만명이",
+"온라인으로",
+"찾아간",
+"청구하세요",
+"퇴직연금"
+]
+},
+{
+"kind": "주목",
+"link": "http://www.fins.co.kr/news/articleView.html?idxno=110759",
+"t": "2026-12-01T11:06+09:00",
+"tok": [
+"강화",
+"고객",
+"반영해",
+"보험금",
+"신한라이프",
+"안내",
+"의견",
+"투자위험"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1EMXZxdzJCY3VsaF9wOEs0VWN6MGRRLUNLdi1nRE1oeGtKU2YyYVkyNkw0alh3TTVkTVlEYm9qZ1FLWm5mUkhyNGcyLUxMdk56WGJhaVVqZjNyVWdFeHNWSnlqS1Z1dw?oc=5",
+"t": "2026-12-01T11:06+09:00",
+"tok": [
+"21",
+"SK하이닉스",
+"급등",
+"동반",
+"마감",
+"삼성전자",
+"상승",
+"코스피"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9fVktUQVlqYWVHbVh0QTJRVGNmM1NTWjQxZlM2OWRDa0tsbmptSnF5T2tBOHduRHBRT21VZ09aVHFLZmhaRW9UX28waE9RaHB4a3dNQmtGSVV2SGhqX0JJOFc1ekFTRS15SUtFS0UyMmh3dDg4?oc=5",
+"t": "2026-12-01T11:06+09:00",
+"tok": [
+"30",
+"AI",
+"기반",
+"부동산",
+"상한",
+"서비스",
+"세금",
+"세이브택스",
+"수수료",
+"이하",
+"적용",
+"확대",
+"환급"
 ]
 }
 ]
