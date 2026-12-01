@@ -1,140 +1,6 @@
 {
-"updated": "2026-12-01T13:06+09:00",
+"updated": "2026-12-01T14:06+09:00",
 "items": [
-{
-"kind": "gov",
-"link": "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&list_no=1492628&act=view",
-"t": "2026-11-23T14:06+09:00",
-"tok": [
-"2030년까지",
-"35",
-"가구",
-"기준",
-"부양의무자",
-"생계급여",
-"선정기준",
-"인상",
-"중증장애인",
-"추진",
-"폐지"
-]
-},
-{
-"kind": "단독",
-"link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1WWUF6bTNwQ0JLS0V5bm5OVzVDZ0VLbk02MXE3enVZZFZGSXNkSnJvSTBMbGZlakJORDlFQUY0QlZ5NlZqRW1YMnFteVJOV1JYeGtBb3FB?oc=5",
-"t": "2026-11-23T14:06+09:00",
-"tok": [
-"10대",
-"강간",
-"과거",
-"도주",
-"보니",
-"성매수",
-"위협",
-"정영모",
-"판결문",
-"흉기"
-]
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBzWERxMkxYaVJMMG1wbWp1dUpQbUQ0c0JaS0pCbGVEM25zblRJWWV3TjJVaUt4aU5fRmVtVDRPSjlNNEV6SjQ2aUFjLVhJLWNKcHhXUmNPWlpsTGdPWlAtY1F5ZWxVS1Rq?oc=5",
-"t": "2026-11-23T14:06+09:00",
-"tok": [
-"6만1000달러선",
-"강세",
-"동반",
-"리플",
-"반등",
-"비트코인",
-"솔라나",
-"이더리움",
-"주목",
-"코인시장",
-"회복",
-"흐름"
-],
-"g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBzWERxMkxYaVJMMG1wbWp1dUpQbUQ0c0JaS0pCbGVEM25zblRJWWV3TjJVaUt4aU5fRmVtVDRPSjlNNEV6SjQ2aUFjLVhJLWNKcHhXUmNPWlpsTGdPWlAtY1F5ZWxVS1Rq?oc=5"
-},
-{
-"kind": "단독",
-"link": "https://www.khan.co.kr/article/202611231336001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
-"t": "2026-11-23T14:06+09:00",
-"tok": [
-"검토",
-"대법",
-"법관회의",
-"부장판사",
-"불참도",
-"비판한",
-"중립성",
-"지켜야",
-"판결",
-"한덕수"
-]
-},
-{
-"kind": "단독",
-"link": "https://www.mt.co.kr/estate/2026/11/23/2026112310325179358",
-"t": "2026-11-23T14:06+09:00",
-"tok": [
-"26만명",
-"SK와",
-"공장",
-"국토부",
-"반도체",
-"삼성",
-"양성책",
-"어디서",
-"지을",
-"짠다"
-]
-},
-{
-"kind": "주목",
-"link": "https://www.fnnews.com/news/202611231108417721",
-"t": "2026-11-23T14:06+09:00",
-"tok": [
-"0원",
-"3만7000명",
-"국민연금",
-"날린",
-"됐다",
-"무슨",
-"부은",
-"수급권",
-"유족연금",
-"택해",
-"평생"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWDd4TFZmd2o2cHpYWFQ5MnVaTGZGT1FVblBCcmp3SEpIYlZvWXNlSV9LMm55LTVoRW1qQV9hMEx2RDVJa0ZUb1RWQ1g0NEFBcUJzaUVyNHZoOEk3cFg1cjRwWEZJNlJmVnZObTNvbmxodFRKWlJGQU9JeUlwUDhkbdIBgAFBVV95cUxPWDd4TFZmd2o2cHpYWFQ5MnVaTGZGT1FVblBCcmp3SEpIYlZvWXNlSV9LMm55LTVoRW1qQV9hMEx2RDVJa0ZUb1RWQ1g0NEFBcUJzaUVyNHZoOEk3cFg1cjRwWEZJNlJmVnZObTNvbmxodFRKWlJGQU9JeUlwUDhkbQ?oc=5",
-"t": "2026-11-23T14:06+09:00",
-"tok": [
-"급락",
-"매도",
-"발동",
-"사이드카",
-"유가증권시장",
-"코스피200선물"
-]
-},
-{
-"kind": "주목",
-"link": "https://www.seoulfn.com/news/articleView.html?idxno=643633",
-"t": "2026-11-23T14:06+09:00",
-"tok": [
-"CJ올리브영",
-"결제",
-"바우처",
-"뷰티브리핑",
-"생리용품",
-"서비스",
-"시행"
-]
-},
 {
 "kind": "주목",
 "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBpQjQzVDJCajhmbV9hOVdFQVpleXg4OV9GU21CTmVxTVJFaWNGWW9tS0pHQ1lXOThwM0xqamF6Uk9UVjVkVXRvLWItYTBWYUIxenFTYThVOXV2OGg5eDQtT3g2NWI4S0pJNUdNTU0yYjNGZ9IBdkFVX3lxTE1FU2hMNTlJRUtUX3RXUkJRQXlGV0lzY1hVVFJBRklaNks2TksxdzJaSjR0ZXFSMUpOSzVsQkF0Y3hWaXdKM1FZR21tV3ZCZVhaQUJPRHhFTjNIWWoyNTg5cFR5N3RfbEdiVzZIaFZPenp2cDdhc1E?oc=5",
@@ -12517,6 +12383,41 @@
 "전용",
 "한번에",
 "환급"
+]
+},
+{
+"kind": "단독",
+"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008871957&plink=RSSLINK&cooper=RSSREADER",
+"t": "2026-12-01T14:06+09:00",
+"tok": [
+"곳곳",
+"명의",
+"불일치",
+"오류",
+"인정",
+"임차권",
+"재산신고",
+"전세",
+"홍익표"
+]
+},
+{
+"kind": "단독",
+"link": "https://www.hani.co.kr/arti/society/society_general/1289946.html",
+"t": "2026-12-01T14:06+09:00",
+"tok": [
+"31건",
+"감금",
+"공포",
+"모텔",
+"보복",
+"부산서",
+"생존자",
+"선원",
+"외국인",
+"추가",
+"추락",
+"확인"
 ]
 }
 ]
