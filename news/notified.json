@@ -1,37 +1,6 @@
 {
-"updated": "2026-12-01T20:06+09:00",
+"updated": "2026-12-01T21:06+09:00",
 "items": [
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE92c09aQTRyWUFEdXVtamJMOWI3bHV5REU5SXNwZWtwRG5abVRpV2J5bmloSjBoamR4QmFpbzZzNTc2NFdVQU5wSUsyU245ME41X2dLOEwwQU1YZw?oc=5",
-"t": "2026-11-23T21:06+09:00",
-"tok": [
-"79",
-"김은혜",
-"반대",
-"보호",
-"아닌",
-"야간배송",
-"제한",
-"택배기사",
-"통제"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1SLVk2N2p1enBjUDhFaFg4SkpVeDRuT2JFREtOSFNKZ3YtMFktZE5kbTBINm5NT2RnMmdrYzh6ZW1TcHhZZFQtNGt6OC1IQkZjWHMxYzlHeXYweVNEeGhJWTAwTQ?oc=5",
-"t": "2026-11-23T21:06+09:00",
-"tok": [
-"7억",
-"구속",
-"대표",
-"데일리메디",
-"요양병원",
-"임금",
-"체불",
-"퇴직금"
-]
-},
 {
 "kind": "속보",
 "link": "https://www.newsis.com/view/NISX20261123_0003880063",
@@ -12433,6 +12402,20 @@
 "최적요금제",
 "통신",
 "통신비"
+]
+},
+{
+"kind": "단독",
+"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBHUUp1YjFmWEt3VllzZVpDY2VuUjNiRVBSeTF0ekFLbzBFYUVWV3NrdnFYOGtFMjRhd2NaX2U0c0RVTDUxS0RmR0FJR1NNdnlScGw2NmpYLUxBdw?oc=5",
+"t": "2026-12-01T21:06+09:00",
+"tok": [
+"20",
+"그대로인",
+"방지법",
+"상속재산보다",
+"세금",
+"주가누르기",
+"할증"
 ]
 }
 ]
