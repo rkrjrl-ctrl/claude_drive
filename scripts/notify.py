@@ -354,10 +354,21 @@ def is_pr(t):
     return bool(PR2.search(t)) and not PR_KEEP.search(t)
 
 
+# 12/2 사용자 「대통령 시장 방문은 쓰레기야」: 정치인 동정(방문·시찰·인사·발언 공방)은 뺀다. 무엇이 정해졌거나 재난이면 남긴다
+ACTOR = re.compile("대통령|총리|장관|차관|지사|시장은|시장이|의원|대표|최고위원|청와대|靑|李|오세훈|김민석|김은혜|추미애|민주당|국민의힘|국힘|개혁신당|與|野|여당|야당")
+FLUFF = re.compile("방문|시찰|순방|찾아|깜짝|현장.{0,6}점검|등산화|라벨|임명|지명|내정|재가|사과|비판|직격|저격|반박|공방|단식|지지율|확신|아이디어|발언|일침|분노|호소|촉구|위로|축하|행보|민심|만찬|오찬|회동|악수")
+DECIDED = re.compile("확정|통과|의결|가결|부결|시행|도입|금지|폐지|개편안|인상|인하|동결|발표|선포|산불|지진|재난|사망|계엄|파병|체결|타결|선고")
+
+
+def is_fluff(t):
+    if re.search("깡패|막말|망언|거지 되|불륜|칸쿤|캉쿤", t): return True
+    return bool(ACTOR.search(t) and FLUFF.search(t)) and not DECIDED.search(t)
+
+
 def big_events(since, end=None):
     """직접 받는 매체(RSS) 기사만 묶어, 많은 매체가 다룬 사건을 뽑는다. 반환: [(매체 수, 대표 기사)]"""
     rs = [r for r in recent_rows(since) if (r.get("via") or "").startswith("rss") and not TRIVIA.search(r["title"])
-          and not is_pr(r["title"]) and not COIN.search(r["title"]) and not MARKET_BREAK.search(r["title"])
+          and not is_pr(r["title"]) and not is_fluff(r["title"]) and not COIN.search(r["title"]) and not MARKET_BREAK.search(r["title"])
           and (end is None or ts(r["date"]) <= end)]
     df, idx = {}, {}
     for i, r in enumerate(rs):
@@ -383,6 +394,7 @@ def big_events(since, end=None):
         used |= js
         if m >= (BIG_MEDIA if NEAR.search(rs[i]["title"]) else MUST_MEDIA):
             res.append((m, rs[i]))
+    res.sort(key=lambda x: (not NEAR.search(x[1]["title"]), -x[0]))   # 한 번에 3건이라 생활·돈·안전을 먼저
     return res
 
 
@@ -413,7 +425,7 @@ def candidates():
             continue   # 생활·사회·일반 단독·속보는 돈과 이어지는 낱말이 있을 때만(정치 발언·사건 사고는 보드에서만, 11/5 사용자 「중간안」)
         head = r["title"][m.end():].strip() or r["title"]
         head = re.sub(r"\s+-\s+[^-]{1,20}$", "", head)   # 끝의 「 - 매체명」
-        if COIN.search(head) or is_pr(head) or TRIVIA.search(head):
+        if COIN.search(head) or is_pr(head) or is_fluff(head) or TRIVIA.search(head):
             continue   # 잡코인·홍보·연예(12/2)
         # 투자·경제 속보도 모두 보낸다(11/4 사용자 요청, 전에는 시장이 크게 흔들린 것만)
         out.append({"kind": kind, "title": f"[{kind}] {TRACK.get(r.get('track'), '')} · {r['source']}",
@@ -429,7 +441,7 @@ def candidates():
                 continue   # 며칠 지난 사건은 기사가 하나 더 붙어도 다시 알리지 않는다
             if t == "INV" and MARKET.search(g["title"]) and not BIG.search(g["title"]):
                 continue   # 매일 나오는 시황(뉴욕증시 마감 등)은 시장이 크게 흔들린 것만
-            if is_pr(g["title"]) or COIN.search(g["title"]):
+            if is_pr(g["title"]) or is_fluff(g["title"]) or COIN.search(g["title"]):
                 continue   # 홍보·잡코인(12/2)
             if g.get("media", 0) >= HOT_MEDIA and not g.get("pr"):
                 out.append({"kind": "주목", "title": f"주목 · {TRACK[t]} · {g['media']}개 매체",
