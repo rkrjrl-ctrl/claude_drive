@@ -1,66 +1,6 @@
 {
-"updated": "2026-12-01T16:06+09:00",
+"updated": "2026-12-01T17:06+09:00",
 "items": [
-{
-"kind": "단독",
-"link": "https://www.mt.co.kr/politics/2026/11/23/2026112314443390992",
-"t": "2026-11-23T17:06+09:00",
-"tok": [
-"개혁",
-"급락",
-"논의",
-"민주당",
-"저PBR",
-"증시",
-"코스닥",
-"활성화"
-]
-},
-{
-"kind": "주목",
-"link": "https://www.medipana.com/news/articleView.html?idxno=422404",
-"t": "2026-11-23T17:06+09:00",
-"tok": [
-"1상",
-"AMB303",
-"SK플라즈마",
-"미국",
-"승인",
-"신약",
-"신청",
-"항암"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA1aXB4SUZIelVXV2NTdXJPbTZGaThEM0RKN3VJTG5MdXpLYktVS3hyZ1paWDgxWkpTUjdXWEtlQXRtVHB2WmlCM3NvbDBJTjJCd2M4VjlSTG90bUY0Y1J3NlZmYkd1SENtX0tZZw?oc=5",
-"t": "2026-11-23T17:06+09:00",
-"tok": [
-"기관표창",
-"기초연금",
-"대상",
-"복지부",
-"부천시",
-"선정",
-"유공",
-"장관"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5MT1JtMTRoeGYzbEdrMlJKT3dlV2tfTWNpZUxZNlBma3RqeElVazczVk5KbVNaYWxVNGxhTkMyVlVvZE9iVnBfYjBSZ2Y1UlNkT2lqY3c1d0szdTBzWC13TzhITHVCTTNnNkZN?oc=5",
-"t": "2026-11-23T17:06+09:00",
-"tok": [
-"78",
-"감소",
-"강화",
-"경찰",
-"보이스피싱",
-"예방활동",
-"전북",
-"피해액"
-]
-},
 {
 "kind": "주목",
 "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5aQ2dOYzRFcF9wcnF0aDY2LWU1Y3dkdlpSQkVwTXJHeFQxVzFPUzB6enoxSTNsb2ViYjZKYk9aNUJqR3hadVpLMGhKZWNqTmxUUHZZOFpPS3JydEdabFU4QndQSDdGYjVxYWc?oc=5",
@@ -12398,6 +12338,53 @@
 ],
 "m": 1,
 "g": "https://www.newsis.com/view/NISX20261201_0003890935"
+},
+{
+"kind": "단독",
+"link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAyTVlQY0pUWmhMdTF0Z3J4NWNfaGZnUmdxRHJwNm5tay14V3pTemt5SlJvMjlRVlhCT2xtVXZrcTMyRmJnd3hEbUduTlRndmNLaG5RX2pCU1hZMkI3R0HSAWNBVV95cUxPa2lUQWVERWpTLWFYUTJpRzhDLXlsaWd6SFFrUmNfX0Rxa21fSlppTHJRbnZ0X25WV1FQVm53QzA5WmFwMXpaTHRaN3EwMUtpYTlKbTJqWmY0azFSTmpmYkF1YWM?oc=5",
+"t": "2026-12-01T17:06+09:00",
+"tok": [
+"넘어가",
+"서울",
+"아파트",
+"아파트도",
+"없다",
+"윤수일",
+"저작권"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8zQl91VDJjM3dmUS1KamZmRjdyM1ozdnI2T1lCdC1zNTlJcmdOZTM4MmdZTlBMSHpLc1NienlSVkxPWXZMZlUxVVJHZlRRQ21peXFkeDR4bm8wUGpXdVFEaGwzNE14dXJrSV9oQzliQQ?oc=5",
+"t": "2026-12-01T17:06+09:00",
+"tok": [
+"관리",
+"근거",
+"마련",
+"보수",
+"인천시",
+"전세사기",
+"직접",
+"추진",
+"피해주택"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9aNndoY08temxGa3V0NC1WSE93YXBQRzl0UUxnMDQ5al8yZW9oSFNJTUgwVTV3cGRNM0VBdDE0WWlMWW9QTDNqM0RSbw?oc=5",
+"t": "2026-12-01T17:06+09:00",
+"tok": [
+"3년",
+"5배",
+"국제",
+"물가",
+"북한",
+"쌀값",
+"인상이",
+"임금",
+"자극",
+"한은"
+]
 }
 ]
 }
