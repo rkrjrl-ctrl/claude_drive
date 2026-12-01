@@ -1,34 +1,6 @@
 {
-"updated": "2026-12-01T14:06+09:00",
+"updated": "2026-12-01T15:06+09:00",
 "items": [
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBpQjQzVDJCajhmbV9hOVdFQVpleXg4OV9GU21CTmVxTVJFaWNGWW9tS0pHQ1lXOThwM0xqamF6Uk9UVjVkVXRvLWItYTBWYUIxenFTYThVOXV2OGg5eDQtT3g2NWI4S0pJNUdNTU0yYjNGZ9IBdkFVX3lxTE1FU2hMNTlJRUtUX3RXUkJRQXlGV0lzY1hVVFJBRklaNks2TksxdzJaSjR0ZXFSMUpOSzVsQkF0Y3hWaXdKM1FZR21tV3ZCZVhaQUJPRHhFTjNIWWoyNTg5cFR5N3RfbEdiVzZIaFZPenp2cDdhc1E?oc=5",
-"t": "2026-11-23T15:06+09:00",
-"tok": [
-"기초연금사업",
-"복지부장관",
-"영암군",
-"우수",
-"표창"
-]
-},
-{
-"kind": "주목",
-"link": "https://www.chosun.com/economy/tech_it/2026/11/23/QGMK4EIGO5A4XI7MTQV2UVU4QY/",
-"t": "2026-11-23T15:06+09:00",
-"tok": [
-"45",
-"AI",
-"가격",
-"계약",
-"메모리값",
-"서버",
-"인상",
-"전가",
-"제조사"
-]
-},
 {
 "kind": "gov",
 "link": "https://www.fsc.go.kr/no010101/88190",
@@ -12418,6 +12390,54 @@
 "추가",
 "추락",
 "확인"
+]
+},
+{
+"kind": "gov",
+"link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791728",
+"t": "2026-12-01T15:06+09:00",
+"tok": [
+"10일",
+"12월",
+"공동",
+"국방반도체법",
+"국방부",
+"방사청",
+"본격",
+"시행",
+"제정으로",
+"하위법령"
+]
+},
+{
+"kind": "주목",
+"link": "https://www.edaily.co.kr/News/Read?newsId=03388246645674256",
+"t": "2026-12-01T15:06+09:00",
+"tok": [
+"가격",
+"부담",
+"빙그레",
+"여파",
+"요플레",
+"원가",
+"인상",
+"최대",
+"투게더"
+]
+},
+{
+"kind": "주목",
+"link": "https://view.asiae.co.kr/article/2026120114333848598",
+"t": "2026-12-01T15:06+09:00",
+"tok": [
+"가격",
+"동아오츠카",
+"못버텼다",
+"빙그레",
+"요플레도",
+"인상",
+"제품",
+"포카리"
 ]
 }
 ]
