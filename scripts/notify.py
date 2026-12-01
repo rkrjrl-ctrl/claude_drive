@@ -336,6 +336,56 @@ def recent_rows(since):
     return out
 
 
+# 12/2 사용자 「뉴스알람하는기준도 조정해줘」 「안쓰는것중에서도 필히 알아야할게 있으면 적용해」
+# 홍보 기사(신한라이프 안내 개선이 하루 4번, 감사패)와 잡코인은 빼고, 돈 낱말이 없어도 여러 주요 매체가 다룬 일은 분야를 가리지 않고 알린다.
+PR2 = re.compile(r"감사패|표창|수상\b|우수기관|인정기업|고객\s*컨설턴트|고객\s*(의견|기준|관점)|누적\s*가입|챌린지|캠페인|이벤트|페스타|FESTA|프로모션|업무\s*협약|MOU|후원|기부(?!터)|간담회|발표회|"
+                 r"(서비스|상품|특약|요금제|ETF|카드|보험|예금|연금’?)\s*(출시|개시|선보|오픈)|(생명|라이프|화재|손보|증권|은행|뱅크|페이|카드),.{0,40}(개시|출시|선정|선보|오픈)")
+PR_KEEP = re.compile(r"제재|위반|과태료|과징금|유출|해킹|금감원|금융위|공정위|소송|분쟁|환급|금리|인하|인상|파산|횡령")   # 이런 말이 있으면 홍보로 보지 않는다
+COIN = re.compile(r"XRP|리플\(|리플[,·]|이더리움|솔라나|도지코인|알트코인|밈코인|코인시장")
+TRIVIA = re.compile(r"포토|화보|운세|전적\]|순위\]|라인업|\[게시판|\[인사|\[부고|열애|득녀|득남|결혼설|시청률|로또")
+BIG_MEDIA = 6      # 생활·돈·안전에 닿는 일은 주요 매체(직접 받는 RSS) 이만큼이 다루면 알린다
+MUST_MEDIA = 10    # 그 밖(정치·사건·북한 등)은 이만큼이 다뤄야 「꼭 볼 것」으로 알린다
+BIG_PER_RUN = 3    # 한 번에 이만큼까지
+NEAR = re.compile(r"세금|세제|공제|종부세|상속|증여|연금|건강보험|건보|보험|예산|지원금|배당|대출|금리|집값|주택|전세|월세|청약|부동산|임금|정년|실업급여|물가|요금|가격|관세|수출|일자리|고용|통신비|의료비|실손|퇴직|소득|"
+                  r"산불|지진|태풍|폭설|한파|폭우|홍수|대피|재난|감염병|독감|백신|리콜|식중독|정전|화재|붕괴|보이스피싱|피싱|사기|유출|해킹|파업|수능|입시|출생|건강|신약|치료제")
+
+
+def is_pr(t):
+    return bool(PR2.search(t)) and not PR_KEEP.search(t)
+
+
+def big_events(since, end=None):
+    """직접 받는 매체(RSS) 기사만 묶어, 많은 매체가 다룬 사건을 뽑는다. 반환: [(매체 수, 대표 기사)]"""
+    rs = [r for r in recent_rows(since) if (r.get("via") or "").startswith("rss") and not TRIVIA.search(r["title"])
+          and not is_pr(r["title"]) and not COIN.search(r["title"]) and not MARKET_BREAK.search(r["title"])
+          and (end is None or ts(r["date"]) <= end)]
+    df, idx = {}, {}
+    for i, r in enumerate(rs):
+        r["_w"] = {t[:3] for t in words(TAG.sub("", r["title"]))}
+        for t in r["_w"]:
+            idx.setdefault(t, []).append(i)
+    out, used = [], set()
+    for i, r in enumerate(rs):
+        n = {}
+        for t in r["_w"]:
+            if len(idx[t]) <= 80:
+                for j in idx[t]:
+                    n[j] = n.get(j, 0) + 1
+        js = {j for j, k in n.items() if k >= 3} | {i}
+        out.append((len({rs[j]["source"].split()[0] for j in js}), -i, i, js))
+    res = []
+    for m, _, i, js in sorted(out, reverse=True):
+        if m < BIG_MEDIA:
+            break
+        if i in used or len(js & used) > len(js) * 0.3:
+            used |= js
+            continue
+        used |= js
+        if m >= (BIG_MEDIA if NEAR.search(rs[i]["title"]) else MUST_MEDIA):
+            res.append((m, rs[i]))
+    return res
+
+
 def candidates():
     since = NOW - datetime.timedelta(hours=WINDOW_H)
     out = []
@@ -363,6 +413,8 @@ def candidates():
             continue   # 생활·사회·일반 단독·속보는 돈과 이어지는 낱말이 있을 때만(정치 발언·사건 사고는 보드에서만, 11/5 사용자 「중간안」)
         head = r["title"][m.end():].strip() or r["title"]
         head = re.sub(r"\s+-\s+[^-]{1,20}$", "", head)   # 끝의 「 - 매체명」
+        if COIN.search(head) or is_pr(head) or TRIVIA.search(head):
+            continue   # 잡코인·홍보·연예(12/2)
         # 투자·경제 속보도 모두 보낸다(11/4 사용자 요청, 전에는 시장이 크게 흔들린 것만)
         out.append({"kind": kind, "title": f"[{kind}] {TRACK.get(r.get('track'), '')} · {r['source']}",
                     "msg": head, "link": r["link"], "tags": ["pushpin" if kind == "단독" else "zap"],
@@ -377,10 +429,17 @@ def candidates():
                 continue   # 며칠 지난 사건은 기사가 하나 더 붙어도 다시 알리지 않는다
             if t == "INV" and MARKET.search(g["title"]) and not BIG.search(g["title"]):
                 continue   # 매일 나오는 시황(뉴욕증시 마감 등)은 시장이 크게 흔들린 것만
+            if is_pr(g["title"]) or COIN.search(g["title"]):
+                continue   # 홍보·잡코인(12/2)
             if g.get("media", 0) >= HOT_MEDIA and not g.get("pr"):
                 out.append({"kind": "주목", "title": f"주목 · {TRACK[t]} · {g['media']}개 매체",
                             "msg": TAG.sub("", g["title"]).strip(), "link": g["link"], "tags": ["fire"],
                             "key": g["title"]})
+    # 4) 많이 다룬 일: 돈 낱말이 없어도 여러 주요 매체가 다룬 사건(12/2). 위 주목과 같은 일은 seen()이 거른다
+    for m, r in big_events(since)[:12]:
+        head = re.sub(r"\s+-\s+[^-]{1,20}$", "", TAG.sub("", r["title"]).strip())
+        out.append({"kind": "크게", "title": f"{'꼭 볼 것' if m >= MUST_MEDIA else '많이 다룸'} · 주요 매체 {m}곳",
+                    "msg": head, "link": r["link"], "tags": ["rotating_light" if m >= MUST_MEDIA else "fire"], "key": head})
     return out
 
 
@@ -408,9 +467,17 @@ def seen(c, items):
         age = (NOW - (ts(x["t"]) or NOW)).total_seconds() / 3600
         # 주목은 주목끼리 3일, 단독·속보·보도자료는 종류 상관없이 하루(단독이 뒤에 주목이 되면 한 번 더 알린다)
         limit = 72 if c["kind"] == "주목" and x["kind"] == "주목" else (24 if c["kind"] != "주목" and x["kind"] != "주목" else -1)
+        if c["kind"] == "크게":   # 같은 사건의 다음 기사(세종 중학교, 법관대표회의)는 하루 안에 다시 알리지 않는다
+            if age <= 24 and (same(tok, set(x["tok"])) or (x["kind"] == "크게" and len(stem3(tok) & stem3(x["tok"])) >= 2)):
+                return True
+            continue
         if age <= limit and same(tok, set(x["tok"])):
             return True
     return False
+
+
+def stem3(ts_):
+    return {t[:2] for t in ts_ if not any(ch.isdigit() for ch in t)} - {"정부", "대통", "이대", "경찰", "오늘", "서울", "한국", "추진", "논란", "최대", "역대", "내년", "국민"}
 
 
 def run_news():
@@ -428,7 +495,7 @@ def run_news():
             past.setdefault(gid, []).append((nodigit(tk), tk))
             start[gid] = min(start.get(gid, ts(x["t"])), ts(x["t"]))
     past = {g: ms for g, ms in past.items() if (NOW - start[g]).total_seconds() <= FOLLOW_H * 3600}
-    todo, rec = [], {}
+    todo, rec, big_n = [], {}, 0
     for c in candidates():
         item = {"kind": c["kind"], "link": c["link"], "t": NOW.isoformat(timespec="minutes"), "tok": sorted(tokens(c["key"]))}
         if c["kind"] == "속보":
@@ -452,6 +519,10 @@ def run_news():
             rec[c["link"]] = item
         elif seen(c, items):
             continue
+        if c["kind"] == "크게":
+            if big_n >= BIG_PER_RUN:
+                continue   # 남은 것은 적어 두지 않아 다음 실행에서 다시 본다
+            big_n += 1
         items.append(item)
         todo.append(c)
     if first:   # 처음 한 번은 지금 있는 것을 「보낸 것」으로만 적어 둔다(지난 기사가 한꺼번에 쏟아지지 않게)
@@ -462,7 +533,7 @@ def run_news():
         print(f"NTFY_TOPIC이 없어 알림을 건너뜀(보낼 것 {len(todo)}건)")
         save_state(items)
         return
-    order = {"gov": 0, "단독": 1, "속보": 2, "주목": 3}
+    order = {"크게": 0, "gov": 1, "단독": 2, "속보": 3, "주목": 4}
     todo.sort(key=lambda c: order[c["kind"]])   # 정렬은 안정적이라 같은 종류 안에서는 시간 순이 유지된다
     # 속보는 같은 소식끼리 한 통으로 합치고 본문에 기사 제목을 모두 적는다(11/4 사용자 「당분간은 이렇게 가자」)
     msgs = []   # (제목, 본문, 주소, 태그, 버튼)
