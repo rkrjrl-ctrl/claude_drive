@@ -1,21 +1,6 @@
 {
-"updated": "2026-12-02T07:06+09:00",
+"updated": "2026-12-02T08:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://www.newsis.com/view/NISX20261124_0003880175",
-"t": "2026-11-24T08:06+09:00",
-"tok": [
-"10",
-"11",
-"SK하이닉스",
-"삼성전자",
-"증시",
-"폭등에",
-"프리마켓서"
-],
-"g": "https://www.newsis.com/view/NISX20261124_0003880175"
-},
 {
 "kind": "속보",
 "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5RYTdXbnBseGZ2OVVCaGZScmZCSjBXckViOERkU3VuTGtqQmRLMF9USWJDeENrQjZrM25CWHBGeWZ5a0VaTUFtMGQwSmJkTHFHQy1IVi1HdHVnbDRoendDWDFTQXZ0ZUtwSVY0dTl4anFYanNnRmgzVGZhY9IBgAFBVV95cUxQc1NvMDZJaWE4STJEcEMzNXpvMkZ0UEx0bEdlbGM0V1ViU2QzZTNkSU9VRmFuVHJ4aWRXUEdDNmZkRmNTZ0xuQzNVN2U3VllaV0hDY2xuSElmS0lGNXhkNzIzUUZycE16aE91RUtybjFBb280XzByWGRxa3lKS3dnOQ?oc=5",
@@ -12069,6 +12054,105 @@
 "지분",
 "트럼프",
 "훨훨"
+]
+},
+{
+"kind": "속보",
+"link": "https://www.sedaily.com/article/20121548",
+"t": "2026-12-02T08:06+09:00",
+"tok": [
+"11월",
+"둔화",
+"상승폭",
+"소비자물가",
+"연속"
+],
+"g": "https://www.sedaily.com/article/20121548"
+},
+{
+"kind": "속보",
+"link": "https://www.khan.co.kr/article/202612020800001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+"t": "2026-12-02T08:06+09:00",
+"tok": [
+"11월",
+"7개월",
+"가장",
+"근원물가는",
+"낮아",
+"만에",
+"상승",
+"소비자물가"
+],
+"g": "https://www.khan.co.kr/article/202612020800001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news"
+},
+{
+"kind": "속보",
+"link": "https://www.edaily.co.kr/News/Read?newsId=01794166645674584",
+"t": "2026-12-02T08:06+09:00",
+"tok": [
+"11월",
+"과일값",
+"근원물가는",
+"내렸지만",
+"물가",
+"올라",
+"채소"
+],
+"g": "https://www.edaily.co.kr/News/Read?newsId=01794166645674584"
+},
+{
+"kind": "속보",
+"link": "https://view.asiae.co.kr/article/2026120207471030995",
+"t": "2026-12-02T08:06+09:00",
+"tok": [
+"11월",
+"기록",
+"달째",
+"소비자물가"
+],
+"g": "https://view.asiae.co.kr/article/2026120207471030995"
+},
+{
+"kind": "속보",
+"link": "https://biz.chosun.com/policy/policy_sub/2026/12/02/4XCPVBP5TJBOVM7TQIYWXGIRKU/",
+"t": "2026-12-02T08:06+09:00",
+"tok": [
+"11월",
+"둔화",
+"상승",
+"상승률",
+"소비자물가",
+"연속"
+],
+"g": "https://www.sedaily.com/article/20121548"
+},
+{
+"kind": "속보",
+"link": "https://www.hani.co.kr/arti/economy/economy_general/1290095.html",
+"t": "2026-12-02T08:06+09:00",
+"tok": [
+"11월",
+"넉달째",
+"상승률",
+"소비자물가",
+"하락"
+],
+"g": "https://www.sedaily.com/article/20121548"
+},
+{
+"kind": "크게",
+"link": "https://www.mt.co.kr/world/2026/12/02/2026120205302096989",
+"t": "2026-12-02T08:06+09:00",
+"tok": [
+"고율",
+"관세",
+"미국",
+"부과",
+"생산하면",
+"없으면",
+"웃음거리",
+"트럼프",
+"한중일서"
 ]
 }
 ]
