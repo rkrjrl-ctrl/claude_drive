@@ -169,6 +169,60 @@ def fits(w, t, members, df):
             and not any(conflict(w, y) for y, _ in members))
 
 
+# 금액이 같으면 같은 소식(12/1 사용자: 11월 수출 속보가 5통으로 따로 왔다).
+# 「弗/달러」「1,216억/1216억」「1216.4억/1216억」을 맞춘 뒤, 특징 있는 금액(숫자 3자리 이상, 100억·2000조처럼 딱 떨어지는 값 제외)만 본다
+AMOUNT = re.compile(r"\d+조\s*\d+(?:\.\d+)?억|\d+(?:\.\d+)?[조억]")
+
+
+def norm(title):
+    return re.sub(r"(?<=\d),(?=\d)", "", title).replace("弗", "달러")
+
+
+def amounts(title):
+    out = set()
+    for a in AMOUNT.findall(norm(title)):
+        a = re.sub(r"\s+", "", re.sub(r"\.\d+(?=억)", "", a))
+        if len(re.sub(r"\D", "", a)) >= 3 and not re.fullmatch(r"[1-9]0+[조억]", a):
+            out.add(a)
+    return out
+
+
+def same_amount(a, b):
+    """같은 금액 + 숫자 뺀 낱말 하나 이상이 겹치면 같은 소식."""
+    return bool(amounts(a) & amounts(b)) and bool(words(norm(a)) & words(norm(b)))
+
+
+# 우리나라 수출입 발표(매달 1·11·21일쯤): 수출·반도체 수출·무역수지는 제목이 달라도 「수출입」 한 통(12/1 사용자 「1 2 하자」)
+TRADE = re.compile(r"수출.{0,25}(달러|%)|무역\s*(수지|흑자|적자).{0,25}(달러|흑자|적자)")
+TRADE_WHEN = re.compile(r"\d{1,2}월|지난달|올해|누적|무역\s*(수지|흑자|적자)")
+TRADE_NOT = re.compile(r"중국|中|미국|美|일본|日|대만|베트남|독일|유럽|EU|경상")
+
+
+def is_trade(msg):
+    m = norm(msg)
+    return bool(TRADE.search(m) and TRADE_WHEN.search(m)) and not TRADE_NOT.search(m)
+
+
+def merge_groups(groups):
+    """나뉜 묶음을 다시 합친다: 같은 금액이 있거나 둘 다 수출입 발표면. 시황 묶음과, 지역·의회·시장이 다른 묶음은 합치지 않는다."""
+    groups = [list(g) for g in groups]
+    i = 0
+    while i < len(groups):
+        j = i + 1
+        while j < len(groups):
+            a, b = groups[i], groups[j]
+            if (not a[0][0].get("market") and not b[0][0].get("market")
+                    and not any(conflict(w, y) for _, w in a for _, y in b)
+                    and any(same_amount(x["msg"], z["msg"]) or (is_trade(x["msg"]) and is_trade(z["msg"]))
+                            for x, _ in a for z, _ in b)):
+                a += groups.pop(j)
+                j = i + 1   # 커진 묶음으로 처음부터 다시 견준다
+            else:
+                j += 1
+        i += 1
+    return groups
+
+
 def group_events(cands, df=None):
     """같은 소식끼리 묶는다. 반환: [[(후보, 단어집합), ...], ...] (첫 기사가 대표).
     시황 속보는 모두 한 묶음(묶음 첫 항목에 market=True 표시)."""
@@ -200,7 +254,7 @@ def group_events(cands, df=None):
                 g.append((dict(c0, market=False), w0))
                 groups.remove(market)
                 break
-    return groups
+    return merge_groups(groups)
 
 
 def event_message(kind, g):
@@ -219,7 +273,8 @@ def event_message(kind, g):
         lines.append(line)
         size += len(line.encode("utf-8")) + 1
     actions = [{"action": "view", "label": x["source"][:20], "url": x["link"]} for x, _ in g[:3]]
-    label = f"시황 {len(g)}건" if c.get("market") else f"같은 소식 {len(g)}건"
+    trade = all(is_trade(x["msg"]) for x, _ in g)
+    label = f"시황 {len(g)}건" if c.get("market") else (f"수출입 {len(g)}건" if trade else f"같은 소식 {len(g)}건")
     return f"[{kind}] {track} · {label}", "\n".join(lines), c["link"], actions
 
 
