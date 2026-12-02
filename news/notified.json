@@ -1,115 +1,6 @@
 {
-"updated": "2026-12-02T13:06+09:00",
+"updated": "2026-12-02T14:06+09:00",
 "items": [
-{
-"kind": "gov",
-"link": "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&list_no=1492646&act=view",
-"t": "2026-11-24T14:06+09:00",
-"tok": [
-"국립의전원",
-"기준",
-"마련",
-"선발부터",
-"설립",
-"세부",
-"운영",
-"지원까지",
-"학비",
-"학생"
-]
-},
-{
-"kind": "gov",
-"link": "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&list_no=1492645&act=view",
-"t": "2026-11-24T14:06+09:00",
-"tok": [
-"10",
-"12월부터",
-"건강보험",
-"본인부담률",
-"인하",
-"중증난치질환자",
-"희귀"
-]
-},
-{
-"kind": "단독",
-"link": "https://biz.chosun.com/entertainment/enter_general/2026/11/24/MMZDAOJSMJSDAMDFMQYGEOLEGE/",
-"t": "2026-11-24T14:06+09:00",
-"tok": [
-"4년",
-"남매와",
-"박수진",
-"반포",
-"배용준",
-"생활",
-"아파트",
-"이사",
-"정리했다",
-"하와이"
-]
-},
-{
-"kind": "주목",
-"link": "https://www.yna.co.kr/view/AKR20261123140100530",
-"t": "2026-11-24T14:06+09:00",
-"tok": [
-"10",
-"12월부터",
-"건강보험",
-"본인부담률",
-"중증난치환자",
-"희귀"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRVWpGX0hXSXpYQmRILS12UnNlQ1NMZ1o0cFFzdUdsX0h2YkNWUDh3YVptdWp4bm04djROTG95SHpmYVJtVXRaNS1Vc0pTV1ZuenpuVUxteHQ2VnpSVHZnN05SamVmbWtGQUw4VzA0bU8?oc=5",
-"t": "2026-11-24T14:06+09:00",
-"tok": [
-"51",
-"AI주",
-"급반등",
-"나스닥",
-"뉴욕증시",
-"딛고",
-"폭등",
-"폭락"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBpQmM4V1VZdnJhOHV6SThEajJFSnA1eTNrTnctWml6MElxMW1BX0w5cE9EdGgyNWxoeWZXbFpBVVUtbDBaRmpkYkRmVmdmbm1GeU9tZm1MVUNFUHNCdkgzTA?oc=5",
-"t": "2026-11-24T14:06+09:00",
-"tok": [
-"고3",
-"교육",
-"나서",
-"대상",
-"대전",
-"부동산",
-"예방",
-"전세사기",
-"중구"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5YMkRlbWg5RHFMRHBDNk9Udi1qcWdxa1V1LVFSSGNWVkhNNGg4TTRhV21veTNzWFdGeVFpVnQwWWZWYzV2SnZ2Q3ZhVkJ2akdzLU82ZzVHeXhqWXdyeC03WHMybTFZM09LRHV0UDd3?oc=5",
-"t": "2026-11-24T14:06+09:00",
-"tok": [
-"대전시의원",
-"살펴야",
-"신규사업",
-"예산",
-"우선순위",
-"월세지원",
-"조재철",
-"청년",
-"축소",
-"확대"
-]
-},
 {
 "kind": "주목",
 "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE12WFAzVmk2eldWUG1MMjZaVXBBRnBLNzRtdTByMmhtdUJ3Z2dxN19DdjNSbTNIbmQ2OVV4aE1OZUpNLXd0aWlSY0Z4RHptajdQaFhr0gFYQVVfeXFMUFBoYS1DUkxkNDQ3RjJvNGxxRnl6WWZDS2UwSGc3VGl0R1JIY0NwLVFLMXFCMGsxc1dtRHB3elBPQzUzeVg2Skg2czd6QVZ3YjJIUTVXSlRidw?oc=5",
@@ -11994,6 +11885,70 @@
 "사업",
 "철도망",
 "확정"
+]
+},
+{
+"kind": "gov",
+"link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791960",
+"t": "2026-12-02T14:06+09:00",
+"tok": [
+"객관적인",
+"높이고",
+"더하겠습니다",
+"신뢰를",
+"역량을",
+"퇴직연금사업자의",
+"퇴직연금의",
+"평가로"
+]
+},
+{
+"kind": "단독",
+"link": "https://biz.chosun.com/industry/company/2026/12/02/CTWR25SWCRBBHNOGKLPJ2FFKAU/",
+"t": "2026-12-02T14:06+09:00",
+"tok": [
+"검토키로",
+"받는",
+"배터리",
+"보조금",
+"세액공제",
+"적자",
+"정부",
+"직접환급"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTnNOWE9IWF9mRjBsV0k2OGJCbHVEQWU4RWlkLUh1UmY4bW43NW1leWkzNVRsQi0wUlpzM1N3VFJGSV9LMmZDaHVWb08wZ2FKTjVZWTNOMUtXcWRaMzNvYUVYTzNZVXY2LWltcUhqd0NNaVBkOE1VOFdVemJ0M3JLdzZmZUp6ZlVfNHlCQnBnNXVmbVZfTDRTZWlzZWhjQndOeUVMeGRDQVV1QdIBX0FVX3lxTFB0ZEJLMjA1Y2w1d1JWcWRxVC10Y3dSdkkyTlU5dEQxTTE5azMzaFgtQjdiTDd6a01ETFFtV1RJaENYYTd0S29TUFFGUHgxNjMyZGxGajBpdlJ6M3ROcVBJ?oc=5",
+"t": "2026-12-02T14:06+09:00",
+"tok": [
+"45",
+"63",
+"감소",
+"건수",
+"경기남부서",
+"발생",
+"보이스피싱",
+"줄어",
+"피해액도"
+]
+},
+{
+"kind": "크게",
+"link": "https://www.chosun.com/economy/economy_general/2026/12/02/MB6TDGINY5B5XJQYGYHONJCMMU/",
+"t": "2026-12-02T14:06+09:00",
+"tok": [
+"개편하고",
+"국산",
+"많이",
+"보조금",
+"부여",
+"세액공제",
+"전기차",
+"정부",
+"제도",
+"타게",
+"혜택도"
 ]
 }
 ]
