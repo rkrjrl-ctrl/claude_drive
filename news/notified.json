@@ -1,32 +1,6 @@
 {
-"updated": "2026-12-03T05:06+09:00",
+"updated": "2026-12-03T06:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9QVl9PRlIwLUpOSTliREtmVFFONjVEZVhkbmVSa1d0dnRDNVg3S2RJeGY1bFBQUnZnamF4RURtQ0d2bzlldDNBRDVYOC1oOG9OYkYzVllfQzVtVm45TG9BUWR3Vk9QbGJOMDVmRENn?oc=5",
-"t": "2026-11-25T06:06+09:00",
-"tok": [
-"WTI",
-"국제유가",
-"긴장에",
-"상승",
-"호르무즈"
-],
-"g": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9QVl9PRlIwLUpOSTliREtmVFFONjVEZVhkbmVSa1d0dnRDNVg3S2RJeGY1bFBQUnZnamF4RURtQ0d2bzlldDNBRDVYOC1oOG9OYkYzVllfQzVtVm45TG9BUWR3Vk9QbGJOMDVmRENn?oc=5"
-},
-{
-"kind": "주목",
-"link": "https://www.newsis.com/view/NISX20261124_0003881661",
-"t": "2026-11-25T06:06+09:00",
-"tok": [
-"12",
-"공휴일은",
-"국민주권의",
-"기념일",
-"아니다",
-"지정"
-]
-},
 {
 "kind": "속보",
 "link": "https://www.newsis.com/view/NISX20261125_0003881861",
@@ -12533,6 +12507,39 @@
 "전세사기",
 "전월세",
 "피해"
+]
+},
+{
+"kind": "단독",
+"link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE15czJSc3libUF1VGkzMlp0enhPYll1RzYxcnl3WF9PbXUtWDdNRTRyU0xmY0NqT25pZXpKcUF3YVA3VG5NWW1NcUdueEpmQ2lZS0tNTmp3?oc=5",
+"t": "2026-12-03T06:06+09:00",
+"tok": [
+"3곳",
+"국립대병원",
+"미달",
+"신설",
+"우려",
+"의대",
+"의사",
+"인력난",
+"절반",
+"충원"
+]
+},
+{
+"kind": "단독",
+"link": "https://www.khan.co.kr/article/202612030600021/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+"t": "2026-12-03T06:06+09:00",
+"tok": [
+"공급",
+"구룡마을",
+"대상",
+"법원",
+"분양권",
+"비주택",
+"아냐",
+"판결",
+"판잣집은"
 ]
 }
 ]
