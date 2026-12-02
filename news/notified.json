@@ -1,68 +1,6 @@
 {
-"updated": "2026-12-02T12:06+09:00",
+"updated": "2026-12-02T13:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1SNGtwai1XbWtFTHBpUzJjMmFLdm9qVGlHUGZna3BlOE5OcjVNYmpqZmozd09JT0tRa0JWS09uMW05ZHpzUGRHQjVmVldpR2dBc2RsRXU0MkhFQ1EyS0pRUzItdWxneWwt?oc=5",
-"t": "2026-11-24T13:06+09:00",
-"tok": [
-"64000달러",
-"6만달러선",
-"간밤",
-"다시",
-"붕괴",
-"비트코인",
-"시세",
-"터치",
-"하락"
-],
-"g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1SNGtwai1XbWtFTHBpUzJjMmFLdm9qVGlHUGZna3BlOE5OcjVNYmpqZmozd09JT0tRa0JWS09uMW05ZHpzUGRHQjVmVldpR2dBc2RsRXU0MkhFQ1EyS0pRUzItdWxneWwt?oc=5"
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBrUHdqUWdkdFhMLWJpSTdDUGNuVmp5NENGaUd5MW1mVGFpS093d0pPS3hDMFR1a1d0SFpyM3FIalF1MHg4cm4xekg0Ul9SUUVJOGhseQ?oc=5",
-"t": "2026-11-24T13:06+09:00",
-"tok": [
-"58",
-"5개",
-"도경찰청에",
-"보험사기",
-"수사",
-"전담조직은",
-"전무",
-"집중"
-]
-},
-{
-"kind": "주목",
-"link": "https://www.chosun.com/economy/economy_general/2026/11/24/J3UM6FQCIJHPTMWE5T3XJ7WGPM/",
-"t": "2026-11-24T13:06+09:00",
-"tok": [
-"15분기",
-"20대",
-"2분기",
-"40만개",
-"감소",
-"연속",
-"일자리",
-"임금근로",
-"증가"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBfZmpxbERxY0drRjBOZlZyd05EX1ppTEZEbUQySjJ0dlF6dVpUZy1ZV0xhRFVRNzl3SU1JMUp4eUhVRjBZV2hsY1dqSDcyei1wYktxanJ0WjFVcFVaN2xUc9IBeEFVX3lxTFBuWHJmWWJabkxiSnJFdG51SEsyZWdpcGlnLTdKUmlROFVaM1ZRa2hYdmtTamtJZEF2RnpUR2xNMGtNeWRKVEhxY01DU0YwUGphX2ZNSGtfc3llb2RyOGJRaFNhTjV3SFJUUHY5ZHBfb2wxaDNVRmpiag?oc=5",
-"t": "2026-11-24T13:06+09:00",
-"tok": [
-"OTP",
-"막았다",
-"보이스피싱",
-"우체국",
-"직원",
-"통화듣자",
-"피해"
-]
-},
 {
 "kind": "gov",
 "link": "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&list_no=1492646&act=view",
@@ -11975,6 +11913,87 @@
 "월가의",
 "투자",
 "현인"
+]
+},
+{
+"kind": "gov",
+"link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791934",
+"t": "2026-12-02T13:06+09:00",
+"tok": [
+"서비스",
+"안내",
+"연말정산을",
+"이용",
+"일괄제공",
+"편리하게"
+]
+},
+{
+"kind": "단독",
+"link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1aNVU1bWszWDlpNFFoODdONGtEc0ZrZnJuOVdzTmVLX25lNnNQLTIzZENnTXA3a0swaThqaFIyRzM4aWVEamRtbTVvVVpQSWNxNGdsaGJuUGJOX2s?oc=5",
+"t": "2026-12-02T13:06+09:00",
+"tok": [
+"Club",
+"Global",
+"Money",
+"발부",
+"법무부",
+"소환장",
+"수사",
+"엔비디아에",
+"요청",
+"협조"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9OR1dScnZSVmxBTjZWLWdCWFk4dWNZV0NfM1VtRGcydnUwZExUNXY5SWd5anBkNDJnMnRtOWtpLUdOR2dodWhka0FYYzBGOXNMc2JsSl9SUlNqbFdGZDFnWVcwcWJJWkVG?oc=5",
+"t": "2026-12-02T13:06+09:00",
+"tok": [
+"공모전",
+"대상",
+"모바일신분증",
+"서비스",
+"안심계약",
+"예방",
+"전세사기",
+"행안부"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5hTXFESWhyTlFlRDdRZ0RGNVFIcWtDeFRXRFNfSm8zanZCNTV4RzV4MTdndl9XeGY1UTB1TDN3eFI3ODVIUHByM090VQ?oc=5",
+"t": "2026-12-02T13:06+09:00",
+"tok": [
+"14일까지",
+"1월",
+"간소화",
+"경제",
+"신청",
+"연말정산",
+"자동",
+"자료",
+"전달",
+"회사로"
+]
+},
+{
+"kind": "크게",
+"link": "https://www.newsis.com/view/NISX20261202_0003891883",
+"t": "2026-12-02T13:06+09:00",
+"tok": [
+"103",
+"5차",
+"60",
+"6조원",
+"계획",
+"규모",
+"당정",
+"반영",
+"비수도권",
+"사업",
+"철도망",
+"확정"
 ]
 }
 ]
