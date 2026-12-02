@@ -1,32 +1,6 @@
 {
-"updated": "2026-12-03T07:06+09:00",
+"updated": "2026-12-03T08:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://www.newsis.com/view/NISX20261125_0003881942",
-"t": "2026-11-25T08:06+09:00",
-"tok": [
-"SK하닉",
-"급락에",
-"반도체주",
-"삼전",
-"프리마켓"
-],
-"g": "https://www.newsis.com/view/NISX20261125_0003881942"
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE50SzJKSDRUcnlGZm9KN2RPRWVmV0pDNFUyNlR4UWhKV1RVYWczQnVwV3d1T3hhWHRQVEszdnUxNDhvM2FFZjAzM1pWT1FJWkVOV1hMOGZXWXEtdldKdHJIZXlTdmhLTVBSTnJGTE1R?oc=5",
-"t": "2026-11-25T08:06+09:00",
-"tok": [
-"5만",
-"급락",
-"넘었는데",
-"뉴욕증시",
-"다우",
-"반도체는"
-]
-},
 {
 "kind": "속보",
 "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5WamlLOU51ek9aWXV5QWlpMmhzSDJ6dG5uTVV0cTFZZHpoNzJhQUM5QTFGVExST0ZaSHl0TEFiZkt2QzJJREpnX3pCVko1cWtQTlYyVkdGeVUyZFlLM2JGYlNB?oc=5",
@@ -12518,6 +12492,23 @@
 "삼성전자",
 "시험대",
 "하락에"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE91ZWd0X0tUbXBmTTZrYmZmMDFpLWpYYUN2Y1k1OTF0SG1rLUlFbmtGNVpJSE1LQnZrU1dETlBWaUVzN2tRM1Q0MXVFZnRhbkI5aG5aRUxsaEF3LWZiZ08xMVZoRFBhZU55b1RYaERBZ9IBc0FVX3lxTE9EOGhGTUt1VVVyXzN1WEdjUkx0NEdwcnVqMXNBeWYxWkR4Rm9WdlMtMkt4aG9wZkxJaTV5WlV1MDlRN3QtMWZITzBTcjJoSDJMUTEtYU9Ua2hnTmRSakktWUZyTi1DdnRNTUE3SlR1bVJQY1k?oc=5",
+"t": "2026-12-03T08:06+09:00",
+"tok": [
+"규제",
+"기본자본",
+"발행",
+"방어",
+"보험사들",
+"앞둔",
+"총력전",
+"킥스",
+"확대",
+"후순위채"
 ]
 }
 ]
