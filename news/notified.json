@@ -1,106 +1,6 @@
 {
-"updated": "2026-12-02T22:58+09:00",
+"updated": "2026-12-03T00:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://www.yna.co.kr/view/AKR20261124182800071",
-"t": "2026-11-24T23:06+09:00",
-"tok": [
-"USTR",
-"과잉생산",
-"관세",
-"발표",
-"이르면",
-"이번주",
-"조사결과"
-],
-"g": "https://www.yna.co.kr/view/AKR20261124182800071"
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1yc05lMG1Uc0Z3akQ5ZVk0RjRvX3EzRkl4S21FQWliSllsTFRINnVrNk1Vd3d5ZFFHb25fcjRXNTRGdU1pXzhIYXVGM2V2QTdfM3Jva1g1aTY?oc=5",
-"t": "2026-11-24T23:06+09:00",
-"tok": [
-"과잉생산",
-"관세",
-"무역대표부",
-"발표",
-"이르면",
-"이번주",
-"조사결과"
-],
-"g": "https://www.yna.co.kr/view/AKR20261124182800071"
-},
-{
-"kind": "속보",
-"link": "https://www.newsis.com/view/NISX20261124_0003881821",
-"t": "2026-11-24T23:06+09:00",
-"tok": [
-"14개국",
-"EU",
-"USTR",
-"과잉생산",
-"관세",
-"발표",
-"빠르면",
-"이번주",
-"조사"
-],
-"g": "https://www.yna.co.kr/view/AKR20261124182800071"
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1HQl9mc0xhTXg1RzVRX3Rzc2NhajBBZVFUUkxkaXhpdy1aTFhOMjVTYlp6dUpvZEdYZi13c2Q4U3d1cmpXdEpBbHVvLVlsZVBOMndhb0VmTDA3SHVxbjdObTF1Njg?oc=5",
-"t": "2026-11-24T23:06+09:00",
-"tok": [
-"AI",
-"KT",
-"구글",
-"묶은",
-"보험",
-"요금제",
-"출시",
-"휴대폰"
-]
-},
-{
-"kind": "속보",
-"link": "https://www.newsis.com/view/NISX20261124_0003881837",
-"t": "2026-11-25T00:06+09:00",
-"tok": [
-"3대",
-"80",
-"나스닥",
-"뉴욕증시",
-"복귀",
-"약발",
-"젠슨황",
-"지수",
-"초반",
-"출발",
-"하락세",
-"하루"
-],
-"m": 1,
-"g": "https://www.newsis.com/view/NISX20261124_0003881837"
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBvN3psNlFqUnJLSmZqQTBKUEo5dU1YOVBCS04ydVhoUG1iWXNNMFpnUF9wTHdKY2kwMER4Qm5La3FWRGR4NHhjd3dXX1gyVHhSMUZNTzdfWFhQczdmelpYSXQweC1CNkFsUy1yWnU4OUpZZWc?oc=5",
-"t": "2026-11-25T00:06+09:00",
-"tok": [
-"11만",
-"28만",
-"5년",
-"가구",
-"늘었다",
-"만에",
-"서울",
-"월세",
-"전세",
-"줄고"
-]
-},
 {
 "kind": "속보",
 "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9GUE14QURCZjB4cTdzMEY4N0lMNlZXTHBqTmh2a3pFaWUtSC1KS1Z3WFZrdmJHdnh6OW1wMDZhdzZRc2xEWUJrQl9xYmhRWnBKTHVlVDFDYmVFOURaOU5nOA?oc=5",
@@ -12565,6 +12465,62 @@
 "증거인멸",
 "한양대"
 ]
+},
+{
+"kind": "속보",
+"link": "https://www.newsis.com/view/NISX20261202_0003893347",
+"t": "2026-12-03T00:06+09:00",
+"tok": [
+"AI주",
+"뉴욕증시",
+"약세",
+"여파에",
+"의회",
+"젠슨",
+"증언",
+"출발",
+"혼조"
+],
+"m": 1,
+"g": "https://www.newsis.com/view/NISX20261202_0003893347"
+},
+{
+"kind": "속보",
+"link": "https://www.fnnews.com/news/202612022312455618",
+"t": "2026-12-03T00:06+09:00",
+"tok": [
+"1조",
+"5조",
+"825조",
+"감축",
+"국채",
+"내년도",
+"본회의",
+"예산",
+"정부안보다",
+"증액",
+"추가",
+"통과"
+],
+"g": "https://www.newsis.com/view/NISX20261202_0003893291"
+},
+{
+"kind": "속보",
+"link": "https://www.hani.co.kr/arti/politics/politics_general/1290278.html",
+"t": "2026-12-03T00:06+09:00",
+"tok": [
+"10",
+"5조",
+"8조",
+"국채",
+"늘려",
+"미래기금",
+"상환",
+"여야",
+"절충",
+"지방교부세"
+],
+"g": "https://www.newsis.com/view/NISX20261202_0003893291"
 }
 ]
 }
