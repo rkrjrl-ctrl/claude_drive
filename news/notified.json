@@ -1,21 +1,6 @@
 {
-"updated": "2026-12-02T18:06+09:00",
+"updated": "2026-12-02T19:06+09:00",
 "items": [
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5XVmJlQUZvS2d6ekJ5YU9QTEw1emgwcTNDUEpIQk1PdXVvb1VjdnUtYm52Tk9pb1RhTHNRN3dEbXR5Vm14Tm5wV3pQWXMyQXV5bEE3eEVpSGFyTTBlTUE?oc=5",
-"t": "2026-11-24T19:06+09:00",
-"tok": [
-"1만659명",
-"기초연금사업",
-"노후소득",
-"선정",
-"연천군",
-"우수",
-"지원",
-"지자체"
-]
-},
 {
 "kind": "단독",
 "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE50b1FndGMzOE1sUkZ2d0hBaFJWLXdES0pDbjdYUjBuemlnR1dkRUtjSThZY0owYlZULW5IWkRhWTdwTWlCVWpWaTJKN2ZFVHE3d2hiUUE0cmRWd0xzbzdDNVBfRUFJYzNMakxn?oc=5",
@@ -12147,6 +12132,136 @@
 "찾아내",
 "철저히",
 "탈세"
+]
+},
+{
+"kind": "단독",
+"link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5KaTdTd0pUQVJLeERyQVlLUGNfSmZnckhZUjE4LWhmQWF5RjBVM2dHUG11bHp0dXpLblR2X2JNYlRQY0ZXYTRaZ3pNVFNYd2pkeFZTemxPTXlrb0pVNEl3?oc=5",
+"t": "2026-12-02T19:06+09:00",
+"tok": [
+"20년",
+"검토",
+"내년",
+"묶인",
+"변수로",
+"보험",
+"보험료",
+"위자료",
+"인상"
+]
+},
+{
+"kind": "속보",
+"link": "https://www.yna.co.kr/view/AKR20261202176700004",
+"t": "2026-12-02T19:06+09:00",
+"tok": [
+"DL그룹",
+"갑질",
+"강서경찰서",
+"경찰",
+"배당",
+"소집",
+"수사",
+"심야",
+"회장"
+],
+"g": "https://www.yna.co.kr/view/AKR20261202176700004"
+},
+{
+"kind": "속보",
+"link": "https://www.newsis.com/view/NISX20261202_0003893200",
+"t": "2026-12-02T19:06+09:00",
+"tok": [
+"DL",
+"갑질",
+"강서경찰서",
+"경찰",
+"논란",
+"배당",
+"수사",
+"이해욱",
+"착수",
+"회장"
+],
+"g": "https://www.yna.co.kr/view/AKR20261202176700004"
+},
+{
+"kind": "속보",
+"link": "https://biz.chosun.com/topics/topics_social/2026/12/02/22VYTDAGERFPJN6SAHNJOC6UHE/",
+"t": "2026-12-02T19:06+09:00",
+"tok": [
+"DL그룹",
+"갑질",
+"강서서",
+"경찰",
+"배당",
+"소집",
+"수사",
+"심야",
+"이해욱",
+"착수",
+"회장"
+],
+"g": "https://www.yna.co.kr/view/AKR20261202176700004"
+},
+{
+"kind": "속보",
+"link": "https://view.asiae.co.kr/article/2026120218334042782",
+"t": "2026-12-02T19:06+09:00",
+"tok": [
+"DL이해욱",
+"강서경찰서",
+"경찰",
+"고발건",
+"논란",
+"배당",
+"소집",
+"심야",
+"회장"
+],
+"g": "https://www.yna.co.kr/view/AKR20261202176700004"
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1NZkpnM2FlZUw5dVkwQTJCSjNxUHZrd21lTi01NU9sRkJrUkxKS0ZVUjZzSzZac194THFCZ1VmWkx6bVJDN2tSaTFDTnNxU3g0YllJa1pUcThFc1ItR3l0Y0UtONIBZ0FVX3lxTFBCam5DTWFnVnQ1VTcxN0RENHBTRVZXdlByeXMzU3BScWdCUWFianFqb1c5UWstTG5sb2EyRnpTZXNpTURzSEtScllZbDZQczB2UnZoak1DSWZXOHFaYWFtcjVXYkpRNDQ?oc=5",
+"t": "2026-12-02T19:06+09:00",
+"tok": [
+"2028년부터",
+"2037년",
+"65세",
+"의무화",
+"재고용",
+"정년",
+"추진",
+"퇴직자"
+]
+},
+{
+"kind": "주목",
+"link": "https://view.asiae.co.kr/article/2026120218043895295",
+"t": "2026-12-02T19:06+09:00",
+"tok": [
+"기본임금",
+"노사",
+"단체교섭",
+"인상",
+"조인식",
+"타결",
+"포스코"
+]
+},
+{
+"kind": "크게",
+"link": "https://www.fnnews.com/news/202612021825006106",
+"t": "2026-12-02T19:06+09:00",
+"tok": [
+"2000년",
+"반도체",
+"반등",
+"이후",
+"잠재성장률",
+"한은",
+"호황"
 ]
 }
 ]
