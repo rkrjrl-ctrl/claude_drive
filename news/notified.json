@@ -1,161 +1,6 @@
 {
-"updated": "2026-12-02T10:06+09:00",
+"updated": "2026-12-02T11:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE14TlpvVTViZ2luWEp2cmRyYnhTLTEtRDJhSzdCTTQ2LWJCNzZNbERCU2RUMDV1cnptRTJ3V3lyZ3ZURnBQU2h2MHBaSEFJOFhjbHNRRERhOTJDVTZiNlIySGEwTkRCRGpJ?oc=5",
-"t": "2026-11-24T11:06+09:00",
-"tok": [
-"NXT서",
-"SK스퀘어도",
-"SK하이닉스",
-"급등",
-"복귀",
-"삼성전기",
-"삼성전자",
-"상승률",
-"영향",
-"자릿수",
-"장전",
-"젠슨",
-"주목"
-],
-"g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE14TlpvVTViZ2luWEp2cmRyYnhTLTEtRDJhSzdCTTQ2LWJCNzZNbERCU2RUMDV1cnptRTJ3V3lyZ3ZURnBQU2h2MHBaSEFJOFhjbHNRRERhOTJDVTZiNlIySGEwTkRCRGpJ?oc=5"
-},
-{
-"kind": "속보",
-"link": "https://www.mt.co.kr/politics/2026/11/24/2026112410042216038",
-"t": "2026-11-24T11:06+09:00",
-"tok": [
-"가까울",
-"것이란",
-"경제성장률",
-"나와",
-"대통령",
-"전망"
-],
-"g": "https://www.mt.co.kr/politics/2026/11/24/2026112410042216038"
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE83UVFIazYwYWJfVV9TT2dxZVRTOHRSX2w0ZUdQaGdMM0J3TGVyQUhSeVNZel9zQkRoRkNQVU9UX0xQVlQzQmdJUE1id1ZfNmhBUi1QZGN2a1BpYzlsNzF2VG40UUcxZkM2ZkZaZNIBckFVX3lxTE1GMG1veVZIMkxwQVBYZkFDeHFFNHJyY2tVbC1DNk4xSnJVbHN3dHBPNzBWSW81X0xNWlBTZFpPT3llamViR2hhQUVaOGJtY3dTRDRmNzNQYjAwZmhpTlB0ZUs1WGtwVVFKRzZwSkJpOEl6QQ?oc=5",
-"t": "2026-11-24T11:06+09:00",
-"tok": [
-"가까울",
-"것이란",
-"경제성장률",
-"나와",
-"대통령",
-"전망"
-],
-"g": "https://www.mt.co.kr/politics/2026/11/24/2026112410042216038"
-},
-{
-"kind": "속보",
-"link": "https://www.mt.co.kr/politics/2026/11/24/2026112410312260738",
-"t": "2026-11-24T11:06+09:00",
-"tok": [
-"강남",
-"같은",
-"대비해야",
-"대통령",
-"떨어져",
-"부동산",
-"시장",
-"엄청나게",
-"측면",
-"폭등",
-"폭락"
-],
-"g": "https://www.mt.co.kr/politics/2026/11/24/2026112410312260738"
-},
-{
-"kind": "속보",
-"link": "https://www.mt.co.kr/politics/2026/11/24/2026112410305625433",
-"t": "2026-11-24T11:06+09:00",
-"tok": [
-"개정안",
-"도입",
-"수시배당제",
-"자본시장법",
-"정무위",
-"통과"
-],
-"g": "https://www.mt.co.kr/politics/2026/11/24/2026112410305625433"
-},
-{
-"kind": "속보",
-"link": "https://www.yna.co.kr/view/AKR20261124074900008",
-"t": "2026-11-24T11:06+09:00",
-"tok": [
-"사자",
-"상승폭",
-"외국인",
-"코스닥",
-"코스피",
-"확대"
-],
-"m": 1,
-"g": "https://www.yna.co.kr/view/AKR20261124074900008"
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5DS1ZaNkxTSzQyM3JRVjZLZlFVQnNRcWdvR0h3WS1SQWh1V1MxVVdRZXMtS0FKOU0xalViSU1YMXMwa1o3b0VpSHY5OW9DWDFqWkNiN3NyYlVPRlNhcjBlN3g0WEtfQXZlZUxMSFJodkxpX0k?oc=5",
-"t": "2026-11-24T11:06+09:00",
-"tok": [
-"강세",
-"상승",
-"순매수에",
-"외국인",
-"코스닥",
-"코스피"
-],
-"m": 1,
-"g": "https://www.yna.co.kr/view/AKR20261124074900008"
-},
-{
-"kind": "주목",
-"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008860474&plink=RSSLINK&cooper=RSSREADER",
-"t": "2026-11-24T11:06+09:00",
-"tok": [
-"가담",
-"국민연금",
-"버블",
-"이재명",
-"정점식",
-"증시",
-"추진",
-"특검",
-"폭락"
-]
-},
-{
-"kind": "주목",
-"link": "https://biz.chosun.com/stock/stock_general/2026/11/24/AMUFRPFHR5H6FGRUAMDILQRXYI/",
-"t": "2026-11-24T11:06+09:00",
-"tok": [
-"KCGI자산운용",
-"강화",
-"개소",
-"국민연금과",
-"소통",
-"전주사무소"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE90cW9CQWRmVlJ6d2diNzRsV3N1MWUxblNNVFVFRUVsNUJQWV9ibXRaMWgzdGpyRVAwXzU5dVhjSXRLblJjaURLclRLS2dsaHpjTGdfRjdSekpMdlVEUWIzY2s2NFF5VDJ3NUlyMtIBcEFVX3lxTFBDeFVIV2wyQzJFUFVWb21rd1NXZWlFYWlLTE1aS0Y1cllXcUI1WmtzRlZGU3lXR3dHVVlfbTFsU3VDSUJuWl9iSkJtQllodVB2Tjktc0x3U0M2aGV6SUg2T2hrOHZYZkdZMzlXcFUybVk?oc=5",
-"t": "2026-11-24T11:06+09:00",
-"tok": [
-"2027년",
-"30일부터",
-"5984명",
-"노인일자리",
-"모집",
-"신청",
-"용인시"
-]
-},
 {
 "kind": "gov",
 "link": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=249964&menuNo=200218&pageIndex=1",
@@ -12076,6 +11921,81 @@
 "물가",
 "서비스",
 "올라"
+]
+},
+{
+"kind": "gov",
+"link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791908",
+"t": "2026-12-02T11:06+09:00",
+"tok": [
+"518건",
+"띄우기",
+"막는다",
+"미등기",
+"아파트",
+"전수",
+"조사",
+"집값",
+"허위거래"
+]
+},
+{
+"kind": "단독",
+"link": "http://www.edaily.co.kr/news/newspath.asp?newsid=02453446645674584",
+"t": "2026-12-02T11:06+09:00",
+"tok": [
+"구조화대출",
+"국내",
+"노린다",
+"부동산",
+"삼성SRA",
+"조성",
+"최초",
+"펀드"
+]
+},
+{
+"kind": "주목",
+"link": "https://view.asiae.co.kr/article/2026120207412400863",
+"t": "2026-12-02T11:06+09:00",
+"tok": [
+"CIO",
+"강면욱",
+"국민연금",
+"증안펀드",
+"투자관리위원장에"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1wT3IwLUFPblZkN3lkRmpJNDluZ1paMFJkNmNFWlNFd3hHRHJ6MUc2ZmhNMEZrUXZZZkRHMjNfZnRENWM5Z0NjNmxLUGN0Zlhw?oc=5",
+"t": "2026-12-02T11:06+09:00",
+"tok": [
+"3학년",
+"계약",
+"교육",
+"대상",
+"무엇을",
+"양평고",
+"예방",
+"전세사기",
+"확인할까"
+]
+},
+{
+"kind": "크게",
+"link": "https://www.mt.co.kr/economy/2026/12/02/2026120208115064642",
+"t": "2026-12-02T11:06+09:00",
+"tok": [
+"공공요금",
+"내년",
+"물가",
+"상승세",
+"완만할",
+"인상",
+"정부",
+"지방",
+"최소화"
 ]
 }
 ]
