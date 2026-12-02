@@ -1,22 +1,6 @@
 {
-"updated": "2026-12-02T14:06+09:00",
+"updated": "2026-12-02T15:06+09:00",
 "items": [
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE12WFAzVmk2eldWUG1MMjZaVXBBRnBLNzRtdTByMmhtdUJ3Z2dxN19DdjNSbTNIbmQ2OVV4aE1OZUpNLXd0aWlSY0Z4RHptajdQaFhr0gFYQVVfeXFMUFBoYS1DUkxkNDQ3RjJvNGxxRnl6WWZDS2UwSGc3VGl0R1JIY0NwLVFLMXFCMGsxc1dtRHB3elBPQzUzeVg2Skg2czd6QVZ3YjJIUTVXSlRidw?oc=5",
-"t": "2026-11-24T15:06+09:00",
-"tok": [
-"30",
-"5천",
-"귀환",
-"나스닥",
-"엔비디아",
-"젠슨",
-"코스피",
-"탈환",
-"폭등"
-]
-},
 {
 "kind": "속보",
 "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE55eGlkMHVmVHB2YjB2UDVwcExLY0k3ZHpOcFNCS0NtcWU0a2NaQ0kwX1RBUE50N2ZZQThmeFN4WlFsZklGNF81NkltNHJVajNJZEVqOWp3?oc=5",
@@ -11949,6 +11933,95 @@
 "제도",
 "타게",
 "혜택도"
+]
+},
+{
+"kind": "단독",
+"link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1obk40Q3VEcDlRQ2c5elNJbjRuZlFXVUZZdFFLVDlGT0FnZ0dsYTNNREo1WGxUdEE3UTIydXdvX0I5RmQ2bVZnTjJ3SmV3ckh3VWxnQ3pn?oc=5",
+"t": "2026-12-02T15:06+09:00",
+"tok": [
+"ISC",
+"SK",
+"SK하이닉스",
+"계열사",
+"대표",
+"맡는다",
+"부사장",
+"이상락"
+]
+},
+{
+"kind": "단독",
+"link": "https://www.newsis.com/view/NISX20261202_0003892498",
+"t": "2026-12-02T15:06+09:00",
+"tok": [
+"검토",
+"받나",
+"생산세액공제",
+"양도",
+"적자기업도",
+"정부",
+"제3자",
+"직접환급",
+"혜택"
+]
+},
+{
+"kind": "주목",
+"link": "https://www.donga.com/news/Politics/article/all/20261202/135129479/1",
+"t": "2026-12-02T15:06+09:00",
+"tok": [
+"3000만",
+"과태료",
+"띄우기",
+"않나",
+"약하지",
+"집값"
+]
+},
+{
+"kind": "주목",
+"link": "https://www.edaily.co.kr/News/Read?newsId=03335766645674584",
+"t": "2026-12-02T15:06+09:00",
+"tok": [
+"3000만원",
+"거래액",
+"과태료",
+"너무",
+"대통령",
+"띄우기",
+"비례해야",
+"약해",
+"집값"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9vaDNTdDhKUS1nOWMyaTBWekIxZ2NxTmR1Tmk4eTRFMUg1SkpJdjNjaTZIWlJRMkVxNHVUeFdLZ0JtSERIMEZFbFJfVzVhWU13YmVV?oc=5",
+"t": "2026-12-02T15:06+09:00",
+"tok": [
+"대상",
+"막는",
+"모바일신분증으로",
+"아이디어",
+"전세사기",
+"집주인",
+"확인"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81ejlVQ2ZzSGpxS3lJNWpKMFRqTzNuMElfRHpBYjF6ZUFlRmI0Z3hmVDVkaHlEdmlMdXg0OHFUYmdFN0pYWlpGU0VtUW1pRDhvaUhyc2N3SU82U0E?oc=5",
+"t": "2026-12-02T15:06+09:00",
+"tok": [
+"2명",
+"김제에서",
+"보이스피싱",
+"외국인",
+"전달",
+"전북",
+"체포",
+"피해금"
 ]
 }
 ]
