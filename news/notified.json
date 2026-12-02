@@ -1,196 +1,6 @@
 {
-"updated": "2026-12-03T06:06+09:00",
+"updated": "2026-12-03T07:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://www.newsis.com/view/NISX20261125_0003881861",
-"t": "2026-11-25T07:06+09:00",
-"tok": [
-"나스닥",
-"뉴욕증시",
-"다우",
-"마감",
-"혼조"
-],
-"m": 1,
-"g": "https://www.newsis.com/view/NISX20261125_0003881861"
-},
-{
-"kind": "속보",
-"link": "https://www.fnnews.com/news/202611250601551574",
-"t": "2026-11-25T07:06+09:00",
-"tok": [
-"급락에",
-"기술주",
-"나스닥",
-"뉴욕증시",
-"앤스로픽",
-"엔비디아",
-"하락"
-],
-"m": 1,
-"g": "https://www.newsis.com/view/NISX20261125_0003881861"
-},
-{
-"kind": "속보",
-"link": "http://www.edaily.co.kr/news/newspath.asp?newsid=01348086645649328",
-"t": "2026-11-25T07:06+09:00",
-"tok": [
-"나스닥",
-"랠리",
-"만에",
-"식었다",
-"엔비디아",
-"젠슨황",
-"하루"
-],
-"m": 1,
-"g": "https://www.newsis.com/view/NISX20261125_0003881861"
-},
-{
-"kind": "속보",
-"link": "https://view.asiae.co.kr/article/2026112505591772779",
-"t": "2026-11-25T07:06+09:00",
-"tok": [
-"48",
-"AI",
-"공모가",
-"나스닥",
-"만에",
-"반등",
-"앤스로픽",
-"하루",
-"하회"
-],
-"m": 1,
-"g": "https://www.newsis.com/view/NISX20261125_0003881861"
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE40dVBLdHUtRFlzWWN3Z2VfYWVwX0F1UlplN255TzY4aEJnZU9nM2poSDRzSUJ5V1dZbXdBakJJaHRMVFZ0TmdhQnlIREtIOEtSRTduR3VyV0Q?oc=5",
-"t": "2026-11-25T07:06+09:00",
-"tok": [
-"뉴욕증시",
-"마감",
-"반도체지수",
-"필라델피아",
-"혼조세"
-],
-"m": 1,
-"g": "https://www.newsis.com/view/NISX20261125_0003881861"
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBQVGlIVnA0SUUxWkUzcjRxY3I1QkdfQXBkS3R2WmFUazFWLTM4b1k5Wm9hMExSSUVZTTdjZXRzNkNFWDM5bnMzTTZIWVhTcFRtMWpfWA?oc=5",
-"t": "2026-11-25T07:06+09:00",
-"tok": [
-"기술주",
-"나스닥",
-"뉴욕증시",
-"마감",
-"차익실현",
-"혼조"
-],
-"m": 1,
-"g": "https://www.newsis.com/view/NISX20261125_0003881861"
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1BVFNhaUJnYUtEdWdIZERqMmx6UU5VMGtjQjB5VmZlbDRLa01yenA2SkNRY3YyNnRLd3BpRm5qVDU5Z0RzSS1BR3ZZTV9XX096ZGNab25nWWoyN0FnelRiRUFHUlRmdjQ?oc=5",
-"t": "2026-11-25T07:06+09:00",
-"tok": [
-"31",
-"86",
-"만에",
-"반락",
-"엔비디아",
-"전날",
-"폭등했다가",
-"하루"
-],
-"g": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1BVFNhaUJnYUtEdWdIZERqMmx6UU5VMGtjQjB5VmZlbDRLa01yenA2SkNRY3YyNnRLd3BpRm5qVDU5Z0RzSS1BR3ZZTV9XX096ZGNab25nWWoyN0FnelRiRUFHUlRmdjQ?oc=5"
-},
-{
-"kind": "속보",
-"link": "https://www.hankyung.com/article/2026112581447",
-"t": "2026-11-25T07:06+09:00",
-"tok": [
-"4거래일",
-"54",
-"공모가",
-"급락",
-"만에",
-"상장",
-"앤트로픽",
-"하회"
-],
-"g": "https://www.hankyung.com/article/2026112581447"
-},
-{
-"kind": "속보",
-"link": "https://www.hankyung.com/article/2026112581417",
-"t": "2026-11-25T07:06+09:00",
-"tok": [
-"31",
-"86",
-"급락",
-"만에",
-"반락",
-"엔비디아",
-"전날",
-"폭등",
-"하루"
-],
-"g": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1BVFNhaUJnYUtEdWdIZERqMmx6UU5VMGtjQjB5VmZlbDRLa01yenA2SkNRY3YyNnRLd3BpRm5qVDU5Z0RzSS1BR3ZZTV9XX096ZGNab25nWWoyN0FnelRiRUFHUlRmdjQ?oc=5"
-},
-{
-"kind": "속보",
-"link": "https://www.hankyung.com/article/2026112581457",
-"t": "2026-11-25T07:06+09:00",
-"tok": [
-"꺾여",
-"랠리",
-"만에",
-"반도체지수",
-"복귀",
-"젠슨황",
-"필라델피아",
-"하루"
-],
-"g": "https://www.hankyung.com/article/2026112581457"
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9oVVE1SG9yeThHVE0wVUgtSDRHRldoNWNyNEhEVEIwX1N5ZzIzSnA0RlNjRUZaLVJ0LVlvaUVqeWVFdGVKaGRLTVlzOHBLRkJD?oc=5",
-"t": "2026-11-25T07:06+09:00",
-"tok": [
-"31",
-"급락",
-"뉴욕증시",
-"다시",
-"만에",
-"불안",
-"엔비디아",
-"폭등했던",
-"하루"
-],
-"g": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1BVFNhaUJnYUtEdWdIZERqMmx6UU5VMGtjQjB5VmZlbDRLa01yenA2SkNRY3YyNnRLd3BpRm5qVDU5Z0RzSS1BR3ZZTV9XX096ZGNab25nWWoyN0FnelRiRUFHUlRmdjQ?oc=5"
-},
-{
-"kind": "단독",
-"link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBRSWJHTGtENjYwUHRNTjkyR2VYOF81dlFJYVR2alFkbWg0N3VQLVU2R3REN3FFWVMzMWZPVnlrd3NKRktoV1VRQUZ5Q0g4RWNVQVhhaGFSR3R0SGg4M2w0TklGdjhLRWxQTnc?oc=5",
-"t": "2026-11-25T07:06+09:00",
-"tok": [
-"1억달러",
-"AI칩",
-"SK하이닉스",
-"동반",
-"삼성",
-"연결에",
-"차세대",
-"투자"
-]
-},
 {
 "kind": "속보",
 "link": "https://www.newsis.com/view/NISX20261125_0003881942",
@@ -12540,6 +12350,174 @@
 "아냐",
 "판결",
 "판잣집은"
+]
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9XYVRHRU94X1VqTDE4dVExVVBhaG04Mld0bko0akpNSWVnQlFzMzVabXgwaDkwY1d5TkZjU19TZ3poSUVJekNJX3V0OGYzSUYtaUpncVJxc0s5ZTJYbEhmSXdhQlFOdUk?oc=5",
+"t": "2026-12-03T07:06+09:00",
+"tok": [
+"45",
+"나스닥",
+"뉴욕증시",
+"다우",
+"부진에",
+"상승에도",
+"엔비디아",
+"혼조"
+],
+"m": 1,
+"g": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9XYVRHRU94X1VqTDE4dVExVVBhaG04Mld0bko0akpNSWVnQlFzMzVabXgwaDkwY1d5TkZjU19TZ3poSUVJekNJX3V0OGYzSUYtaUpncVJxc0s5ZTJYbEhmSXdhQlFOdUk?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUHd3RVE5eEVIV25xeWVwb1FNRV9PSTZEWkRhSWFmeko0b2tuSFdJUnVHZWI2MW5sWjRPTF82ODhha3R5NXRva0JONTFhNExaMTUxcTlxWnJUbFdFc2dPTmZEX05kQzZOWWEtTTU5SDdFbmg0Tlp2aHBDZ24zZzFRTg?oc=5",
+"t": "2026-12-03T07:06+09:00",
+"tok": [
+"다우",
+"빠지고",
+"엔비디아",
+"올랐다",
+"헬스케어"
+],
+"m": 1,
+"g": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9XYVRHRU94X1VqTDE4dVExVVBhaG04Mld0bko0akpNSWVnQlFzMzVabXgwaDkwY1d5TkZjU19TZ3poSUVJekNJX3V0OGYzSUYtaUpncVJxc0s5ZTJYbEhmSXdhQlFOdUk?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9RQzZMRUUzQW9yZjN1aGVZdjlITkRPOFNKeXQ5MWtVNzJvbi05SkVVYXFGeURtMktmRE4zR0ZpX19NYndGWVg0R0toOXFXRDJSOVJ5Yw?oc=5",
+"t": "2026-12-03T07:06+09:00",
+"tok": [
+"67",
+"WTI",
+"국제유가",
+"상승"
+],
+"g": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9RQzZMRUUzQW9yZjN1aGVZdjlITkRPOFNKeXQ5MWtVNzJvbi05SkVVYXFGeURtMktmRE4zR0ZpX19NYndGWVg0R0toOXFXRDJSOVJ5Yw?oc=5"
+},
+{
+"kind": "속보",
+"link": "http://www.edaily.co.kr/news/newspath.asp?newsid=01305446645674912",
+"t": "2026-12-03T07:06+09:00",
+"tok": [
+"다우",
+"빠지고",
+"엔비디아",
+"올랐다",
+"헬스케어"
+],
+"m": 1,
+"g": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9XYVRHRU94X1VqTDE4dVExVVBhaG04Mld0bko0akpNSWVnQlFzMzVabXgwaDkwY1d5TkZjU19TZ3poSUVJekNJX3V0OGYzSUYtaUpncVJxc0s5ZTJYbEhmSXdhQlFOdUk?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://www.newsis.com/view/NISX20261203_0003893382",
+"t": "2026-12-03T07:06+09:00",
+"tok": [
+"45",
+"63",
+"나스닥",
+"뉴욕증시",
+"다우",
+"마감",
+"혼조"
+],
+"m": 1,
+"g": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9XYVRHRU94X1VqTDE4dVExVVBhaG04Mld0bko0akpNSWVnQlFzMzVabXgwaDkwY1d5TkZjU19TZ3poSUVJekNJX3V0OGYzSUYtaUpncVJxc0s5ZTJYbEhmSXdhQlFOdUk?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://view.asiae.co.kr/article/2026120305312165373",
+"t": "2026-12-03T07:06+09:00",
+"tok": [
+"P500",
+"나스닥",
+"뉴욕증시",
+"마감",
+"혼조"
+],
+"m": 1,
+"g": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9XYVRHRU94X1VqTDE4dVExVVBhaG04Mld0bko0akpNSWVnQlFzMzVabXgwaDkwY1d5TkZjU19TZ3poSUVJekNJX3V0OGYzSUYtaUpncVJxc0s5ZTJYbEhmSXdhQlFOdUk?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBxRk5mS2xOejh4dmUzWFl1Y1pyUmx1YzdyYkRRUlUzN0JGTkwwQ2xQTm9jaC1oOE5jUzBGMldlanhFLW9XVzZqM2R2VXotNjBjSTFRaUQyV1pNTHdYc1c1NnJSbW9RaUnSAVhBVV95cUxOZHJWWXdobkNHMWVKbmdzZlVVQWcxcjJWRGZiTVN6NGt3cm1WN19JUWRDZ3BRMnZHOUlmN1c1SndlNnBZbjhrQUloN3RTWlR2TnFJZHdlTUhu?oc=5",
+"t": "2026-12-03T07:06+09:00",
+"tok": [
+"45",
+"나스닥",
+"뉴욕증시",
+"마감",
+"하락",
+"혼조"
+],
+"m": 1,
+"g": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9XYVRHRU94X1VqTDE4dVExVVBhaG04Mld0bko0akpNSWVnQlFzMzVabXgwaDkwY1d5TkZjU19TZ3poSUVJekNJX3V0OGYzSUYtaUpncVJxc0s5ZTJYbEhmSXdhQlFOdUk?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPanQzRk5TZ2VYQU95ZTZuMUNhYUdIYTRfRkt2d2xpY1R6RktPT3RtemtheXliU1lQb2gwcGhDdDRrYzZ2ZXZJaTFUMlItUll3c0dCeTlOOW9vMGNRSVN6MEUtOHN5RDFFTVNPdlpYVU03OVlqcUo3Mk9zX0ZfazFrRTRZOWVqX3huM1dJcEdBSHg2MHNuVkE5ZzZDSm9jeUFsX3RkblFWNGlZVklCQjdVQ1JucTRYMkVpWU5ndy1DMmVZTmFTQ25FUGxzRDNHeTBvMThFaTUxaThNUEZpSy1nWVo3dldSaWdGazIxTHBwVFVXZlNaUnB1V2dzNy1yM1R2a1FDaXN4Q3ZhWHR0ZXpPbE9fZXE2VkN1?oc=5",
+"t": "2026-12-03T07:06+09:00",
+"tok": [
+"45",
+"나스닥",
+"뉴욕증시",
+"마감",
+"부진에",
+"엔비디아",
+"혼조"
+],
+"m": 1,
+"g": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9XYVRHRU94X1VqTDE4dVExVVBhaG04Mld0bko0akpNSWVnQlFzMzVabXgwaDkwY1d5TkZjU19TZ3poSUVJekNJX3V0OGYzSUYtaUpncVJxc0s5ZTJYbEhmSXdhQlFOdUk?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1FOU1OMjVCTmFDem44X29RbTNHRU8wbWlFanl5OVVVeEVLN2oxaVlQaGx0RHl6bXZ4dEVmQldTQlBlR2g0NTk5aTVRZUUzbzdN?oc=5",
+"t": "2026-12-03T07:06+09:00",
+"tok": [
+"AI주",
+"뉴욕증시",
+"마감",
+"엔비디아",
+"유가도",
+"혼조세",
+"흔들"
+],
+"m": 1,
+"g": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9XYVRHRU94X1VqTDE4dVExVVBhaG04Mld0bko0akpNSWVnQlFzMzVabXgwaDkwY1d5TkZjU19TZ3poSUVJekNJX3V0OGYzSUYtaUpncVJxc0s5ZTJYbEhmSXdhQlFOdUk?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4wV0xIY0dlVXhYTzAweUUzMU5sMWNUVlJGNGVOY2tOczhIMFIwNDlUMlFTdmNEUE5GUVAxWDJJdVYyQUNqN3lzTXVlaE4?oc=5",
+"t": "2026-12-03T07:06+09:00",
+"tok": [
+"3대",
+"AI",
+"관련주",
+"뉴욕증시",
+"마감",
+"보이며",
+"약세",
+"지수",
+"혼조세"
+],
+"m": 1,
+"g": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9XYVRHRU94X1VqTDE4dVExVVBhaG04Mld0bko0akpNSWVnQlFzMzVabXgwaDkwY1d5TkZjU19TZ3poSUVJekNJX3V0OGYzSUYtaUpncVJxc0s5ZTJYbEhmSXdhQlFOdUk?oc=5"
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB1Q0MwQ1p2cEh2U2lxZFFZQlFCUG43amMwY1M5QVl3OGNwWDBsekVMbjJOeG9kRmFQVml6WHF0dmZGWG1veERyY2xTaktORnhHby1LY2ZhQXVPc2N0bG9ZMnhncXczTTZ2eXpSZGkzTDlzTEHSAXdBVV95cUxOQ2F4TjhWSk9oOGZxc25lZEJYZXFlNEI3R2dIRlpGQ1VTS3pRTnpxdlFNdVhzdXBBR3NydW9BcF9hem9TYkFHVmVOR1IzeVBpSVRWam5TTmx2eElVWmpVakFEc0ZNeXZ0Vm4tN0pjenFhYTBVOFY4MA?oc=5",
+"t": "2026-12-03T07:06+09:00",
+"tok": [
+"ETF",
+"SK하이닉스",
+"SOXL",
+"급락",
+"미국",
+"반도체",
+"삼성전자",
+"시험대",
+"하락에"
 ]
 }
 ]
