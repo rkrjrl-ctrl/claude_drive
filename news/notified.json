@@ -1,24 +1,6 @@
 {
-"updated": "2026-12-02T20:06+09:00",
+"updated": "2026-12-02T21:06+09:00",
 "items": [
-{
-"kind": "주목",
-"link": "https://www.khan.co.kr/article/202611242038035/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-"t": "2026-11-24T21:06+09:00",
-"tok": [
-"8개월",
-"기대도",
-"꺾여",
-"만에",
-"상승",
-"소비심리",
-"연속",
-"위축",
-"주가",
-"집값",
-"하락에"
-]
-},
 {
 "kind": "주목",
 "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008861646&plink=RSSLINK&cooper=RSSREADER",
@@ -12233,6 +12215,36 @@
 "집값",
 "해제",
 "허위거래"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9mTHN1SGYxR1hjWmZfeTdGZ1R4N3NKNFhQLVJVRlNrd05ZWEZzOHhWZDNDam5EYzg1RTZyZnZ2QW1xVF9hLWNtOEFXV2RjMXNNdERwUzlqalBuUEZfU09DVS1n?oc=5",
+"t": "2026-12-02T21:06+09:00",
+"tok": [
+"27억",
+"거래",
+"과태료",
+"띄우기",
+"수억원",
+"예고",
+"집값",
+"처분"
+]
+},
+{
+"kind": "크게",
+"link": "https://biz.chosun.com/stock/stock_general/2026/12/02/CTK2DD7GSBAJXMVEDSSTJF4TK4/",
+"t": "2026-12-02T21:06+09:00",
+"tok": [
+"PRS",
+"금감원",
+"기업에",
+"남는",
+"대출채권으로",
+"위험",
+"인식해야",
+"증권사는"
 ]
 }
 ]
