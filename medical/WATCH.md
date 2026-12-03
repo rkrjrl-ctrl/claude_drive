@@ -1,96 +1,65 @@
 # 자동 감시 결과 (자동 생성 — 직접 수정 금지)
 
-- 실행일: 2026-12-02  /  감시 url 2334개  /  자료 2334건  /  이번에 확인 1988개(연속 실패로 쉼 346개, 시간 초과로 넘김 0개)
+- 실행일: 2026-12-03  /  감시 url 2334개  /  자료 2334건  /  이번에 확인 1990개(연속 실패로 쉼 344개, 시간 초과로 넘김 0개)
 - 이 파일은 **감지만** 한다. 원문 내용 확인·자료 갱신은 Claude Code가 한다.
 
-## 원문 변경 확정 (84건)
+## 원문 변경 확정 (53건)
 
-- MED-0076 — https://www.cancer.go.kr/lay1/program/S1T211C221/cancer/view.do?cancer_seq=5117&menu_seq=5130
-- MED-0120 — https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=7&idx=0
-- MED-0121 — https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=8&idx=0
-- MED-0122 — https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=2&idx=0
-- MED-0123 — https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=6&idx=0
-- MED-0141 — https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=26&idx=0
-- MED-0160 — https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=12&idx=0
-- MED-0161 — https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=4&idx=0
-- MED-0162 — https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=11&idx=0
-- MED-0163 — https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=15&idx=0
-- MED-0164 — https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=14&idx=0
-- MED-0165 — https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=10&idx=0
-- MED-0571 — https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance
-- MED-0576 — https://www.who.int/news-room/fact-sheets/detail/blindness-and-visual-impairment
-- MED-0810 — https://medlineplus.gov/alzheimersdisease.html
-- MED-0812 — https://medlineplus.gov/angioplasty.html
-- MED-0813 — https://medlineplus.gov/ankylosingspondylitis.html
-- MED-0816 — https://medlineplus.gov/aorticaneurysm.html
-- MED-0817 — https://medlineplus.gov/aplasticanemia.html
-- MED-0822 — https://medlineplus.gov/asthmainchildren.html
-- MED-0823 — https://medlineplus.gov/atherosclerosis.html
-- MED-0825 — https://medlineplus.gov/attentiondeficithyperactivitydisorder.html
-- MED-0828 — https://medlineplus.gov/bloodclots.html
-- MED-0830 — https://medlineplus.gov/bloodpressuremedicines.html
-- MED-0834 — https://medlineplus.gov/breastcancer.html
-- MED-0839 — https://medlineplus.gov/cancerimmunotherapy.html
-- MED-0841 — https://medlineplus.gov/carpaltunnelsyndrome.html
-- MED-0846 — https://medlineplus.gov/chestinjuriesanddisorders.html
-- MED-0847 — https://medlineplus.gov/childhoodleukemia.html
-- MED-0853 — https://medlineplus.gov/chronicmyeloidleukemia.html
-- MED-0857 — https://medlineplus.gov/concussion.html
-- MED-0864 — https://medlineplus.gov/ctscans.html
-- MED-0865 — https://medlineplus.gov/dehydration.html
-- MED-0871 — https://medlineplus.gov/diabetesandpregnancy.html
-- MED-0874 — https://medlineplus.gov/diabetestype1.html
-- MED-0875 — https://medlineplus.gov/diabetestype2.html
-- MED-0879 — https://medlineplus.gov/diabeticheartdisease.html
-- MED-0880 — https://medlineplus.gov/diagnosticimaging.html
-- MED-0887 — https://medlineplus.gov/encephalitis.html
-- MED-0890 — https://medlineplus.gov/esophagusdisorders.html
-- MED-0897 — https://medlineplus.gov/gout.html
-- MED-0899 — https://medlineplus.gov/hdlthegoodcholesterol.html
-- MED-0904 — https://medlineplus.gov/heartdiseases.html
-- MED-0909 — https://medlineplus.gov/hemophilia.html
-- MED-0910 — https://medlineplus.gov/hemorrhagicstroke.html
-- MED-0913 — https://medlineplus.gov/hepatitisa.html
-- MED-0916 — https://medlineplus.gov/highbloodpressure.html
-- MED-0923 — https://medlineplus.gov/howtopreventdiabetes.html
-- MED-0925 — https://medlineplus.gov/howtopreventhighbloodpressure.html
-- MED-0926 — https://medlineplus.gov/hyperglycemia.html
-- MED-0928 — https://medlineplus.gov/hypoglycemia.html
-- MED-0929 — https://medlineplus.gov/hypothyroidism.html
-- MED-0931 — https://medlineplus.gov/ischemicstroke.html
-- MED-0941 — https://medlineplus.gov/leukemia.html
-- MED-0946 — https://medlineplus.gov/menstruation.html
-- MED-0950 — https://medlineplus.gov/migraine.html
-- MED-0958 — https://medlineplus.gov/nauseaandvomiting.html
-- MED-0961 — https://medlineplus.gov/obesity.html
-- MED-0968 — https://medlineplus.gov/oxygentherapy.html
-- MED-0976 — https://medlineplus.gov/polioandpostpoliosyndrome.html
-- MED-0981 — https://medlineplus.gov/prenataltesting.html
-- MED-0982 — https://medlineplus.gov/primaryovarianinsufficiency.html
-- MED-0983 — https://medlineplus.gov/progressivesupranuclearpalsy.html
-- MED-0985 — https://medlineplus.gov/prostatecancerscreening.html
-- MED-1002 — https://medlineplus.gov/sjogrenssyndrome.html
-- MED-1004 — https://medlineplus.gov/smoking.html
-- MED-1005 — https://medlineplus.gov/spinalmuscularatrophy.html
-- MED-1007 — https://medlineplus.gov/stress.html
-- MED-1014 — https://medlineplus.gov/testicularcancer.html
-- MED-1019 — https://medlineplus.gov/tuberculosis.html
-- MED-1021 — https://medlineplus.gov/urinaryincontinence.html
-- MED-1379 — https://www.who.int/news-room/fact-sheets/detail/disability-and-health
-- MED-1400 — https://www.ijthyroid.org/journal/view.html?doi=10.11106/ijt.2024.17.1.1
-- MED-1408 — https://www.nhs.uk/tests-and-treatments/bowel-cancer-screening/
-- MED-1409 — https://www.nhs.uk/tests-and-treatments/breast-screening-mammogram/
-- MED-1410 — https://www.nhs.uk/tests-and-treatments/cervical-screening/
-- MED-1411 — https://www.nhs.uk/tests-and-treatments/abdominal-aortic-aneurysm-screening/
-- MED-1412 — https://www.nhs.uk/tests-and-treatments/nhs-health-check/
-- MED-1413 — https://www.nhs.uk/tests-and-treatments/lung-cancer-screening/
-- MED-1414 — https://www.nhs.uk/tests-and-treatments/diabetic-eye-screening/
-- MED-1415 — https://www.nhs.uk/tests-and-treatments/psa-test/
-- MED-1416 — https://www.nhs.uk/conditions/kidney-cancer/
-- MED-1465 — https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=13&idx=0
-- MED-1466 — https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=16&idx=0
+- MED-0091 — https://www.cancer.go.kr/lay1/program/S1T211C220/cancer/view.do?cancer_seq=3773&menu_seq=3790
+- MED-0101 — https://www.cancer.go.kr/lay1/program/S1T211C220/cancer/view.do?cancer_seq=3773&menu_seq=3784
+- MED-0104 — https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000283320
+- MED-0688 — https://www.nice.org.uk/guidance/ng35
+- MED-0805 — https://medlineplus.gov/acutelymphocyticleukemia.html
+- MED-0809 — https://medlineplus.gov/alzheimerscaregivers.html
+- MED-0820 — https://medlineplus.gov/arthritis.html
+- MED-0824 — https://medlineplus.gov/atrialfibrillation.html
+- MED-0827 — https://medlineplus.gov/birdflu.html
+- MED-0838 — https://medlineplus.gov/cancerchemotherapy.html
+- MED-0859 — https://medlineplus.gov/copd.html
+- MED-0861 — https://medlineplus.gov/coronaryarterydisease.html
+- MED-0870 — https://medlineplus.gov/diabetes.html
+- MED-0872 — https://medlineplus.gov/diabetescomplications.html
+- MED-0888 — https://medlineplus.gov/endocarditis.html
+- MED-0892 — https://medlineplus.gov/flu.html
+- MED-0893 — https://medlineplus.gov/fractures.html
+- MED-0894 — https://medlineplus.gov/gastroenteritis.html
+- MED-0918 — https://medlineplus.gov/hodgkinlymphoma.html
+- MED-0932 — https://medlineplus.gov/isletcelltransplantation.html
+- MED-0938 — https://medlineplus.gov/ldlthebadcholesterol.html
+- MED-0943 — https://medlineplus.gov/lewybodydementia.html
+- MED-0944 — https://medlineplus.gov/lungcancer.html
+- MED-0953 — https://medlineplus.gov/multiplesclerosis.html
+- MED-0957 — https://medlineplus.gov/myastheniagravis.html
+- MED-0973 — https://medlineplus.gov/personalitydisorders.html
+- MED-0978 — https://medlineplus.gov/posttraumaticstressdisorder.html
+- MED-0989 — https://medlineplus.gov/radiationtherapy.html
+- MED-0993 — https://medlineplus.gov/respiratoryfailure.html
+- MED-1008 — https://medlineplus.gov/stroke.html
+- MED-1009 — https://medlineplus.gov/strokerehabilitation.html
+- MED-1013 — https://medlineplus.gov/teendepression.html
+- MED-1023 — https://medlineplus.gov/vasculardiseases.html
+- MED-1026 — https://medlineplus.gov/whoopingcough.html
+- MED-1121 — https://pmc.ncbi.nlm.nih.gov/articles/PMC5762735/
+- MED-1123 — https://pmc.ncbi.nlm.nih.gov/articles/PMC5853198/
+- MED-1124 — https://pmc.ncbi.nlm.nih.gov/articles/PMC8748844/
+- MED-1230 — https://www.data.go.kr/data/15144293/fileData.do
+- MED-1233 — https://www.data.go.kr/data/3051778/fileData.do
+- MED-1420 — https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000285724
+- MED-1445 — https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000283320&part=byul6-pharmacy
+- MED-2036 — https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000283320&part=byl4-2-dialysis
+- MED-2037 — https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000283320&part=byl4-2-epilepsy
+- MED-2038 — https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000283320&part=byl4-2-psychosis
+- MED-2125 — https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=2201&bbsId=1028&nttSn=1292244&part=nttSn1292244
+- MED-2126 — https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=2201&bbsId=1028&nttSn=1348212&part=nttSn1348212
+- MED-2127 — https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=2201&bbsId=1028&nttSn=1351098&part=nttSn1351098
+- MED-2128 — https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=2201&bbsId=1028&nttSn=1347979&part=nttSn1347979
+- MED-2129 — https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=2201&bbsId=1028&nttSn=93959&part=nttSn93959
+- MED-2130 — https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=2201&bbsId=1028&nttSn=1339801&part=nttSn1339801
+- MED-2131 — https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=2201&bbsId=1028&nttSn=1347332&part=nttSn1347332
+- MED-2201 — https://www.kihasa.re.kr/news/event/view?seq=76736
+- MED-2327 — https://fine.fss.or.kr/fine/main/contents.do?menuNo=900209&part=inherit-guide
 
-## 접속 3회 이상 연속 실패 (352건)
+## 접속 3회 이상 연속 실패 (354건)
 
 - MED-0010 — 26회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-11-30, 7일마다 재시도) — https://www.nhis.or.kr/renewal_popup/poster/20260608_poster_longdesc_1.html
 - MED-0014 — 10회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-30, 7일마다 재시도) — https://www.hira.or.kr/bbsDummy.do?brdBltNo=45666&brdScnBltNo=4&pgmid=HIRAA030023080000
@@ -126,10 +95,7 @@
 - MED-0157 — 26회 — URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl (마지막 시도 2026-11-30, 7일마다 재시도) — https://www.seoulhp.com/seoul/cmmn/file/fileDown.do?atchFileId=79e740a49bff47a1aa20365c7d80153f&fileSn=4&menuNo=100136
 - MED-0167 — 7회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-12-01, 7일마다 재시도) — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=18847&chapter=2
 - MED-0168 — 7회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-12-01, 7일마다 재시도) — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=18847&chapter=3
-- MED-0170 — 3회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-11-26, 7일마다 재시도) — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=18847&chapter=7
-- MED-0174 — 3회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-11-26, 7일마다 재시도) — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=10288
-- MED-0176 — 3회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-11-26, 7일마다 재시도) — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=18575
-- MED-0185 — 3회 — URLError: <urlopen error timed out> (마지막 시도 2026-11-26, 7일마다 재시도) — https://ksn.or.kr/bbs/skin/publication/download.php?code=guideline_k&number=2303
+- MED-0169 — 4회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-12-02, 7일마다 재시도) — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=18847&chapter=4-6
 - MED-0186 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1187&cate=A
 - MED-0187 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1132&cate=A
 - MED-0188 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1175&cate=A
@@ -201,7 +167,6 @@
 - MED-0256 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.gastrokorea.org/bbs2/index.php?code=guide2&number=2016&mode=view
 - MED-0257 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.gastrokorea.org/bbs2/index.php?code=guide2&number=2006&mode=view
 - MED-0258 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.gastrokorea.org/bbs2/index.php?code=guide2&number=2005&mode=view
-- MED-0259 — 3회 — URLError: <urlopen error timed out> (마지막 시도 2026-11-26, 7일마다 재시도) — https://www.cancer.go.kr/lay1/S1T289C848/contents.do
 - MED-0476 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.gastrokorea.org/bbs2/index.php?code=guide2&number=2395&mode=view
 - MED-0482 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.gastrokorea.org/bbs2/index.php?code=guide2&number=2019&mode=view
 - MED-0483 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=56&cate=A
@@ -253,6 +218,8 @@
 - MED-1259 — 7회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-01, 7일마다 재시도) — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=8&apndBrdTyNo=5&apndBltNo=487&part=breast
 - MED-1260 — 7회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-01, 7일마다 재시도) — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=8&apndBrdTyNo=5&apndBltNo=487&part=liver
 - MED-1261 — 7회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-01, 7일마다 재시도) — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=8&apndBrdTyNo=5&apndBltNo=487&part=thyroid
+- MED-1262 — 7회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-02, 7일마다 재시도) — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=8&apndBrdTyNo=5&apndBltNo=487&part=prostate
+- MED-1263 — 7회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-02, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20250201&sno=6&mtgMtrRegSno=0005&part=xgeva
 - MED-1291 — 20회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-11-30, 7일마다 재시도) — https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=10849366&attachNo=369449&part=rare-neuro
 - MED-1292 — 20회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-11-30, 7일마다 재시도) — https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=10849366&attachNo=369449&part=rare-immune
 - MED-1317 — 5회 — HTTPError: HTTP Error 403: Forbidden (마지막 시도 2026-11-30, 7일마다 재시도) — https://www.nice.org.uk/guidance/ng28
@@ -294,15 +261,14 @@
 - MED-1388 — 6회 — HTTPError: HTTP Error 403: Forbidden (마지막 시도 2026-11-30, 7일마다 재시도) — https://www.nice.org.uk/guidance/ng211
 - MED-1389 — 10회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-30, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20240730&sno=4&mtgMtrRegSno=0006&part=mri
 - MED-1390 — 10회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-30, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20230701&sno=1&mtgMtrRegSno=0001&part=ultrasound
+- MED-1391 — 7회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-02, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20260701&sno=4&mtgMtrRegSno=0001&part=manualtherapy
 - MED-1392 — 10회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-30, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20151029&sno=2&mtgMtrRegSno=0001&part=eswl
 - MED-1393 — 11회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-30, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20110124&sno=2&mtgMtrRegSno=0008&part=varicose
-- MED-1397 — 3회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-11-26, 7일마다 재시도) — https://ksn.or.kr/bbs/skin/publication/download.php?code=g_guideline&number=2293
 - MED-1398 — 3회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-11-29, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1186&cate=A
 - MED-1401 — 20회 — UnicodeEncodeError: 'ascii' codec can't encode characters in position 25-30: ordinal not in range(12 (마지막 시도 2026-11-30, 7일마다 재시도) — https://cdn.medsoft.co.kr/309/data/recom/11/11차진료권고안.pdf
 - MED-1417 — 10회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-30, 7일마다 재시도) — https://www.hira.or.kr/ebooksc/2026/02/BZ202602273023260.pdf?part=nonpay-procedures
 - MED-1418 — 10회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-30, 7일마다 재시도) — https://www.hira.or.kr/ebooksc/2026/02/BZ202602273023260.pdf?part=cataract-drg
 - MED-1419 — 10회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-30, 7일마다 재시도) — https://www.hira.or.kr/ebooksc/2026/02/BZ202602273023260.pdf?part=highcost-nonpay
-- MED-1433 — 3회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-26, 7일마다 재시도) — https://www.hira.or.kr/ebooksc/2026/08/BZ202608113877543.pdf
 - MED-1434 — 10회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-30, 7일마다 재시도) — https://www.hira.or.kr/ebooksc/2026/02/BZ202602273023260.pdf?part=ltc-hospital
 - MED-1435 — 10회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-30, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20210114&sno=3&mtgMtrRegSno=0001&part=chuna
 - MED-1436 — 10회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-30, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20210701&sno=9&mtgMtrRegSno=0001&part=fdgpet
@@ -359,9 +325,9 @@
 - MED-1577 — 10회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-30, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=C50
 - MED-1578 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-30, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=C73
 - MED-1579 — 10회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-30, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=C22
+- MED-1580 — 7회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-02, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=C25
 - MED-1581 — 6회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-01, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=C61
 - MED-1582 — 6회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-01, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=I63
-- MED-1583 — 3회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-26, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=I21
 - MED-1584 — 7회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-30, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=F00-F01-F03-G30
 - MED-1598 — 10회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-30, 7일마다 재시도) — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=ward-ABZ01-02
 - MED-1599 — 10회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-30, 7일마다 재시도) — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=msk-MX122-SZ084-MY142-143
@@ -420,6 +386,7 @@
 - MED-1995 — 10회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-30, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20130901&sno=1&mtgMtrRegSno=0433&part=zoster-antiviral
 - MED-1996 — 10회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-30, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20190901&sno=6&mtgMtrRegSno=0013&part=phn-pregabalin-gabapentin
 - MED-1999 — 19회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-11-30, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=skin-cancer-registration
+- MED-2000 — 7회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-02, 7일마다 재시도) — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=7&apndBrdTyNo=5&apndBltNo=487&part=melanoma
 - MED-2001 — 10회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-30, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20261001&sno=2&mtgMtrRegSno=0001&part=ruxolitinib-gvhd
 - MED-2002 — 10회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-30, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20261001&sno=2&mtgMtrRegSno=0002&part=cinnamon-gastritis
 - MED-2003 — 10회 — TimeoutError: The read operation timed out (마지막 시도 2026-11-30, 7일마다 재시도) — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=dental-crown-UW607-613-UZ001
@@ -438,12 +405,16 @@
 - MED-2303 — 3회 — URLError: <urlopen error [Errno -3] Temporary failure in name resolution> (마지막 시도 2026-11-29, 7일마다 재시도) — https://consumer.knia.or.kr/disclosure/item/01.do?part=2026q3
 - MED-2304 — 3회 — URLError: <urlopen error [Errno -3] Temporary failure in name resolution> (마지막 시도 2026-11-29, 7일마다 재시도) — https://consumer.knia.or.kr/disclosure/item/09.do?part=2026q3
 - MED-2334 — 3회 — URLError: <urlopen error [Errno -3] Temporary failure in name resolution> (마지막 시도 2026-11-29, 7일마다 재시도) — https://kpub.knia.or.kr/etcDisc/cardPayment/cardPaymentIdx.do
-- MED-0169 — 4회 — TimeoutError: 총 20초 초과 — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=18847&chapter=4-6
-- MED-1262 — 7회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=8&apndBrdTyNo=5&apndBltNo=487&part=prostate
-- MED-1263 — 7회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20250201&sno=6&mtgMtrRegSno=0005&part=xgeva
-- MED-1391 — 7회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20260701&sno=4&mtgMtrRegSno=0001&part=manualtherapy
-- MED-1580 — 7회 — TimeoutError: The read operation timed out — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=C25
-- MED-2000 — 7회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=7&apndBrdTyNo=5&apndBltNo=487&part=melanoma
+- MED-0170 — 4회 — TimeoutError: 총 20초 초과 — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=18847&chapter=7
+- MED-0174 — 4회 — TimeoutError: 총 20초 초과 — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=10288
+- MED-0176 — 4회 — TimeoutError: 총 20초 초과 — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=18575
+- MED-1397 — 4회 — TimeoutError: 총 20초 초과 — https://ksn.or.kr/bbs/skin/publication/download.php?code=g_guideline&number=2293
+- MED-1433 — 4회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/ebooksc/2026/08/BZ202608113877543.pdf
+- MED-1446 — 3회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/ebooksc/2026/02/BZ202602273023260.pdf?part=ward-fee
+- MED-1583 — 4회 — TimeoutError: The read operation timed out — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=I21
+- MED-1675 — 3회 — TimeoutError: The read operation timed out — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=E11-E14
+- MED-1745 — 3회 — TimeoutError: The read operation timed out — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=N18
+- MED-1994 — 3회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=zoster-vaccine-3Z52003
 
 ## 재확인 기한 도래·30일 이내 (55건)
 
@@ -503,19 +474,20 @@
 - 2026-12-31 MED-2033 [verified] 국민 간병 부담 완화 위한 입원서비스 정책 로드맵 논의 착수 — 간호·간병통합서비스 제도 혁신 협의체(보건복지부 보도참고자료, 2026-09-30)
 - 2026-12-31 MED-2301 [verified] 국민건강보험공단 공지 「2026년도 보험료율 기준 안내」(2025-12-26 등록) — 2026년 외국인 지역가입자 평균보험료 158,630원(전년 대비 3.80% 인상), 직장 보험료율 7.19%·재산 점수당 211.5원·장기요양보험료율 0.9448%; 공단 「재외국민 및 외국인 지역보험료 부과기준」 화면 — 산정액이 전년도 11월 말 전체 평균보험료보다 적으면 다음 해 1~12월에 평균보험료 부과, 영주(F-5)·결혼이민(F-6)은 내국인 기준, 유학생 50%·종교·인도적체류 30% 경감(소득 연 360만 원·과표재산 1억3,500만 원 이하)
 
-## PubMed 신규 가이드라인·RCT·메타분석 (2026-12-01 이후)
+## PubMed 신규 가이드라인·RCT·메타분석 (2026-12-02 이후)
 
-**위암**
-- Diagnostic Performance of Deep Learning Algorithms for Gastric Cancer: Systematic Review and Meta-Analysis. (2026 Nov 30) https://pubmed.ncbi.nlm.nih.gov/43116817/
+**대장암**
+- [Guidelines for the surgical management of low rectal cancer (2026 edition)]. (2026 Nov 25) https://pubmed.ncbi.nlm.nih.gov/43126604/
 **폐암**
+- Artificial Intelligence-Assisted Lung Tumor Detection: Systematic Review and Meta-Analysis. (2026 Dec 2) https://pubmed.ncbi.nlm.nih.gov/43125592/
 - MDM2 GENOMICS AND IMMUNE DYNAMICS IN LUNG CANCER: A BRIEF COMPUTATIONAL ANALYSIS. (2026 Dec 1) https://pubmed.ncbi.nlm.nih.gov/43122444/
 - Targeted agents combined with immune checkpoint inhibitors in advanced non-small cell lung cancer: a systematic review and externally anchored Bayesian network meta-analysis. (2026 Sep 10) https://pubmed.ncbi.nlm.nih.gov/43120418/
-- Risk prediction models for immune-related adverse events in patients with non-small cell lung cancer: a systematic review and meta-analysis. (2026 Aug 25) https://pubmed.ncbi.nlm.nih.gov/43114298/
 **유방암**
 - External Validation of the Memorial Sloan Kettering Cancer Center Nomogram for Predicting Sentinel Lymph Node Status in Early Breast Cancer: Systematic Review and Meta-Analysis. (2026 Dec 2) https://pubmed.ncbi.nlm.nih.gov/43123128/
-- Effects of Mind-Body Medicine on endocrine therapy-related side effects in women with breast cancer: a randomized controlled trial. (2026 Dec 1) https://pubmed.ncbi.nlm.nih.gov/43113798/
 **전립선암**
-- Defining the position of stereotactic body radiotherapy in the management of oligometastatic prostate cancer: a meta‑analysis of randomized controlled trials. (2026 Dec 1) https://pubmed.ncbi.nlm.nih.gov/43114531/
+- Thermal avoidance versus energy use at the prostatic pedicle and neurovascular bundle during nerve-sparing robot-assisted radical prostatectomy: a systematic review and meta-analysis. (2026 Dec 3) https://pubmed.ncbi.nlm.nih.gov/43127092/
+**췌장암**
+- Oral contraceptive and menopausal hormone therapy use and risk of pancreatic cancer: a systematic review, meta-analysis, and dose-response analysis. (2026 Sep 12) https://pubmed.ncbi.nlm.nih.gov/43127391/
 
 ## 아직 감시하지 않는 것
 
