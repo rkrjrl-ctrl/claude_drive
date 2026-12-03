@@ -1,147 +1,6 @@
 {
-"updated": "2026-12-03T10:06+09:00",
+"updated": "2026-12-03T11:06+09:00",
 "items": [
-{
-"kind": "gov",
-"link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156790681",
-"t": "2026-11-25T11:06+09:00",
-"tok": [
-"1조",
-"달러의",
-"빛나는",
-"소비재",
-"수출",
-"조연"
-]
-},
-{
-"kind": "gov",
-"link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156790678",
-"t": "2026-11-25T11:06+09:00",
-"tok": [
-"1조",
-"공공조달이",
-"달러",
-"달성",
-"대한민국",
-"성장",
-"수출",
-"이어간다"
-]
-},
-{
-"kind": "단독",
-"link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFByN3ViMEJidEdONkQ5eEdpOXBFNEdIVkdzVDRtN2I1VFdaV2hZR0ZjbmJhR0hhSFVnNGxoTGFldFBlblNVYUxVcVNRRnRFZ0xLZmtOMG9FamhmUFB5WFZCdG9MSnZqbW1vbGF6THBkbmM4OWpReEI0?oc=5",
-"t": "2026-11-25T11:06+09:00",
-"tok": [
-"3D",
-"DDR5",
-"D램",
-"SK하이닉스",
-"걸음",
-"공개",
-"본딩",
-"예정",
-"적용",
-"퓨전"
-]
-},
-{
-"kind": "단독",
-"link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1hNnd6bVhiVm5FZnFCd2pKWEMxckREN1BLVXl6ZVhNUVNzLXFfZW9xNGd5ZU1BY3V6VVVkX0FGNmN6dXhLbkJPQ1lWS2hiSnNPd2pMOVFMS0RkYUdkX053S0hqeU5ud2dWY3BJR1VxdmM?oc=5",
-"t": "2026-11-25T11:06+09:00",
-"tok": [
-"5년",
-"Stop",
-"공매도",
-"만에",
-"손질",
-"재시동",
-"정조준",
-"제도",
-"한투연"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ueVdrdkhFMndzMWhQOFZDM1ZRQWJIMlN3Mi1MY0tjdkl2VnU1MTZIZ1Nla3lGUE1MbXpQRGh1MERMUEszOVJGRGw5VE5tb2lTalJWaFhEeVNFaFQ1V2tnVmc4aW5vOFA1V3RxdNIBcEFVX3lxTE1rekpoMDBSWWdYeFZ6SkVVQWItdUFxbnBndU1WRUZ4a2VUa1ZSX0tzaVRfOEg0SXMwT2tMaVI4M2ZtNFpzWDljSTBVMFB0QmhfNlZSdUU1MS1VSTQyeGQ1Sk1fX3AtWkZGN1FkTm1NcU0?oc=5",
-"t": "2026-11-25T11:06+09:00",
-"tok": [
-"1명",
-"3명",
-"40대",
-"고객",
-"녹내장",
-"삼성화재",
-"실손보험금",
-"이하",
-"지급"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1UMDlqaFN2Uk9hVlhNbnZJcWNZY1FabnpSUXp4Mko4M1p6RUdOZ1Jzc2hiMEVBaXBLSVVvZzVnUGg1WVY2bzRsdUJ2aVpRRi04TUE?oc=5",
-"t": "2026-11-25T11:06+09:00",
-"tok": [
-"68세",
-"국민연금",
-"그어",
-"보건복지부",
-"사실",
-"수급연령",
-"수령설",
-"아냐",
-"장관",
-"정은경",
-"조정"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4446439",
-"t": "2026-11-25T11:06+09:00",
-"tok": [
-"13",
-"18세",
-"내달부터",
-"대중교통비",
-"모두의카드",
-"청소년도",
-"환급"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9HOWRfRXotU0VuUTFUOVlDeTFrUzlHQWZGREtWTHNjZmNjOWpOdjZES2dNN19VZmhUc0xnUTJyMlNhUFBSbG51ZEtmZDItQVFjQUptUHNNSGNWQjM0U0x4Uw?oc=5",
-"t": "2026-11-25T11:06+09:00",
-"tok": [
-"신청",
-"임차인",
-"전세사기",
-"전주시",
-"접수",
-"주거비",
-"지원",
-"피해"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9kdlFNRzUxSjVxbzh6UC1Wc2tnRVZzYTVTdjBmRElZUmx5bEdFV3hqSXNiTERuNFc0V3pId0dGMzVOemRGNWJEX3VfQldZLUk2LVN3S3djMUZQX3c3ZGJxWDRRMC0?oc=5",
-"t": "2026-11-25T11:06+09:00",
-"tok": [
-"깎고",
-"나경원",
-"논란",
-"도입",
-"발전사가",
-"부담",
-"전기요금",
-"정부가",
-"지역별",
-"한계가격제"
-]
-},
 {
 "kind": "gov",
 "link": "https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11066953&menuNo=200691",
@@ -12196,6 +12055,58 @@
 "에드워즈라이프사이언시스코리아",
 "울트라",
 "적용"
+]
+},
+{
+"kind": "단독",
+"link": "https://view.asiae.co.kr/article/2026120309215344453",
+"t": "2026-12-03T11:06+09:00",
+"tok": [
+"Next",
+"Why",
+"공급망도",
+"긴급회의",
+"로봇",
+"반도체",
+"수출통제에",
+"이어",
+"정부",
+"흔든다"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA2aUtQVmFKTFhsSHZZVmVGdy12NjVPRnVPNUtJVmVQY2dVbXBWblFMNzRQR3lLNzZhaXYwX1dZcGM5c1hlelViTk90bEdVREpNWFJQRjBkVTRwQTF4b2RVaElkRjk5YmhiS2c?oc=5",
+"t": "2026-12-03T11:06+09:00",
+"tok": [
+"1위",
+"2026",
+"NH투자증권",
+"교보생명",
+"발표",
+"업권별",
+"퇴직연금사업자",
+"평가",
+"하나은행"
+]
+},
+{
+"kind": "주목",
+"link": "https://view.asiae.co.kr/article/2026120218030690375",
+"t": "2026-12-03T11:06+09:00",
+"tok": [
+"30억짜리",
+"35억원",
+"계약",
+"과태료",
+"국토부",
+"띄우기",
+"손질",
+"솜방망이",
+"아파트",
+"집값",
+"착수",
+"취소"
 ]
 }
 ]
