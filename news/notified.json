@@ -1,309 +1,6 @@
 {
-"updated": "2026-12-03T09:06+09:00",
+"updated": "2026-12-03T10:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://biz.chosun.com/stock/stock_general/2026/11/25/6QJDVTRQFVC73PAW56UQXBGMHI/",
-"t": "2026-11-25T10:06+09:00",
-"tok": [
-"사그라들자",
-"젠슨",
-"출발",
-"코스피",
-"하락",
-"효과"
-],
-"m": 1,
-"g": "https://biz.chosun.com/stock/stock_general/2026/11/25/6QJDVTRQFVC73PAW56UQXBGMHI/"
-},
-{
-"kind": "속보",
-"link": "https://www.yna.co.kr/view/AKR20261125035900008",
-"t": "2026-11-25T10:06+09:00",
-"tok": [
-"5천피",
-"급락",
-"만에",
-"반납",
-"장중",
-"출발",
-"코스피",
-"하루"
-],
-"m": 1,
-"g": "https://biz.chosun.com/stock/stock_general/2026/11/25/6QJDVTRQFVC73PAW56UQXBGMHI/"
-},
-{
-"kind": "속보",
-"link": "https://www.khan.co.kr/article/202611250907001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-"t": "2026-11-25T10:06+09:00",
-"tok": [
-"4809",
-"개장",
-"급락한",
-"반짝",
-"젠슨",
-"코스피",
-"했나",
-"효과"
-],
-"m": 1,
-"g": "https://biz.chosun.com/stock/stock_general/2026/11/25/6QJDVTRQFVC73PAW56UQXBGMHI/"
-},
-{
-"kind": "속보",
-"link": "https://www.mt.co.kr/stock/2026/11/25/2026112509061792147",
-"t": "2026-11-25T10:06+09:00",
-"tok": [
-"4800",
-"매도",
-"사이드카",
-"지수",
-"코스피",
-"하회"
-],
-"m": 1,
-"g": "https://biz.chosun.com/stock/stock_general/2026/11/25/6QJDVTRQFVC73PAW56UQXBGMHI/"
-},
-{
-"kind": "속보",
-"link": "https://www.yna.co.kr/view/AKR20261125038300008",
-"t": "2026-11-25T10:06+09:00",
-"tok": [
-"낙폭",
-"대로",
-"매도",
-"발동",
-"사이드카",
-"코스피",
-"확대"
-],
-"m": 1,
-"g": "https://biz.chosun.com/stock/stock_general/2026/11/25/6QJDVTRQFVC73PAW56UQXBGMHI/"
-},
-{
-"kind": "속보",
-"link": "https://www.newsis.com/view/NISX20261125_0003881973",
-"t": "2026-11-25T10:06+09:00",
-"tok": [
-"급락",
-"매도",
-"발동",
-"사이드카",
-"초반",
-"코스피"
-],
-"m": 1,
-"g": "https://biz.chosun.com/stock/stock_general/2026/11/25/6QJDVTRQFVC73PAW56UQXBGMHI/"
-},
-{
-"kind": "속보",
-"link": "https://view.asiae.co.kr/article/2026112509094085547",
-"t": "2026-11-25T10:06+09:00",
-"tok": [
-"4700선",
-"매도사이드카",
-"발동",
-"코스피"
-],
-"g": "https://view.asiae.co.kr/article/2026112509094085547"
-},
-{
-"kind": "속보",
-"link": "https://www.hankyung.com/article/2026112585406",
-"t": "2026-11-25T10:06+09:00",
-"tok": [
-"낙폭",
-"대로",
-"매도",
-"발동",
-"사이드카",
-"코스피",
-"확대"
-],
-"m": 1,
-"g": "https://biz.chosun.com/stock/stock_general/2026/11/25/6QJDVTRQFVC73PAW56UQXBGMHI/"
-},
-{
-"kind": "속보",
-"link": "https://www.fnnews.com/news/202611250910208005",
-"t": "2026-11-25T10:06+09:00",
-"tok": [
-"4800",
-"매도",
-"사이드카",
-"아래로",
-"지수",
-"코스피"
-],
-"g": "https://www.fnnews.com/news/202611250910208005"
-},
-{
-"kind": "속보",
-"link": "https://www.donga.com/news/Economy/article/all/20261125/135085503/1",
-"t": "2026-11-25T10:06+09:00",
-"tok": [
-"5000선",
-"급락",
-"매도",
-"반납",
-"발동",
-"사이드카",
-"코스피"
-],
-"m": 1,
-"g": "https://biz.chosun.com/stock/stock_general/2026/11/25/6QJDVTRQFVC73PAW56UQXBGMHI/"
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXOHhubUZPdXU2NUxma3RpOUR4M0ZhSUpmV2QtQUo2Y2ZTMzZZNEVPS3BCaVFFZTh2a2hlbXI0SVFHUFZYVWpGMVU5UDY1MUJ1d1pGY001X20wMF9meC1XMF8xbnRnT3AtY1ljNA?oc=5",
-"t": "2026-11-25T10:06+09:00",
-"tok": [
-"62번째",
-"급락",
-"매도",
-"매수",
-"사이드카",
-"어제는",
-"오늘은",
-"코스피"
-],
-"m": 1,
-"g": "https://biz.chosun.com/stock/stock_general/2026/11/25/6QJDVTRQFVC73PAW56UQXBGMHI/"
-},
-{
-"kind": "속보",
-"link": "https://www.nocutnews.co.kr/news/6612145",
-"t": "2026-11-25T10:06+09:00",
-"tok": [
-"급락에",
-"매도",
-"발동",
-"사이드카",
-"젠슨",
-"코스피",
-"효과"
-],
-"m": 1,
-"g": "https://biz.chosun.com/stock/stock_general/2026/11/25/6QJDVTRQFVC73PAW56UQXBGMHI/"
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9LUlE1aWF4TklmNk9wZlVDb0ZOVGhSR1FkQ0pjTWR1VVk1ajhhYk9Bc0FXTWdPQjBDM2tfNldEU05vSFJyOTZybXVtQU1YWWFiSlhCNGw2ZXdkVnB2R3I0ejBMQ0haVXRZRzVCYw?oc=5",
-"t": "2026-11-25T10:06+09:00",
-"tok": [
-"9월",
-"감소",
-"누적",
-"보험사",
-"생보",
-"손보",
-"순익"
-]
-},
-{
-"kind": "주목",
-"link": "https://www.fnnews.com/news/202611250837195963",
-"t": "2026-11-25T10:06+09:00",
-"tok": [
-"10조",
-"15",
-"3분기",
-"누적",
-"늘었는데",
-"돌파",
-"보험료",
-"보험사",
-"수입",
-"순익",
-"순익은",
-"줄어"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5kZmIzN3ZCRFktRHA0MFRmWlduWGRxZHR4WG9jeGdOaC15cHFfOGZkZXN0OU5sN0RSbEVSYkhGcng4ZDdFT2huMHRTMFdhMXNINHVEVi1OSHVVZ0RGYTJZNWRYelk?oc=5",
-"t": "2026-11-25T10:06+09:00",
-"tok": [
-"FESTA",
-"IRP",
-"삼성증권",
-"시즌",
-"연금저축",
-"연말정산",
-"이벤트",
-"절세",
-"진행"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8zUW9GUGZSQnJiSWsyQ3JPRVFnVUwyQjlTNGtkUjFHZ3lWOHlfcEtoUUZfbjE1SDRQTjg5RklncjF0U0t0SmxfRzRNdWxJUU5zWklwR1ZLaGU0UnB5RDVDVVNhWmVZdFYzZG5yVzNB?oc=5",
-"t": "2026-11-25T10:06+09:00",
-"tok": [
-"15조원",
-"31",
-"3배",
-"91",
-"공매도",
-"급등에",
-"상품",
-"손실",
-"엔비디아",
-"인버스",
-"투자자",
-"폭락"
-]
-},
-{
-"kind": "주목",
-"link": "https://www.newsis.com/view/NISX20261125_0003882264",
-"t": "2026-11-25T10:06+09:00",
-"tok": [
-"1천만원",
-"개인정보",
-"고객에",
-"금융사기땐",
-"무상",
-"보상",
-"보안서비스",
-"유출",
-"제공",
-"최대",
-"한전"
-]
-},
-{
-"kind": "주목",
-"link": "https://biz.chosun.com/it-science/ict/2026/11/25/IW67XOKERZHKNAFGEQFNRRM4UA/",
-"t": "2026-11-25T10:06+09:00",
-"tok": [
-"LG유플러스",
-"가족에게",
-"감지하면",
-"문자로",
-"보이스피싱",
-"알린다",
-"익시오"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5TMnpvUkxkdl9vVTRlWWVrRndwSDVHOFhvblB2M0FqRGFrSmpKbjdGZmJZb01Ycnc0RFZtNW9DclVhYXllbVJLekV5ZWxNZnkxZDlzNzd3TEJNNjBfNzdJaVNZam1yeUFqaXdfTmlsX2hSVG_SAXdBVV95cUxNQ01uMFFPNVFvMGhPWlZiVTFXQ21YMFpLaFBqRTJwT25CejRkeDJsQnhOYlBRczFMM0ZQdDMxc2lVWEVJWDN0SUR5V3VfbmhfSDBhdnhSN2pCMGJEUDRjY0Rrc3NxTllSdWhyRUR5bEJBY2wyM08tcw?oc=5",
-"t": "2026-11-25T10:06+09:00",
-"tok": [
-"LG유플러스",
-"가족",
-"고령층",
-"도입",
-"보이스피싱",
-"보호",
-"알리미",
-"예방",
-"익시오에",
-"피해"
-]
-},
 {
 "kind": "gov",
 "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156790681",
@@ -12456,6 +12153,50 @@
 ],
 "m": 1,
 "g": "https://www.newsis.com/view/NISX20261203_0003893609"
+},
+{
+"kind": "단독",
+"link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE93Y2poMG00RHhfWHBsTTZkc0JnbDBXeDlJcFpyVFVaRTlUWXlVWTYzdkdqRldKejhiSEEtd19qRkVxRGZtOWhsQktFUzR0VTdqVklnbjQxV0ltYm5nbDRGdXlPQQ?oc=5",
+"t": "2026-12-03T10:06+09:00",
+"tok": [
+"BNB체인",
+"BPN과",
+"스테이블코인",
+"우리은행",
+"착수",
+"테스트",
+"해외송금",
+"협력"
+]
+},
+{
+"kind": "주목",
+"link": "https://www.edaily.co.kr/News/Read?newsId=02328806645674912",
+"t": "2026-12-03T10:06+09:00",
+"tok": [
+"21억원",
+"96명에",
+"국민연금",
+"성과급",
+"얼마길래",
+"연내",
+"지급",
+"직원"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBaUnpUWkxTb3B6bXJDVDVfRklyakl1aEs4Z0lBYTE0endLcTBZUkg1RE1BOHhWYU1vWXZFVFQxWTM0akJPZkNJQ2I5b0s4Rnh2cEpFX2g5TkNsdmdRSFBfOFRETGtyYURWNm5kOA?oc=5",
+"t": "2026-12-03T10:06+09:00",
+"tok": [
+"건강보험",
+"급여",
+"레질리아",
+"사피엔",
+"에드워즈라이프사이언시스코리아",
+"울트라",
+"적용"
+]
 }
 ]
 }
