@@ -1,106 +1,6 @@
 {
-"updated": "2026-12-03T11:06+09:00",
+"updated": "2026-12-03T12:06+09:00",
 "items": [
-{
-"kind": "gov",
-"link": "https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11066953&menuNo=200691",
-"t": "2026-11-25T12:06+09:00",
-"tok": [
-"10월",
-"2026년",
-"가중평균금리",
-"금융기관"
-]
-},
-{
-"kind": "단독",
-"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAwRkhyUjFGeWhBZUhIOHFlOE5kWUZuQzE3NGl2c3NCNHdJS0c2LXNTdHI2VFM2SnRjOG9uMkxjdV9QVWJoRFltLV9jS3pLVHVYRUFmZUVvMFpwX3FzQXJsZ2RKekJSRGtq?oc=5",
-"t": "2026-11-25T12:06+09:00",
-"tok": [
-"건보",
-"격리치료",
-"기준도",
-"바뀌었다",
-"방역",
-"빗장",
-"엠폭스",
-"풀자"
-]
-},
-{
-"kind": "단독",
-"link": "https://www.econovill.com/news/articleView.html?idxno=758448",
-"t": "2026-11-25T12:06+09:00",
-"tok": [
-"공모주",
-"신한",
-"앤트로픽",
-"한투운용",
-"확보"
-]
-},
-{
-"kind": "주목",
-"link": "https://www.insjournal.co.kr/news/articleView.html?idxno=34078",
-"t": "2026-11-25T12:06+09:00",
-"tok": [
-"28",
-"6조원",
-"8823억원",
-"감소",
-"늘었지만",
-"보험료",
-"생보",
-"성적표",
-"손보",
-"수입",
-"순이익",
-"엇갈린"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0wUzR1eHNTakhUZFVmWEY3V29rZkRDN1IzSTJXM0dtZVk0dlhyZEQ5Q2g1amt3SFYyaHREWmRvcW84WWlqWm1BS3drbFQ3V0JZOFpSN1dLYko4WTNUYzFsLUItTTRrOWdj?oc=5",
-"t": "2026-11-25T12:06+09:00",
-"tok": [
-"68세로",
-"국민연금",
-"늦춰진다",
-"복지부",
-"사실",
-"수령나이",
-"아냐"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE55QUgtekpMUmtETW15YUNlTXJ6aEcxbjBmVDdWSVVlX3lfS2NfbXhwc0Mwc1FLVTdwSG1rZ3BaRnNNZkZVWVBYN0JaNFNxYkU?oc=5",
-"t": "2026-11-25T12:06+09:00",
-"tok": [
-"3분의",
-"보증금",
-"신청방법",
-"전세사기",
-"지원",
-"최소보장제",
-"피해자"
-]
-},
-{
-"kind": "주목",
-"link": "https://biz.chosun.com/industry/business-venture/2026/11/25/RWXOLXJRAFFHDPDDMUL7NLJX7Q/",
-"t": "2026-11-25T12:06+09:00",
-"tok": [
-"10곳",
-"8곳",
-"선호",
-"연장보다",
-"재고용",
-"정년",
-"중소기업",
-"퇴직"
-]
-},
 {
 "kind": "gov",
 "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156790705",
@@ -12107,6 +12007,139 @@
 "집값",
 "착수",
 "취소"
+]
+},
+{
+"kind": "gov",
+"link": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250314&menuNo=200218&pageIndex=1",
+"t": "2026-12-03T12:06+09:00",
+"tok": [
+"IRP",
+"개설방식에",
+"달라질",
+"따라",
+"수수료가",
+"있습니다",
+"퇴직연금"
+]
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQa2g2dlhYb3dWR3ZUendiTndKYlY0X1VITko3V2RSRkNJbTdZa0t6SGJoYWNHZDBVY1d0bE5MOU05T0JYZl9pZHRwQ3hqR29zR2RqbzNWakxyb1VFVEVXS0VMWWxFck9iM0ppSmNCamotaXpDUUlYY1BEM0hfR19EMA?oc=5",
+"t": "2026-12-03T12:06+09:00",
+"tok": [
+"5390선",
+"6거래일",
+"등락",
+"상승",
+"연속",
+"오른",
+"코스피"
+],
+"m": 1,
+"g": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQa2g2dlhYb3dWR3ZUendiTndKYlY0X1VITko3V2RSRkNJbTdZa0t6SGJoYWNHZDBVY1d0bE5MOU05T0JYZl9pZHRwQ3hqR29zR2RqbzNWakxyb1VFVEVXS0VMWWxFck9iM0ppSmNCamotaXpDUUlYY1BEM0hfR19EMA?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://www.mt.co.kr/society/2026/12/03/2026120310555922890",
+"t": "2026-12-03T12:06+09:00",
+"tok": [
+"김건희",
+"대법원",
+"디올백",
+"목걸이",
+"수수",
+"인정",
+"혐의"
+],
+"g": "https://www.mt.co.kr/society/2026/12/03/2026120310555922890"
+},
+{
+"kind": "단독",
+"link": "https://www.econovill.com/news/articleView.html?idxno=759365",
+"t": "2026-12-03T12:06+09:00",
+"tok": [
+"KDX",
+"금감원",
+"나선다",
+"현장검사"
+]
+},
+{
+"kind": "단독",
+"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1aeWpTbWNHX1pHbUJDMGQyZy1SOTRoSlgtb2RadVZaVVZKT2JVclV0UWUtd1hFalZySGtsXzRzVS1TUkROWWxTUGFEVmtac1VPa3h4WFpWWkU4MGY2YkpkLU1idUtVS2VRNUlz?oc=5",
+"t": "2026-12-03T12:06+09:00",
+"tok": [
+"발목",
+"보험",
+"원칙",
+"의료자문",
+"입원",
+"잡는",
+"지침에도",
+"하이푸",
+"학회"
+]
+},
+{
+"kind": "단독",
+"link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5iVmNBeGd5REtjODFmQ0JSOUlibXFFbE9tZFpDOFVRelZUdHN6WDgxNElCVWtxSGhZaUd5OExFS1FRTmRBdGF2UVl3YlNnYzZINWxaQ2k0VkowYy1uVlo5c3ZHQzg3MF9uV1hPNDZyT0c?oc=5",
+"t": "2026-12-03T12:06+09:00",
+"tok": [
+"0명",
+"10명",
+"금감원",
+"긴급점검반",
+"보험",
+"전문인력",
+"해킹"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAtbUJRWWREa0E3TTNzZHZiODRneVdCMTItRDRBbzNwSWp3bnBsclZCdDJBUFg2Qzh5aUR5S1IwWGF6SG1hM0tnTFlpQmhCMzNRbnZVQzBsWWJYMFZMUjg3aW5wdG5zZXduR1lXVnVZWQ?oc=5",
+"t": "2026-12-03T12:06+09:00",
+"tok": [
+"1위",
+"디폴트옵션",
+"상품",
+"수익률",
+"저위험",
+"전체",
+"퇴직연금",
+"한화생명"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8wVXk2UDI4QXFqcnB2ZU1yVXhJZUhPVkpwYmQtSmhVX1RRX254Q1c2OVRzem4zX3Q0bkFxTUZXd2RzTVpjVHJWb0pUS210Tk9xXzQteGQxaEpjbkU3TWQzQVIwa1pmQVBUbHh0RnlR?oc=5",
+"t": "2026-12-03T12:06+09:00",
+"tok": [
+"153조",
+"2000만",
+"내년부터",
+"복지부",
+"아이맞이지원금",
+"예산",
+"최대",
+"확정"
+]
+},
+{
+"kind": "크게",
+"link": "https://news.jtbc.co.kr/article/NB12331131",
+"t": "2026-12-03T12:06+09:00",
+"tok": [
+"213억",
+"39조원",
+"AI",
+"노동부",
+"대응에",
+"부정행위",
+"쏟는다",
+"역대",
+"예산",
+"최대"
 ]
 }
 ]
