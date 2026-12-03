@@ -1,36 +1,6 @@
 {
-"updated": "2026-12-04T04:06+09:00",
+"updated": "2026-12-04T05:07+09:00",
 "items": [
-{
-"kind": "단독",
-"link": "https://www.donga.com/news/Economy/article/all/20261126/135091976/2",
-"t": "2026-11-26T05:06+09:00",
-"tok": [
-"20",
-"AI",
-"고복지",
-"고연봉",
-"늘듯",
-"덮쳐",
-"쇼크",
-"은행권도",
-"일자리",
-"희망퇴직"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sSjdYd3VKNV9LTHNYZkpUOW01Q0ZlRUx0TW1XSWNKN2g1MlpHUDZoalBnek5PUmJPY1Bzd3pNQzBzUHRoRmkweWxsNGpxNkQ0Y2k2ekhJSV81T25iUFBuSVlZTm80anVuSzR0ZHpJTFVic0N4cXfSAWZBVV95cUxOVU8xUDZmcFFiWEI2SmJKTVNCOTE5WF9WeWV0TmxLQUhpazRmSmJzVlVoTGwtcElieWJ3cnc4NmJ0MnpTaDc2RjBYWFA1LWFrLXZESnBIclhldzlHMlpzWEJIWUtpNmc?oc=5",
-"t": "2026-11-26T05:06+09:00",
-"tok": [
-"10월",
-"78",
-"보이스피싱",
-"전북",
-"줄어",
-"피해금액"
-]
-},
 {
 "kind": "속보",
 "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5heDVHMzJycUNvNjNVWWVMMGVuWENRTm02SmhUeGJXRWczVUMxcHVtZzJXWjVSUlBvc3JJVGJGWmRaanU2YjlGOGE5cmIxUi01b2N0YjdKUm94ZlB3Z0w1bWxFZDl6VENZblh4NWI4MVNBWG4t?oc=5",
@@ -11423,6 +11393,20 @@
 "지원",
 "첫째",
 "출산"
+]
+},
+{
+"kind": "주목",
+"link": "https://www.newsis.com/view/NISX20261204_0003895242",
+"t": "2026-12-04T05:07+09:00",
+"tok": [
+"18만1000건",
+"57년여",
+"만에",
+"신규",
+"실업수당",
+"청구",
+"최저"
 ]
 }
 ]
