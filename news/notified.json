@@ -1,127 +1,6 @@
 {
-"updated": "2026-12-04T14:06+09:00",
+"updated": "2026-12-04T15:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Tbi1ZajVVeGNzMVRLamhDSnFxWUdsZ0lpRE1tODVuN3N4czRnT0pON3ZqbExudnJ1eTFPVHlwUWN5UTJMb0pRQnR5R2RDOExtVEJXZjB3TExkNl8yNktacGdB?oc=5",
-"t": "2026-11-26T15:06+09:00",
-"tok": [
-"4년만에",
-"대통령이",
-"송파",
-"역대급",
-"옳았나",
-"집값",
-"추락했다"
-],
-"g": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Tbi1ZajVVeGNzMVRLamhDSnFxWUdsZ0lpRE1tODVuN3N4czRnT0pON3ZqbExudnJ1eTFPVHlwUWN5UTJMb0pRQnR5R2RDOExtVEJXZjB3TExkNl8yNktacGdB?oc=5"
-},
-{
-"kind": "단독",
-"link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9EMVF1X3JUZktnQzVEclk3ZlRUWUZ5Uy0tSHFVc0RDeElNRU9yXzZua1k3b1NtUVg1Q3JPX1lBekt1cWtyZkRNajQwVC0xdlU4eTJCZVRVTHZSUnpROXR1NFFiaWNCUllpY3c?oc=5",
-"t": "2026-11-26T15:06+09:00",
-"tok": [
-"15년",
-"ETF",
-"만에",
-"신상품",
-"유리자산운용",
-"접으려던"
-]
-},
-{
-"kind": "단독",
-"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWmtvcnpOMlc5RXpDUEZvcWJGZjd4d2ZNdmpCMnNJY1dQUnZodGcxU09WTnp4M2pwdGdoTTNxUm5xdVc3OWZYVFUyUjY3bExEU2FDdnlCeHA4ZC1vNk1MSExhNy1aT2Q3QWJ3YkhsNkhyTUVLblNRSDR6OFFnb0x3d3haamFvSC1PZ084VGdfeHM?oc=5",
-"t": "2026-11-26T15:06+09:00",
-"tok": [
-"개편",
-"공제",
-"라도",
-"보유",
-"우려",
-"유지해야",
-"의원들도",
-"장특공제",
-"종부세"
-]
-},
-{
-"kind": "속보",
-"link": "https://www.yna.co.kr/view/AKR20261126131100004",
-"t": "2026-11-26T15:06+09:00",
-"tok": [
-"금지한",
-"외국인",
-"정치활동",
-"출입국관리법",
-"헌법불합치",
-"헌재"
-],
-"g": "https://www.yna.co.kr/view/AKR20261126131100004"
-},
-{
-"kind": "속보",
-"link": "https://www.newsis.com/view/NISX20261126_0003884732",
-"t": "2026-11-26T15:06+09:00",
-"tok": [
-"국내",
-"금지법",
-"외국인",
-"정치활동",
-"체류",
-"헌법불합치",
-"헌재"
-],
-"g": "https://www.yna.co.kr/view/AKR20261126131100004"
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jQTU2QWRSWlJEamNBeGY1ODc2SEduZVUzT1lrT25wQmVsY0ZEajBqdnoxZ1A3OHAzYUtnTkE0RWFtUU0yVkVDNlFHR3RtR2ZCeUYyUHdmUTN3UXNn?oc=5",
-"t": "2026-11-26T15:06+09:00",
-"tok": [
-"5만명",
-"국민연금",
-"돌파",
-"사전",
-"생애",
-"신청",
-"연금보험료",
-"지원",
-"청년"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE02UWhVTlRlNzk2Q0F4eF90Unoyb0thVEdPbXJQZGlmNWhYOUQ3QlRkdmYtOEJjbGpSS21KdG5TMy1KUXQ2ZzBLYmcwUVg5cENSbzFiRnQ3YlNlTlVHV2JrendWVDRqbDB2dXRqZg?oc=5",
-"t": "2026-11-26T15:06+09:00",
-"tok": [
-"10세대",
-"11월",
-"3세대는",
-"9만5860원",
-"건보료",
-"보험료",
-"인상",
-"지역가입자",
-"평균"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05aVJoaWgzVXRiZHlkSFpUMFZkLTdCZUI2ZVJUXzFpbG03ZlEzU0NTc2FXMnJDUTlDZEswTUVoajRLdmdybzBMaVh0SGFWRGpJQllzaE5UMWxCQzZNU1UwTmptdmNiemVrRHllWtIBb0FVX3lxTE5oa3BBRWZseUl3RVM0OWZYZldOSlN0LUoxWkloUk0tVHc0bkZtX1doamhLb2Y1VWNidjVMVjd2cC01T2sxVWdRV0lJcmdwQ29QY3l5ajdtcHk1Wmw0NzV3UXRRVEU2VnJZVlNXaE5rYw?oc=5",
-"t": "2026-11-26T15:06+09:00",
-"tok": [
-"50",
-"남는",
-"시간",
-"요금",
-"재생에너지",
-"전력량",
-"제주서",
-"한전",
-"할인"
-]
-},
 {
 "kind": "gov",
 "link": "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&list_no=1492680&act=view",
@@ -9762,6 +9641,400 @@
 "직장에",
 "출산",
 "타낸"
+]
+},
+{
+"kind": "gov",
+"link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792370",
+"t": "2026-12-04T15:06+09:00",
+"tok": [
+"1주년",
+"관세청",
+"관세행정",
+"미래성장혁신위원회",
+"민간전문가",
+"박차",
+"참여",
+"출범",
+"혁신",
+"확대"
+]
+},
+{
+"kind": "속보",
+"link": "https://www.chosun.com/economy/money/2026/12/04/ASEFQVVIWFBP7DR4I6ZPMZ35FI/",
+"t": "2026-12-04T15:06+09:00",
+"tok": [
+"급락",
+"나란히",
+"매도",
+"사이드카",
+"쇼크",
+"오픈AI",
+"코스닥",
+"코스피"
+],
+"m": 1,
+"g": "https://www.chosun.com/economy/money/2026/12/04/ASEFQVVIWFBP7DR4I6ZPMZ35FI/"
+},
+{
+"kind": "속보",
+"link": "https://www.mt.co.kr/stock/2026/12/04/2026120412552530748",
+"t": "2026-12-04T15:06+09:00",
+"tok": [
+"720선",
+"매도",
+"반납",
+"사이드카",
+"코스닥"
+],
+"g": "https://www.mt.co.kr/stock/2026/12/04/2026120412552530748"
+},
+{
+"kind": "속보",
+"link": "https://www.yna.co.kr/view/AKR20261204104300008",
+"t": "2026-12-04T15:06+09:00",
+"tok": [
+"급락",
+"매도",
+"발동",
+"사이드카",
+"코스닥"
+],
+"m": 1,
+"g": "https://www.chosun.com/economy/money/2026/12/04/ASEFQVVIWFBP7DR4I6ZPMZ35FI/"
+},
+{
+"kind": "속보",
+"link": "https://www.newsis.com/view/NISX20261204_0003896026",
+"t": "2026-12-04T15:06+09:00",
+"tok": [
+"급락",
+"매도사이드카",
+"발동",
+"코스닥"
+],
+"m": 1,
+"g": "https://www.chosun.com/economy/money/2026/12/04/ASEFQVVIWFBP7DR4I6ZPMZ35FI/"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeC1xSHpBNnk5N1RVenBrMG5lZFlOaHhuUzNSaXhnanl0S0NFNmRyTzhFNFd5U25TLVRVb3RqWjNKck9vd0l1RDhPNW1JdHVjOU5oVVhfTFBEV3N1eHQzSDJHbTFMWHZTdG9XV1FuTk5CRlNNZUMwUmh5WExHMVczSTA3RzlRR18w0gGcAUFVX3lxTE5MQWZmS0lwRzB4SGZJV1d3UWJlNE80WVhiNVowRnVUSkZ6dUxia0pkNDNhZWdoRGY3VTBpYm9iZGJoSU5oQ1g5R3V5VDJ4SUo1VzJiSXR6YV85QmREbTltUkc3bTBrdXJxLWtTQTdRMzItWHdOVWczVmhCSEN5RFh0dm5xSk56LXhlcEgyNHNESHdDT05LUmVFbDZMeg?oc=5",
+"t": "2026-12-04T15:06+09:00",
+"tok": [
+"710선",
+"급락에",
+"매도",
+"발동",
+"사이드카",
+"코스닥"
+],
+"m": 1,
+"g": "https://www.chosun.com/economy/money/2026/12/04/ASEFQVVIWFBP7DR4I6ZPMZ35FI/"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ueUpOSThBSWRLZGRiWUxhRlI4Zm5NQzlZUU9MZ19Eb2NTbVUyVzVRb2tRclRWRklqMFBhd0dPM1NMd0k5MlVfc1Z0dkMtTHpyS2pwM0piRWJOcmhXbFFDZTdyaGI5Zzg5YmotTGlyTXJLYzRPUzFvcGlDc000QQ?oc=5",
+"t": "2026-12-04T15:06+09:00",
+"tok": [
+"SK하이닉스",
+"급락",
+"매도",
+"사이드카",
+"코스닥"
+],
+"m": 1,
+"g": "https://www.chosun.com/economy/money/2026/12/04/ASEFQVVIWFBP7DR4I6ZPMZ35FI/"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5pRUx0MHIwaUZKblFycUlOa0sxRUFvR1Byb0ZaMWlWQTRQbzJscDhGT181VjIxM2p3Y3FjSXhlNlRMdGRRQTVXa215NEkza3A5QjhVNE5MS1JDVjUwUnhfUGFpdE0tQVJpSU5aRDhibTJjN292SlptSXl5TdIBgAFBVV95cUxQSzZDZHlacmprbTZ3ckdYVlYyeV90ZkFOVEFMRjBFWUdyQWhwOWpaVGVjQUhWZEdHZERCaUp2VTFnUlpkdDlwZ3NjUnFOQ1Eydl9nYk5MZkZYTlpGbHBfanVTN1NBaFpPeVdHM3BWT0k5NC1yMTdLdkRpX2MzOHJGTw?oc=5",
+"t": "2026-12-04T15:06+09:00",
+"tok": [
+"급락",
+"매도",
+"발동",
+"사이드카",
+"코스닥150선물",
+"코스닥시장"
+],
+"m": 1,
+"g": "https://www.chosun.com/economy/money/2026/12/04/ASEFQVVIWFBP7DR4I6ZPMZ35FI/"
+},
+{
+"kind": "속보",
+"link": "https://www.fnnews.com/news/202612041424003836",
+"t": "2026-12-04T15:06+09:00",
+"tok": [
+"급락",
+"매도사이드카",
+"발동",
+"코스닥"
+],
+"m": 1,
+"g": "https://www.chosun.com/economy/money/2026/12/04/ASEFQVVIWFBP7DR4I6ZPMZ35FI/"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Rc2FQM3U4REVPekg2Z19IZUFrZ21HbTgxWW5adm5NN0tSUDJPWVJHTFZlVk9OdjRXUTlOOFJTZHpDVndxaXNueUNHOENJcjVsZzA2VU9MVlhRcEIyMEE4eUEwaGgtX0E?oc=5",
+"t": "2026-12-04T15:06+09:00",
+"tok": [
+"급락에",
+"매도",
+"발동",
+"사이드카",
+"코스닥"
+],
+"m": 1,
+"g": "https://www.chosun.com/economy/money/2026/12/04/ASEFQVVIWFBP7DR4I6ZPMZ35FI/"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXMWN0YXBEcUktSFNYTFlvRXMxODdYVV96V0ZqOUlzRkVYTzBZN1ByelRwOEZvQlVGTEF4TjM5TUZiNEtJRjF1QzlkX0JudUdIcFJjZjhEVFhLQdIBVEFVX3lxTFB2c3RYTlVOd3FScUNhNkZhZVRwczZIQUtzMDd0V3c0a2tlZ3cweHJtQlRIbm4tZnBqc1gzU01CWnFneFRkLUJhSDdTeUJMRW0zY2F3ag?oc=5",
+"t": "2026-12-04T15:06+09:00",
+"tok": [
+"가까이",
+"급락",
+"매도",
+"발동",
+"사이드카",
+"코스닥"
+],
+"m": 1,
+"g": "https://www.chosun.com/economy/money/2026/12/04/ASEFQVVIWFBP7DR4I6ZPMZ35FI/"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ReE5hRVNhNTZWRFY1bUN1Sjd6OUE5YVI5QWhqcndEMnY5a1VHOUtRTEpjenZlVnRUWl9kVndEMGRSWnJfbUgtVFJsbHJxOF91SDdqMFVBdmhYLTBJVFNuaTVyZXp6M3BR?oc=5",
+"t": "2026-12-04T15:06+09:00",
+"tok": [
+"급락에",
+"매도",
+"발동",
+"사이드카",
+"코스닥"
+],
+"m": 1,
+"g": "https://www.chosun.com/economy/money/2026/12/04/ASEFQVVIWFBP7DR4I6ZPMZ35FI/"
+},
+{
+"kind": "속보",
+"link": "https://www.mt.co.kr/stock/2026/12/04/2026120414292233417",
+"t": "2026-12-04T15:06+09:00",
+"tok": [
+"5300",
+"급락",
+"매도",
+"사이드카",
+"오후",
+"코스피",
+"하회"
+],
+"m": 1,
+"g": "https://www.chosun.com/economy/money/2026/12/04/ASEFQVVIWFBP7DR4I6ZPMZ35FI/"
+},
+{
+"kind": "속보",
+"link": "https://www.yna.co.kr/view/AKR20261204110800008",
+"t": "2026-12-04T15:06+09:00",
+"tok": [
+"급락",
+"매도",
+"사이드카",
+"이어",
+"코스닥",
+"코스피도"
+],
+"m": 1,
+"g": "https://www.chosun.com/economy/money/2026/12/04/ASEFQVVIWFBP7DR4I6ZPMZ35FI/"
+},
+{
+"kind": "속보",
+"link": "https://www.newsis.com/view/NISX20261204_0003896204",
+"t": "2026-12-04T15:06+09:00",
+"tok": [
+"급락",
+"매도",
+"발동",
+"사이드카",
+"이어",
+"코스닥",
+"코스피도"
+],
+"m": 1,
+"g": "https://www.chosun.com/economy/money/2026/12/04/ASEFQVVIWFBP7DR4I6ZPMZ35FI/"
+},
+{
+"kind": "속보",
+"link": "https://biz.chosun.com/stock/stock_general/2026/12/04/ZBBXBX6WR5FAVD7AESNXYWH45M/",
+"t": "2026-12-04T15:06+09:00",
+"tok": [
+"5200선",
+"급락해",
+"매도",
+"사이드카",
+"이어",
+"코스닥",
+"코스피도"
+],
+"m": 1,
+"g": "https://www.chosun.com/economy/money/2026/12/04/ASEFQVVIWFBP7DR4I6ZPMZ35FI/"
+},
+{
+"kind": "속보",
+"link": "https://www.edaily.co.kr/News/Read?newsId=03158646645675240",
+"t": "2026-12-04T15:06+09:00",
+"tok": [
+"매도",
+"발동",
+"사이드카",
+"이어",
+"코스닥",
+"코스피도"
+],
+"g": "https://www.edaily.co.kr/News/Read?newsId=03158646645675240"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1qMUdaeXZMWVlJbFdJajFmUDBSRVVxdVZuekJBT284VG9qc2hSdnNNSUVEQUJCbElXN3Zrd1lMR181UjN0NW1JOV9BZ1V0bFZGeTdtTWF1RGU1eFox?oc=5",
+"t": "2026-12-04T15:06+09:00",
+"tok": [
+"매도",
+"사이드카",
+"이어",
+"코스닥",
+"코스피도"
+],
+"g": "https://www.edaily.co.kr/News/Read?newsId=03158646645675240"
+},
+{
+"kind": "속보",
+"link": "https://www.fnnews.com/news/202612041446528275",
+"t": "2026-12-04T15:06+09:00",
+"tok": [
+"급락",
+"매도",
+"사이드카",
+"코스피도"
+],
+"m": 1,
+"g": "https://www.chosun.com/economy/money/2026/12/04/ASEFQVVIWFBP7DR4I6ZPMZ35FI/"
+},
+{
+"kind": "속보",
+"link": "https://view.asiae.co.kr/article/2026120414492064660",
+"t": "2026-12-04T15:06+09:00",
+"tok": [
+"급락에",
+"매도",
+"사이드카",
+"이어",
+"코스닥",
+"코스피도"
+],
+"m": 1,
+"g": "https://www.chosun.com/economy/money/2026/12/04/ASEFQVVIWFBP7DR4I6ZPMZ35FI/"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE94NXlHdEVEdHRnVjZzcUFwZkJtdjEwamFxZWhzVkJNYVNDWmNsMjNIVjFJYXlxWE5ORVNvNzJ0MkZudTNXYXJDTE82bVBMY184Znkwai1VQVQyaFA3OEFRM3VtSFVwTkE?oc=5",
+"t": "2026-12-04T15:06+09:00",
+"tok": [
+"동반",
+"매도",
+"발동",
+"사이드카",
+"오픈AI발",
+"충격에",
+"코스닥",
+"코스피"
+],
+"g": "https://www.edaily.co.kr/News/Read?newsId=03158646645675240"
+},
+{
+"kind": "속보",
+"link": "https://www.donga.com/news/Economy/article/all/20261204/135144024/1",
+"t": "2026-12-04T15:06+09:00",
+"tok": [
+"급락",
+"들어",
+"떨어져",
+"매도",
+"사이드카",
+"오후",
+"코스피"
+],
+"m": 1,
+"g": "https://www.chosun.com/economy/money/2026/12/04/ASEFQVVIWFBP7DR4I6ZPMZ35FI/"
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9qM2ZCckIzSEhyT2xERWp4YWpvV3dVV2NvWEpMOGdxOXJBOHcxLVdYd3JVVDBscUJMUnllMTdtMWoyQkFuVWJRTGlHUHZQNkxSSHMyQnRoS2FfV3ZHQ2ZuRjc3QWMxQ25QRkc4TWx1c2dyaXBD?oc=5",
+"t": "2026-12-04T15:06+09:00",
+"tok": [
+"급락",
+"매도",
+"발동",
+"사이드카",
+"이어",
+"코스닥",
+"코스피도"
+]
+},
+{
+"kind": "주목",
+"link": "https://www.newsis.com/view/NISX20261204_0003896289",
+"t": "2026-12-04T15:06+09:00",
+"tok": [
+"덮쳤다",
+"매도사이드카",
+"발동",
+"쇼크",
+"오픈AI",
+"증시",
+"코스닥",
+"코스피"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE54TkpYSVB0R19uU25oWTlBd2ZUR0ZUZXh0VnFQYUNVaVpCMVRlemtaQjVHM2VtbXdySzRaSFFiVHZucEQtV0RoWnFoX01UeFdlSmFYcHpIeXNKa05XTnRHbjZQZkkwZmlBM3R1M9IBcEFVX3lxTE9makRTbGxPdjJ0MVBqS2JfZnFDQ2pRVXlhbXVZU2t2cDNsWUVkcnYydWZfc2NONEcweFRUSjJTLWwtT0xIMzVXOXJZVHRSbDR0RU9iRkctYXRQS3p4QjJzZmVaUnRjdnJlTE9tVko5aTY?oc=5",
+"t": "2026-12-04T15:06+09:00",
+"tok": [
+"1300억원",
+"넘겨",
+"누적",
+"세금",
+"세이브택스",
+"지원",
+"환급"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1xQ2xnR3BYMGVKM1NTbm50aG4wWkxFUkU1bVlBb2Uzc2Q5Z1A0MGE3ZW5mUEFEek50NUxSVFhLVDl6a2dTWmwzVWxTWnZpcV9Ody1uby1LUHJJRTh3NmNhY19CZGhtZnlVc0Y4?oc=5",
+"t": "2026-12-04T15:06+09:00",
+"tok": [
+"2천만원",
+"30대",
+"급여",
+"부정수급",
+"육아휴직",
+"집행유예",
+"출산"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8tX2JqNXhmYllQdTRYRmRod1kzelY0LTlBbjZpR1laa0pKSmlFVlpRTjhGY1NwbDVFczBVb2FVUHo1U2c3QUNOdEYtS1pleDM5UGJwWWNuTnFCcDk2ZnVzdWRBRzdsU1V5aERpT19vV3JXdw?oc=5",
+"t": "2026-12-04T15:06+09:00",
+"tok": [
+"2027년",
+"공휴일",
+"분석해봤다",
+"언제",
+"연차",
+"황금연휴"
 ]
 }
 ]
