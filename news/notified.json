@@ -1,84 +1,6 @@
 {
-"updated": "2026-12-04T16:06+09:00",
+"updated": "2026-12-04T17:06+09:00",
 "items": [
-{
-"kind": "단독",
-"link": "https://www.newsis.com/view/NISX20261126_0003884583",
-"t": "2026-11-26T17:06+09:00",
-"tok": [
-"65세",
-"감면",
-"양도세",
-"이상만",
-"이주",
-"주려던",
-"중장년층까지",
-"지방",
-"청년",
-"추진",
-"확대"
-]
-},
-{
-"kind": "주목",
-"link": "https://www.fnnews.com/news/202611261319313025",
-"t": "2026-11-26T17:06+09:00",
-"tok": [
-"22명",
-"55채",
-"동원",
-"바지",
-"보증금으로",
-"사들이고",
-"수사의뢰",
-"의심",
-"임대인",
-"전세사기"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE81U0ZCd0dmbE9JQ21vRU1GTlY5bndESzluTEc2b0RyQmJtVHZhYkdnbkNjdjJvZF9mb3dwZFJ0cHhERzlFLVNNSTh1Wk1SYXdUR295MVk0MzhBZ9IBX0FVX3lxTFBobExJYklyMGJCY0FxQ0MxNVI2NEZpLTN4UVF1SW8xLVRRQnpsVmEtUzlGRnA0SC1UX3JCemJ6a0ZBME5zOEVEY3VhM1VZRTEwZW9sVVNYMTFBVmlGV0V3?oc=5",
-"t": "2026-11-26T17:06+09:00",
-"tok": [
-"GH",
-"경기도",
-"관리",
-"대책",
-"마련",
-"방지",
-"사업서",
-"산하기관",
-"임대",
-"재발",
-"전세사기"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSWMtSVl2cDJDSWlBR3NKQVdDdm93VEhQN3Q4dm11Y1NMZlFEb2x3LVBCVTA1Z0ZDal9Hang1MGljUlZMWVFZdmxNT1JwcklJN2VKY1poRWw3YzV5aGU4cnlUTzVqLV9HajllLXp5ZUtLVlN3SHdCX2N1WE9jS2pmSDMyQmk0VW8?oc=5",
-"t": "2026-11-26T17:06+09:00",
-"tok": [
-"무주경찰",
-"보이스피싱",
-"예방",
-"전북은행",
-"피해"
-]
-},
-{
-"kind": "주목",
-"link": "https://www.sedaily.com/article/20119361",
-"t": "2026-11-26T17:06+09:00",
-"tok": [
-"22명",
-"88건",
-"수사의뢰",
-"의심거래",
-"적발",
-"전세사기"
-]
-},
 {
 "kind": "단독",
 "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5abUtHTDh1amFBcW14bjhJU1F4M1JVV1NqdlpzQV93d1p2OFBpb0VvQzNDdzNJT0JkY0ZDTXBOeldzelVCWmFSZ0RtdFVBaTk0cXFabUpELUt5d2k4ZjVoX3MtU3l6WXBodnNRdnNVZXUzeGM?oc=5",
@@ -9954,6 +9876,130 @@
 "징역",
 "평양",
 "혐의"
+]
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBhYXBhT05Nck9UVVlGWnF2Tm1aQlIxNm5xYzNBZ1JmaF9HbTI5NlJQOXp0cUFoeE8xS09RRFpYSnh4OHVZcjl3Tk9TdWJMTWZ1OTd6R1g2dl9QRTE5d212c2M3TVljREpu?oc=5",
+"t": "2026-12-04T17:06+09:00",
+"tok": [
+"15",
+"급락",
+"돌연",
+"들어",
+"마감",
+"성호전자",
+"오후",
+"주가"
+],
+"g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBhYXBhT05Nck9UVVlGWnF2Tm1aQlIxNm5xYzNBZ1JmaF9HbTI5NlJQOXp0cUFoeE8xS09RRFpYSnh4OHVZcjl3Tk9TdWJMTWZ1OTd6R1g2dl9QRTE5d212c2M3TVljREpu?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://www.hankyung.com/article/2026120401906",
+"t": "2026-12-04T17:06+09:00",
+"tok": [
+"3조",
+"검은",
+"금요일",
+"급락",
+"던졌다",
+"외국인",
+"코스피"
+],
+"m": 1,
+"g": "https://www.hankyung.com/article/2026120401906"
+},
+{
+"kind": "단독",
+"link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA0d1I0SGo4QTZwcldGeXQyUXJRa20zRzFtQkNWbVo0b2RxZWdKSTJSMXFCOFp1TjFLU0ctNVZEN2QxdUFWWXZJYlVsM0hEMXoyaHJsRFk1Z3BRMUlaTjc0?oc=5",
+"t": "2026-12-04T17:06+09:00",
+"tok": [
+"CSM",
+"관리",
+"보험개발원",
+"보험손익",
+"싣는다",
+"영입",
+"출신",
+"한화생명"
+]
+},
+{
+"kind": "단독",
+"link": "https://www.hankyung.com/article/202612049790i",
+"t": "2026-12-04T17:06+09:00",
+"tok": [
+"3년",
+"내리나",
+"만에",
+"무료배달",
+"배달비",
+"인상",
+"출혈경쟁",
+"쿠팡이츠"
+]
+},
+{
+"kind": "단독",
+"link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8tQWFIRW5SSzltTG04Tm9fNDljaWtHczFkODh5aHhQVkk2M1ptc0I3Mzl6QUdQX2NWX0Jfa09QajJwZnZ3X25oUTN0ckRGT0N2dmk0eQ?oc=5",
+"t": "2026-12-04T17:06+09:00",
+"tok": [
+"370억",
+"8년",
+"가입자에",
+"돌려준다",
+"마침표",
+"보험사",
+"분쟁",
+"즉시연금"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1GUU5FTndlQzRBS0FWUGI4RUFaUml4dXlVRm1Ic1VHSHktMklKNVRQZWFfb3FNa3NaQkNzYnlXamRSakJJQlRKUm5Ga3lOb1JoMWlPaktLWVpqNS1FdGFtOGcxMlBoZGg2ZTBRamh4MHBqdw?oc=5",
+"t": "2026-12-04T17:06+09:00",
+"tok": [
+"1조달러",
+"2000억불",
+"700억불탑",
+"SK하이닉스",
+"사상",
+"삼성전자",
+"수출",
+"시대",
+"열었다"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5PVFc4QnZlZnJsSllKdm5rZlY3cXkyVkVtNDNhd25Xb2dMRy1lQVl6Sk5BemdYUzk2ekxGMDRBNW5tTzViWDZGZHNWNTEtYkw5akMweHpWUTFrcmZYWW9yTHo2STNDV1hmcnZYRjFYNA?oc=5",
+"t": "2026-12-04T17:06+09:00",
+"tok": [
+"01",
+"241",
+"92",
+"급락해",
+"마감",
+"증시분석",
+"코스닥도",
+"코스피",
+"하락"
+]
+},
+{
+"kind": "크게",
+"link": "https://www.hankyung.com/article/202612049912i",
+"t": "2026-12-04T17:06+09:00",
+"tok": [
+"2028년",
+"96",
+"GDP",
+"겹치면",
+"물가",
+"탄소규제",
+"폭염",
+"폭우"
 ]
 }
 ]
