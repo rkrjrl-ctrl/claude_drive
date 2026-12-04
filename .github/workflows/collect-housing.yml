@@ -39,6 +39,13 @@ jobs:
           fi
           python scripts/fetch_housing.py
 
+      # 새 무순위·줍줍 공고와 서울 접수 전날·당일을 휴대폰으로(12/4). 실패해도 수집 저장은 한다
+      - name: Notify new 무순위
+        continue-on-error: true
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: python scripts/notify_housing.py
+
       # 일부가 실패해도 받은 것은 저장한다
       - name: Commit and push if changed
         if: always()
