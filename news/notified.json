@@ -1,24 +1,6 @@
 {
-"updated": "2026-12-04T20:06+09:00",
+"updated": "2026-12-04T21:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1rOFdCN0Nub2FfWGRuRmJlWF81T00xUmpwWURNS3ViV3VtbzduZDZ2STVHdTFkQXlsdEhEeG9Qd1ZBT3FFcW1VUWFvdUg3OHRrQVFSRzFiN2xsUzNCb0hVWDJB?oc=5",
-"t": "2026-11-26T21:06+09:00",
-"tok": [
-"19만",
-"1년",
-"1인당",
-"200만",
-"73만",
-"급증",
-"대상",
-"종부세",
-"주택",
-"평균"
-],
-"g": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1rOFdCN0Nub2FfWGRuRmJlWF81T00xUmpwWURNS3ViV3VtbzduZDZ2STVHdTFkQXlsdEhEeG9Qd1ZBT3FFcW1VUWFvdUg3OHRrQVFSRzFiN2xsUzNCb0hVWDJB?oc=5"
-},
 {
 "kind": "속보",
 "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA3WjZkZXNFR0hhY2hiNktYMHhIMFBtZEhkMllfU0Z5UzlYeUJEU2lDYjRjT3BaM0FNWnRadFk0TUU5d1p2UGp0bXRFenZyYWdZbGJtMUxuazdNal9icEtiT3B4UldwbkMtUURwY21xUQ?oc=5",
@@ -10027,6 +10009,18 @@
 "정황",
 "퇴직연금",
 "해킹"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5faExwT0pQdzNmWUFqeDl4a3dKSElPdndpa0VQeHdMbUl2SFAyNXozNzRmY1FpNGtGUERXMmVSOHM0UTIyaFJIV0tteGw5UTNZZkc5TktZN3U2RHlGLVFoLUhESmtwT1Y0cmc?oc=5",
+"t": "2026-12-04T21:06+09:00",
+"tok": [
+"급등에",
+"기준금리",
+"물가",
+"인도",
+"인상"
 ]
 }
 ]
