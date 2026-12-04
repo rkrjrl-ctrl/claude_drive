@@ -1,57 +1,6 @@
 {
-"updated": "2026-12-04T18:06+09:00",
+"updated": "2026-12-04T19:06+09:00",
 "items": [
-{
-"kind": "단독",
-"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1nYXNJUTQ2YUVNN3U3QmpoRkczcTE5aW1kNXFNQjVWSnNaeFJxTGJTazZydEFPU29uOEcwRGlnb1g0S2lENWdMMy1Wb0gteF9xb2ZfNU1BcjQwZw?oc=5",
-"t": "2026-11-26T19:06+09:00",
-"tok": [
-"100만명에",
-"3000억",
-"걷은",
-"보험료",
-"오나",
-"환급사태"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9tTmlvdzVaZDRGMHBSLXhHaGRneDNjR09jc19UV0RzbUJjeHFkakd4SnNsbC04WXdxWldRdnpMNEZfRzc1QUFrVVZNbEN1NE1wdlE?oc=5",
-"t": "2026-11-26T19:06+09:00",
-"tok": [
-"강보합",
-"기관",
-"기준금리",
-"마감",
-"상승",
-"소폭",
-"순매수에",
-"인상",
-"코스닥도",
-"코스피"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1GdzJoWWM2aVplek5hektfSXFEczZyZHhvSElNQkMzb2RBR2NKNTBLNFBCbURnT3V6T0VTQWxBaFZUVFBPT1E1UVNPLXIzVjR5LU1aS2VxRmhhelVpLUtUZ1R6VG1nODNxUTJ6aEtsdDVYSXM?oc=5",
-"t": "2026-11-26T19:06+09:00",
-"tok": [
-"2022년",
-"ETF",
-"금리",
-"낙폭",
-"비트코인",
-"연준",
-"월간",
-"유출",
-"이후",
-"인상",
-"자금",
-"전망에",
-"최악의",
-"향해"
-]
-},
 {
 "kind": "주목",
 "link": "https://www.hankyung.com/article/2026112632381",
@@ -10010,6 +9959,41 @@
 "전국법원장회의",
 "조희대",
 "탄핵"
+]
+},
+{
+"kind": "속보",
+"link": "https://view.asiae.co.kr/article/2026120418005046843",
+"t": "2026-12-04T19:06+09:00",
+"tok": [
+"국책은행",
+"뚫렸다",
+"뱅킹",
+"산업은행도",
+"시스템",
+"정황",
+"퇴직연금",
+"해킹"
+],
+"g": "https://www.yna.co.kr/view/AKR20261204155900002"
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBIVldJd1hTU3hSTXlwc2kycVI4WDRZbUtDT0dHTlZTTk9UWGlHenNHMkRDQk1HSlE5aGdJcFlVWkRoS0ZqSEw5d3BSV2VMTlBMeThzNndsdDNRV0p3OFRrWWIzRQ?oc=5",
+"t": "2026-12-04T19:06+09:00",
+"tok": [
+"7천피",
+"vs",
+"국채금리",
+"급등",
+"마감",
+"만에",
+"반납",
+"부담",
+"코스닥",
+"코스피",
+"하락",
+"하루"
 ]
 }
 ]
