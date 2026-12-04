@@ -1,21 +1,6 @@
 {
-"updated": "2026-12-04T23:06+09:00",
+"updated": "2026-12-05T00:06+09:00",
 "items": [
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GbzY5YW5IblFMSTQ4X1VHX0RFQ0l6ZVNaTmdVUllnSmIwbENzdUw3Z1BQVklnVGpEZy1nUlozc1NrZFBSMjE0dTJsQkx6enNyNWVKZE9wNW9XdmN6ZUoxdlk2Ukc0WVBLeV96Zg?oc=5",
-"t": "2026-11-27T00:06+09:00",
-"tok": [
-"11월부터",
-"288만",
-"건강보험료",
-"건보료",
-"대체",
-"세대",
-"왜이래요",
-"인상"
-]
-},
 {
 "kind": "주목",
 "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZHJvbXFTSzMxb3ptV29lU2RJMjQ4T29RY2JIeFdvVng0WVFuemJJUDR3SFFzT1BGU24yZ3ZZUUgtazU3Z2xrbi1wbW1wM1N4bEdNcGpPS3U4bS1qei1ibi1GbVh6U1JTWF91eHBSSG11VmZlU3pBSDU5MXNudC1yWWYwSWdDVFdsWko1OTRn?oc=5",
@@ -10102,6 +10087,33 @@
 "전격",
 "중학교",
 "흉기"
+]
+},
+{
+"kind": "속보",
+"link": "https://www.hankyung.com/article/2026120408677",
+"t": "2026-12-05T00:06+09:00",
+"tok": [
+"450억달러",
+"SK하이닉스",
+"계획",
+"공장",
+"낸드",
+"철회"
+],
+"g": "https://www.hankyung.com/article/2026120408677"
+},
+{
+"kind": "주목",
+"link": "https://www.sedaily.com/article/20123089",
+"t": "2026-12-05T00:06+09:00",
+"tok": [
+"국책은행",
+"뚫렸다",
+"산은도",
+"유출",
+"정보",
+"퇴직연금"
 ]
 }
 ]
