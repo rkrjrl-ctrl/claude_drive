@@ -1,50 +1,6 @@
 {
-"updated": "2026-12-05T16:06+09:00",
+"updated": "2026-12-05T17:06+09:00",
 "items": [
-{
-"kind": "단독",
-"link": "https://www.fnnews.com/news/202611271643543914",
-"t": "2026-11-27T17:06+09:00",
-"tok": [
-"1일까지",
-"금감원",
-"내달",
-"요구",
-"자금조달계획",
-"제출",
-"증권사에",
-"증안펀드"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9paEZLUGJFd1FTTVlMN2RjZDhROURBTmNkMV9pR0ZQUGEwR2NRR3pWX1V0YzVlZnU0Tm1mOWMwSWFMZVNFZ1lROFZEM0RQOUcz?oc=5",
-"t": "2026-11-27T17:06+09:00",
-"tok": [
-"개편",
-"건강보험",
-"공공정책급여",
-"도입해",
-"보상체계",
-"유지",
-"지역",
-"필수의료"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9xYWFncUVPdE9FRFd2eW5KZDB5LV9MelJjTjdjUXduS1VOWVdSTXFkMnhESmFCSVlKS3d1N1AwaWx0WVd1bzFyOVNWS1BwYUNDRWFUVGI2dkllOGw4VklsRw?oc=5",
-"t": "2026-11-27T17:06+09:00",
-"tok": [
-"4900선",
-"귀환에",
-"급등",
-"외국인",
-"코스닥은",
-"코스피",
-"회복"
-]
-},
 {
 "kind": "속보",
 "link": "https://www.newsis.com/view/NISX20261127_0003886756",
@@ -9404,6 +9360,21 @@
 "트럼프"
 ],
 "g": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBTRkxVREkwWkFhR2VFV0pIUE0tTkxXZWdlWkF2ckREdzU1cHNZdVNwc3h5WHBhN3RRN2dsQWwtRlRCYUpFRV8wVV9CckJVaEZIMTFz0gFYQVVfeXFMTm1kN0lQR2V5LWFPcHEwdl9OZHgzYjE4a05pTjhxM0NyTnl2ZU5kcVJEWFpNZzljT1RmX01xZ2EyTFFLR040U05tYW9XcDlKSU9qSlVvY1FzMw?oc=5"
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE83MllqSWs3MjEtSEhGVDRFYzh1SUNsa3BiY1o3NktKb2FHTGpiYzEtempZSHZ4eFhMcE4xSFFuU0trRGNPQ3ZFWTdhdXgtbkxBc3dIWklLRVR4UHVRY3JCSjJzUTlpdVBC?oc=5",
+"t": "2026-12-05T17:06+09:00",
+"tok": [
+"148만5000원",
+"IRP",
+"마감",
+"세액공제",
+"연금저축",
+"연말",
+"절세",
+"최대"
+]
 }
 ]
 }
