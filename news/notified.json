@@ -1,49 +1,6 @@
 {
-"updated": "2026-12-05T13:06+09:00",
+"updated": "2026-12-05T14:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://www.mt.co.kr/stock/2026/11/27/2026112713404334233",
-"t": "2026-11-27T14:06+09:00",
-"tok": [
-"700선",
-"9거래일",
-"만에",
-"코스닥",
-"회복"
-],
-"m": 1,
-"g": "https://www.mt.co.kr/stock/2026/11/27/2026112713404334233"
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4zbFk1cTM2b1FMWF80UGNDeWtaSjdyc2JkcC11Zk1WMHQ2UmNaSU5qeTBqc0JuT25fc1Q2ZVhGdXpIT0dkU2RTVktXaGhWcG5TTGhPbEQzajU0QnFsck9yOTh4U1d4SXl1cnczUzByTmY5MHEyMWfSAXtBVV95cUxPcUQxVWd5U2RvVndhWVBsUC1TMERNZWxrcXYzLVlzWVdTUmdEaTdFei1oU00zNWVOcnFTNUZ0bjlULVMxay1GcjR0OGRJOEE3Ukh3Vi1oTDJBWnpDemJKN2tjX0FibzNZZ0RHR2d2NXVaQW16Q0FsWUxIUkU?oc=5",
-"t": "2026-11-27T14:06+09:00",
-"tok": [
-"700선",
-"9거래일",
-"만에",
-"코스닥",
-"회복"
-],
-"m": 1,
-"g": "https://www.mt.co.kr/stock/2026/11/27/2026112713404334233"
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA2akJXa3FBckx0VWdwX0tJN0JSMGZLbzV6Y2JaRXF6XzI5UzJocjVUNVdZcXczaDVhVGIwVnpNQmZpU3hBRmZsXzQzTWFHLVd5UzVuYVctanJPT0xod0RNVkxJdWRjUzJjdExkc1dXdVF0VklOT211RHRnNUZUQQ?oc=5",
-"t": "2026-11-27T14:06+09:00",
-"tok": [
-"1만1640원",
-"2027년",
-"940원",
-"높아",
-"생활임금",
-"전주시",
-"최저임금보다",
-"확정"
-]
-},
 {
 "kind": "속보",
 "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1oTHhrZ0xGSVhDUE1YMlJVSXNDb05oV0F3RVBtY0V5d0V4QXY2OFZoRjB4MTc5UHQ0NlJPMTlsMzVGeGpra2ZROVc4SllaMXhTZW1OVkRPTGVuQU9pYWRqTjd3?oc=5",
@@ -9740,6 +9697,19 @@
 "암호",
 "위협에"
 ]
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBTRkxVREkwWkFhR2VFV0pIUE0tTkxXZWdlWkF2ckREdzU1cHNZdVNwc3h5WHBhN3RRN2dsQWwtRlRCYUpFRV8wVV9CckJVaEZIMTFz0gFYQVVfeXFMTm1kN0lQR2V5LWFPcHEwdl9OZHgzYjE4a05pTjhxM0NyTnl2ZU5kcVJEWFpNZzljT1RmX01xZ2EyTFFLR040U05tYW9XcDlKSU9qSlVvY1FzMw?oc=5",
+"t": "2026-12-05T14:06+09:00",
+"tok": [
+"300",
+"공장",
+"관세",
+"안지으면",
+"트럼프"
+],
+"g": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBTRkxVREkwWkFhR2VFV0pIUE0tTkxXZWdlWkF2ckREdzU1cHNZdVNwc3h5WHBhN3RRN2dsQWwtRlRCYUpFRV8wVV9CckJVaEZIMTFz0gFYQVVfeXFMTm1kN0lQR2V5LWFPcHEwdl9OZHgzYjE4a05pTjhxM0NyTnl2ZU5kcVJEWFpNZzljT1RmX01xZ2EyTFFLR040U05tYW9XcDlKSU9qSlVvY1FzMw?oc=5"
 }
 ]
 }
