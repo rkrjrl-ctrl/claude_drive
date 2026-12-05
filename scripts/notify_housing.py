@@ -5,6 +5,7 @@
 
 - 새로 잡힌 무순위·잔여세대·불법행위 재공급 공고: 전국 모두 한 건에 한 통(한 달 40건 안팎). 서울은 우선순위 높게.
 - 서울 공고는 접수 전날·당일 아침에 한 번 더(「내일 접수」·「오늘 접수」).
+- 수집이 새벽 5시에 돌아도 알림은 아침 8시에 도착한다(ntfy 예약 발송, WAKE_H).
 - 보낸 것은 data/housing/remndr_notified.json 에 적어 두 번 보내지 않는다(금요일처럼 수집이 하루 두 번 돌아도).
 - NTFY_DRY=1 이면 보내지 않고 화면에만 찍는다.
 """
@@ -25,6 +26,14 @@ TODAY = (datetime.date.fromisoformat(os.environ["NOTIFY_TODAY"]) if os.environ.g
          else datetime.datetime.now(KST).date())
 NEW_DAYS = 3        # 처음 잡힌 지 이 날수 안의 공고만 「새 공고」로 보낸다(첫 실행 때 옛 공고가 쏟아지지 않게)
 REMIND_AREA = {"서울"}
+WAKE_H = 8          # 12/5 사용자: 수집은 새벽 5시라 알림이 새벽에 울렸다 → 이 시각 전이면 ntfy 예약 발송으로 이 시각에 도착
+
+
+def wake_delay():
+    now = datetime.datetime.now(KST)
+    if now.hour >= WAKE_H:
+        return None
+    return str(int(now.replace(hour=WAKE_H, minute=0, second=0, microsecond=0).timestamp()))
 
 
 def d(v):
@@ -62,6 +71,7 @@ def main():
     state = json.load(open(STATE, encoding="utf-8")) if os.path.exists(STATE) else {}
     rows = list(csv.DictReader(open(SRC, encoding="utf-8-sig")))
     sent = 0
+    delay = wake_delay()
     for r in sorted(rows, key=lambda r: r.get("SUBSCRPT_RCEPT_BGNDE", "")):
         hid = r.get("HOUSE_MANAGE_NO", "")
         b, e = d(r.get("SUBSCRPT_RCEPT_BGNDE")), d(r.get("SUBSCRPT_RCEPT_ENDDE"))
@@ -82,7 +92,7 @@ def main():
             jobs.append(("d0", f"오늘 접수 · {area} {name}", ["rotating_light"], 5))
         for key, title, tags, pri in jobs:
             send(title, body(r), url, tags, priority=pri,
-                 actions=[{"action": "view", "label": "공고 보기", "url": url}])
+                 actions=[{"action": "view", "label": "공고 보기", "url": url}], delay=delay)
             st[key] = TODAY.isoformat()
             sent += 1
             print("무순위 알림:", title)

@@ -61,9 +61,10 @@ def ts(s):
     return d if d.tzinfo else d.replace(tzinfo=KST)
 
 
-def send(title, message, click, tags=(), priority=3, actions=None):
+def send(title, message, click, tags=(), priority=3, actions=None, delay=None):
+    """delay: ntfy 예약 발송(유닉스 시각 문자열 등). 12/5 무순위 알림을 새벽이 아니라 아침에 받으려고 더함."""
     if os.environ.get("NTFY_DRY"):   # 시험: 보내지 않고 화면에만
-        print(f"[{title}] {message} → {click[:60]}")
+        print(f"[{title}] {message} → {click[:60]}" + (f" (도착 {delay})" if delay else ""))
         for a in actions or []:
             print(f"  버튼 「{a['label']}」 → {a['url'][:60]}")
         return
@@ -71,6 +72,8 @@ def send(title, message, click, tags=(), priority=3, actions=None):
             "tags": list(tags), "priority": priority}
     if actions:
         body["actions"] = actions[:3]   # ntfy는 버튼 3개까지
+    if delay:
+        body["delay"] = str(delay)
     req = urllib.request.Request(SERVER, data=json.dumps(body, ensure_ascii=False).encode("utf-8"),
                                  headers={"Content-Type": "application/json"})
     with urllib.request.urlopen(req, timeout=20) as r:

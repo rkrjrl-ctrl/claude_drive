@@ -89,6 +89,20 @@ def fred_latest(series_id, lookback_days=30):
     return rows[-1][1]
 
 
+def prior_month_value(m, ym):
+    """m = {"YYYY-MM": 지수}. 1년 전 같은 달 값. 그 달이 빠졌고 앞뒤 달이 있으면 두 달의 기하평균으로 채운다.
+    12/5: 2025년 10월 미국 CPI는 셧다운으로 발표되지 않아(FRED 빈칸) 2026년 10월 전년비를 못 구하고
+    11/20부터 9월 값에 멈춰 있었다. 빠진 한 달만 채우고, 채운 것은 경고에 남긴다."""
+    if ym in m:
+        return m[ym], False
+    y, mo = int(ym[:4]), int(ym[5:7])
+    prev = f"{y - 1 if mo == 1 else y}-{12 if mo == 1 else mo - 1:02d}"
+    nxt = f"{y + 1 if mo == 12 else y}-{1 if mo == 12 else mo + 1:02d}"
+    if prev in m and nxt in m:
+        return (m[prev] * m[nxt]) ** 0.5, True
+    return None, False
+
+
 def fred_yoy(series_id, lookback_months=15):
     cosd = (datetime.now(KST) - timedelta(days=lookback_months * 31)).strftime("%Y-%m-%d")
     rows = fred_series(series_id, cosd)
@@ -98,7 +112,9 @@ def fred_yoy(series_id, lookback_months=15):
     latest_date, latest_val = rows[-1]
     latest_ym = latest_date[:7]
     target_ym = f"{int(latest_ym[:4]) - 1}-{latest_ym[5:7]}"
-    prior = next((v for d, v in rows if d[:7] == target_ym), None)
+    prior, filled = prior_month_value({d[:7]: v for d, v in rows}, target_ym)
+    if filled:
+        warnings.append(f"FRED {series_id}: {target_ym} 값이 없어 앞뒤 달 기하평균으로 전년비 계산")
     if prior is None:
         warnings.append(f"FRED {series_id}: no matching prior-year month for YoY calc")
         return None
@@ -477,10 +493,10 @@ def ecos_monthly(stat_code, item_code, months=30):
 
 def yoy_series(rows):
     """[(YYYY-MM-01, 지수)] -> [(YYYY-MM-01, 전년 같은 달 대비 %)]"""
-    m = dict(rows)
+    m = {d[:7]: v for d, v in rows}
     out = []
     for d, v in rows:
-        prior = m.get(f"{int(d[:4]) - 1}{d[4:]}")
+        prior, _ = prior_month_value(m, f"{int(d[:4]) - 1}{d[4:7]}")
         if prior:
             out.append((d, round((v / prior - 1) * 100, 2)))
     return out
