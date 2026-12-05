@@ -1,34 +1,6 @@
 {
-"updated": "2026-12-06T07:06+09:00",
+"updated": "2026-12-06T08:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ST3g5TGU5bUE2N251VzRDV2I5T2xtLVBtTTVjbURFcW5hbkZGcHRQZVRnb1NONlo5c2U1VU1QT2ZvUEJ4QkxPTnNEWmhYb0JxU2Nkag?oc=5",
-"t": "2026-11-28T08:06+09:00",
-"tok": [
-"WTI",
-"국제유가",
-"마감",
-"하락"
-],
-"g": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ST3g5TGU5bUE2N251VzRDV2I5T2xtLVBtTTVjbURFcW5hbkZGcHRQZVRnb1NONlo5c2U1VU1QT2ZvUEJ4QkxPTnNEWmhYb0JxU2Nkag?oc=5"
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9yRUMxaXJJaGpmUTdKTzhpY1B4TzZlY0xjXzBSVk9SaGNYUjRnSGJMTi1KbTlsVWd1X0x4RFhMT0pJRm5nTFpPa3Z2ZmhDUEJ5WHVwbW1pcERFbzdKaHhiY0hoOVVCNktXanc?oc=5",
-"t": "2026-11-28T08:06+09:00",
-"tok": [
-"1인당",
-"25만명",
-"감소할",
-"국민연금",
-"보험료",
-"저소득층",
-"지원",
-"지원금은",
-"확대"
-]
-},
 {
 "kind": "단독",
 "link": "https://www.mt.co.kr/thebio/2026/11/28/2026112713521035623",
@@ -9132,6 +9104,39 @@
 "정부",
 "피해"
 ]
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XQWJaWmM4dFNpOXJsWThPTS1kOUdtLVAtSTdUWlRSOW5DVGFxU2Y4STFMdmY3d3VDa0FRM2RCcHVIMGVPTVp0SEZhTXJkVVVXaVlXRm1pdUlCUDJmVU95aXIxclJpVVND?oc=5",
+"t": "2026-12-06T08:06+09:00",
+"tok": [
+"4만2000달러선까지",
+"6배",
+"거래량",
+"급증",
+"밀려",
+"변동성",
+"비트코인",
+"확대"
+],
+"g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XQWJaWmM4dFNpOXJsWThPTS1kOUdtLVAtSTdUWlRSOW5DVGFxU2Y4STFMdmY3d3VDa0FRM2RCcHVIMGVPTVp0SEZhTXJkVVVXaVlXRm1pdUlCUDJmVU95aXIxclJpVVND?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBzSF9HbEZZdEFqX1BBTDlrQzlBSFFBLUxrS0k1bjVZX1pWWWJLUjktT1NBU2VCZEptNFUzWGtUZkptWDI5eWo0VEF4SE9PbTNsU0R5V1FTOGdrbTU5TzcwVWNfNkZ3c0lP?oc=5",
+"t": "2026-12-06T08:06+09:00",
+"tok": [
+"24시간",
+"26",
+"4만달러대",
+"4만선",
+"BTC",
+"급락",
+"비트코인",
+"위협받나",
+"추락"
+],
+"g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBzSF9HbEZZdEFqX1BBTDlrQzlBSFFBLUxrS0k1bjVZX1pWWWJLUjktT1NBU2VCZEptNFUzWGtUZkptWDI5eWo0VEF4SE9PbTNsU0R5V1FTOGdrbTU5TzcwVWNfNkZ3c0lP?oc=5"
 }
 ]
 }
