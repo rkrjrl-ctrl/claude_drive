@@ -1,53 +1,6 @@
 {
-"updated": "2026-12-05T11:06+09:00",
+"updated": "2026-12-05T12:06+09:00",
 "items": [
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1xQlVPQ1Bkb1Z0OU5WSTFvdTk3dHVmX1V2eXVXOUpUMHNtUjE2bjFPeHJBYk5JYnVVekVDMnhIMEN3ancySlk1eWJQUTJiVHlzQjFsYTZWaTNHMklyZFI2NV9iSklmNnRWamhj?oc=5",
-"t": "2026-11-27T12:06+09:00",
-"tok": [
-"4800선",
-"급등해",
-"매수",
-"사이드카",
-"코스닥",
-"코스피는",
-"회복"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5NSmY2X2lNZWktVEMxMEFWY1hPWXMtQkloY19QRHVVLVgwaG9Mc0lWUllfTG9mb3IxMUJjZW9mSXZVRG9WVFhpWDRiaDZQTWJ1V0ItN2JmRmpUX1FwSDQ1cFBxZ0lFY3lvUUQ2emRlTQ?oc=5",
-"t": "2026-11-27T12:06+09:00",
-"tok": [
-"급등",
-"등락",
-"반도체주",
-"보합권",
-"약세에",
-"코스닥은",
-"코스피"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBhLTNLa21xLVFTdWV5ZzM0Ql8xNl9lQnc3MUZ2Q2FkSHBqWWJRZWVWSmhaUHFPYzl0bnRIa0VPTlJXck9jeF9wYlJVMWo0RDlhV3pUM01ERDBjb0l4SjJGTmhOZ1R2S1U?oc=5",
-"t": "2026-11-27T12:06+09:00",
-"tok": [
-"10명",
-"6명",
-"교육",
-"받았다",
-"보이스피싱",
-"예방",
-"의심",
-"인천시민",
-"전화",
-"커져",
-"피해",
-"필요성"
-]
-},
 {
 "kind": "gov",
 "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791177",
@@ -9789,6 +9742,22 @@
 "이어"
 ],
 "g": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE94a00yMUEtb1I5VUdleEprcl9PZ0NyWE9HMUU2UUJob0xvQkRuM3RVQmRaSFhsRU9ibFdXR3p4SHFKX2hyMENEbTl3ZUVidURydTVtaA?oc=5"
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5aVGFCSWZKdTBBZm1VSHFocVJka0xRc0U0eXRDMjE1bFF3VHBtWEh2eXZGUzA2S2lSQWFic3dCSjY3UU1weXNZenJDaDFuVW9MUlYyVW5rbi1xVVpxZ1UzNkNrTGxoUHlDRm90d2Noa3FTUUE?oc=5",
+"t": "2026-12-05T12:06+09:00",
+"tok": [
+"1월",
+"2000만",
+"내년",
+"소급",
+"아동기본수당",
+"아이맞이지원금",
+"적용",
+"최대",
+"출생아부터"
+]
 }
 ]
 }
