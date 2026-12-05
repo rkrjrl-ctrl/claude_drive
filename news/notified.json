@@ -1,40 +1,6 @@
 {
-"updated": "2026-12-05T17:06+09:00",
+"updated": "2026-12-05T18:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://www.newsis.com/view/NISX20261127_0003886756",
-"t": "2026-11-27T18:06+09:00",
-"tok": [
-"1664조",
-"202조",
-"3개월만에",
-"3분기말",
-"국민연금",
-"적립금",
-"증발"
-],
-"g": "https://www.newsis.com/view/NISX20261127_0003886756"
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE94aXBGcG1Ia01Sd3Z4Q0l5dmhoSzhrVGo0MnFMeGxxUlpJS2NoNGJLakRDUDBqRWtfQTNOS3hDM2o1eDZGYjRDdWZDN0x4MWFoZ3V1by0tN1BsdlA5bG5UWWZqUk5XOVU?oc=5",
-"t": "2026-11-27T18:06+09:00",
-"tok": [
-"Medical",
-"Report",
-"가산분",
-"강화",
-"건강보험",
-"면제",
-"보상",
-"본인부담",
-"지역",
-"추진",
-"필수의료",
-"환자"
-]
-},
 {
 "kind": "단독",
 "link": "https://www.edaily.co.kr/News/Read?newsId=03329206645649984",
@@ -9374,6 +9340,41 @@
 "연말",
 "절세",
 "최대"
+]
+},
+{
+"kind": "단독",
+"link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1iSHVvM2tMVTRnQ2w1YW1DcFNQWmFQM2g3OEt0YV93M1JiVF9WcC1ldTk3Z2pUelNuV3FmbXB6NkFhMHQycXVWdk9KYUdoOGprZFZLczl4bnFHa01Wd2V0ZHJPRXlKVThwSzdFYU1sUklDaEZnT3I4?oc=5",
+"t": "2026-12-05T18:06+09:00",
+"tok": [
+"AI",
+"MS",
+"데이터센터",
+"설립",
+"엔비디아",
+"추론",
+"추진",
+"한화",
+"합작법인",
+"협력",
+"확대"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1IUlNxTVJZSDYtWG9iTHM3cTFrR2Nmd1VySXJBMTZ6ajZ0M2VkZ2Y2eXNHVHJJaTlvdmJfR000OUVRLVR0NndkdlhkNUJ1T1doNVh2aFJzNG9OXzBtYWVTZkgxUGRBZW9C?oc=5",
+"t": "2026-12-05T18:06+09:00",
+"tok": [
+"5500선",
+"금리",
+"변수",
+"불안",
+"엔비디아",
+"월가",
+"인상",
+"청문회",
+"코스피",
+"회복에도"
 ]
 }
 ]
