@@ -1,6 +1,6 @@
 # 자동 수집 상태 (매 실행마다 덮어씀)
 
-최근 실행: 2026-12-05T06:05:50+09:00 (KST)
+최근 실행: 2026-12-05T21:26:33+09:00 (KST)
 
 | 필드 | 상태 |
 |---|---|
@@ -17,7 +17,7 @@
 | dow | 정상 갱신 |
 | nasdaq | 정상 갱신 |
 | kr_cpi | 정상 갱신 |
-| us_cpi | 이전 값 유지 (갱신 실패) |
+| us_cpi | 정상 갱신 |
 | wti | 정상 갱신 |
 | gold | 정상 갱신 |
 | kr_m2 | 정상 갱신 |
@@ -56,7 +56,7 @@
 
 ## 경고
 
-- FRED CPIAUCSL: no matching prior-year month for YoY calc
+- FRED CPIAUCSL: 2025-10 값이 없어 앞뒤 달 기하평균으로 전년비 계산
 
 ## 섹터·지역 ETF (sector_daily.csv)
 
