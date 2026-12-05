@@ -1,41 +1,6 @@
 {
-"updated": "2026-12-06T02:06+09:00",
+"updated": "2026-12-06T03:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE15VXJkMXlRUnk3Z3lGMFMxS1VMSUhqemFsbW80VDJPRUJ6S1ZLLURGeXNTRmZNQTMyUVJHSWtWTy1VVmE3WWRsTUR6MHE3MDNETGNzYTlHM1FKVFhoNlEtNUNtMjhINHNL?oc=5",
-"t": "2026-11-28T03:06+09:00",
-"tok": [
-"기술주",
-"뉴욕",
-"미국",
-"상승",
-"앤트로픽",
-"엔비디아",
-"증시",
-"테슬라",
-"하락",
-"혼조"
-],
-"g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE15VXJkMXlRUnk3Z3lGMFMxS1VMSUhqemFsbW80VDJPRUJ6S1ZLLURGeXNTRmZNQTMyUVJHSWtWTy1VVmE3WWRsTUR6MHE3MDNETGNzYTlHM1FKVFhoNlEtNUNtMjhINHNL?oc=5"
-},
-{
-"kind": "속보",
-"link": "https://www.fnnews.com/news/202611280301017022",
-"t": "2026-11-28T03:06+09:00",
-"tok": [
-"11",
-"AI",
-"강세에",
-"뉴욕증시",
-"상승",
-"앤스로픽",
-"일제히",
-"폭등"
-],
-"m": 1,
-"g": "https://www.fnnews.com/news/202611280301017022"
-},
 {
 "kind": "속보",
 "link": "https://www.newsis.com/view/NISX20261128_0003886951",
@@ -9218,6 +9183,18 @@
 "청문회",
 "코스피",
 "회복에도"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1wbVZXenpsUGdMOW9Cd3NkMFJzUGZFR0xVUk5ndnNaMVMtQ0NmWmNjZUVGNG1sV2dpdlAwS2dVYlVBOW5mSzQ5VGFkeWVNV0VkbkFZNk5rQk5pTGhjbFpRS2ZlcFRQNDIz?oc=5",
+"t": "2026-12-06T03:06+09:00",
+"tok": [
+"3분의",
+"보증금",
+"전세사기",
+"정부",
+"피해"
 ]
 }
 ]
