@@ -1,37 +1,6 @@
 {
-"updated": "2026-12-06T15:06+09:00",
+"updated": "2026-12-06T16:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4xMUFvejUtMkxVcnFnSHhRQnM3UTROLW5USkpMRHpQZ1d6OVBnMWd1b3FBNlFsMk9oTWNzWU1STE45ekVaRmg0N0lTcHo5NlFUNTZrb3VjMS1tdllETUV4eTRiOUpzOFk4?oc=5",
-"t": "2026-11-28T16:06+09:00",
-"tok": [
-"강릉",
-"대통령",
-"만나",
-"물가",
-"상인",
-"연말",
-"점검",
-"주문진건어물시장서"
-],
-"g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4xMUFvejUtMkxVcnFnSHhRQnM3UTROLW5USkpMRHpQZ1d6OVBnMWd1b3FBNlFsMk9oTWNzWU1STE45ekVaRmg0N0lTcHo5NlFUNTZrb3VjMS1tdllETUV4eTRiOUpzOFk4?oc=5"
-},
-{
-"kind": "주목",
-"link": "https://www.edaily.co.kr/News/Read?newsId=01672806645650312",
-"t": "2026-11-28T16:06+09:00",
-"tok": [
-"국민연금",
-"낮아진다",
-"누가",
-"문턱",
-"받을까",
-"보험료",
-"얼마나",
-"지원"
-]
-},
 {
 "kind": "속보",
 "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1JbV8wMUJmRHlZTS00aFhsdnZ4NVNTWFYxVEVscERHQVdEWm9IU24xdFBZc0g3Qk4xRDVvRUx2NUo5OHk3OTl5QVJsblJvQXVCdEZwN2NGQjlpQWZRcXhMR3BR?oc=5",
@@ -9202,6 +9171,20 @@
 "예상",
 "추가",
 "환급액부터"
+]
+},
+{
+"kind": "크게",
+"link": "https://www.newsis.com/view/NISX20261206_0003897354",
+"t": "2026-12-06T16:06+09:00",
+"tok": [
+"걷어내",
+"대통령",
+"독소조항",
+"방지법",
+"임광현",
+"주가누르기",
+"지시로"
 ]
 }
 ]
