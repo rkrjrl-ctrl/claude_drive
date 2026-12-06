@@ -1,21 +1,6 @@
 {
-"updated": "2026-12-06T18:06+09:00",
+"updated": "2026-12-06T19:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE16NldRZ2xwaWNYMVljTTA1OWM0SHN0eG4yZ2JpMGdiS1VCSDg2dkU2R3NTT2MxMmFCS2U2RXEydkRhSlV5Y0xmVGVsMkxJWGc?oc=5",
-"t": "2026-11-28T19:06+09:00",
-"tok": [
-"많이",
-"삼전",
-"신입사원",
-"채용",
-"총리",
-"하이닉스에",
-"해달라"
-],
-"g": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE16NldRZ2xwaWNYMVljTTA1OWM0SHN0eG4yZ2JpMGdiS1VCSDg2dkU2R3NTT2MxMmFCS2U2RXEydkRhSlV5Y0xmVGVsMkxJWGc?oc=5"
-},
 {
 "kind": "속보",
 "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wWDBEVmZxWTJ4TlBjM05abXp5cTJCX0ZjYVk1WDZWOENmeGNfaXQwT1RpMWxGbDB2LW1ZZWxHVmNrcjJEekI3Sm9pREZocktWR0JsUWZxNU00OG5tTERFb1FUWFNEU00?oc=5",
@@ -9266,6 +9251,22 @@
 "보안은",
 "비트코인",
 "휘청"
+]
+},
+{
+"kind": "단독",
+"link": "https://www.hankyung.com/article/2026120623651",
+"t": "2026-12-06T19:06+09:00",
+"tok": [
+"1호",
+"배당",
+"석화재편",
+"여수",
+"열쇠는",
+"차등",
+"최종",
+"타결",
+"타협"
 ]
 }
 ]
