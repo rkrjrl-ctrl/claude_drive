@@ -3,7 +3,7 @@
 공공데이터포털 키 하나(DATA_GO_KR_API_KEY)로 아래를 받아 data/housing/ 에 쌓는다.
 
 - 청약홈 분양정보: APT·무순위·오피스텔/도시형·공공지원민간임대·임의공급 공고
-- 청약홈 주택형별 분양가 (APT), 청약 경쟁률·당첨 가점 (APT)
+- 청약홈 주택형별 분양가 (APT, 무순위·잔여세대), 청약 경쟁률·당첨 가점 (APT)
 - LH 분양·임대 공고
 - 행정안전부 대한민국 공공서비스(혜택) 목록 (청년·주거 지원 제도 포함)
 - 국토부 마이홈포털 공공임대·공공분양 모집공고 (SH·GH·지방공사 공고 포함)
@@ -204,7 +204,9 @@ def odcloud_all(key, path, cond=None, per_page=500):
 
 
 def collect_applyhome(key):
-    apt_ids = []
+    """공고 목록을 받고, 하위 자료(주택형 등)를 받을 공고 번호를 종류별로 돌려준다.
+    하위 파일이 아직 없으면 목록 파일의 모든 공고, 있으면 이번에 받은 기간의 공고만."""
+    ids = {}
     for name, ep, label in NOTICE_KINDS:
         path = DATA / f"applyhome_{name}.csv"
         since = (TODAY - timedelta(days=WINDOW_DAYS)).isoformat() if path.exists() else BACKFILL_FROM
@@ -216,20 +218,34 @@ def collect_applyhome(key):
             continue
         a, c = upsert(path, rows, ["HOUSE_MANAGE_NO", "PBLANC_NO"], ["RCRIT_PBLANC_DE", "HOUSE_MANAGE_NO"])
         log(f"[청약홈 {label}] {since}부터 {len(rows)}건 받음 (새 공고 {a}, 바뀜 {c})")
-        if name == "apt":
-            apt_ids = sorted({str(r.get("HOUSE_MANAGE_NO")) for r in rows if r.get("HOUSE_MANAGE_NO")})
-    return apt_ids
+        if name in CHILDREN:
+            src = rows if all((DATA / f).exists() for f, _, _ in CHILDREN[name]) else load(path)
+            ids[name] = sorted({str(r.get("HOUSE_MANAGE_NO")) for r in src if r.get("HOUSE_MANAGE_NO")})
+    return ids
 
 
-def collect_children(key, apt_ids):
-    """APT 공고별 주택형(분양가)·경쟁률·당첨 가점."""
-    if not apt_ids:
-        return
-    jobs = [
+# 공고 종류별 하위 자료: (저장 파일, 경로, 설명)
+CHILDREN = {
+    "apt": [
         ("applyhome_apt_models.csv", APPLYHOME + "getAPTLttotPblancMdl", "APT 주택형·분양가"),
         ("applyhome_apt_competition.csv", CMPET + "getAPTLttotPblancCmpet", "APT 경쟁률"),
         ("applyhome_apt_score.csv", CMPET + "getAptLttotPblancScore", "APT 당첨 가점"),
-    ]
+    ],
+    # 12/6: 무순위·잔여세대 주택형별 분양가(부동산 지도의 분양가·주변 시세 칸)
+    "remndr": [
+        ("applyhome_remndr_models.csv", APPLYHOME + "getRemndrLttotPblancMdl", "무순위 주택형·분양가"),
+    ],
+}
+
+
+def collect_children(key, ids):
+    """공고별 하위 자료. APT: 주택형(분양가)·경쟁률·당첨 가점, 무순위: 주택형(분양가)."""
+    for name, jobs in CHILDREN.items():
+        if ids.get(name):
+            collect_children_of(key, ids[name], jobs)
+
+
+def collect_children_of(key, apt_ids, jobs):
     for fname, ep, label in jobs:
         rows, ok_ids, err = [], [], None
         for hid in apt_ids:
