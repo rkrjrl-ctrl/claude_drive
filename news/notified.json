@@ -1,22 +1,6 @@
 {
-"updated": "2026-12-06T12:11+09:00",
+"updated": "2026-12-06T13:06+09:00",
 "items": [
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9nS09WamhhLUREVF84dDVGR1ctTS1UNFkwVlU3cTlyRnhFRlVSVl85ZmNrbTZXUGI3ZDRtUzVueUhVYXlFc1c5NWROdw?oc=5",
-"t": "2026-11-28T13:06+09:00",
-"tok": [
-"13월의",
-"광양청년꿈터",
-"뉴스",
-"모집",
-"수강생",
-"연말정산",
-"월급",
-"절세",
-"특강"
-]
-},
 {
 "kind": "주목",
 "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5yYVdnWEtXeUpyMFlyM0JRM0I1QUVMQ1RVcmhfWk1MdHNuc1loNlJUcWhJTnloU2hrSHhlclpqQkxsM2JEMHI2VkdxWjY3MEg1dWZEUUFjX0lvdjJiMlhnNHBNYUpJbkpCaldxckNXR1VLMXJSQUp0V2JHTm8?oc=5",
@@ -9172,6 +9156,41 @@
 "절반은",
 "한국"
 ]
+},
+{
+"kind": "단독",
+"link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBiN1p2c3ptVnN0cFhYVEh2VC0wMDFhVlJWZnItUnMya3dTSzBZTEp4bFphX1BLRVpfSi1LWEtLcjUtQlZJcTQ5WGpKY3VEeFdaRUljci1FY0RlbUNWdU1FNllDNHA1Y3BqbklpX1N3UnJNV1NSU3hV?oc=5",
+"t": "2026-12-06T13:06+09:00",
+"tok": [
+"SK하이닉스",
+"YMTC",
+"걸리나",
+"기술",
+"낸드",
+"본딩",
+"삼성전자",
+"수출",
+"정부",
+"제동",
+"제한",
+"추진",
+"특허계약"
+]
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aSXJ4X1ZCMEZva0xZdjdSN0tBb2lFRFhwUFpzbnZ6RFhkRVd2bjNpNFRZdlM5bjg2ZjdYeXlvWS1aNjRxZXhrWGt0enlZYnRPTm03NUNWOW90X3Q2YjZ5anhFRzFtYV9jel9pNA?oc=5",
+"t": "2026-12-06T13:06+09:00",
+"tok": [
+"개미들",
+"매수",
+"실망한",
+"주식",
+"채권",
+"코스피에",
+"폭풍"
+],
+"g": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aSXJ4X1ZCMEZva0xZdjdSN0tBb2lFRFhwUFpzbnZ6RFhkRVd2bjNpNFRZdlM5bjg2ZjdYeXlvWS1aNjRxZXhrWGt0enlZYnRPTm03NUNWOW90X3Q2YjZ5anhFRzFtYV9jel9pNA?oc=5"
 }
 ]
 }
