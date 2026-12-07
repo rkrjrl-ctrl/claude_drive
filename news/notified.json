@@ -1,31 +1,6 @@
 {
-"updated": "2026-12-07T08:06+09:00",
+"updated": "2026-12-07T09:06+09:00",
 "items": [
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcHZlYi1lckg1TEFfZjBmMjE5NHRyMkgtaXd4dGIzZ3p2UzNLNl9naFd3ZmZGczN1bnV2VmpQMGx5c0ptV01tSHlBOHlvX0hTQW5fdldHMVhxRG43emdUV0Mya3pCZDBkSnBiSURHekFtTGtpQzNZRnRDREFWU3RYRU5CZjhQalFOcGNF?oc=5",
-"t": "2026-11-29T09:06+09:00",
-"tok": [
-"12월",
-"1일부터",
-"20",
-"K패스",
-"가이드",
-"고등학생도",
-"교통비",
-"돌려받습니다",
-"모두의카드",
-"발급",
-"신청방법",
-"완벽",
-"중학생",
-"지역별",
-"청소년",
-"카드",
-"혜택",
-"환급"
-]
-},
 {
 "kind": "단독",
 "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1OWUF0emhWTzZfVnJ3azQ2NFphUlN5aEN2cHpHZTQxekQ1M1lsb3dBSzZNSWxzbVM0dUpNR3RLa19sZUVZOUFNVFJOR0FIZG9uZ0Fzd2FPckpBT2JnYkJTcGV1TXNzeGM?oc=5",
@@ -9313,6 +9288,88 @@
 "회복"
 ],
 "g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAxTUJjM18wWVIwcUJvaFFLdG1mMnFYWXExcmxzN0NfNjVXOTdJVHN6cjFPeUFKamlYVTd4Mzg0OGU0S1RSU2tWaVI5ZzBtSDBXX2x0LTdwM3RDbU9fSmRvbzh2TlFuX2Qz?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9pTEU5VEVJVXUzUnRNZTRPVHItSk4xc09xd3VmdVhnS25OVWhza0UwbWRIell3TWZyN1R0enR2QTNQX2dONzdxTmlZWUprdU9OUEFNczdqc0V2RzI2c1JNT1h6UGlwMkVDX1paWVk5NVdoWTdjby1MS2xWVdIBgAFBVV95cUxOblNuWjE5eTZUV3ROckVZcW14ekpjTjhtMnlHdkFDbm1KLUZXQ1lad3pobmhnSEMtTTU3aFdac1U4SURNaGp4V3ZUTEtNRDFhai1rODM4b2NWaVRnR21RYXE3M1c0ZzBGTDloOU1Xb0VpelEtZ3NxaklHX3pGSnlVdA?oc=5",
+"t": "2026-12-07T09:06+09:00",
+"tok": [
+"AI주",
+"금리",
+"급락",
+"덜자",
+"딛고",
+"반도체",
+"부담",
+"상승세인",
+"소폭",
+"투톱",
+"프리마켓"
+],
+"g": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9pTEU5VEVJVXUzUnRNZTRPVHItSk4xc09xd3VmdVhnS25OVWhza0UwbWRIell3TWZyN1R0enR2QTNQX2dONzdxTmlZWUprdU9OUEFNczdqc0V2RzI2c1JNT1h6UGlwMkVDX1paWVk5NVdoWTdjby1MS2xWVdIBgAFBVV95cUxOblNuWjE5eTZUV3ROckVZcW14ekpjTjhtMnlHdkFDbm1KLUZXQ1lad3pobmhnSEMtTTU3aFdac1U4SURNaGp4V3ZUTEtNRDFhai1rODM4b2NWaVRnR21RYXE3M1c0ZzBGTDloOU1Xb0VpelEtZ3NxaklHX3pGSnlVdA?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://www.newsis.com/view/NISX20261207_0003898009",
+"t": "2026-12-07T09:06+09:00",
+"tok": [
+"11",
+"38",
+"69",
+"723",
+"99포인트",
+"개장",
+"오른",
+"코스닥"
+],
+"m": 1,
+"g": "https://www.newsis.com/view/NISX20261207_0003898009"
+},
+{
+"kind": "속보",
+"link": "https://www.newsis.com/view/NISX20261207_0003898008",
+"t": "2026-12-07T09:06+09:00",
+"tok": [
+"38",
+"5341",
+"83포인트",
+"90",
+"99",
+"개장",
+"오른",
+"코스피"
+],
+"m": 1,
+"g": "https://www.newsis.com/view/NISX20261207_0003898009"
+},
+{
+"kind": "속보",
+"link": "https://www.fnnews.com/news/202612070902131224",
+"t": "2026-12-07T09:06+09:00",
+"tok": [
+"38",
+"5341",
+"90",
+"오른",
+"출발",
+"코스피"
+],
+"m": 1,
+"g": "https://www.newsis.com/view/NISX20261207_0003898009"
+},
+{
+"kind": "속보",
+"link": "https://www.chosun.com/economy/money/2026/12/07/M7CO3KNMDRC7HIUYUAOR6RDYFI/",
+"t": "2026-12-07T09:06+09:00",
+"tok": [
+"38",
+"5341",
+"오른",
+"출발",
+"코스피"
+],
+"m": 1,
+"g": "https://www.newsis.com/view/NISX20261207_0003898009"
 }
 ]
 }
