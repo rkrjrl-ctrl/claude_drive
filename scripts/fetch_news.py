@@ -9,6 +9,8 @@ import xml.etree.ElementTree as ET
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 
+from notify import RULE  # 시장 제도 변경 낱말(12/7, 추천·알림과 같은 기준)
+
 if os.environ.get("WATCH_INSECURE"):  # 로컬 프록시 인증서 문제 우회(테스트용)
     ssl._create_default_https_context = ssl._create_unverified_context
 
@@ -150,6 +152,9 @@ INV_W = {
     "성장률": 2, "GDP": 2, "고용지표": 2, "경기침체": 2, "경기 침체": 2, "스태그플레이션": 2, "수출": 1, "무역수지": 2, "경상수지": 2,
     "관세": 2, "가계부채": 2, "DSR": 1, "대출금리": 1, "부동산": 1, "아파트": 1, "전세": 1, "종부세": 1, "양도세": 1,
     "비트코인": 2, "가상자산": 2, "스테이블코인": 2, "이더리움": 1,
+    # 시장 제도 변경(12/7 나스닥 23시간 거래가 「나스닥」 3점뿐이라 시황 기사에 밀려 보드에서 빠졌다)
+    "거래시간": 4, "거래 시간": 4, "23시간": 4, "24시간 거래": 4, "주간거래": 3, "주간 거래": 3, "야간거래": 3, "서머타임": 4,
+    "썸머타임": 4, "휴장": 2, "결제주기": 3, "배당소득세": 3, "분리과세": 3, "금투세": 3, "증거금": 2,
 }
 # 생활·사회: 모든 기사를 보관하고, 이 점수는 「돈으로 이어지는 정도」로 순위만 매긴다(거르지 않음, 11/5)
 LIFE_W = {
@@ -569,14 +574,18 @@ def write_board(ordered, failed):
     for t in ("INS", "INV", "LIFE"):
         pool = sorted((r for r in recent if r["track"] == t and r["via"] not in ("gov", "intl")),
                       key=lambda r: (int(r["score"]), r["date"]), reverse=True)
-        news = pool[:800] + [r for r in pool[800:] if tag(r["title"]) == "단독"]   # 단독은 한 매체뿐이라 점수가 낮아도 남긴다
+        news = pool[:800] + [r for r in pool[800:] if tag(r["title"]) == "단독"   # 단독은 한 매체뿐이라 점수가 낮아도 남긴다
+                             or (t == "INV" and RULE.search(r["title"]))]       # 시장 제도 변경도(12/7)
         gs = cluster(news, 100000)
         for g in gs:   # 홍보성 사건은 매체 수가 부풀려져 순위를 크게 내린다(목록에는 남기고 「홍보성」 표시)
             g["pr"] = is_pr(g["rep"]["title"])
             if g["pr"]:
                 g["rank"] -= 8
+            elif t == "INV" and RULE.search(g["rep"]["title"]):
+                g["rank"] += 3   # 시장 제도 변경은 매체가 적어도 매일 시황보다 위로(12/7)
         gs = sorted(gs, key=lambda g: g["rank"], reverse=True)
-        gs = gs[:100] + [g for g in gs[100:] if tag(g["rep"]["title"]) == "단독"][:60]
+        gs = (gs[:100] + [g for g in gs[100:] if tag(g["rep"]["title"]) == "단독"][:60]
+              + [g for g in gs[100:] if t == "INV" and RULE.search(g["rep"]["title"]) and tag(g["rep"]["title"]) != "단독"][:20])
         out["tracks"][t] = [{
             "title": g["rep"]["title"], "link": g["rep"]["link"], "source": g["rep"]["source"],
             "first": g["rep"]["date"], "last": g["last"], "score": int(g["rep"]["score"]),

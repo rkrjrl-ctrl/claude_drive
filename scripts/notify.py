@@ -36,6 +36,15 @@ TAG = re.compile(r"^\s*[\[【(<]\s*(단독|속보)[^\]】)>]*[\]】)>]?\s*")
 BIG = re.compile(r"사이드카|서킷\s*브레이커|기준\s*금리|금통위|금리\s*(인하|인상|동결)|"
                  r"(코스피|코스닥|나스닥|다우|S&P).{0,25}?([3-9]|\d{2})(\.\d+)?\s*%\s*대?\s*(급락|폭락|급등|폭등)")
 MARKET = re.compile(r"증시|코스피|코스닥|나스닥|다우|S&P|국제유가|유가|환율|금값|국채|채권|외환|비트코인|프리뷰|시황|마감|출발")
+# 시장 「제도」가 바뀌는 소식(12/7 사용자: 나스닥 23시간 거래가 「나스닥」 때문에 시황으로 빠졌다 → 「제도 변경도 남기기 예외」).
+# 제목에 시황 낱말이 있어도 이 말이 있으면 시황으로 보지 않는다(추천 후보·주목 알림·많이 다룸·속보 시황 묶음 모두).
+RULE = re.compile(r"거래\s*시간|\d+\s*시간\s*(거래|매매|운영|개장)|하루\s*2[34]\s*시간|23/5|주간\s*거래|야간\s*(거래|시장)|"
+                  r"서머\s*타임|썸머\s*타임|일광\s*절약|개장\s*시간|정규장|휴장|결제\s*주기|T\+1|양도세|배당소득세|분리\s*과세|금투세|거래세|"
+                  r"증거금|공매도\s*(재개|금지|허용|전면)|가격\s*제한폭|상장\s*요건|제도|시행|도입|개편|의무화|허용|폐지|법\s*개정|개정안")
+
+
+def is_rule(t):
+    return bool(RULE.search(t))
 TRACK = {"INS": "보험·의료", "INV": "투자·경제", "LIFE": "생활·사회", "ETC": "일반"}
 STOP = {"속보", "단독", "종합", "영상", "포토", "사진", "오늘", "내일", "올해", "이번", "관련", "대한", "위해", "통해"}
 
@@ -152,7 +161,7 @@ MARKET_BREAK = re.compile(r"(코스피|코스닥|환율|나스닥|다우|S&P|뉴
 
 
 def is_market(msg):
-    return bool(MARKET_BREAK.search(msg)) and "상장" not in msg   # 개별 종목 상장 소식은 시황이 아님
+    return bool(MARKET_BREAK.search(msg)) and "상장" not in msg and not is_rule(msg)   # 개별 종목 상장 소식·제도 변경은 시황이 아님
 
 
 def nodigit(ws):
@@ -371,7 +380,7 @@ def is_fluff(t):
 def big_events(since, end=None):
     """직접 받는 매체(RSS) 기사만 묶어, 많은 매체가 다룬 사건을 뽑는다. 반환: [(매체 수, 대표 기사)]"""
     rs = [r for r in recent_rows(since) if (r.get("via") or "").startswith("rss") and not TRIVIA.search(r["title"])
-          and not is_pr(r["title"]) and not is_fluff(r["title"]) and not COIN.search(r["title"]) and not MARKET_BREAK.search(r["title"])
+          and not is_pr(r["title"]) and not is_fluff(r["title"]) and not COIN.search(r["title"]) and (is_rule(r["title"]) or not MARKET_BREAK.search(r["title"]))
           and (end is None or ts(r["date"]) <= end)]
     df, idx = {}, {}
     for i, r in enumerate(rs):
@@ -442,8 +451,8 @@ def candidates():
             d, d0 = ts(g.get("last", "")), ts(g.get("first", ""))
             if not (d and d >= since and d0 and d0 >= NOW - datetime.timedelta(hours=48)):
                 continue   # 며칠 지난 사건은 기사가 하나 더 붙어도 다시 알리지 않는다
-            if t == "INV" and MARKET.search(g["title"]) and not BIG.search(g["title"]):
-                continue   # 매일 나오는 시황(뉴욕증시 마감 등)은 시장이 크게 흔들린 것만
+            if t == "INV" and MARKET.search(g["title"]) and not BIG.search(g["title"]) and not is_rule(g["title"]):
+                continue   # 매일 나오는 시황(뉴욕증시 마감 등)은 시장이 크게 흔들린 것만, 제도 변경은 남김(12/7)
             if is_pr(g["title"]) or is_fluff(g["title"]) or COIN.search(g["title"]):
                 continue   # 홍보·잡코인(12/2)
             if g.get("media", 0) >= HOT_MEDIA and not g.get("pr"):

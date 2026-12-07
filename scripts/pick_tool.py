@@ -22,7 +22,7 @@ import urllib.parse
 import urllib.request
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from notify import BIG, MARKET, TAG, same, tokens  # noqa: E402  같은 거름 기준을 쓴다
+from notify import BIG, MARKET, TAG, is_rule, same, tokens  # noqa: E402  같은 거름 기준을 쓴다
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 NEWS = os.path.join(ROOT, "news")
@@ -37,6 +37,7 @@ NOW = datetime.datetime.now(KST)
 TODAY = NOW.strftime("%Y-%m-%d")
 MD = os.path.join(BRIEFS, TODAY + ".md")
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/124 Safari/537.36"}
+MARKET_MEDIA, MARKET_MAX = 10, 2   # 일상 시황도 이만큼 많은 매체가 다룬 것은 한 번에 이만큼까지 후보로(12/7)
 TRACK = {"INS": "보험·의료", "INV": "투자·경제", "LIFE": "생활·사회"}
 
 
@@ -197,15 +198,24 @@ def prep():
         if d and d >= since and (r.get("rel") is None or r["rel"] >= board.get("govRel", 3)):
             add("G", r["title"], f"{d.strftime('%m-%d %H:%M')} {r['source'].replace(' 보도자료', '')} | {r['title']}", r["link"])
     for t, n in (("INS", 15), ("INV", 10), ("LIFE", 12)):
-        print(f"\n## {TRACK[t]} 기사(여러 매체가 다룬 순, 홍보성·일상 시황 뺌)")
-        k = 0
+        print(f"\n## {TRACK[t]} 기사(여러 매체가 다룬 순, 홍보성 뺌, 시황은 [제도]·큰 시황만)")
+        k, mk = 0, 0
         for g in board["tracks"].get(t, []):
             d, d0 = ts(g["last"]), ts(g["first"])
             if not d or d < since or g.get("pr") or not d0 or d0 < NOW - datetime.timedelta(hours=48):
                 continue   # 며칠 지난 사건은 기사가 하나 더 붙어도 다시 올리지 않는다
-            if t == "INV" and MARKET.search(g["title"]) and not BIG.search(g["title"]):
-                continue
             tag = f"[{g['tag']}] " if g.get("tag") else ""
+            if t == "INV" and MARKET.search(g["title"]):
+                # 12/7 사용자 「시황을 다 뺄 필요는 없어」 「제도 변경도 남기기 예외」:
+                # 제도 변경(거래 시간·세금·서머타임 등)과 크게 흔들린 날은 그대로, 그 밖의 시황은 많이 다룬 것 2건까지
+                if is_rule(g["title"]):
+                    tag = "[제도] " + tag
+                elif BIG.search(g["title"]):
+                    tag = "[시황] " + tag
+                elif g.get("media", 0) >= MARKET_MEDIA and mk < MARKET_MAX:
+                    tag, mk = "[시황] " + tag, mk + 1
+                else:
+                    continue
             add({"INS": "I", "INV": "V", "LIFE": "L"}[t], g["title"],
                 f"{g['media']}곳 {d.strftime('%m-%d')} {g['source']} | {tag}{TAG.sub('', g['title']).strip()}", g["link"])
             k += 1
