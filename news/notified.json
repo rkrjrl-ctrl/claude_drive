@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-07T15:06+09:00",
+"updated": "2026-12-07T16:06+09:00",
 "items": [
 {
 "kind": "단독",
@@ -9691,6 +9691,138 @@
 "캐시백",
 "한전",
 "할인"
+]
+},
+{
+"kind": "속보",
+"link": "https://www.newsis.com/view/NISX20261207_0003898926",
+"t": "2026-12-07T16:06+09:00",
+"tok": [
+"12포인트",
+"27",
+"58",
+"707",
+"내린",
+"마감",
+"코스닥"
+],
+"m": 1,
+"g": "https://www.newsis.com/view/NISX20261207_0003898926"
+},
+{
+"kind": "속보",
+"link": "https://www.newsis.com/view/NISX20261207_0003898924",
+"t": "2026-12-07T16:06+09:00",
+"tok": [
+"17",
+"34",
+"5223",
+"61포인트",
+"94",
+"내린",
+"마감",
+"코스피"
+],
+"m": 1,
+"g": "https://www.newsis.com/view/NISX20261207_0003898926"
+},
+{
+"kind": "속보",
+"link": "https://www.newsis.com/view/NISX20261207_0003898931",
+"t": "2026-12-07T16:06+09:00",
+"tok": [
+"1314",
+"3원",
+"4원",
+"내린",
+"달러",
+"마감",
+"환율"
+],
+"m": 1,
+"g": "https://www.newsis.com/view/NISX20261207_0003898926"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBIWE1kQjdRQXhjUU5fMXJiZU1OYmt2QzZxaGlEMkZ1cWhfOGF6dm9vNEwtbzFyNEdERDE3THlXcWlXanctcEMzUENOTnc1VXZyWFNkWS1PTDQ5V0xtR1ItX3lEQjE2cWlQRi1vU0trcw?oc=5",
+"t": "2026-12-07T16:06+09:00",
+"tok": [
+"223선",
+"34",
+"내린",
+"마감",
+"변동성",
+"장세에",
+"코스피"
+],
+"m": 1,
+"g": "https://www.newsis.com/view/NISX20261207_0003898926"
+},
+{
+"kind": "단독",
+"link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5zUmN6bThKcVAyQ2JGSkxyRVZaVHRSdDhWTUM2UENlcTMxbmcxRHlBSVRIZGJtem9TOWRKLWJld3RNN2dPV2NQTVVpeXdBajV4NkJybk5sVEFWeU5zN3dTcHFpeWJaNGlRQVE?oc=5",
+"t": "2026-12-07T16:06+09:00",
+"tok": [
+"179조원",
+"41",
+"65세",
+"경고",
+"국회",
+"누적적자",
+"보험료율",
+"연금특위",
+"연장",
+"자문위",
+"전망",
+"정년",
+"증가"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008881364&plink=RSSLINK&cooper=RSSREADER",
+"t": "2026-12-07T16:06+09:00",
+"tok": [
+"개막",
+"기술주에",
+"몰렸다",
+"미국",
+"야간거래",
+"엔비디아",
+"증시",
+"투자"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5DUFJSWlhiR2xYS01IVGtYNTR4SEdWUGlCMGFScF9IUWg1NEdtQnFrS0FFVS1pZzNPM3JISUFOZjJOOC1CRWhDNFJ3b3d0NFh5dDVOQzZoUWxlWGVOaW9sT0JlQUZGTDVDOXl6MnZR?oc=5",
+"t": "2026-12-07T16:06+09:00",
+"tok": [
+"40일",
+"8일로",
+"건축심의",
+"단축",
+"부천시",
+"전세사기",
+"피해주택"
+]
+},
+{
+"kind": "크게",
+"link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ZM0U4ODhyUVBMVzdmMnpWVG11bkZaOGNNaHZ3ZjI5eHRKM2FXbTN4ZkNlQ2UtTFVvMHNSekZKaXJwbVFjSWdIb2VqdTFwTWluYm9qMXh1N2Npb1NfbVY1eVRMQjJBMjZPXzlEUzV6V205SEV20gF0QVVfeXFMUDN2WVN6RHBXM0NOcU9NMWxHazRhUGhna05qVTVxOXFvcGtoZ0IyS190akZfUlhRVWpPTWJ3NzdhQlkxLWdvcGJiUjZUWW1ZZkZpWFFxTGRVM3J2MzBNSUV4R0FCd1I3OVNReDljZkNVTEh5bFM?oc=5",
+"t": "2026-12-07T16:06+09:00",
+"tok": [
+"279억",
+"74대",
+"AI",
+"대만",
+"밀수출하다",
+"부당",
+"서버",
+"엔비디아",
+"이익",
+"적발",
+"직원"
 ]
 }
 ]
