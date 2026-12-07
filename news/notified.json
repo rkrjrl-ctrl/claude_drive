@@ -1,28 +1,6 @@
 {
-"updated": "2026-12-07T18:06+09:00",
+"updated": "2026-12-07T19:06+09:00",
 "items": [
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE96ZS1BS05TTl9UU2NiUTJNU0tYU1JKQ3BvV21TWUVrbE5nN2ZFdFNwWkFWLWlvQ19KVTFnMlZoWUZhSmpmQUxTemN3WHhTWWFqeFZnc1ZiakIwSDh4Q0dXVlZDdDlpd3dhdVE?oc=5",
-"t": "2026-11-29T19:06+09:00",
-"tok": [
-"1조달러",
-"25",
-"SK하이닉스",
-"구상",
-"급락",
-"기준금리",
-"복귀",
-"손정의의",
-"인상",
-"인수",
-"젠슨",
-"주간브리핑",
-"코스피",
-"하루만에",
-"한은"
-]
-},
 {
 "kind": "주목",
 "link": "https://www.mt.co.kr/politics/2026/11/29/2026112914363032973",
@@ -9852,6 +9830,74 @@
 "소득",
 "차등지급",
 "통과"
+]
+},
+{
+"kind": "속보",
+"link": "https://biz.chosun.com/topics/law_firm/2026/12/07/4LQZWVXZDBEUDOHPKIEIFJOXFM/",
+"t": "2026-12-07T19:06+09:00",
+"tok": [
+"대법원장",
+"반대",
+"부장판사들",
+"서울중앙지법",
+"의결",
+"탄핵"
+],
+"g": "https://www.edaily.co.kr/News/Read?newsId=03335766645676224"
+},
+{
+"kind": "단독",
+"link": "https://www.khan.co.kr/article/202612071851001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+"t": "2026-12-07T19:06+09:00",
+"tok": [
+"대법원장은",
+"법관동일체",
+"부장판사",
+"사법부",
+"서울중앙지법",
+"아냐",
+"움직이는",
+"위반",
+"자체",
+"정치적",
+"중립의무",
+"처럼"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5XbUdHcUpfZFJzSFRrRGJJQUVTcVNQT280WGJkUTBiMGFIeTV3TWZkNHpYeU1GblVoc2szbGdmLUdDUjdIcWRKZkRMVTlGN093YzBzX3ZNY3pMdw?oc=5",
+"t": "2026-12-07T19:06+09:00",
+"tok": [
+"23시간",
+"거래",
+"경쟁",
+"나스닥",
+"노정동의",
+"삼전닉스",
+"시대",
+"어쩌다",
+"엔비디아와",
+"이제",
+"투자자"
+]
+},
+{
+"kind": "크게",
+"link": "https://www.fnnews.com/news/202612071748494363",
+"t": "2026-12-07T19:06+09:00",
+"tok": [
+"경찰",
+"고발",
+"배당",
+"부품",
+"사건",
+"서초서",
+"원산지",
+"의혹",
+"조작",
+"현대차"
 ]
 }
 ]
