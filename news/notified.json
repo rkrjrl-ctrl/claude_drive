@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-07T09:06+09:00",
+"updated": "2026-12-07T10:06+09:00",
 "items": [
 {
 "kind": "단독",
@@ -9370,6 +9370,70 @@
 ],
 "m": 1,
 "g": "https://www.newsis.com/view/NISX20261207_0003898009"
+},
+{
+"kind": "gov",
+"link": "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&list_no=1492809&act=view",
+"t": "2026-12-07T10:06+09:00",
+"tok": [
+"거동",
+"건강한",
+"받고",
+"불편",
+"생활하세요",
+"어르신",
+"일상",
+"자립훈련",
+"장기요양",
+"집에서"
+]
+},
+{
+"kind": "속보",
+"link": "https://www.newsis.com/view/NISX20261207_0003898089",
+"t": "2026-12-07T10:06+09:00",
+"tok": [
+"5200선",
+"약보합",
+"장중",
+"전환",
+"코스피",
+"하락"
+],
+"m": 1,
+"g": "https://www.newsis.com/view/NISX20261207_0003898089"
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ldzQxQ2l5TzJRLXQxZkRJNTM3aUowbVJYN01WcTMtRzh6LTdUUzVrWXB4a0NVYUVreFM2N21ZcDZqSVgyUGFVdHMza0YzVHhZazF4WlRHekpGRnhLdm5PaTI1dUNsM2lVU3NCZjlQaXY?oc=5",
+"t": "2026-12-07T10:06+09:00",
+"tok": [
+"30",
+"5종",
+"ETF",
+"삼성자산운용",
+"안전자산",
+"운용",
+"제안",
+"퇴직연금"
+]
+},
+{
+"kind": "주목",
+"link": "https://www.newsis.com/view/NISX20261207_0003897986",
+"t": "2026-12-07T10:06+09:00",
+"tok": [
+"AI",
+"CPI",
+"기준금리",
+"뉴욕증시",
+"분수령",
+"산타랠리",
+"실적",
+"연준",
+"주간",
+"주목"
+]
 }
 ]
 }
