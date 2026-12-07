@@ -15,6 +15,7 @@
 한 API가 실패해도 나머지는 계속 받고, 실패한 것은 마지막에 모아 알린다.
 """
 
+import re
 import csv
 import io
 import json
@@ -450,6 +451,40 @@ def collect_youth():
     log(f"[청년안심주택] {len(rows)}건 받음 (새 공고 {a}, 바뀜 {c})")
 
 
+def collect_sh():
+    """SH(서울주택도시개발공사) 주택임대 공고 목록. 마이홈 API에는 SH 공고가 없어 SH 누리집 목록 쪽을 읽는다(12/7)."""
+    path = DATA / "sh_rent.csv"
+    base = "https://www.i-sh.co.kr/main/lay2/program/S1T294C297/www/brd/m_247/"
+    max_pages = 3 if path.exists() else 15
+    rows = []
+    try:
+        for page in range(1, max_pages + 1):
+            req = urllib.request.Request(f"{base}list.do?multi_itm_seq=2&page={page}",
+                                         headers={"User-Agent": "Mozilla/5.0 (compatible; claude_drive housing)"})
+            with urllib.request.urlopen(req, timeout=60) as r:
+                html = r.read().decode("utf-8", "ignore")
+            body = html[html.find("<tbody", html.find("<thead")):]
+            got = 0
+            for tr in re.findall(r"<tr>(.*?)</tr>", body, re.S):
+                m = re.search(r"getDetailView\('(\d+)'\)", tr)
+                tds = re.findall(r"<td[^>]*>(.*?)</td>", tr, re.S)
+                if not m or len(tds) < 5:
+                    continue
+                txt = lambda x: re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", x)).replace("NEW", "").strip()
+                rows.append({"seq": m.group(1), "번호": txt(tds[0]), "공고명": txt(tds[1]), "담당부서": txt(tds[2]),
+                             "등록일": txt(tds[3]), "링크": f"{base}view.do?seq={m.group(1)}&multi_itm_seq=2"})
+                got += 1
+            if not got:
+                break
+            time.sleep(1)
+    except Exception as e:
+        failures.append(f"SH 임대 공고: {e}")
+        log(f"[실패] SH 임대 공고: {e}")
+        return
+    a, c = upsert(path, rows, ["seq"], ["등록일", "seq"])
+    log(f"[SH 임대 공고] {len(rows)}건 받음 (새 공고 {a}, 바뀜 {c})")
+
+
 def main():
     key = os.environ.get("DATA_GO_KR_API_KEY", "").strip()
     if not key:
@@ -466,6 +501,8 @@ def main():
         collect_myhome(key)
     if not only or "youth" in only:
         collect_youth()
+    if not only or "sh" in only:
+        collect_sh()
 
     if failures:
         log("\n실패한 항목:\n- " + "\n- ".join(failures))
