@@ -1,49 +1,6 @@
 {
-"updated": "2026-12-07T13:06+09:00",
+"updated": "2026-12-07T14:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HZy1SUjNzLWFWdERvUWQ4QXc0NmV2dE5mT0JZYnFKdHVRaldmQXVvU3RSTnl3YWgyclNJdEZtX1lTWDZQcTRTdTU5ZFdtUi0yMDVEdnB3aER2OVpOS0F6TkltbDlVSHBacm1EaQ?oc=5",
-"t": "2026-11-29T14:06+09:00",
-"tok": [
-"10년",
-"고정금리",
-"주담대",
-"추진",
-"확대"
-],
-"g": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HZy1SUjNzLWFWdERvUWQ4QXc0NmV2dE5mT0JZYnFKdHVRaldmQXVvU3RSTnl3YWgyclNJdEZtX1lTWDZQcTRTdTU5ZFdtUi0yMDVEdnB3aER2OVpOS0F6TkltbDlVSHBacm1EaQ?oc=5"
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5oTnBzUTFYYUlXQjAyYU5VUmlTY1pHN1NYUnFEMVRWWnEwVk14UkFqMmhkMjdxb1g3RlJoX2pZMmJGT08yTzh2YzI5LU9DMndVTko2Yi02enpmUzRwYzBrRmNB?oc=5",
-"t": "2026-11-29T14:06+09:00",
-"tok": [
-"10억",
-"30억",
-"기준",
-"면한다",
-"상폐",
-"소형주",
-"이익",
-"코스닥",
-"코스피",
-"흑자"
-],
-"g": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5oTnBzUTFYYUlXQjAyYU5VUmlTY1pHN1NYUnFEMVRWWnEwVk14UkFqMmhkMjdxb1g3RlJoX2pZMmJGT08yTzh2YzI5LU9DMndVTko2Yi02enpmUzRwYzBrRmNB?oc=5"
-},
-{
-"kind": "단독",
-"link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA0cmhpTzh6ZEZHbFRnN0dib3ZqU2hyb0RBZ1NKNFVrMDBCdG45MHZTS2ZCWUFpY3J3Q2FzMk5Sbm1rMDlYQ1lGXzUyUnhpd0N3SkE?oc=5",
-"t": "2026-11-29T14:06+09:00",
-"tok": [
-"가장",
-"국민연금",
-"높았다",
-"주주제안",
-"찬성률"
-]
-},
 {
 "kind": "주목",
 "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1XRUFnVV9YQUQtOEV5ME9BYVV3a2Q3NjRaZDZWQzVtV093TmY2aXcxNVU0Y0hxM3pSNjJEaGRBUk9kdFBZdTJObkxTdzFwajJjN2l4YTN1bFhFSXpWOUUxRTlsWUgwdGJ5Q3czZGZHTdIBc0FVX3lxTE9WQmV3czVLSkpTdzBWV01SV2RTR3pzRVRvMGFVbU9aMF9CSHItRjZtRXVVaEhpLVl6RWE2V3EwQnpiTTgyZ01TS1pZUVprYUxXN3Nka3BOZjE3a1NLUGlZczFDS2xpRTNIalp6UEl3b0E5R1k?oc=5",
@@ -9592,6 +9549,70 @@
 "전망",
 "정체",
 "해소는"
+]
+},
+{
+"kind": "단독",
+"link": "https://www.insjournal.co.kr/news/articleView.html?idxno=34286",
+"t": "2026-12-07T14:06+09:00",
+"tok": [
+"10배",
+"건강보험",
+"금감원",
+"기준",
+"다시",
+"담보",
+"묶는다",
+"상향",
+"심사",
+"질병위험률",
+"쪼갰던"
+]
+},
+{
+"kind": "주목",
+"link": "https://www.doctorsnews.co.kr/news/articleView.html?idxno=200446",
+"t": "2026-12-07T14:06+09:00",
+"tok": [
+"1년",
+"20",
+"91",
+"가입률",
+"배상보험료",
+"상승",
+"지원사업",
+"필수의료"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9qemtBN3R6V2pDTWY0WVZDX296MXU0VU1yaW9GV2x1ZjdQYl9FMjF5Q05IdnVFdHlLX2taYURsYWdVMkhPa29ZOWkzVQ?oc=5",
+"t": "2026-12-07T14:06+09:00",
+"tok": [
+"13월의",
+"극대화",
+"꿀팁",
+"만드는",
+"비법",
+"연말정산",
+"월급",
+"재테크",
+"총정리",
+"환급금"
+]
+},
+{
+"kind": "크게",
+"link": "https://www.hani.co.kr/arti/society/society_general/1290831.html",
+"t": "2026-12-07T14:06+09:00",
+"tok": [
+"논의",
+"단독판사회의",
+"대응",
+"서울중앙지법",
+"시작",
+"조희대",
+"탄핵"
 ]
 }
 ]
