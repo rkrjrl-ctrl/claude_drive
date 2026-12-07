@@ -2,3 +2,6 @@ __pycache__/
 *.pyc
 /site/
 .claude/settings.local.json
+
+# 이 PC에서 도는 수집 스크립트 기록(scripts/local_fund_nav.ps1)
+logs/

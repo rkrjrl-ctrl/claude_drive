@@ -85,7 +85,8 @@ def main():
     today = datetime.now(timezone(timedelta(hours=9))).strftime("%Y%m%d")
     got, failed = 0, []
     for code in codes:
-        frm = start or ((datetime.strptime(last[code], "%Y-%m-%d") + timedelta(days=1)).strftime("%Y%m%d") if code in last else DEFAULT_START)
+        # 마지막 날 10일 전부터 다시 받는다: 협회는 그날 기준가를 먼저 올리고 전일대비(chg)는 나중에 채워, 일찍 받으면 chg가 0으로 굳는다(12/7 확인, 613행)
+        frm = start or ((datetime.strptime(last[code], "%Y-%m-%d") - timedelta(days=10)).strftime("%Y%m%d") if code in last else DEFAULT_START)
         if frm > today:
             continue
         try:
