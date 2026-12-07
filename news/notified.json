@@ -1,50 +1,6 @@
 {
-"updated": "2026-12-07T10:15+09:00",
+"updated": "2026-12-07T11:06+09:00",
 "items": [
-{
-"kind": "단독",
-"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1OWUF0emhWTzZfVnJ3azQ2NFphUlN5aEN2cHpHZTQxekQ1M1lsb3dBSzZNSWxzbVM0dUpNR3RLa19sZUVZOUFNVFJOR0FIZG9uZ0Fzd2FPckpBT2JnYkJTcGV1TXNzeGM?oc=5",
-"t": "2026-11-29T11:06+09:00",
-"tok": [
-"롯데손보",
-"인력감축",
-"재정비",
-"제고",
-"조직",
-"추진",
-"통한",
-"효율화",
-"희망퇴직"
-]
-},
-{
-"kind": "단독",
-"link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5XbFJjNFBJZUxrQzNJV0doVDByWFlrbmZhNE0yQU9XQXNjaV92dUFLTVkzclRnYjdGazBQcEhXV3JqazRiLV9Bc19kNUVpTDE0V3pMR3U5bkVxbTgzV2ctZGNuZ25DZTcwWnc?oc=5",
-"t": "2026-11-29T11:06+09:00",
-"tok": [
-"공장",
-"내년",
-"두뇌는",
-"삼성",
-"엔비디아",
-"투입",
-"하반기부터",
-"휴머노이드"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBKY1hIb1JYb3ZRSzJuRmUza092UmNoWUVzZEtvQ0dSLU9scUtoT1lTMHRqbDlwSm5qMlNFYi1oUVJlYTBYNTgyY08wMlV5ZGVaVVRtc0ROMG1tdXh1R1Y3aVk3ZTV6aGRvYmg2NVo1em00dw?oc=5",
-"t": "2026-11-29T11:06+09:00",
-"tok": [
-"SK하이닉스",
-"관세",
-"누가",
-"반도체",
-"불리",
-"삼성전자"
-]
-},
 {
 "kind": "속보",
 "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5JRlFrUEVnRnNDaV9SdVIzOE1TM3g5QTAtZENwMUZ5U0JfOEdyX0d3RXF6VHpGUGMyQmx2YkhKTE5iYzFObGF6aGdqWTlIM3FnUUI3ejJIVVhldTFZc0xtQ2lUQmswVHJrYkhlSA?oc=5",
@@ -9450,6 +9406,69 @@
 "제주도",
 "지표",
 "최저임금"
+]
+},
+{
+"kind": "gov",
+"link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792526",
+"t": "2026-12-07T11:06+09:00",
+"tok": [
+"관세청",
+"마련",
+"매점매석",
+"물가안정",
+"세부지침",
+"위한",
+"차단을",
+"품목"
+]
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qWkNSNWFZSkNUNG83ZmdNSUE4Tl9xRHBJSEIzcVJaNktNWF9VM29YcXpTYkZPYkJyOFVfSVNhX190ZFMxRGoxSEFTenpFeUZQN245b2drbnNGQQ?oc=5",
+"t": "2026-12-07T11:06+09:00",
+"tok": [
+"공모",
+"마더스제약",
+"상장",
+"수요예측",
+"일정",
+"철회",
+"취소",
+"코스닥"
+],
+"g": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qWkNSNWFZSkNUNG83ZmdNSUE4Tl9xRHBJSEIzcVJaNktNWF9VM29YcXpTYkZPYkJyOFVfSVNhX190ZFMxRGoxSEFTenpFeUZQN245b2drbnNGQQ?oc=5"
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA2dXQ2ejhQbExKLTIwNDU4eU5ESHVsREthUmhCaHlrS1EyOEhON0xDdUFsakN5QVN6dEdBVlBYbDdYdUxldFlMRVg2VFJxeXFfWWJ2amtkTGk3YXhqRkttUE5la056T3I3c0Nuc01lRQ?oc=5",
+"t": "2026-12-07T11:06+09:00",
+"tok": [
+"강조",
+"국민연금공단",
+"기금형",
+"도입",
+"역할",
+"의원",
+"이용우",
+"추진",
+"퇴직연금"
+]
+},
+{
+"kind": "크게",
+"link": "https://www.hani.co.kr/arti/economy/property/1290817.html",
+"t": "2026-12-07T11:06+09:00",
+"tok": [
+"5개월",
+"강남3구는",
+"상승거래",
+"서울",
+"아파트",
+"연속",
+"우위",
+"이미",
+"하락"
 ]
 }
 ]
