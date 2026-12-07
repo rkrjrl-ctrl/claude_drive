@@ -1,0 +1,12 @@
+name: SH 접속 시험(임시)
+on: workflow_dispatch
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          for i in 1 2 3; do
+            code=$(curl -s -o sh.html -w '%{http_code}' -m 40 -A 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/137 Safari/537.36' 'https://www.i-sh.co.kr/main/lay2/program/S1T294C297/www/brd/m_247/list.do?multi_itm_seq=2') || code=fail
+            echo "시도 $i: $code $(wc -c < sh.html 2>/dev/null) 바이트, 목록 글자 $(grep -c '주택임대 공고 및 공지 목록' sh.html 2>/dev/null)"
+            head -c 300 sh.html; echo; sleep 5
+          done
