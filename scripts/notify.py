@@ -15,6 +15,7 @@ import json
 import os
 import re
 import sys
+import time
 import urllib.request
 
 ROOT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -85,8 +86,16 @@ def send(title, message, click, tags=(), priority=3, actions=None, delay=None):
         body["delay"] = str(delay)
     req = urllib.request.Request(SERVER, data=json.dumps(body, ensure_ascii=False).encode("utf-8"),
                                  headers={"Content-Type": "application/json"})
-    with urllib.request.urlopen(req, timeout=20) as r:
-        r.read()
+    # 12/8: 한 번 실패하면 5초 쉬고 한 번 더 보낸다(12/7 12시 러너 네트워크 오류로 3통이 빠짐)
+    for i in range(2):
+        try:
+            with urllib.request.urlopen(req, timeout=20) as r:
+                r.read()
+            return
+        except Exception:
+            if i:
+                raise
+            time.sleep(5)
 
 
 # ---------------- 속보 묶음(11/4 시험) ----------------
@@ -570,17 +579,26 @@ def run_news():
                         if x["link"] in rec:
                             rec[x["link"]]["g"] = g[0][0]["link"]
                     t, m, link, acts = event_message("속보", g)
-                    msgs.append((t, m, link, g[0][0]["tags"], acts))
+                    msgs.append((t, m, link, g[0][0]["tags"], acts, [x["link"] for x, _ in g]))
                 breaking = []
         else:
-            msgs.append((c["title"], c["msg"], c["link"], c["tags"], None))
-    sent = 0
-    for t, m, link, tags, acts in msgs[:MAX_PER_RUN]:
+            msgs.append((c["title"], c["msg"], c["link"], c["tags"], None, [c["link"]]))
+    sent, failed, streak = 0, set(), 0
+    for t, m, link, tags, acts, links in msgs[:MAX_PER_RUN]:
+        if streak >= 3:   # 연달아 3통 실패면 서버·네트워크 문제로 보고 나머지는 다음 실행에 맡긴다(기다림이 길어지지 않게)
+            failed.update(links)
+            continue
         try:
             send(t, m, link, tags, actions=acts)
             sent += 1
+            streak = 0
         except Exception as e:  # 한 건이 실패해도 나머지는 보낸다
             print("보내기 실패:", t, e)
+            failed.update(links)
+            streak += 1
+    if failed:   # 12/8: 못 보낸 것은 「보낸 것」으로 적지 않아 다음 실행에서 다시 보낸다
+        items = [x for x in items if x["link"] not in failed]
+        print(f"못 보낸 기사 {len(failed)}건은 다음 실행에서 다시 보냄")
     rest = len(msgs) - MAX_PER_RUN
     if rest > 0:
         try:
