@@ -1,22 +1,6 @@
 {
-"updated": "2026-12-08T06:06+09:00",
+"updated": "2026-12-08T07:59+09:00",
 "items": [
-{
-"kind": "단독",
-"link": "https://www.fnnews.com/news/202611291139136163",
-"t": "2026-11-30T07:06+09:00",
-"tok": [
-"AI",
-"CTO",
-"로봇",
-"삼성전자",
-"선행연구도",
-"신설",
-"재편",
-"직속",
-"헬스AI그룹"
-]
-},
 {
 "kind": "속보",
 "link": "https://biz.chosun.com/policy/policy_sub/2026/11/30/2ZXD3VH2JRABDB7RYE7EB6BA2Q/",
@@ -9931,6 +9915,83 @@
 "최고준법감시인",
 "파문에"
 ]
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBSaHJRb19YcXpxWWlicWxySmg5azRmZE9pTEt6RUlDa0dGWlBwbVdDZ1htYlhUWjlHQmt0OFdDWmlaZUxiZ2ZKTmloWktlaGtPcHZ0Uw?oc=5",
+"t": "2026-12-08T07:59+09:00",
+"tok": [
+"90달러",
+"국제유가",
+"밑으로",
+"브렌트유",
+"하락"
+],
+"g": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBSaHJRb19YcXpxWWlicWxySmg5azRmZE9pTEt6RUlDa0dGWlBwbVdDZ1htYlhUWjlHQmt0OFdDWmlaZUxiZ2ZKTmloWktlaGtPcHZ0Uw?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://www.newsis.com/view/NISX20261208_0003899451",
+"t": "2026-12-08T07:59+09:00",
+"tok": [
+"49",
+"급락에",
+"나스닥",
+"뉴욕증시",
+"마감",
+"엔비디아",
+"테슬라",
+"하락"
+],
+"m": 1,
+"g": "https://www.newsis.com/view/NISX20261208_0003899451"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9iTHFIajY0Uy1xemVlaWtpdHQ1eXZ2Vi1MN05wSlJSUjhOQXhsdFVydVVjS2VROU9lMWlpNUswTzRkUFpaRWtEVUhpazBZU25xN2ZzMw?oc=5",
+"t": "2026-12-08T07:59+09:00",
+"tok": [
+"AI",
+"나스닥",
+"뉴욕증시",
+"마감",
+"매도세에",
+"하락"
+],
+"m": 1,
+"g": "https://www.newsis.com/view/NISX20261208_0003899451"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1TWE84bkRSNjU2SFctT0JwWjViTHM4S3Y0RHBBZ25ueHhJWW1mT1dldHlyaDE1OU5GeXVsUUdHeHcxY0ZqOGgycWRLelh3RGpKeW5PbzVyZE8zU3NCb2c?oc=5",
+"t": "2026-12-08T07:59+09:00",
+"tok": [
+"급락에",
+"뉴욕증시",
+"마감",
+"엔비디아",
+"테슬라",
+"하락"
+],
+"m": 1,
+"g": "https://www.newsis.com/view/NISX20261208_0003899451"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9naGpmQWM1SlYwZV9tTmtWUU5JSUE1enY0dk5Ub0oycGRkb1NWUGYwMnYwQUlSZnJTN0x1MzdZQXFRN2NVd1pHSVZRM3dWVFlvTE05bGVuN0dpZjVJYnZlRFVMMm5UWXBV?oc=5",
+"t": "2026-12-08T07:59+09:00",
+"tok": [
+"10",
+"36",
+"72",
+"급락",
+"스페이스X와",
+"엔비디아",
+"여파",
+"테슬라",
+"합병무산"
+],
+"g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9naGpmQWM1SlYwZV9tTmtWUU5JSUE1enY0dk5Ub0oycGRkb1NWUGYwMnYwQUlSZnJTN0x1MzdZQXFRN2NVd1pHSVZRM3dWVFlvTE05bGVuN0dpZjVJYnZlRFVMMm5UWXBV?oc=5"
 }
 ]
 }
