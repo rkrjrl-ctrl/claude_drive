@@ -13,5 +13,6 @@ jobs:
           op.open(urllib.request.Request(ref,headers=UA),timeout=60).read()
           form={"searchFlgSale":"N","searchCdPublicPrtType1":"","searchCdPublicPrtType2":"","searchCdPublicPrtType3":"","beforeYn":"N","encValue":"Ej/K91qjDbXImA0MmaeivXeFO3Pk6gYajNFcYbw/oybkMjN6p1if2CFkDy+wU4M+ZrYJzZkvAGvuk9e2Wu6snEt2gWhuJwH59WMPbzTkYDPCj2tmsv6Am1hnUO2aWkLeOr4QNs7oEnSQqg0uXTM1Un/8cqwb5w+Flnq5AoInrDkA=AAQA","searchText":""}
           r=op.open(urllib.request.Request(B+"/servlet/DownLoadEnc.do",data=urllib.parse.urlencode(form).encode(),headers={**UA,"Referer":ref,"Content-Type":"application/x-www-form-urlencoded"}),timeout=180)
-          d=r.read(); print("결과:", r.status, r.headers.get("Content-Disposition"), len(d), d[:5])
+          d=r.read(); print("결과:", r.status, r.headers.get("Content-Disposition"), len(d)); print("본문:", d[:1500].decode("utf-8","ignore").replace("
+"," "))
           PY
