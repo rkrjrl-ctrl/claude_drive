@@ -1,19 +1,6 @@
 {
-"updated": "2026-12-07T20:06+09:00",
+"updated": "2026-12-07T21:06+09:00",
 "items": [
-{
-"kind": "단독",
-"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008868862&plink=RSSLINK&cooper=RSSREADER",
-"t": "2026-11-29T21:06+09:00",
-"tok": [
-"4억",
-"강유정",
-"누락",
-"답할",
-"전세보증금",
-"청문회서"
-]
-},
 {
 "kind": "주목",
 "link": "https://www.hankyung.com/article/2026112974877",
@@ -9896,6 +9883,23 @@
 "차등",
 "최대",
 "통과"
+]
+},
+{
+"kind": "단독",
+"link": "https://www.insjournal.co.kr/news/articleView.html?idxno=34292",
+"t": "2026-12-07T21:06+09:00",
+"tok": [
+"갑자기",
+"까닭",
+"내년",
+"논의",
+"득보다",
+"들어간",
+"무턱대고",
+"보험료",
+"올렸다간",
+"인상"
 ]
 }
 ]
