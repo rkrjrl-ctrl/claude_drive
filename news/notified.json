@@ -1,38 +1,6 @@
 {
-"updated": "2026-12-07T17:06+09:00",
+"updated": "2026-12-07T18:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBoSnBWdkdEanZRV2JVUGNOTnpvbWZocXA2VktSbUtIdmFXRk5mcUlIX1BQTmRZcGxHVXBVeUVBSnpVUU5CZ3hSbU9LdG5IeHlTSEtlR3BIVGJyaEtHOVhZa2hNYkFWcndvMVdON2dDUm1xRnoyYnhUbNIBeEFVX3lxTE5rQlR1Z1dIbl9UTjlONHYxaTk4d0ZkSlBZbF9xc210OVA1cWhLTUV3S0RMRGVvQ0k1cVpIMnJhWTdfMzgxeHc1THdySl90ME5KNC1vUEozSkZjbDJXVW5QZmkxYktjNkRlbHR6NnNDbnFnbURUcmdvag?oc=5",
-"t": "2026-11-29T17:54+09:00",
-"tok": [
-"놀랄정도",
-"대통령",
-"떨어져",
-"부동산",
-"안정",
-"장기적",
-"전월세",
-"핵심지"
-],
-"g": "https://www.yna.co.kr/view/AKR20261129041400001"
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5TZU12eE9DVTVMQW9lRHRwYUlwakdRWm1PSlVzVS1qRU9qVm9DT2ZRODQtU2NWOFh4UEhrdEMxQ1BMOUpXa2ZBMUIySmY1dHBJVEVWQWtfd1Rmb3kyRng5RDNYano3ZE1GN05jWEtB?oc=5",
-"t": "2026-11-29T17:54+09:00",
-"tok": [
-"FESTA",
-"IRP",
-"삼성증권",
-"앞두고",
-"연금저축",
-"연말",
-"이벤트",
-"절세",
-"진행"
-]
-},
 {
 "kind": "주목",
 "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE96ZS1BS05TTl9UU2NiUTJNU0tYU1JKQ3BvV21TWUVrbE5nN2ZFdFNwWkFWLWlvQ19KVTFnMlZoWUZhSmpmQUxTemN3WHhTWWFqeFZnc1ZiakIwSDh4Q0dXVlZDdDlpd3dhdVE?oc=5",
@@ -9853,6 +9821,37 @@
 "상습",
 "체납액",
 "체납자"
+]
+},
+{
+"kind": "단독",
+"link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5wTGZhNTNVZEFIQ2FVTGZlZ3psVl9lLUtfQkl3WjQ3U1pXNzJuTHFxYXcwQmVBVjFialJIM1BJdl9wM3ZjYm9PZ0tNNXFjVUFqTHhDa2lNUQ?oc=5",
+"t": "2026-12-07T18:06+09:00",
+"tok": [
+"100만원",
+"12월분",
+"삭감",
+"수련수당",
+"없던",
+"일로",
+"정상",
+"지급",
+"필수의료"
+]
+},
+{
+"kind": "주목",
+"link": "https://www.hani.co.kr/arti/society/rights/1290915.html",
+"t": "2026-12-07T18:06+09:00",
+"tok": [
+"개정안",
+"국회",
+"기초연금법",
+"따라",
+"복지위",
+"소득",
+"차등지급",
+"통과"
 ]
 }
 ]
