@@ -1,40 +1,6 @@
 {
-"updated": "2026-12-08T21:06+09:00",
+"updated": "2026-12-08T22:06+09:00",
 "items": [
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1OZFpSRHZEYzJjYzZ6cTNSTUJGVDFZZDV4cktpUEJ0M2gzRmd3UGFUQkJ6Z2ZOaFVCcnk0N3NqT1BkSXFSZ2FPOXloQTZqLW5NMGJB?oc=5",
-"t": "2026-11-30T22:06+09:00",
-"tok": [
-"6000명",
-"거취",
-"결정은",
-"금감원",
-"남아",
-"등록취소",
-"사전통지",
-"설계사",
-"어디로",
-"최종",
-"한국보험금융"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1wVFlKcVZ3ZGVESVQxbXBXU2d4WkdGTjdWaU9yYXJJMUd3UUJvT25HdUFUTnNJVnN0WEJzV1hBWmdBYzZNR1VBeEw0Y0tocld4MDRnS3dmZi03REtuc0JZ?oc=5",
-"t": "2026-11-30T22:06+09:00",
-"tok": [
-"2차",
-"73만명으로",
-"개인정보",
-"늘어",
-"보이스피싱",
-"우려",
-"우체국",
-"유출",
-"피해"
-]
-},
 {
 "kind": "속보",
 "link": "https://www.newsis.com/view/NISX20261130_0003889655",
@@ -9768,6 +9734,37 @@
 "금주",
 "대법원장",
 "비공개",
+"처리",
+"최고위서",
+"탄핵소추안"
+],
+"g": "https://www.yna.co.kr/view/AKR20261208186500001"
+},
+{
+"kind": "속보",
+"link": "https://view.asiae.co.kr/article/2026120820503975525",
+"t": "2026-12-08T22:06+09:00",
+"tok": [
+"금주",
+"대법원장",
+"민주",
+"조희대",
+"처리",
+"탄핵소추안"
+],
+"g": "https://www.yna.co.kr/view/AKR20261208186500001"
+},
+{
+"kind": "속보",
+"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008883649&plink=RSSLINK&cooper=RSSREADER",
+"t": "2026-12-08T22:06+09:00",
+"tok": [
+"결정",
+"금주",
+"대법원장",
+"민주당",
+"비공개",
+"조희대",
 "처리",
 "최고위서",
 "탄핵소추안"
