@@ -1,222 +1,6 @@
 {
-"updated": "2026-12-08T13:06+09:00",
+"updated": "2026-12-08T14:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://www.edaily.co.kr/News/Read?newsId=02374726645650968",
-"t": "2026-11-30T13:10+09:00",
-"tok": [
-"방지법",
-"의결",
-"재경위",
-"조세소위",
-"주가누르기"
-],
-"g": "https://www.yna.co.kr/view/AKR20261130087000001"
-},
-{
-"kind": "속보",
-"link": "https://www.mt.co.kr/politics/2026/11/30/2026113012090430478",
-"t": "2026-11-30T13:10+09:00",
-"tok": [
-"1년",
-"국회",
-"방지법",
-"소위",
-"시행",
-"유예",
-"의결",
-"재경위",
-"주가누르기"
-],
-"g": "https://www.yna.co.kr/view/AKR20261130087000001"
-},
-{
-"kind": "속보",
-"link": "https://www.mt.co.kr/stock/2026/11/30/2026113010062651385",
-"t": "2026-11-30T13:10+09:00",
-"tok": [
-"30번째",
-"5100선",
-"매수",
-"발동",
-"사이드카",
-"코스피",
-"탈환하며"
-],
-"g": "https://www.mt.co.kr/stock/2026/11/30/2026113010062651385"
-},
-{
-"kind": "단독",
-"link": "https://www.edaily.co.kr/News/Read?newsId=02430486645650968",
-"t": "2026-11-30T13:10+09:00",
-"tok": [
-"990억",
-"SD바이오센서",
-"가처분",
-"금지",
-"받은",
-"배상",
-"생산",
-"수출",
-"신청",
-"판결",
-"프리시젼도"
-]
-},
-{
-"kind": "주목",
-"link": "https://www.edaily.co.kr/News/Read?newsId=02384566645650968",
-"t": "2026-11-30T13:10+09:00",
-"tok": [
-"고용부터",
-"말하라",
-"살린",
-"연장",
-"오세훈",
-"정년",
-"청년"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBsNk42bTFKZFRCTTg4V1BtS3lHOVVYLUlTcERjSjgyQ1VkTm5ZOG94RXZiN1ZzWk4xOUg2SmdCM0VMcGVtUTJBcU1MbXI1NkM4QmYwZXdR?oc=5",
-"t": "2026-11-30T14:06+09:00",
-"tok": [
-"CAR",
-"건보",
-"국산",
-"급여",
-"내달",
-"림카토",
-"신규",
-"적용",
-"항암신약"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQancyREhHelpOQTUtMmtrNlgwZEdhMzNyTVl0SUNVVWdLRm5qdkowZzB4Qldfcnl0MTh2eGdWaS1FUExCVEwwd01lbHMySDFtUFVjUlNITDlIOFoyT0U3a3VmQmMzRmw3dE9WWGFwSTdwdFdSZFFfZGFBQzJ1bDJtNHM2M00?oc=5",
-"t": "2026-11-30T14:06+09:00",
-"tok": [
-"가족",
-"간병하며",
-"돌봄의신",
-"롯데손보",
-"보험",
-"설계사",
-"영업",
-"지원"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5tWnF6X1NndTllNzU4YnA3ckl6dDZXeDEtNW4xSl9rVVdHNC1NaUNyeWd6bDh1Y0ctcXNpdkU2dDhHbGJhOFktcHFNNnVtbUktOXpITldvZDhyXzREQ0xHbVVad0l3MGRyb0Ew0gFvQVVfeXFMTWRaUmo4dFZYWE82UVhuR050T3NvMFZtLVExN2cxcTkzVFlETm8wcDFSZ0RzUVJVOEVSWEh3SmFwUFk4MjRNX0wxSXVoejZvVksybVNFV0VKRjRWbTMxdmFaWGxKeEZnbVp6UGlONmVj?oc=5",
-"t": "2026-11-30T14:06+09:00",
-"tok": [
-"CTEPH",
-"건강보험",
-"급여",
-"만성",
-"바이엘",
-"불가",
-"수술",
-"아뎀파스",
-"인정",
-"잔존",
-"적용",
-"접근성",
-"지정으로",
-"치료",
-"코리아",
-"폐고혈압",
-"혈전색전성",
-"확대",
-"환자의",
-"희귀질환"
-]
-},
-{
-"kind": "주목",
-"link": "https://www.doctorsnews.co.kr/news/articleView.html?idxno=200329",
-"t": "2026-11-30T14:06+09:00",
-"tok": [
-"개발",
-"건보",
-"국내",
-"내일부터",
-"림카토주",
-"적용",
-"항암신약"
-]
-},
-{
-"kind": "주목",
-"link": "https://biz.chosun.com/science-chosun/bio/2026/11/30/HKAB2OQV2RATDL3AUYCM4X3TDY/",
-"t": "2026-11-30T14:06+09:00",
-"tok": [
-"건강보험",
-"국산",
-"림카토",
-"신약",
-"적용",
-"치료제",
-"혈액암",
-"혈우병",
-"확대"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB0N1lTZnRoQXdCckpQTV9MS2ItbFJTTFQ0LXF6WG5qNG1HcU41TUdXQzQtTGZuZHdIYnZSTjVWMHhySWZJNk44bzJQUTkyYm9jOExYdEEwaDY2MlhDTXlWQ0wwTVY5UUhWNGMxZmtsXzJCWkVoRWpCWmUtcw?oc=5",
-"t": "2026-11-30T14:06+09:00",
-"tok": [
-"100선",
-"SK하이닉스",
-"급등에",
-"돌파",
-"매수",
-"발동",
-"사이드카",
-"삼성전자",
-"코스피"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBiOE5BVzkyZDBJNDdpTDFfSlFxcE5uWmE1TDFzNDVocFRvZlhJZEc1S2Qtb3RKdlh3Sm9KeEw2ZmtjeGM0QU5qRWVfdnUyX2pfeXc4NzhkSGdzcEM3M3JsSndyWmxCQQ?oc=5",
-"t": "2026-11-30T14:06+09:00",
-"tok": [
-"12월",
-"고용지표에",
-"금리",
-"긴장",
-"분수령",
-"연준",
-"인상",
-"젠슨",
-"증시",
-"청문회"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1jUzJMWGtyVFBWX255bFNVS2ktS2o3emdBWUZhcU1GSkNUcWhVcjJzWE1XOTJKbk9ZNDhQWnNrc3lPVjlWM1FXSnRac3JiTjU5Y2dkSHBuTTR2cWZYQWRyN0hNS0UtN29G?oc=5",
-"t": "2026-11-30T14:06+09:00",
-"tok": [
-"12월",
-"1일부터",
-"감면",
-"교통비",
-"다자녀",
-"대신",
-"수도요금",
-"신청",
-"임산부",
-"정부24가",
-"출산축하금"
-]
-},
 {
 "kind": "속보",
 "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9TYk9kel9YQ09pTEp2VzJ0anM0a1FqeVdYTDB0a2hzbU9jUUUyVEVxemxyeFpFSHlULTkxVnBlTHBfRF9kckxqVlhhVnNFTzVpaGlDNEJGOXlvd00?oc=5",
@@ -9972,6 +9756,73 @@
 "위험관리",
 "자본증권",
 "현황"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBoQ0tWc0l1S1RUeW5QeXpJTW1mUXZ4UDNaZ3EtRkhGczZyZGl2UmJMSWIxcjd6N1VMSnBvU1E4MGw1c1hreDVYU3pqMEs4cGdOZHJ5N3Q1UXVOdzl2bS1tVUZReEg?oc=5",
+"t": "2026-12-08T14:06+09:00",
+"tok": [
+"강화",
+"경영공시",
+"공개",
+"금감원",
+"금리",
+"대폭",
+"보험사",
+"자본증권까지",
+"주가",
+"충격에"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9BQ2ZOYUdxTHJOaWlDQ0lOTmk2V0QxejMwazlEc2FPejItWXdVWVA0b05wM1FwQXp3NjI0cldxNGJiMllaOGVxdExVeHJ6dFFQdGVwWGYwM3BjbklZM3hZN01RbE9qaW8xVHhZOVE5WFHSAXBBVV95cUxPQUNmTmFHcUxyTmlpQ0NJTk5pNldEMXozMGs5RHNhT3oyLVl3VVlQNG9OcDNRcEF6dzYyNHJXcTRiYjJZWjhlcXRMVXhyenRRUHRlcFhmMDNwY25JWTN4WTdNUWxPamlvMVR4WTlROVhR?oc=5",
+"t": "2026-12-08T14:06+09:00",
+"tok": [
+"12월",
+"금리인상",
+"반등",
+"보합",
+"연준",
+"우리금융",
+"전망",
+"제한적",
+"코스피",
+"환율"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBWNDFEdkpyc0szaDVYMEt3QzlNUzlhbDBRbGttVGx6cDdVdFh2cVd3b1I2ZnRNdTduX0VVUlk3d1p1NXVjbngxNXJCRmh5ZU5Y?oc=5",
+"t": "2026-12-08T14:06+09:00",
+"tok": [
+"2028년",
+"도입",
+"비트코인",
+"서명",
+"아담",
+"암호",
+"양자내성",
+"전망",
+"지속",
+"진화",
+"체계"
+]
+},
+{
+"kind": "크게",
+"link": "https://www.sedaily.com/article/20124091",
+"t": "2026-12-08T14:06+09:00",
+"tok": [
+"570만명",
+"NHN페이코",
+"개인정보",
+"계좌",
+"유출",
+"주민번호",
+"포함",
+"해킹으로"
 ]
 }
 ]
