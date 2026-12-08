@@ -1,172 +1,6 @@
 {
-"updated": "2026-12-08T07:59+09:00",
+"updated": "2026-12-08T09:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://biz.chosun.com/policy/policy_sub/2026/11/30/2ZXD3VH2JRABDB7RYE7EB6BA2Q/",
-"t": "2026-11-30T08:06+09:00",
-"tok": [
-"10월",
-"감소",
-"동반",
-"만에",
-"반도체",
-"산업",
-"생산",
-"소비",
-"줄어",
-"투자"
-],
-"g": "https://biz.chosun.com/policy/policy_sub/2026/11/30/2ZXD3VH2JRABDB7RYE7EB6BA2Q/"
-},
-{
-"kind": "속보",
-"link": "https://www.newsis.com/view/NISX20261130_0003887965",
-"t": "2026-11-30T08:06+09:00",
-"tok": [
-"10월",
-"감소",
-"반도체",
-"생산",
-"자동차",
-"제조업"
-],
-"g": "https://biz.chosun.com/policy/policy_sub/2026/11/30/2ZXD3VH2JRABDB7RYE7EB6BA2Q/"
-},
-{
-"kind": "gov",
-"link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791343",
-"t": "2026-11-30T09:06+09:00",
-"tok": [
-"12",
-"강화",
-"건강",
-"돌봄까지",
-"발견부터",
-"보도참고자료",
-"의료서비스",
-"조기",
-"찾아가는",
-"한센병"
-]
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8zTVA1WndsdFFZSTVCUFFnMUF1cU4zNl9RWHRON3Z1UTZHWlBrY2lsbkFhcGRBRlF6bHhVVlphY0lRQkVVQnA4bmd2UHR2ZXdKV04yVEc3X3lPODZaZmdkTk1fR2NFZEpoZ1U0WncxZ015UHhIZkhoLWZrTdIBgAFBVV95cUxOSkk2Y0NEcno1V2tJWVl0cUhBU184ZW1LYmxLcnFkcFdaa3RCdGR3N2RQWUJTby1fXzZVQTBTeTFjV2hKbTJOenZkekhqemJUUGpYZWRnNkU0Ukc0NmFBWC1fT2w2Y0E5UFhyN1hZM3pweW9Ld2ZVV0xiaW10a09Zcw?oc=5",
-"t": "2026-11-30T09:06+09:00",
-"tok": [
-"급등세",
-"기술주",
-"뉴욕증시",
-"삼전닉스",
-"프리장",
-"훈풍에"
-],
-"m": 1,
-"g": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8zTVA1WndsdFFZSTVCUFFnMUF1cU4zNl9RWHRON3Z1UTZHWlBrY2lsbkFhcGRBRlF6bHhVVlphY0lRQkVVQnA4bmd2UHR2ZXdKV04yVEc3X3lPODZaZmdkTk1fR2NFZEpoZ1U0WncxZ015UHhIZkhoLWZrTdIBgAFBVV95cUxOSkk2Y0NEcno1V2tJWVl0cUhBU184ZW1LYmxLcnFkcFdaa3RCdGR3N2RQWUJTby1fXzZVQTBTeTFjV2hKbTJOenZkekhqemJUUGpYZWRnNkU0Ukc0NmFBWC1fT2w2Y0E5UFhyN1hZM3pweW9Ld2ZVV0xiaW10a09Zcw?oc=5"
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBNbm9xRE56cU9ubWpyU0FuQ0VDaUxGMEJFSWtfNk44LUdRbHlvcGZrbXVmaXZyR1kzdlVlVG1VQTZMQmxRcF81T3lYeTNrSHJ3cC1UbWV6a1o0Ym9rc3hZS2pn?oc=5",
-"t": "2026-11-30T09:06+09:00",
-"tok": [
-"36",
-"급락",
-"대통령",
-"리얼미터",
-"원인",
-"증시",
-"지지율",
-"하락"
-],
-"g": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBNbm9xRE56cU9ubWpyU0FuQ0VDaUxGMEJFSWtfNk44LUdRbHlvcGZrbXVmaXZyR1kzdlVlVG1VQTZMQmxRcF81T3lYeTNrSHJ3cC1UbWV6a1o0Ym9rc3hZS2pn?oc=5"
-},
-{
-"kind": "속보",
-"link": "https://www.newsis.com/view/NISX20261130_0003888130",
-"t": "2026-11-30T09:06+09:00",
-"tok": [
-"12",
-"721",
-"82",
-"90",
-"91포인트",
-"개장",
-"오른",
-"코스닥"
-],
-"m": 1,
-"g": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8zTVA1WndsdFFZSTVCUFFnMUF1cU4zNl9RWHRON3Z1UTZHWlBrY2lsbkFhcGRBRlF6bHhVVlphY0lRQkVVQnA4bmd2UHR2ZXdKV04yVEc3X3lPODZaZmdkTk1fR2NFZEpoZ1U0WncxZ015UHhIZkhoLWZrTdIBgAFBVV95cUxOSkk2Y0NEcno1V2tJWVl0cUhBU184ZW1LYmxLcnFkcFdaa3RCdGR3N2RQWUJTby1fXzZVQTBTeTFjV2hKbTJOenZkekhqemJUUGpYZWRnNkU0Ukc0NmFBWC1fT2w2Y0E5UFhyN1hZM3pweW9Ld2ZVV0xiaW10a09Zcw?oc=5"
-},
-{
-"kind": "속보",
-"link": "https://www.newsis.com/view/NISX20261130_0003888128",
-"t": "2026-11-30T09:06+09:00",
-"tok": [
-"19포인트",
-"5012",
-"87",
-"97",
-"98",
-"개장",
-"오른",
-"코스피"
-],
-"m": 1,
-"g": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8zTVA1WndsdFFZSTVCUFFnMUF1cU4zNl9RWHRON3Z1UTZHWlBrY2lsbkFhcGRBRlF6bHhVVlphY0lRQkVVQnA4bmd2UHR2ZXdKV04yVEc3X3lPODZaZmdkTk1fR2NFZEpoZ1U0WncxZ015UHhIZkhoLWZrTdIBgAFBVV95cUxOSkk2Y0NEcno1V2tJWVl0cUhBU184ZW1LYmxLcnFkcFdaa3RCdGR3N2RQWUJTby1fXzZVQTBTeTFjV2hKbTJOenZkekhqemJUUGpYZWRnNkU0Ukc0NmFBWC1fT2w2Y0E5UFhyN1hZM3pweW9Ld2ZVV0xiaW10a09Zcw?oc=5"
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9qR0xHM2RxWC1qcFNQQXhMR3dIZUMzVzFmZF9zd1pBbzk2Y0g5N3M0QXRreW9DVzQzMDZGVUxIMlJQV1NlS0pyZDVFRzJjd0tNSWtwVnJUWVdIZG1TeDFRM1VLLWRFaDNzcEhQdm1TZFpGZzFO?oc=5",
-"t": "2026-11-30T09:06+09:00",
-"tok": [
-"12",
-"721",
-"82",
-"90",
-"91p",
-"개장",
-"오른",
-"코스닥"
-],
-"m": 1,
-"g": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8zTVA1WndsdFFZSTVCUFFnMUF1cU4zNl9RWHRON3Z1UTZHWlBrY2lsbkFhcGRBRlF6bHhVVlphY0lRQkVVQnA4bmd2UHR2ZXdKV04yVEc3X3lPODZaZmdkTk1fR2NFZEpoZ1U0WncxZ015UHhIZkhoLWZrTdIBgAFBVV95cUxOSkk2Y0NEcno1V2tJWVl0cUhBU184ZW1LYmxLcnFkcFdaa3RCdGR3N2RQWUJTby1fXzZVQTBTeTFjV2hKbTJOenZkekhqemJUUGpYZWRnNkU0Ukc0NmFBWC1fT2w2Y0E5UFhyN1hZM3pweW9Ld2ZVV0xiaW10a09Zcw?oc=5"
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9MOW12OFlscUk5c0p5RFNraVN3VVVrS09jUi1FLXdBaXB5UmFZeG41ekttMHhMM1NIbEdrck1PZ0hjWE1ieF9DVWZWenplQ1VzRFlmVnp5NWNpdw?oc=5",
-"t": "2026-11-30T09:06+09:00",
-"tok": [
-"5012",
-"721",
-"82",
-"87",
-"90",
-"98",
-"거래일",
-"대비",
-"오른",
-"출발",
-"코스닥",
-"코스피"
-],
-"m": 1,
-"g": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8zTVA1WndsdFFZSTVCUFFnMUF1cU4zNl9RWHRON3Z1UTZHWlBrY2lsbkFhcGRBRlF6bHhVVlphY0lRQkVVQnA4bmd2UHR2ZXdKV04yVEc3X3lPODZaZmdkTk1fR2NFZEpoZ1U0WncxZ015UHhIZkhoLWZrTdIBgAFBVV95cUxOSkk2Y0NEcno1V2tJWVl0cUhBU184ZW1LYmxLcnFkcFdaa3RCdGR3N2RQWUJTby1fXzZVQTBTeTFjV2hKbTJOenZkekhqemJUUGpYZWRnNkU0Ukc0NmFBWC1fT2w2Y0E5UFhyN1hZM3pweW9Ld2ZVV0xiaW10a09Zcw?oc=5"
-},
-{
-"kind": "주목",
-"link": "https://www.seoulfn.com/news/articleView.html?idxno=643936",
-"t": "2026-11-30T09:06+09:00",
-"tok": [
-"대응",
-"동양생명",
-"보장",
-"수요",
-"암보험",
-"종신",
-"출시"
-]
-},
 {
 "kind": "gov",
 "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791359",
@@ -9992,6 +9826,267 @@
 "합병무산"
 ],
 "g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9naGpmQWM1SlYwZV9tTmtWUU5JSUE1enY0dk5Ub0oycGRkb1NWUGYwMnYwQUlSZnJTN0x1MzdZQXFRN2NVd1pHSVZRM3dWVFlvTE05bGVuN0dpZjVJYnZlRFVMMm5UWXBV?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://www.newsis.com/view/NISX20261208_0003899482",
+"t": "2026-12-08T09:06+09:00",
+"tok": [
+"10월",
+"2위",
+"503",
+"6억",
+"경상수지",
+"달러",
+"역대"
+],
+"g": "https://www.newsis.com/view/NISX20261208_0003899482"
+},
+{
+"kind": "속보",
+"link": "https://www.mt.co.kr/economy/2026/12/08/2026120807192222836",
+"t": "2026-12-08T09:06+09:00",
+"tok": [
+"10월",
+"2위",
+"503",
+"6억달러",
+"경상수지",
+"기준",
+"역대",
+"월간",
+"흑자"
+],
+"g": "https://www.newsis.com/view/NISX20261208_0003899482"
+},
+{
+"kind": "속보",
+"link": "https://www.fnnews.com/news/202612080752023018",
+"t": "2026-12-08T09:06+09:00",
+"tok": [
+"10월",
+"2위",
+"503억6000만달러",
+"6배",
+"경상수지",
+"역대",
+"전년비",
+"흑자"
+],
+"g": "https://www.newsis.com/view/NISX20261208_0003899482"
+},
+{
+"kind": "속보",
+"link": "https://view.asiae.co.kr/article/2026120807314587626",
+"t": "2026-12-08T09:06+09:00",
+"tok": [
+"10월",
+"2위",
+"503",
+"6억달러",
+"경상수지",
+"경신",
+"역대",
+"흑자"
+],
+"g": "https://www.newsis.com/view/NISX20261208_0003899482"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HeFdzRVhwTlltdXZ6akp5c0ZNR3dtcndGbjllR0FkS1hKbWs5MExZUnowQnJtVU14dl9FNFNDeHVwLTBlVnV3MkhpeVBJWXRVUWNadFZSV250V0UwRzVF?oc=5",
+"t": "2026-12-08T09:06+09:00",
+"tok": [
+"2위",
+"503",
+"6억달러",
+"경상수지",
+"역대",
+"흑자"
+],
+"g": "https://www.newsis.com/view/NISX20261208_0003899482"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1OX1VPT3RFZjdzT0hlTnpVU1ZHcC1ycE1teF9seWIwY0F0NnFabXJIeHkzQU95OW5UZldHaGlHSU9OQzBVa3BFTWpTWjhOT2ZzOFltMg?oc=5",
+"t": "2026-12-08T09:06+09:00",
+"tok": [
+"10월",
+"2위",
+"503억6000만달러",
+"경상수지",
+"역대",
+"이어",
+"전월"
+],
+"g": "https://www.newsis.com/view/NISX20261208_0003899482"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9aOVJqN01UR0NHTFdObEtyLXhwMEtzdmd4bk1fOU5VbFJWdVRSQmJKaUk1eGcxa2xnQlJfMGQ2aVlsUDE4WTMzZnJUcldwVXh1M1dYdFFoWV9fVWdESXg2UUcxaWRmVjFOZFY1R0VtQ1RmYnpYb1FSVEpKVdIBgAFBVV95cUxNcF9MYUg1RE9saHdrZW4tczhycktnUlpoT3F3U01xQ1VGWTN6bmZvTS0yNXlqdWRrMEF0RmFfS0l3Wl9xT0hFcWRtS1oyQTBzNk1JOHNUUmdPRlBFcWw1UW1YNTh2dUgxcWUxQ01xYWNyY1ZVWnZwMG4yZU1DT2dTTw?oc=5",
+"t": "2026-12-08T09:06+09:00",
+"tok": [
+"10",
+"삼전닉스",
+"엔비디아",
+"위축",
+"증시",
+"테슬라",
+"투심",
+"폭락에",
+"프리장"
+],
+"g": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9aOVJqN01UR0NHTFdObEtyLXhwMEtzdmd4bk1fOU5VbFJWdVRSQmJKaUk1eGcxa2xnQlJfMGQ2aVlsUDE4WTMzZnJUcldwVXh1M1dYdFFoWV9fVWdESXg2UUcxaWRmVjFOZFY1R0VtQ1RmYnpYb1FSVEpKVdIBgAFBVV95cUxNcF9MYUg1RE9saHdrZW4tczhycktnUlpoT3F3U01xQ1VGWTN6bmZvTS0yNXlqdWRrMEF0RmFfS0l3Wl9xT0hFcWRtS1oyQTBzNk1JOHNUUmdPRlBFcWw1UW1YNTh2dUgxcWUxQ01xYWNyY1ZVWnZwMG4yZU1DT2dTTw?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNX1BuSlhuYjZYdFdPYlJUR3pmZDJMWHR5WjA5cFZBNm43N2owelI5ZWlvTFc1NW9NdlJXdmF1R1lzU0l1YW9qa2lubnZzUVpEdTRuLXpCeWVfY3VTZG9NVmV3ek8zV3pxRWZXWHJsdVJlLWVGWi00Z3lkLWFFcVliRw?oc=5",
+"t": "2026-12-08T09:06+09:00",
+"tok": [
+"10월",
+"2위",
+"경상흑자",
+"반도체",
+"비IT",
+"수출도",
+"역대",
+"이어",
+"호조"
+],
+"g": "https://www.newsis.com/view/NISX20261208_0003899482"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9XSHhpT1gwQW1uZWRKVUVfaGw5YTByVXF5dHRnVncxdmEyYW42TXRDX3Ayc0ZzMkNfS1VFMGxTTkpmVVdMN1FaODZLVWdJWmFsc2lnTw?oc=5",
+"t": "2026-12-08T09:06+09:00",
+"tok": [
+"100억달러",
+"500억불대",
+"경상흑자",
+"대비",
+"반도체",
+"전월",
+"호황에",
+"흑자폭은"
+],
+"g": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9XSHhpT1gwQW1uZWRKVUVfaGw5YTByVXF5dHRnVncxdmEyYW42TXRDX3Ayc0ZzMkNfS1VFMGxTTkpmVVdMN1FaODZLVWdJWmFsc2lnTw?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE12S2otWk91RVh6UHlBalZLOFVlNFJVRnRRRzN6dHU3T1FqU3NaRndvMUthVmlZOVpPTWl3UzZnc1FFM1JKYmRTQUZZeHA0cmppM0l2LTVqdHV5V2JLX3ZvclNR?oc=5",
+"t": "2026-12-08T09:06+09:00",
+"tok": [
+"무산",
+"스페이스X",
+"여파",
+"전망",
+"코스피",
+"테슬라",
+"하락",
+"합병"
+],
+"g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9naGpmQWM1SlYwZV9tTmtWUU5JSUE1enY0dk5Ub0oycGRkb1NWUGYwMnYwQUlSZnJTN0x1MzdZQXFRN2NVd1pHSVZRM3dWVFlvTE05bGVuN0dpZjVJYnZlRFVMMm5UWXBV?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://www.newsis.com/view/NISX20261208_0003899629",
+"t": "2026-12-08T09:06+09:00",
+"tok": [
+"62",
+"695",
+"700선",
+"84",
+"내린",
+"다시",
+"붕괴",
+"출발",
+"코스닥"
+],
+"m": 1,
+"g": "https://www.newsis.com/view/NISX20261208_0003899629"
+},
+{
+"kind": "속보",
+"link": "https://www.newsis.com/view/NISX20261208_0003899626",
+"t": "2026-12-08T09:06+09:00",
+"tok": [
+"11",
+"110",
+"30포인트",
+"5113",
+"64",
+"내린",
+"출발",
+"코스피"
+],
+"m": 1,
+"g": "https://www.newsis.com/view/NISX20261208_0003899629"
+},
+{
+"kind": "속보",
+"link": "https://www.fnnews.com/news/202612080901101757",
+"t": "2026-12-08T09:06+09:00",
+"tok": [
+"11",
+"5113",
+"64",
+"내린",
+"출발",
+"코스피"
+],
+"m": 1,
+"g": "https://www.newsis.com/view/NISX20261208_0003899629"
+},
+{
+"kind": "속보",
+"link": "https://www.edaily.co.kr/News/Read?newsId=02050006645676552",
+"t": "2026-12-08T09:06+09:00",
+"tok": [
+"11",
+"5100선",
+"695",
+"84",
+"내린",
+"출발",
+"코스닥은",
+"코스피"
+],
+"m": 1,
+"g": "https://www.newsis.com/view/NISX20261208_0003899629"
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE40SDUwRkJid3FsWGI4VFI3ZWRRRVpZdTBtQWJoalB6dVRMTzZXX3ZCc1ZCSVd1NWlRWFZWTHVnNzJjODMtb2NISlRJREx4SHV0LTcyazRiNkx5QmRPcFhsQm92cmdadw?oc=5",
+"t": "2026-12-08T09:06+09:00",
+"tok": [
+"FOMC",
+"금리",
+"대폭",
+"물가",
+"배치",
+"사흘",
+"압박",
+"앞두고",
+"연준에",
+"인하",
+"정면",
+"지표와",
+"트럼프"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8tYjltaXpFWHAxYWNtdXYyTGkzRGQyb0RmYUN4T2QwV05UZC1GYXFkSVBXSHB1Z3ZGeThvU2gzSXFKRGMxb2I4NHVQZw?oc=5",
+"t": "2026-12-08T09:06+09:00",
+"tok": [
+"AI",
+"FOMC",
+"경계",
+"금리",
+"급락",
+"뉴욕증시",
+"반도체주",
+"인상"
+]
 }
 ]
 }
