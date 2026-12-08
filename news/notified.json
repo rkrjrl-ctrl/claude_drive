@@ -1,132 +1,6 @@
 {
-"updated": "2026-12-08T18:06+09:00",
+"updated": "2026-12-08T19:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Xcm1lRndMd1Q3MXItTVFHdTV0R3dyMXQzTnlSZEZPb3htTGpVZVZIR1I1bHNqN085Zmc4bmsxSXdVb0ppdjFxank3REgwdVJJaVcydUlnbHhmalFLZlNuWlVobjFaY3liQnh4ZNIBckFVX3lxTE9YOEFid1FJTzROV1BsYTNwVk9uR3lscFRQd2h4VUgyZzI2VU02ZlYzUW54aV9wQjJ3TTdTVWEyYWJJRkRMdkpfSkhtcVAzd1BzZ0ZEMUNkM3JIUklwZzhJelp1MEEzTnhXWS1Ja2RURWFsZw?oc=5",
-"t": "2026-11-30T18:57+09:00",
-"tok": [
-"1년",
-"국회",
-"방지법",
-"소위",
-"시행",
-"유예",
-"의결",
-"재경위",
-"주가누르기"
-],
-"g": "https://www.fnnews.com/news/202611301747264238"
-},
-{
-"kind": "속보",
-"link": "https://www.newsis.com/view/NISX20261130_0003889023",
-"t": "2026-11-30T18:57+09:00",
-"tok": [
-"국회",
-"누르기",
-"방지법",
-"의결",
-"재경위",
-"주가"
-],
-"g": "https://www.fnnews.com/news/202611301747264238"
-},
-{
-"kind": "속보",
-"link": "https://www.mt.co.kr/politics/2026/11/30/2026113017530718172",
-"t": "2026-11-30T18:57+09:00",
-"tok": [
-"방지법",
-"세액공제",
-"재경위",
-"전기차",
-"종부세",
-"주가누르기",
-"통과"
-],
-"g": "https://www.fnnews.com/news/202611301747264238"
-},
-{
-"kind": "속보",
-"link": "https://news.jtbc.co.kr/article/NB12330594",
-"t": "2026-11-30T18:57+09:00",
-"tok": [
-"1주택",
-"공제",
-"실거주",
-"의결",
-"재경위",
-"정부안",
-"종부세",
-"차등"
-],
-"g": "https://www.fnnews.com/news/202611301747264238"
-},
-{
-"kind": "단독",
-"link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAyV2xkbWx0MFdtamd0dzVZekttNF9vNk5BSlFHdTNpQ0hSTzRGdTQtR0ZHYnl3cFUzUmVsV1FLeEY0TWdHVW9wT2JiSk84a1BPR1ZJdlFremxsbzN0T2FsTjBMUkI?oc=5",
-"t": "2026-11-30T18:57+09:00",
-"tok": [
-"IBK투자증권",
-"개선",
-"공매도",
-"규제",
-"시스템",
-"신고",
-"위반",
-"자진",
-"제재"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWC15ODdheHJ6NDNPUHB2VzFMYzBoNWhnQm5GZ0xmQ3p1MU9keXEyQjJqRGs5dERKMC12OWRaY0RkdlNETnQwMERMUE5fMm1TUFdvcEpzV2FLNzlFbmRmRGZOX0owYW9XS2VQN0N3SGMxU0ZWZFROWHNTdDIzR3pKQXFxVUg?oc=5",
-"t": "2026-11-30T18:57+09:00",
-"tok": [
-"12월부터",
-"경기도",
-"네이버부동산에서",
-"예방서비스",
-"전세사기",
-"제공",
-"중개사무소",
-"확인하세요"
-]
-},
-{
-"kind": "주목",
-"link": "https://view.asiae.co.kr/article/2026112917410845280",
-"t": "2026-11-30T18:57+09:00",
-"tok": [
-"공공이",
-"급락",
-"대책",
-"대통령",
-"매입",
-"전월세",
-"주택",
-"준비",
-"집값"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5RUnYtSXkwdFR0dFBiYnA1TDJFNGZYWmZhOW51WDIyNDM4MFNsYjZTU2VvWlJYNm41eGdKY2NIXzdhMGM2WDhhc1JmT3J2ZVpRcmVMRnVHalBodGI5d3JCNjBQN1A?oc=5",
-"t": "2026-11-30T18:57+09:00",
-"tok": [
-"권역",
-"남구의회",
-"산업용",
-"울산",
-"인하",
-"재분류",
-"전기요금",
-"정부에",
-"촉구",
-"최대"
-]
-},
 {
 "kind": "주목",
 "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1nSjRKdy15LTY0V001aHEtNnd3RGgxTHpYVGF2QTQ2UXRrX0ZvWUNsMDZ0ZUtUMVFKUzJyQ0RfNzBfMFdacHNFWXhra3RYWW45Zm5fcVItNzJ0c2J2bTQ5QVdKeVFfQkw2WXFZ0gFvQVVfeXFMTVR3Q1NFOVZCc0ZNVzNGLWRadVE0SldNcTJCaGZNV2pDY2FnNFppZUFpVlN5YlR4SkpBaDNuM0RHT3B5Zzk5U3ptMlJFMzdLazI0ZGQzdkRHNG5sd2luSkVvUjJJdUlxenI2Y09DT1VZ?oc=5",
@@ -9760,6 +9634,115 @@
 "처분",
 "취소",
 "합격"
+]
+},
+{
+"kind": "단독",
+"link": "https://www.hankyung.com/article/2026120874531",
+"t": "2026-12-08T19:06+09:00",
+"tok": [
+"띄운다",
+"배당소득",
+"분리과세",
+"승부수",
+"장기투자",
+"확대하나",
+"활성화"
+]
+},
+{
+"kind": "단독",
+"link": "https://www.hankyung.com/article/2026120873981",
+"t": "2026-12-08T19:06+09:00",
+"tok": [
+"가동",
+"구인난",
+"국내",
+"넘을",
+"돌파구로",
+"무인화",
+"물류",
+"부상",
+"비용",
+"상승",
+"수출"
+]
+},
+{
+"kind": "속보",
+"link": "https://view.asiae.co.kr/article/2026120818202291681",
+"t": "2026-12-08T19:06+09:00",
+"tok": [
+"금감원에",
+"보고",
+"유출",
+"정보",
+"해킹",
+"현대카드"
+],
+"g": "https://view.asiae.co.kr/article/2026120818202291681"
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBRZmJxcUZ1X3lUdXotYlBRTEVZT0tOU1diWnRLTnItZkp0X0ZJMk9qdjYtTzZ4WEh1UENBc2w2a2w1dWRpU0o5MkdOWnd3NzNjZXliaE1Va3RVR2N6V0dqS1hoeVkxNVE?oc=5",
+"t": "2026-12-08T19:06+09:00",
+"tok": [
+"13월의",
+"공제",
+"연말정산",
+"예체능",
+"월급",
+"초등",
+"학원비도"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMi2gNBVV95cUxQX1JaTkhpd29HbjdVTlF2eDdhZWNTM1NVbGlJVWl3cnNydTd4N2FxZk9SS2VMTF9NM1RURzBMd2pWcDdLeW1JZlBfdnFmR0JtUFlJMWNkdGJ1NHpjcDlaVHhTR1FNYThod1J1WGdEOC1wTjJTRlcyeFBLYktsQ2kzYnp3d1ZEVzd4TGxQZHE3aHJJWnJ4TzFzZ2dldEN5Mk9kSkVaRkp2M3R4WEtCQU8xYzV3RXhpazZURjlyY2VjOG5RNDc1dWtoeU5rZHJ2VjZTTWVzb2VlVmFsYmFpUHVRaDhhR3NpdTdWS3IyN1BOemdtZXg5MVVBSEtUXzZ6LUFXV1JaeF9iZC1XWmZ3dkJPbFFpRzJjQ0xwYkUtNS0wSTViT1JTNDRWcUdlbUFkWFZrTGRGWWp5U0l0eDV5Wm9ielhrWmIyOTRVdHQ3X0ZKM1pvVjRQT1dIM3huVFl6SjBSWnJGdGRLOTB0bFpjNHZiUVRHRUtnZWtoUE1TOTU3MUlKZlJwNkVjcFl5bnA1Q2pUT2h2ZlRCdHRqR0szUGlyVzFlck1MODM1UXZzZ19tb2tuRHlRR2psdDFuNVlPeG5jNW5OSXlqZUxKblg4WlhfbnFWaUF4V3Exa0E?oc=5",
+"t": "2026-12-08T19:06+09:00",
+"tok": [
+"2026년",
+"강화",
+"교통비",
+"돌봄",
+"복지까지",
+"부담",
+"생활밀착형",
+"완화부터",
+"정책",
+"증평군",
+"지원",
+"확대"
+]
+},
+{
+"kind": "크게",
+"link": "https://www.insweek.co.kr/news/articleView.html?idxno=73297",
+"t": "2026-12-08T19:06+09:00",
+"tok": [
+"가족친화기업",
+"성평등가족부",
+"재인증",
+"한화손해보험",
+"획득"
+]
+},
+{
+"kind": "크게",
+"link": "https://view.asiae.co.kr/article/2026120817043322421",
+"t": "2026-12-08T19:06+09:00",
+"tok": [
+"기우종",
+"대법원장",
+"법관들",
+"법원행정처",
+"아냐",
+"염려",
+"영향",
+"옹호",
+"외부",
+"재판",
+"차장"
 ]
 }
 ]
