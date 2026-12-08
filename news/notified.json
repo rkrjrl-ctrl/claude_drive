@@ -1,51 +1,6 @@
 {
-"updated": "2026-12-08T14:06+09:00",
+"updated": "2026-12-08T15:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9TYk9kel9YQ09pTEp2VzJ0anM0a1FqeVdYTDB0a2hzbU9jUUUyVEVxemxyeFpFSHlULTkxVnBlTHBfRF9kckxqVlhhVnNFTzVpaGlDNEJGOXlvd00?oc=5",
-"t": "2026-11-30T15:06+09:00",
-"tok": [
-"SK하이닉스",
-"넘게",
-"매수",
-"발동",
-"사이드카",
-"삼성전자",
-"오르며",
-"코스피"
-],
-"g": "https://www.mt.co.kr/stock/2026/11/30/2026113010062651385"
-},
-{
-"kind": "주목",
-"link": "https://www.mt.co.kr/thebio/2026/11/30/2026113011301478347",
-"t": "2026-11-30T15:06+09:00",
-"tok": [
-"12월부터",
-"건강보험",
-"국산",
-"급여",
-"림카토주",
-"항암신약"
-]
-},
-{
-"kind": "주목",
-"link": "http://www.fins.co.kr/news/articleView.html?idxno=110748",
-"t": "2026-11-30T15:06+09:00",
-"tok": [
-"강화",
-"계약",
-"금감원",
-"보험료",
-"안내",
-"전세",
-"조기",
-"종료",
-"환급"
-]
-},
 {
 "kind": "단독",
 "link": "https://www.mt.co.kr/estate/2026/11/30/2026113013213442651",
@@ -9823,6 +9778,70 @@
 "주민번호",
 "포함",
 "해킹으로"
+]
+},
+{
+"kind": "gov",
+"link": "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&list_no=1492831&act=view",
+"t": "2026-12-08T15:06+09:00",
+"tok": [
+"72",
+"8개",
+"과목",
+"분야",
+"상승",
+"전공의",
+"전년보다",
+"지원율",
+"필수의료"
+]
+},
+{
+"kind": "단독",
+"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE51MjVpYWl3dFQ2VFZDUVpJTGg5SVNRTjk5WWZsN2tPWFp1Q1FLdkpSMGpDVmRKYUhHdjJOc3M5MUtRdkJNV21BVWotRjFUMl9Eb251VG9YaXE0RjRuY2R2eGJ3R21QZVFBYlFj?oc=5",
+"t": "2026-12-08T15:06+09:00",
+"tok": [
+"D램",
+"SK하이닉스",
+"경영",
+"담합",
+"답변서",
+"독자적",
+"삼성전자",
+"소송",
+"제출",
+"판단"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBqT2oyZ1BXQlp2YkpkMl9nbVNZaGVTdGRGRlNGSGtCOThySUkyRS1oMjlUWW9ubVlnbXVhTzlGYlhoclZqbl9HY2NLSjBoR0txTWU5QnBjSmpaZ2NTd2cxMTFjaXZjTmR1ai02ZA?oc=5",
+"t": "2026-12-08T15:06+09:00",
+"tok": [
+"9개월",
+"가입하는",
+"금융",
+"동양생명",
+"배타적사용권",
+"암환자도",
+"우리WON하는다시온암보험",
+"이모저모",
+"획득"
+]
+},
+{
+"kind": "크게",
+"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008882177&plink=RSSLINK&cooper=RSSREADER",
+"t": "2026-12-08T15:06+09:00",
+"tok": [
+"30대",
+"32세",
+"강도살인",
+"대전",
+"신상공개",
+"여성",
+"지성오",
+"피의자"
 ]
 }
 ]
