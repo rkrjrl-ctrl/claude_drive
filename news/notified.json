@@ -1,27 +1,6 @@
 {
-"updated": "2026-12-09T00:06+09:00",
+"updated": "2026-12-09T01:06+09:00",
 "items": [
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOeGFzbUlzdGFzMVBjYVVkZXFnTk5oMEhnUUtDQ0pZb1JHSTN6LWZoNjlKcFAydE1jSm5VMDBWTDk4RDVXRC1Xay1FM25hTG5xaEo2QU9qR2xIUldvdVlZOXRmWHVUc0dfeWkzSm01WTlDSWppOWlfZkU4b2YwbU1uV2pHSTlQVXd2OUJzTFB6LUh2SnYtMU1vUjREa1dGWlpjSy05d0pBaVJjWFoyRzRrejBuMG43SVZCeDZOdV9wVlNjQUN2WTk1VUVYUmpqOGd3ZUFGZ3NB?oc=5",
-"t": "2026-12-01T01:06+09:00",
-"tok": [
-"700달러",
-"강세에",
-"금값",
-"금리",
-"기대와",
-"달러",
-"돌파",
-"따른",
-"부근",
-"실패",
-"연준",
-"위험에",
-"인상",
-"지정학적"
-]
-},
 {
 "kind": "속보",
 "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5yWEFsYlVYMnVVWlhGM2xwalgzLWJGbFlIVnhjSDVTWTgyeHNjNnpGX1NaVmdQVHppOHViYmdxSi16T05hSVEyTVYxYTVvSEFyX1Mxa3R3TmhCb1hPY2JyQkdIaWJhUzhh?oc=5",
@@ -9769,6 +9748,19 @@
 ],
 "m": 1,
 "g": "https://www.newsis.com/view/NISX20261208_0003901047"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9oQS1OLW9VT0xtYkRic1JCMDJCQkRaWENxaGJHTThTV1prZk0tUEE3eXVmVDFJSzBLTlBsakM2UWJpMXpMaVFpaFRVVEw0ellvbC0ycGFCWF9RRDRvWndZbXdtUlJSM3RT?oc=5",
+"t": "2026-12-09T01:06+09:00",
+"tok": [
+"2만4000선",
+"시소",
+"엇갈려",
+"엔비디아",
+"테슬라"
+],
+"g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9oQS1OLW9VT0xtYkRic1JCMDJCQkRaWENxaGJHTThTV1prZk0tUEE3eXVmVDFJSzBLTlBsakM2UWJpMXpMaVFpaFRVVEw0ellvbC0ycGFCWF9RRDRvWndZbXdtUlJSM3RT?oc=5"
 }
 ]
 }
