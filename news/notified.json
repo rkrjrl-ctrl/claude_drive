@@ -1,129 +1,6 @@
 {
-"updated": "2026-12-08T16:06+09:00",
+"updated": "2026-12-08T17:06+09:00",
 "items": [
-{
-"kind": "단독",
-"link": "https://www.hankyung.com/article/202611309113i",
-"t": "2026-11-30T17:06+09:00",
-"tok": [
-"가업상속공제",
-"대상에",
-"박물관",
-"병원",
-"포함된다",
-"필수의료"
-]
-},
-{
-"kind": "속보",
-"link": "https://www.mt.co.kr/society/2026/11/30/2026113016303819587",
-"t": "2026-11-30T17:06+09:00",
-"tok": [
-"대법원장",
-"반대",
-"상정",
-"안건",
-"전국법관대표회의",
-"조희대",
-"탄핵"
-],
-"g": "https://www.mt.co.kr/society/2026/11/30/2026113016303819587"
-},
-{
-"kind": "속보",
-"link": "https://www.edaily.co.kr/News/Read?newsId=03332486645650968",
-"t": "2026-11-30T17:06+09:00",
-"tok": [
-"대법원장",
-"법관대표회의서",
-"상정",
-"안건",
-"탄핵"
-],
-"g": "https://www.mt.co.kr/society/2026/11/30/2026113016303819587"
-},
-{
-"kind": "속보",
-"link": "https://www.khan.co.kr/article/202611301642011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
-"t": "2026-11-30T17:06+09:00",
-"tok": [
-"2건",
-"대법원장",
-"독립",
-"법관대표회의",
-"사법",
-"상정",
-"안건",
-"탄핵"
-],
-"g": "https://www.mt.co.kr/society/2026/11/30/2026113016303819587"
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBSOUhMMDAtNWlEbkVVMlc1QkJES29OT3JYQnNsSUtYcTBXRW0wc1FGa3FLRVN4QkpYWUM5Z2N6SmJPcDNBTWJ6NEdkaU1faGloeVZrRnBIeDZESlc4SVM0Wk0yOGQ?oc=5",
-"t": "2026-11-30T17:06+09:00",
-"tok": [
-"21",
-"9조원",
-"급등",
-"급락",
-"매수에",
-"반도체",
-"외국인",
-"질주",
-"코스피",
-"투톱",
-"환율"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447270",
-"t": "2026-11-30T17:06+09:00",
-"tok": [
-"2조",
-"급등",
-"기대에",
-"마감",
-"순매수",
-"외인",
-"증시",
-"증안펀드",
-"코스피"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8xbHdMWWZHa3JXb1UxWXZ2Y1ctUUFnTThNZ205QkFacXFhWEJzVEFHX0lnb1hFc0RLMzc3YmxEcXNyUTFRdGlndElZU19tMUQ2ZDVSQzdydW96NjY2SEE1ZjEzeFk2Z192cnYyTWFB?oc=5",
-"t": "2026-11-30T17:06+09:00",
-"tok": [
-"1일부터",
-"내달",
-"시범",
-"신청",
-"운영",
-"입영지원금도",
-"자동",
-"정부24",
-"출산축하금"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBhYUxvdWc4UzhzUkwxR245SkxJYUY1Wm9UYUNhaUx2ZXo3LXpQbzU4QjhmNmw4d3ZlOHBCb29LS3c2cjAxejlkdDVxd24yMFFfX01zNGRrcEdPYi1uSXJHWjlR?oc=5",
-"t": "2026-11-30T17:06+09:00",
-"tok": [
-"7500만",
-"9억",
-"개선",
-"공유재산",
-"남동구",
-"매각",
-"인천",
-"전기요금",
-"확충"
-]
-},
 {
 "kind": "속보",
 "link": "https://biz.chosun.com/topics/law_firm/2026/11/30/ASAEZM6MWZADNBDRSILORLLHLY/",
@@ -9855,6 +9732,119 @@
 "완화하고",
 "최저임금",
 "호봉제"
+]
+},
+{
+"kind": "단독",
+"link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5oR09mNnlMTVM2MXlRaGFZaVlpOXlxUkg1SmZGRUhST3ZabE92YV9HX21rOVU5ZTN1U0xkWmNsWEZvME9lOUNMaml1T2dsZw?oc=5",
+"t": "2026-12-08T17:06+09:00",
+"tok": [
+"건보법",
+"걸러낸다",
+"과잉진료",
+"동시",
+"발의",
+"보험업법",
+"실손",
+"심평원이",
+"연내"
+]
+},
+{
+"kind": "단독",
+"link": "https://www.fnnews.com/news/202612081526282023",
+"t": "2026-12-08T17:06+09:00",
+"tok": [
+"5년",
+"개정안",
+"기술특례",
+"빠졌다",
+"상폐",
+"시총미달",
+"원안",
+"유예",
+"의결",
+"코스닥"
+]
+},
+{
+"kind": "단독",
+"link": "https://www.mt.co.kr/finance/2026/12/08/2026120812440949273",
+"t": "2026-12-08T17:06+09:00",
+"tok": [
+"10조",
+"18",
+"20",
+"4세대",
+"5년간",
+"내년",
+"실손보험료",
+"오를듯",
+"적자"
+]
+},
+{
+"kind": "단독",
+"link": "https://www.yonhapnewstv.co.kr/news/AKR20261208165256kE3",
+"t": "2026-12-08T17:06+09:00",
+"tok": [
+"18종",
+"가격",
+"간식값도",
+"떡뻥",
+"아이",
+"우리",
+"인상",
+"일동후디스",
+"제품"
+]
+},
+{
+"kind": "주목",
+"link": "https://www.econovill.com/news/articleView.html?idxno=759987",
+"t": "2026-12-08T17:06+09:00",
+"tok": [
+"경기도경제과학진흥원과",
+"외국인투자기업",
+"지원",
+"퇴직연금",
+"하나은행"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5hcUZwR1VDUllwUlpqYzd0QTZaM1YtUTU5NjNsVkpUUG9GZ2gzN3JTZWN2OFd3YWs5d3MyXzNCMmVOWVRJc2R0SG1JTG5YU3IwT2NYc3ZwMDA0UDFoUzZNVQ?oc=5",
+"t": "2026-12-08T17:06+09:00",
+"tok": [
+"검토",
+"경영",
+"근로자",
+"소상공인",
+"업종별",
+"일자리에",
+"적용",
+"정점식",
+"직결",
+"차등",
+"촉구",
+"최저임금"
+]
+},
+{
+"kind": "크게",
+"link": "https://biz.chosun.com/policy/politics/assembly/2026/12/08/XESW3JRB5BHZBAMWSU35J7EZGI/",
+"t": "2026-12-08T17:06+09:00",
+"tok": [
+"건보공단",
+"대통령이",
+"밀어준",
+"법사위",
+"법안",
+"속에",
+"우려",
+"통과",
+"톺아보기",
+"특사경"
 ]
 }
 ]
