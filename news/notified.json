@@ -1,25 +1,6 @@
 {
-"updated": "2026-12-09T01:06+09:00",
+"updated": "2026-12-09T02:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5yWEFsYlVYMnVVWlhGM2xwalgzLWJGbFlIVnhjSDVTWTgyeHNjNnpGX1NaVmdQVHppOHViYmdxSi16T05hSVEyTVYxYTVvSEFyX1Mxa3R3TmhCb1hPY2JyQkdIaWJhUzhh?oc=5",
-"t": "2026-12-01T02:06+09:00",
-"tok": [
-"6만",
-"BTC",
-"달러",
-"반등",
-"비트코인",
-"시험대",
-"엔비디아",
-"주목",
-"증시",
-"회복",
-"흐름"
-],
-"g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5yWEFsYlVYMnVVWlhGM2xwalgzLWJGbFlIVnhjSDVTWTgyeHNjNnpGX1NaVmdQVHppOHViYmdxSi16T05hSVEyTVYxYTVvSEFyX1Mxa3R3TmhCb1hPY2JyQkdIaWJhUzhh?oc=5"
-},
 {
 "kind": "주목",
 "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5BOGt4MFF1SU5USzQ3ZkY2VjRFczUzdmtlRDZ6MDZCTG9TWDJYUDRqWXRveVFXSnItb0VmZ1ZlZlUxZExuTFdET1hTa3pIbFVVRFljeUdFTnA1enRjci1CcXN2T2owcEZzcWp3NEE3SW0?oc=5",
@@ -9761,6 +9742,26 @@
 "테슬라"
 ],
 "g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9oQS1OLW9VT0xtYkRic1JCMDJCQkRaWENxaGJHTThTV1prZk0tUEE3eXVmVDFJSzBLTlBsakM2UWJpMXpMaVFpaFRVVEw0ellvbC0ycGFCWF9RRDRvWndZbXdtUlJSM3RT?oc=5"
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBWSGZWVmVGWmwyWFpId2VqcFZNWU1nOGJ4QXA4WkFlNnRnTDU1UGlNc1doamE0TmFIWlk3eTRGQUFrQzNLNW85QTRR?oc=5",
+"t": "2026-12-09T02:06+09:00",
+"tok": [
+"10조",
+"기막힌",
+"넣어",
+"뉴스",
+"상속",
+"시애틀",
+"신탁",
+"아껴",
+"엔비디아",
+"절세",
+"젠슨황",
+"증여세",
+"핫이슈"
+]
 }
 ]
 }
