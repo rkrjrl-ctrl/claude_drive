@@ -1,22 +1,6 @@
 {
-"updated": "2026-12-08T19:06+09:00",
+"updated": "2026-12-08T20:06+09:00",
 "items": [
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1nSjRKdy15LTY0V001aHEtNnd3RGgxTHpYVGF2QTQ2UXRrX0ZvWUNsMDZ0ZUtUMVFKUzJyQ0RfNzBfMFdacHNFWXhra3RYWW45Zm5fcVItNzJ0c2J2bTQ5QVdKeVFfQkw2WXFZ0gFvQVVfeXFMTVR3Q1NFOVZCc0ZNVzNGLWRadVE0SldNcTJCaGZNV2pDY2FnNFppZUFpVlN5YlR4SkpBaDNuM0RHT3B5Zzk5U3ptMlJFMzdLazI0ZGQzdkRHNG5sd2luSkVvUjJJdUlxenI2Y09DT1VZ?oc=5",
-"t": "2026-11-30T20:06+09:00",
-"tok": [
-"202조원",
-"감소",
-"국내",
-"국민연금",
-"급락",
-"수익률",
-"적립금",
-"증시",
-"하락에"
-]
-},
 {
 "kind": "주목",
 "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1OZFpSRHZEYzJjYzZ6cTNSTUJGVDFZZDV4cktpUEJ0M2gzRmd3UGFUQkJ6Z2ZOaFVCcnk0N3NqT1BkSXFSZ2FPOXloQTZqLW5NMGJB?oc=5",
@@ -9743,6 +9727,21 @@
 "외부",
 "재판",
 "차장"
+]
+},
+{
+"kind": "크게",
+"link": "https://www.donga.com/news/Economy/article/all/20261208/135162915/1",
+"t": "2026-12-08T20:06+09:00",
+"tok": [
+"76억달러",
+"검토",
+"발전사업",
+"송금",
+"요청으로",
+"정부",
+"추가",
+"텍사스"
 ]
 }
 ]
