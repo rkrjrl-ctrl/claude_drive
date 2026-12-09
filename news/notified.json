@@ -1,24 +1,6 @@
 {
-"updated": "2026-12-09T22:06+09:00",
+"updated": "2026-12-09T23:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ZZmIwWnBidXhsbVdKMF93VGVaSWM0T05wSGJYOE4wYUtDVUJubVVHWVRGZjkwdTU5Y0VVTXBEdDR2NUctMjNkY3JZTVBUcDVHeGhRZW81cFBZZmI0cjNVaUczVXhCekVQ?oc=5",
-"t": "2026-12-01T23:06+09:00",
-"tok": [
-"12월",
-"61000달러",
-"XRP",
-"돌파",
-"리플",
-"비트코인",
-"상승",
-"첫날",
-"코인시장",
-"풍경은"
-],
-"g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ZZmIwWnBidXhsbVdKMF93VGVaSWM0T05wSGJYOE4wYUtDVUJubVVHWVRGZjkwdTU5Y0VVTXBEdDR2NUctMjNkY3JZTVBUcDVHeGhRZW81cFBZZmI0cjNVaUczVXhCekVQ?oc=5"
-},
 {
 "kind": "속보",
 "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5lUVZqLU5rbkc3WFJXZ2NjamVyNWZWazJiVlE4bkktM09xTmxuRHJpR2tUcGR2UnBlY2ZtMjZhd05EdkZMZmJQLUxPTXFKeWtEUG5TbFBfWmR1bjJ5U3JTYmh1eE0xS2Y4?oc=5",
@@ -10087,6 +10069,24 @@
 "파인아미스",
 "피켓시위",
 "피해자들"
+]
+},
+{
+"kind": "단독",
+"link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5kSGlQME9jMjMzNXVRV20ycmg4UEJtd21ta184LWp4ck8yNkFCb091QVMwN09leFkzRnVYRkQ5VjJsQWtDUy1oTVpHWGZNTjBVSGstanJOdU0xcTg?oc=5",
+"t": "2026-12-09T23:06+09:00",
+"tok": [
+"19억",
+"AI",
+"Club",
+"Global",
+"Money",
+"기가에너지",
+"달러",
+"데이터센터로",
+"몸값",
+"비트코인",
+"캐다"
 ]
 }
 ]
