@@ -1,105 +1,6 @@
 {
-"updated": "2026-12-10T07:06+09:00",
+"updated": "2026-12-10T08:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://www.sedaily.com/article/20121548",
-"t": "2026-12-02T08:06+09:00",
-"tok": [
-"11월",
-"둔화",
-"상승폭",
-"소비자물가",
-"연속"
-],
-"g": "https://www.sedaily.com/article/20121548"
-},
-{
-"kind": "속보",
-"link": "https://www.khan.co.kr/article/202612020800001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-"t": "2026-12-02T08:06+09:00",
-"tok": [
-"11월",
-"7개월",
-"가장",
-"근원물가는",
-"낮아",
-"만에",
-"상승",
-"소비자물가"
-],
-"g": "https://www.khan.co.kr/article/202612020800001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news"
-},
-{
-"kind": "속보",
-"link": "https://www.edaily.co.kr/News/Read?newsId=01794166645674584",
-"t": "2026-12-02T08:06+09:00",
-"tok": [
-"11월",
-"과일값",
-"근원물가는",
-"내렸지만",
-"물가",
-"올라",
-"채소"
-],
-"g": "https://www.edaily.co.kr/News/Read?newsId=01794166645674584"
-},
-{
-"kind": "속보",
-"link": "https://view.asiae.co.kr/article/2026120207471030995",
-"t": "2026-12-02T08:06+09:00",
-"tok": [
-"11월",
-"기록",
-"달째",
-"소비자물가"
-],
-"g": "https://view.asiae.co.kr/article/2026120207471030995"
-},
-{
-"kind": "속보",
-"link": "https://biz.chosun.com/policy/policy_sub/2026/12/02/4XCPVBP5TJBOVM7TQIYWXGIRKU/",
-"t": "2026-12-02T08:06+09:00",
-"tok": [
-"11월",
-"둔화",
-"상승",
-"상승률",
-"소비자물가",
-"연속"
-],
-"g": "https://www.sedaily.com/article/20121548"
-},
-{
-"kind": "속보",
-"link": "https://www.hani.co.kr/arti/economy/economy_general/1290095.html",
-"t": "2026-12-02T08:06+09:00",
-"tok": [
-"11월",
-"넉달째",
-"상승률",
-"소비자물가",
-"하락"
-],
-"g": "https://www.sedaily.com/article/20121548"
-},
-{
-"kind": "크게",
-"link": "https://www.mt.co.kr/world/2026/12/02/2026120205302096989",
-"t": "2026-12-02T08:06+09:00",
-"tok": [
-"고율",
-"관세",
-"미국",
-"부과",
-"생산하면",
-"없으면",
-"웃음거리",
-"트럼프",
-"한중일서"
-]
-},
 {
 "kind": "속보",
 "link": "https://www.yonhapnewstv.co.kr/news/AKR20261202074425bZ5",
@@ -10775,6 +10676,61 @@
 "연속",
 "지급여력비율",
 "하락"
+]
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNN21iUFhPWVNUMXBEME94dGVhcWNQVThNUjBDZ0lhZkdUdGpNRDhtNGI1QWdra1hNNUltOFdjTnpaaXdoaGFRX193Y0xMcUc2UTJfZHVaTGctZlFiNGtEQlJtajdpQ1NpUEs2UV9vZDRGNmJMWXlTNkZjTWVFQU96dQ?oc=5",
+"t": "2026-12-10T08:06+09:00",
+"tok": [
+"낙폭",
+"마감",
+"만회하며",
+"매파",
+"모두",
+"보합권",
+"연준에",
+"증시",
+"출렁인"
+],
+"g": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNN21iUFhPWVNUMXBEME94dGVhcWNQVThNUjBDZ0lhZkdUdGpNRDhtNGI1QWdra1hNNUltOFdjTnpaaXdoaGFRX193Y0xMcUc2UTJfZHVaTGctZlFiNGtEQlJtajdpQ1NpUEs2UV9vZDRGNmJMWXlTNkZjTWVFQU96dQ?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBVU0JaMmZ3aXNtbUNFd2tUTkliMGZhaThLTXRlR1BUQk5JWlpnbjdDTEhHTXF1eHVtcFFiVC1kdGdvZmtmLUNyd3JzbnVEbnZwUU1jNElMM3hRUWNmb2VWVE56bjBCUEswQ1dYUEs0Yw?oc=5",
+"t": "2026-12-10T08:06+09:00",
+"tok": [
+"1달러로",
+"2500억원",
+"권리도",
+"몰수",
+"보상",
+"삭감",
+"연봉",
+"젠슨",
+"주식"
+],
+"g": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBVU0JaMmZ3aXNtbUNFd2tUTkliMGZhaThLTXRlR1BUQk5JWlpnbjdDTEhHTXF1eHVtcFFiVC1kdGdvZmtmLUNyd3JzbnVEbnZwUU1jNElMM3hRUWNmb2VWVE56bjBCUEswQ1dYUEs0Yw?oc=5"
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9sTFlleVVwalFVeUFqdi1Ha2ViektmTjZEX1AtTlpPNl9EQV9jZldCaGJETzl6T1VIa2UyR1RRbVY2NTE4UThkalF2VzN4OFV6YnlBck5EVU5tamM0NlNWZWtDNzZheVV4NkhqM1lxTQ?oc=5",
+"t": "2026-12-10T08:06+09:00",
+"tok": [
+"11",
+"MS",
+"급등",
+"급락세",
+"기준금리",
+"뉴욕증시",
+"마감",
+"마이크론",
+"보합권속",
+"엔비디아",
+"연준",
+"인상에도",
+"테슬라",
+"혼조세"
 ]
 }
 ]
