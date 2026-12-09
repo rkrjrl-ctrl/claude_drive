@@ -1,102 +1,6 @@
 {
-"updated": "2026-12-09T09:06+09:00",
+"updated": "2026-12-09T10:06+09:00",
 "items": [
-{
-"kind": "gov",
-"link": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250114&menuNo=200218&pageIndex=1",
-"t": "2026-12-01T10:06+09:00",
-"tok": [
-"710억원",
-"남아",
-"몰라서",
-"아직",
-"있습니다",
-"찾은",
-"퇴직연금"
-]
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYQXlWQkt1WkxFcThQM0FaVDRHVWFzZTh4VG5UdzZDTXBaR3dqeVdsU1ZWcEo2TXNCWnNnRzk1V0p3Zjh4VFVtYUt3WlQxRlZaUVJBa25BaFVRdWc?oc=5",
-"t": "2026-12-01T10:06+09:00",
-"tok": [
-"11월",
-"1216",
-"1조",
-"4억달러로",
-"518억달러",
-"기준",
-"누적",
-"수출",
-"역대",
-"최대"
-],
-"g": "https://www.sedaily.com/article/20120995"
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYQXlWQkt1WkxFcThQM0FaVDRHVWFzZTh4VG5UdzZDTXBaR3dqeVdsU1ZWcEo2TXNCWnNnRzk1V0p3Zjh4VFVtYUt3WlQxRlZaUVJBa25BaFVRdWc?oc=5",
-"t": "2026-12-01T10:06+09:00",
-"tok": [
-"11월",
-"1216억달러로",
-"1조",
-"518억달러",
-"누적",
-"수출",
-"역대",
-"최대"
-],
-"g": "https://www.sedaily.com/article/20120995"
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBCc3ViaG0wTExGZ3RNVF9BeHBra09hZFBpdFJQM0I3TTNCQ2toS29FV3g2bHdPUHg3ZmlFYUVWWGNYYk41SHdEM1NORHhOYXpJdUMxa3dTUm5MMEh3enN0alRwOA?oc=5",
-"t": "2026-12-01T10:06+09:00",
-"tok": [
-"11월",
-"1216억",
-"1조",
-"달러",
-"달성",
-"수출",
-"역대",
-"최대"
-],
-"g": "https://www.sedaily.com/article/20120995"
-},
-{
-"kind": "속보",
-"link": "https://www.mt.co.kr/politics/2026/12/01/2026120110041924146",
-"t": "2026-12-01T10:06+09:00",
-"tok": [
-"끔찍한",
-"대통령",
-"범죄",
-"세종시",
-"어린",
-"위로",
-"유가족께",
-"중학교",
-"진심"
-],
-"g": "https://www.mt.co.kr/politics/2026/12/01/2026120110041924146"
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBlNi1rMWlGS2ItLWFBek9JZGVZS0Jhb0dPc0ZEdDVwTENrem50Q3NFZUFPMmVPclBpTFpQM1JwUm5GWGViQVltSTB5OFF5VDd2YnJNZTJ1aThSUS0xaGpRaDFLcmhmRmtyLU5GSA?oc=5",
-"t": "2026-12-01T10:06+09:00",
-"tok": [
-"73만여건",
-"개인정보",
-"당부",
-"보이스피싱",
-"스미싱",
-"유출",
-"인터넷우체국",
-"주의"
-]
-},
 {
 "kind": "단독",
 "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE45Y1B3N2ZWNUxlbE9aamJqUTA4XzhVMzZ2LWFqQUdjRmFrSzUwUV9hNkF6MmNpZlNab1NTWlJnOVY4V0RJc01MMlFnNXdOdjg0Qm1nRVBB?oc=5",
@@ -9706,6 +9610,69 @@
 "전세사기",
 "청년",
 "피해"
+]
+},
+{
+"kind": "속보",
+"link": "https://www.hankyung.com/article/2026120979927",
+"t": "2026-12-09T10:06+09:00",
+"tok": [
+"19조원에",
+"냉각업체",
+"모덱서스",
+"삼성전자",
+"인수"
+],
+"g": "https://www.mt.co.kr/industry/2026/12/09/2026120907584625960"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBjTUxIVXI1d0hDZTdaRE5HSERBRUpXblJsektjWll5YmctVEVLTlNVRDJiZnJUSnRNNHpJUG9sV3hlMlNRREdNSHZDV3VPSlUzMGp5NURLSWx0RXM4U0lSbE1iNDVjTm16SXNObC1MWQ?oc=5",
+"t": "2026-12-09T10:06+09:00",
+"tok": [
+"3분기",
+"GDP",
+"기존",
+"상향",
+"성장",
+"속보치보다",
+"실질"
+],
+"g": "https://www.newsis.com/view/NISX20261209_0003901125"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Ub2FwTlV0NE9zdXAyMG5PU2JXazd6enRPbktaaGdUM1ZEdUg2azVKdkFqRWpla2VYVGJ1VDJuUkZvZzhMcGVmYXVibkJ3UndnZ1NEdzFraHptTWxZbnVfbERsbnpjQWM?oc=5",
+"t": "2026-12-09T10:06+09:00",
+"tok": [
+"가까이",
+"결정",
+"금리",
+"닉스",
+"미국",
+"삼전",
+"앞두고",
+"약세",
+"코스피",
+"하락"
+],
+"m": 1,
+"g": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Ub2FwTlV0NE9zdXAyMG5PU2JXazd6enRPbktaaGdUM1ZEdUg2azVKdkFqRWpla2VYVGJ1VDJuUkZvZzhMcGVmYXVibkJ3UndnZ1NEdzFraHptTWxZbnVfbERsbnpjQWM?oc=5"
+},
+{
+"kind": "크게",
+"link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5XVHdPZndkeE9McWtMazhDRk9pbUVIZGhPZ1BJUVFDdDdmZXVVdVdoQm5NcTFnY2dxb3YxTzM1VEFYZzJ5VzVUYXFKVDVYY05qQlpYVVdoeV9uTGtUbGRJWUhBeEExa05iM1VONm5UVlJmcjJ50gF0QVVfeXFMUFJLOFh0LURKeWtUN2hOZjgtVzdHMjRfZjd6XzlMc1ZkTFZWRmp6Z3ZiWFIwTVhTemdzQ2VOdC1YZkZQMUtKZHB1S253b1NDWVF3N3BvaktyV0RMT3Q0dXFCUkFoWVplRUdKWEFFT1hmU2xkRWc?oc=5",
+"t": "2026-12-09T10:06+09:00",
+"tok": [
+"19조",
+"AI",
+"기술",
+"냉각",
+"모덱서스",
+"삼성전자",
+"원에",
+"인수",
+"확보"
 ]
 }
 ]
