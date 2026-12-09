@@ -1,79 +1,6 @@
 {
-"updated": "2026-12-09T18:06+09:00",
+"updated": "2026-12-09T19:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5jM0l2WFRvSFFDcnRCUExNRTkxbEM4N2p5UEhEV24yZ3A2LTEyM2FScU9BY2V0eWNPOFpVdzloMk1mZ3ZwMm9oM3JIWENjZnJ5Nlp6WWgtdW50NEU0YzM0OUhfMTg1aE1QTDBSNw?oc=5",
-"t": "2026-12-01T19:06+09:00",
-"tok": [
-"19년",
-"만에",
-"엔화값",
-"최저"
-],
-"g": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5jM0l2WFRvSFFDcnRCUExNRTkxbEM4N2p5UEhEV24yZ3A2LTEyM2FScU9BY2V0eWNPOFpVdzloMk1mZ3ZwMm9oM3JIWENjZnJ5Nlp6WWgtdW50NEU0YzM0OUhfMTg1aE1QTDBSNw?oc=5"
-},
-{
-"kind": "단독",
-"link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBYMmY4a3N6TEQtTUlUVDBCNlJnelAzeHM5VzM5Z0Y4S2JnRGxtel9kbjZrZERWYkJsOXNNRzhQekw0U0g2TUtPbUhTbmFWVzBDUmRTLXNDWUlGbGRxMmVZU3ZyVQ?oc=5",
-"t": "2026-12-01T19:06+09:00",
-"tok": [
-"급감",
-"돌리는",
-"로펌",
-"범죄",
-"보이스피싱",
-"성범죄로",
-"전문",
-"형사"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA0RHJIWkFzTFg3cllXUDdaR290ZkxWc2p6WUZtRk9wVmpjLW5DcEZDWUJlQVdKLTlCU2xKMlhVQk9kSzFIRzZtLXFlS3R6VkJvY2QxQnR5M0JwWUgyQ0xCNTlNUDdwNUJzSG9ZUW5Ed2jSAXBBVV95cUxQNERySFpBc0xYN3JZV1A3WkdvdGZMVnNqellGbUZPcFZqYy1uQ3BGQ1lCZUFXSi05QlNsSjJYVUJPZEsxSEc2bS1xZUt0elZCb2NkMUJ0eTNCcFlIMkNMQjU5TVA3cDVCc0hvWVFuRHdo?oc=5",
-"t": "2026-12-01T19:06+09:00",
-"tok": [
-"보험금",
-"수정",
-"신한라이프",
-"안내",
-"위험",
-"자료",
-"지급",
-"투자"
-]
-},
-{
-"kind": "주목",
-"link": "https://view.asiae.co.kr/article/2026120118371678661",
-"t": "2026-12-01T19:06+09:00",
-"tok": [
-"국민연금",
-"늘린다",
-"대체투자",
-"비중서",
-"여력",
-"위탁",
-"제외",
-"펀드",
-"프로젝트"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1rejdFRkNNTVp3dzMtX1hEUXMwMmdRVmJuOVNvdTVpQVpqNkJ3MlVoWTJzUzBZZHl3OEloSS1Da29LaVdYQ1ViX0ZGS0taNVhtb0xYakJ4aWFoVl95SFRzSzlqaVU?oc=5",
-"t": "2026-12-01T19:06+09:00",
-"tok": [
-"3사",
-"부담",
-"안내",
-"의무화",
-"이달부터",
-"최적요금제",
-"통신",
-"통신비"
-]
-},
 {
 "kind": "단독",
 "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBHUUp1YjFmWEt3VllzZVpDY2VuUjNiRVBSeTF0ekFLbzBFYUVWV3NrdnFYOGtFMjRhd2NaX2U0c0RVTDUxS0RmR0FJR1NNdnlScGw2NmpYLUxBdw?oc=5",
@@ -10093,6 +10020,65 @@
 "발사",
 "탄도미사일",
 "합참"
+]
+},
+{
+"kind": "단독",
+"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885620&plink=RSSLINK&cooper=RSSREADER",
+"t": "2026-12-09T19:06+09:00",
+"tok": [
+"검거",
+"대마",
+"안에서",
+"외국인",
+"인천",
+"찜질방",
+"피운"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAtcWpkTm1XQWJLTEJvb1RVQzN6cmE1RW45M0dQSFJ3R0FiempWMXRwXzhhLXBqU29LYmo2a1k0b1ZmRWQtd2xIS0pfM0Jobko3NmFaTnlTTGYtQTJ1ejNV?oc=5",
+"t": "2026-12-09T19:06+09:00",
+"tok": [
+"36만",
+"79만원",
+"간병비",
+"급여화",
+"본인부담",
+"요양병원"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1JV2h3WVg0SWhYRXo2VHFwTHJjb2RLdTdKcWp1T1Zzbmp3MURsdWpnTnZlLTVSSzNJZGlITXdpSnREZE9HTmxDRWc3OENpSGNrVFhIbzBFelBuT28zcnV6ZWFfczFNdmxlS2RWS1B3?oc=5",
+"t": "2026-12-09T19:06+09:00",
+"tok": [
+"70",
+"간병",
+"급여화",
+"내년",
+"본인부담률",
+"시행",
+"요양병원",
+"입원",
+"장기",
+"최대",
+"추진"
+]
+},
+{
+"kind": "크게",
+"link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81Y0VIQ1FoblpQcTVvdUZyZ29aV214QjA4SUJiM3BwRE4wVEczd1pIQk5DVEk3dEh2Ul8xbFpYR0VreDg0azFvOXl1dUtlTFBoZ0tvbEJFWWRjckE?oc=5",
+"t": "2026-12-09T19:06+09:00",
+"tok": [
+"개발",
+"기획부동산",
+"까지",
+"세무조사",
+"알박기",
+"지역",
+"탈세"
 ]
 }
 ]
