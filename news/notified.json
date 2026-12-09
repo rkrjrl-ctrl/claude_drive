@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T14:06+09:00",
+"updated": "2026-12-09T14:54+09:00",
 "items": [
 {
 "kind": "gov",
@@ -9898,6 +9898,104 @@
 "없다",
 "집중",
 "집행"
+]
+},
+{
+"kind": "단독",
+"link": "https://www.fnnews.com/news/202612091019319900",
+"t": "2026-12-09T14:54+09:00",
+"tok": [
+"500조",
+"따냈다",
+"시장",
+"영역확대",
+"증권사",
+"퇴직연금",
+"한투",
+"현대차"
+]
+},
+{
+"kind": "단독",
+"link": "https://www.chosun.com/economy/economy_general/2026/12/09/MVRGCN3BGA2DENDEGNSDAMTBHE/",
+"t": "2026-12-09T14:54+09:00",
+"tok": [
+"6개",
+"공정위",
+"담합",
+"수익률",
+"조사",
+"증권사",
+"퇴직연금",
+"현장",
+"혐의"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ydXU4MUNWTXh2RmNlcTk4ZHd1azY5NDZ5cUExb3EyaktSYVB3ZDZaVi0zZ1N4cTdDUHVfNmVFZGdfQk51N1JvSGJQM1BMMW5LMGU1TmxLWFFFODRCLUN5dVYyNFZSUHpRTTZucw?oc=5",
+"t": "2026-12-09T14:54+09:00",
+"tok": [
+"11시",
+"23시간",
+"거래",
+"나스닥",
+"마이크론도",
+"반도체주",
+"변수",
+"심층분석",
+"오전",
+"움직인다",
+"코스피"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBhaVVSaHl1YTF1SG50eEEyeXBrUGM4UlY5djM4SGhlVzlLdUhRWTM5dTM3ODM2T3JxY3VkdXp6cGNVcjBlamVSNmIyeUVnc1hUZlAtNVBKT2ZyRFQ5SWdCcUZIeXJXR1liSVRJU1F6c9IBckFVX3lxTE9SSGRUU0Z1eUd1UHVVR0Q0bmx6NDQ1WERkUW9hdFlKUXhad3I0SzVSZ29MaU9XZWZILVBIRkdIMFhkYmhIaFl1MDd4ZkNnd0x4TXVqZmlPYjM1V1hYQXMxTEdxVFkyQzF0MnQtcE91cDNIdw?oc=5",
+"t": "2026-12-09T14:54+09:00",
+"tok": [
+"3분기",
+"90",
+"NH농협캐피탈",
+"감소",
+"누적",
+"보이스피싱",
+"이상",
+"피해액"
+]
+},
+{
+"kind": "크게",
+"link": "https://biz.chosun.com/stock/finance/2026/12/09/GPCAA62EG5DTLAN343KNWELYTA/",
+"t": "2026-12-09T14:54+09:00",
+"tok": [
+"GA",
+"강화",
+"관리도",
+"금감원",
+"대응",
+"보험사에",
+"점검",
+"주문",
+"집중",
+"해킹"
+]
+},
+{
+"kind": "크게",
+"link": "https://www.hani.co.kr/arti/society/society_general/1291193.html",
+"t": "2026-12-09T14:54+09:00",
+"tok": [
+"고발돼",
+"무상",
+"배당",
+"법카",
+"사무실",
+"영등포서에",
+"의혹",
+"이용",
+"지인",
+"한준호"
 ]
 }
 ]
