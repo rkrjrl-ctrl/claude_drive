@@ -1,53 +1,6 @@
 {
-"updated": "2026-12-09T16:06+09:00",
+"updated": "2026-12-09T17:06+09:00",
 "items": [
-{
-"kind": "단독",
-"link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAyTVlQY0pUWmhMdTF0Z3J4NWNfaGZnUmdxRHJwNm5tay14V3pTemt5SlJvMjlRVlhCT2xtVXZrcTMyRmJnd3hEbUduTlRndmNLaG5RX2pCU1hZMkI3R0HSAWNBVV95cUxPa2lUQWVERWpTLWFYUTJpRzhDLXlsaWd6SFFrUmNfX0Rxa21fSlppTHJRbnZ0X25WV1FQVm53QzA5WmFwMXpaTHRaN3EwMUtpYTlKbTJqWmY0azFSTmpmYkF1YWM?oc=5",
-"t": "2026-12-01T17:06+09:00",
-"tok": [
-"넘어가",
-"서울",
-"아파트",
-"아파트도",
-"없다",
-"윤수일",
-"저작권"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8zQl91VDJjM3dmUS1KamZmRjdyM1ozdnI2T1lCdC1zNTlJcmdOZTM4MmdZTlBMSHpLc1NienlSVkxPWXZMZlUxVVJHZlRRQ21peXFkeDR4bm8wUGpXdVFEaGwzNE14dXJrSV9oQzliQQ?oc=5",
-"t": "2026-12-01T17:06+09:00",
-"tok": [
-"관리",
-"근거",
-"마련",
-"보수",
-"인천시",
-"전세사기",
-"직접",
-"추진",
-"피해주택"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9aNndoY08temxGa3V0NC1WSE93YXBQRzl0UUxnMDQ5al8yZW9oSFNJTUgwVTV3cGRNM0VBdDE0WWlMWW9QTDNqM0RSbw?oc=5",
-"t": "2026-12-01T17:06+09:00",
-"tok": [
-"3년",
-"5배",
-"국제",
-"물가",
-"북한",
-"쌀값",
-"인상이",
-"임금",
-"자극",
-"한은"
-]
-},
 {
 "kind": "gov",
 "link": "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&list_no=1492754&act=view",
@@ -9982,6 +9935,116 @@
 "적발",
 "전면전",
 "코카인"
+]
+},
+{
+"kind": "단독",
+"link": "https://www.sedaily.com/article/20124709",
+"t": "2026-12-09T17:06+09:00",
+"tok": [
+"43배",
+"기습",
+"농작물재해보험",
+"덮친",
+"신청",
+"우박에",
+"제주"
+]
+},
+{
+"kind": "단독",
+"link": "https://view.asiae.co.kr/article/2026120916032363390",
+"t": "2026-12-09T17:06+09:00",
+"tok": [
+"각자도생",
+"몸집",
+"벌렸다",
+"빚으로",
+"상장리츠",
+"제이알리츠",
+"주주에",
+"키운"
+]
+},
+{
+"kind": "속보",
+"link": "https://www.mt.co.kr/stock/2026/12/09/2026120916104184959",
+"t": "2026-12-09T17:06+09:00",
+"tok": [
+"12조680억",
+"거래대금",
+"기록",
+"일일",
+"최저",
+"코스피"
+],
+"g": "https://www.mt.co.kr/stock/2026/12/09/2026120916104184959"
+},
+{
+"kind": "단독",
+"link": "https://biz.chosun.com/it-science/ict/2026/12/09/Q4EEWNSP2JF6NG5376UYJBEX6Y/",
+"t": "2026-12-09T17:06+09:00",
+"tok": [
+"PC방",
+"게임에도",
+"과금",
+"논란",
+"동일한",
+"라이엇게임즈",
+"리그오브레전드",
+"법적",
+"분쟁",
+"안됐는데",
+"적용",
+"파생",
+"해결"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1SY2lUdHRvRUxqRnRyVG8tV3M2TjE3TmdHWHBFcTlLZ2VTUlRsTkM2Vk1HWE9NOVlJZWVfZkw4YnlCQ1FkaVZHSGVxYUtvT3RESkNQTmVOX3VET2V3cHBrTFZaQXJhS1I2?oc=5",
+"t": "2026-12-09T17:06+09:00",
+"tok": [
+"1조3000억",
+"27",
+"FOMC",
+"경계감에",
+"급락",
+"기관",
+"순매도",
+"오늘증시",
+"외국인",
+"코스피"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9nVjgzb0pqMno5XzItNjZsekt0SThOVmVWY1BOZVpWN3picVlJZDRjaUd2ZEs5bl9QbXZKeFluYUFKbl9TeTBlQ092REVfVnMzWE5xaENINGlmbERQUzNYVElFMGlyT205TzVtaA?oc=5",
+"t": "2026-12-09T17:06+09:00",
+"tok": [
+"BIZ",
+"구축",
+"예방",
+"전남광주통합특별시",
+"전세사기",
+"지역뉴스",
+"통합안전망",
+"피해지원"
+]
+},
+{
+"kind": "크게",
+"link": "https://www.newsis.com/view/NISX20261209_0003902258",
+"t": "2026-12-09T17:06+09:00",
+"tok": [
+"2만건",
+"8개월",
+"계약",
+"만에",
+"보장",
+"카카오페이손보",
+"펫보험",
+"확대"
 ]
 }
 ]
