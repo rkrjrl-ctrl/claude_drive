@@ -1,25 +1,6 @@
 {
-"updated": "2026-12-10T04:06+09:00",
+"updated": "2026-12-10T05:06+09:00",
 "items": [
-{
-"kind": "주목",
-"link": "https://www.donga.com/news/Society/article/all/20261202/135125916/2",
-"t": "2026-12-02T05:06+09:00",
-"tok": [
-"39채",
-"3억",
-"국가헌신",
-"군인",
-"당첨",
-"보상",
-"사들여",
-"수도권",
-"아파트",
-"유혹",
-"장기복무",
-"청약통장"
-]
-},
 {
 "kind": "속보",
 "link": "https://www.newsis.com/view/NISX20261202_0003891563",
@@ -10227,6 +10208,387 @@
 "이유는",
 "전망에도",
 "주식"
+]
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9ZTTM2NDdmd2p6RmhhUzJFcGRBT3hoUkVOYlhOdS1CeG9GWWh5UWhmdVNXRndRVkh6RFlnQUdRNUNBdlFaUjhiNV9jb3h0d0ZVY2hiNXpjbGw0ZUMzYXphOG1QdEpiZHJEWjhRSmpzVkg3dVZtWEdxaDN6Z9IBgAFBVV95cUxPOVhSU252MXkzZ0RJcmNaal9Pang0Z1BGTFZnNnFGUU9vblZtbVptRlpfQkJINkE4WEtzeUlRUmRiQzJfQkNKZ1k1bVF5VGFQbDdYRHZGNEdBZ0pFTzZrYnRSQjc1SF9kODFDdFZFaHNDSmlLXzgzaE5KWXJLSDkzTA?oc=5",
+"t": "2026-12-10T05:06+09:00",
+"tok": [
+"00",
+"25",
+"기준금리",
+"상향",
+"연준",
+"인상"
+],
+"g": "https://www.fnnews.com/news/202612100257528321"
+},
+{
+"kind": "속보",
+"link": "https://www.hankyung.com/article/202612100450i",
+"t": "2026-12-10T05:06+09:00",
+"tok": [
+"25",
+"2번",
+"Fed",
+"기준금리",
+"내년",
+"워치",
+"인상",
+"전망",
+"추가인상"
+],
+"g": "https://www.fnnews.com/news/202612100257528321"
+},
+{
+"kind": "속보",
+"link": "https://www.chosun.com/economy/int_economy/2026/12/10/BLMCKOFURNHXRO7BVSUK6WEH5E/",
+"t": "2026-12-10T05:06+09:00",
+"tok": [
+"25",
+"금리",
+"내년에도",
+"만장일치로",
+"시사",
+"연준",
+"인상",
+"차례",
+"추가"
+],
+"g": "https://www.fnnews.com/news/202612100257528321"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZMTRXWFIySkI4OW9rZ1o0dGpvMWVqNTBsVkxoT2RGMkhyb0t2TTdMbDZxYWFnWUlJRnMzLTZrb1hHYU50U3AwLUZXeVFzekNrSFpaLVRDWHVteUVVcVlNcmx6Z3lZX3Zj?oc=5",
+"t": "2026-12-10T05:06+09:00",
+"tok": [
+"00",
+"25",
+"기준금리",
+"연준",
+"인상"
+],
+"g": "https://www.fnnews.com/news/202612100257528321"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE82TWVVc2dYT2ZGSksxZGo0Wk13dThtVUZuN1hhd25mdVlMS2d1ZHRmMTdLR01FVGo5ZjNFcEgtM09KY1pDcW5SVXB1Z01fZ1hobUtVeQ?oc=5",
+"t": "2026-12-10T05:06+09:00",
+"tok": [
+"고용보다",
+"다시",
+"물가",
+"석달만에",
+"연준",
+"우선",
+"인상"
+],
+"g": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE82TWVVc2dYT2ZGSksxZGo0Wk13dThtVUZuN1hhd25mdVlMS2d1ZHRmMTdLR01FVGo5ZjNFcEgtM09KY1pDcW5SVXB1Z01fZ1hobUtVeQ?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5zamNuY0VCZUlWVFloc3NfQ0V3MzRxN1pIdW9CQ1gydXdrd0UzTTVEMF84R2U5NmxqZEllQTlaSlJOVHU4cnNBbW91Ti1sZFhoUXhzcjNBY1JqSGozLXg1LXFaVEh6RTd3Q1pHOHU0VQ?oc=5",
+"t": "2026-12-10T05:06+09:00",
+"tok": [
+"25",
+"기준금리",
+"단행",
+"미국",
+"연방준비제도",
+"인상"
+],
+"g": "https://www.fnnews.com/news/202612100257528321"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB4amRGTlhzbHZhWVpCajRzd1FyYVNtWnZGSi12cTRFZ1FILXctYlBpWHZXZE15RWVKZDN1S3VxT3VadnlyeC1VclpOcXd3ZVZVNVBVQkk0cERLODQ5cEd30gFTQVVfeXFMT1hycXAtRUhsbXNObTkyX0pCMUpDaUxpNVlYeHdGMzU5dHhYaHllT19KUDY4eUVFMlBGYkIwRUtWWktLclczT3c2a3dBQmIxWTBnQ3c?oc=5",
+"t": "2026-12-10T05:06+09:00",
+"tok": [
+"00",
+"25",
+"기준금리",
+"연준",
+"인상"
+],
+"g": "https://www.fnnews.com/news/202612100257528321"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE91a2JOaDhsblVfYTFrVV90aWJTX1pPanlSb2FBM2VRWlZERTlGVkJhYUVsNlgxVkpGQ3NqREdoV2hNMmxGV2NkWkNDNFRGeGdfUXVKU2FiWHdQVVdIaEI4?oc=5",
+"t": "2026-12-10T05:06+09:00",
+"tok": [
+"25",
+"결정",
+"경로에",
+"관심",
+"기준금리",
+"내년",
+"연준",
+"인상"
+],
+"g": "https://www.fnnews.com/news/202612100257528321"
+},
+{
+"kind": "속보",
+"link": "https://www.yna.co.kr/view/AKR20261210007300072",
+"t": "2026-12-10T05:06+09:00",
+"tok": [
+"금리",
+"내년말",
+"두차례",
+"시사",
+"연준",
+"인상",
+"중간값",
+"추가"
+],
+"g": "https://www.fnnews.com/news/202612100257528321"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBsR1dfaWdlX2Y0T1daSGl2MlJRZkJKV2w1QlVCQ2JPdkFYN3p4LXRLYU1DTXhuSDdYZzBxSHNtaV9FZEVNR3RzZm5hMmp3c3JQc1hpcnRSb21kWXl4YlpfN0pJUEI5eDFQWlE?oc=5",
+"t": "2026-12-10T05:06+09:00",
+"tok": [
+"00",
+"25",
+"기준금리",
+"연준",
+"인상"
+],
+"g": "https://www.fnnews.com/news/202612100257528321"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBkWDdwcGpHQ0lMWmhyWnc0S0VPQVctZkJVendrMk02Qkk5RFBUUjJuZXNnZFZrQW5FZzRBbkphbUpHYkZrTnNuSnVrLTFPd3dveXQxMUF6WmVReFdPbnVHa014clJoMkRveWNSS2ltM0prVnpu0gF0QVVfeXFMUHl1TEZVWUxuTWRkMFl3ajVaTWpXUDdrVlVpR0wtaGdtY0hNbC10MUVDakxFUXlZaGYwdFRVV2lUbmhwanBMakRkQURHeExCUlEyWmljUDJndFpUVkhJUElMZnRoSHJVWjlIamhoU3BBRW9ZMUw?oc=5",
+"t": "2026-12-10T05:06+09:00",
+"tok": [
+"00",
+"25",
+"기준금리",
+"내년",
+"미국",
+"시사",
+"연준",
+"인상",
+"차례",
+"추가"
+],
+"g": "https://www.fnnews.com/news/202612100257528321"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBkWDdwcGpHQ0lMWmhyWnc0S0VPQVctZkJVendrMk02Qkk5RFBUUjJuZXNnZFZrQW5FZzRBbkphbUpHYkZrTnNuSnVrLTFPd3dveXQxMUF6WmVReFdPbnVHa014clJoMkRveWNSS2ltM0prVnpu0gF0QVVfeXFMUHl1TEZVWUxuTWRkMFl3ajVaTWpXUDdrVlVpR0wtaGdtY0hNbC10MUVDakxFUXlZaGYwdFRVV2lUbmhwanBMakRkQURHeExCUlEyWmljUDJndFpUVkhJUElMZnRoSHJVWjlIamhoU3BBRW9ZMUw?oc=5",
+"t": "2026-12-10T05:06+09:00",
+"tok": [
+"00",
+"25",
+"기준금리",
+"내년",
+"미국",
+"시사",
+"연준",
+"인상",
+"차례",
+"추가"
+],
+"g": "https://www.fnnews.com/news/202612100257528321"
+},
+{
+"kind": "속보",
+"link": "https://view.asiae.co.kr/article/2026121004104532526",
+"t": "2026-12-10T05:06+09:00",
+"tok": [
+"00",
+"25",
+"Fed",
+"기준금리",
+"인상"
+],
+"g": "https://www.fnnews.com/news/202612100257528321"
+},
+{
+"kind": "속보",
+"link": "https://www.mt.co.kr/world/2026/12/10/2026121004114790932",
+"t": "2026-12-10T05:06+09:00",
+"tok": [
+"18명",
+"8명은",
+"금리",
+"내년",
+"세차례",
+"시사",
+"예상",
+"인상",
+"최소"
+],
+"g": "https://www.mt.co.kr/world/2026/12/10/2026121004114790932"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5rWHdCYlZoTUZjSy1mcl9TSHN4VmJtZWFiTlV6d1ZhS2cxZ3VQLVg0ZVFSek9qTzNjZDlVZW1ObUwzdVg3V01nLU9kSHd0TllRT2tYQVBWZm4tLWc?oc=5",
+"t": "2026-12-10T05:06+09:00",
+"tok": [
+"25",
+"Club",
+"Global",
+"Money",
+"기준금리",
+"내년",
+"연준",
+"인상",
+"전망",
+"차례",
+"추가"
+],
+"g": "https://www.fnnews.com/news/202612100257528321"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8weGw1VkQwVDNIY19YSVJnSENoZmp2VTZMX1NrYTBtWlNDQ1FKSDEyNnBVODVQa29UODh4QWhsakp2c1Z1VkpFT0Z5SVhLUDM1Z0lLeHpXeDdnQQ?oc=5",
+"t": "2026-12-10T05:06+09:00",
+"tok": [
+"18명",
+"75",
+"8명은",
+"FOMC",
+"내년",
+"위원",
+"인상",
+"전망",
+"포인트"
+],
+"g": "https://www.fnnews.com/news/202612100257528321"
+},
+{
+"kind": "속보",
+"link": "https://www.yna.co.kr/view/AKR20261210009200072",
+"t": "2026-12-10T05:06+09:00",
+"tok": [
+"금리인상",
+"높아",
+"도움",
+"물가",
+"복귀",
+"여전히",
+"워시",
+"인플레",
+"제때"
+],
+"g": "https://www.yna.co.kr/view/AKR20261210009200072"
+},
+{
+"kind": "속보",
+"link": "https://www.newsis.com/view/NISX20261210_0003902809",
+"t": "2026-12-10T05:06+09:00",
+"tok": [
+"너무",
+"높아",
+"연준의장",
+"인플레",
+"있어",
+"조치",
+"준비돼",
+"취할"
+],
+"g": "https://www.yna.co.kr/view/AKR20261210009200072"
+},
+{
+"kind": "속보",
+"link": "https://www.newsis.com/view/NISX20261210_0003902810",
+"t": "2026-12-10T05:06+09:00",
+"tok": [
+"받아들이진",
+"않아",
+"연준",
+"워시",
+"이메일",
+"중대하게",
+"트럼프"
+],
+"g": "https://www.newsis.com/view/NISX20261210_0003902810"
+},
+{
+"kind": "속보",
+"link": "https://www.mt.co.kr/world/2026/12/10/2026121004500786271",
+"t": "2026-12-10T05:06+09:00",
+"tok": [
+"AI",
+"교란",
+"금융시스템",
+"악의적",
+"연준의장",
+"우려",
+"활용한"
+],
+"g": "https://www.mt.co.kr/world/2026/12/10/2026121004500786271"
+},
+{
+"kind": "속보",
+"link": "https://www.mt.co.kr/world/2026/12/10/2026121004481253325",
+"t": "2026-12-10T05:06+09:00",
+"tok": [
+"금리인상",
+"높아",
+"도움",
+"물가안정",
+"여전히",
+"연준의장",
+"인플레"
+],
+"g": "https://www.yna.co.kr/view/AKR20261210009200072"
+},
+{
+"kind": "속보",
+"link": "https://www.mt.co.kr/world/2026/12/10/2026121004583620610",
+"t": "2026-12-10T05:06+09:00",
+"tok": [
+"관계",
+"대통령과",
+"메일",
+"받아",
+"연준의장",
+"좋은",
+"트럼프"
+],
+"g": "https://www.mt.co.kr/world/2026/12/10/2026121004583620610"
+},
+{
+"kind": "속보",
+"link": "https://www.mt.co.kr/world/2026/12/10/2026121005004464622",
+"t": "2026-12-10T05:06+09:00",
+"tok": [
+"금리",
+"금융여건",
+"긴축",
+"수준",
+"시사",
+"아냐",
+"연준의장",
+"인상",
+"추가"
+],
+"g": "https://www.fnnews.com/news/202612100257528321"
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSktfUkdjVHVId3FwckRXUW04LUVOa1FlUFhjZzJVOU1JWXdCUjJYWHQyc0Nla1p0YUdwc1QyUWlTWHRGTEhQRjA1aU5xR2ZMQS1lRktKNTNhT3BxZFk2NjFQcUtQSThqcjVzeTBRalNjOVlYVElmMGxYdFFodnVxd3YwVG9zOXZXRk1FNkR6WkhQTmFkNTZqREY4U1hnYWVGcWJER0pWbzBJR1ZzakE?oc=5",
+"t": "2026-12-10T05:06+09:00",
+"tok": [
+"00",
+"25",
+"공언",
+"기준금리",
+"목표",
+"물가",
+"복귀",
+"신임",
+"연준",
+"워시",
+"의장",
+"인상해",
+"조기",
+"포인트"
 ]
 }
 ]
