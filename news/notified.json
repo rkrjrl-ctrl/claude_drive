@@ -1,59 +1,6 @@
 {
-"updated": "2026-12-09T23:06+09:00",
+"updated": "2026-12-10T00:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5lUVZqLU5rbkc3WFJXZ2NjamVyNWZWazJiVlE4bkktM09xTmxuRHJpR2tUcGR2UnBlY2ZtMjZhd05EdkZMZmJQLUxPTXFKeWtEUG5TbFBfWmR1bjJ5U3JTYmh1eE0xS2Y4?oc=5",
-"t": "2026-12-02T00:06+09:00",
-"tok": [
-"12월",
-"P500",
-"거래일",
-"나스닥",
-"뉴욕증시",
-"다우",
-"상승",
-"약보합",
-"혼조세"
-],
-"m": 1,
-"g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5lUVZqLU5rbkc3WFJXZ2NjamVyNWZWazJiVlE4bkktM09xTmxuRHJpR2tUcGR2UnBlY2ZtMjZhd05EdkZMZmJQLUxPTXFKeWtEUG5TbFBfWmR1bjJ5U3JTYmh1eE0xS2Y4?oc=5"
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBCZFdWUkxiMVVFV01adHprd3BrZzRwTW9fOEdBV25pZTBfTUpydWRoMGJSdHpudzJmNk43bTRGdU9IYTdRQlNkYmp2YzVHSnp4R0VJRkxTV01sMjl4SVlYVTRPRTltZGM?oc=5",
-"t": "2026-12-02T00:06+09:00",
-"tok": [
-"18",
-"22",
-"44",
-"급등",
-"기술주",
-"미국",
-"블룸",
-"상승",
-"세레브라스",
-"에너지",
-"엔비디아",
-"희비"
-],
-"g": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBCZFdWUkxiMVVFV01adHprd3BrZzRwTW9fOEdBV25pZTBfTUpydWRoMGJSdHpudzJmNk43bTRGdU9IYTdRQlNkYmp2YzVHSnp4R0VJRkxTV01sMjl4SVlYVTRPRTltZGM?oc=5"
-},
-{
-"kind": "크게",
-"link": "https://www.newsis.com/view/NISX20261201_0003891441",
-"t": "2026-12-02T00:06+09:00",
-"tok": [
-"깜짝",
-"대구",
-"대통령",
-"물가",
-"방문",
-"월배시장",
-"장바구니",
-"점검"
-]
-},
 {
 "kind": "속보",
 "link": "https://www.newsis.com/view/NISX20261202_0003891540",
@@ -10087,6 +10034,52 @@
 "몸값",
 "비트코인",
 "캐다"
+]
+},
+{
+"kind": "속보",
+"link": "https://www.mt.co.kr/politics/2026/12/10/2026121000002283593",
+"t": "2026-12-10T00:06+09:00",
+"tok": [
+"대법원장",
+"대한민국",
+"야만국",
+"전락",
+"종료",
+"탄핵으로",
+"필리버스터"
+],
+"g": "https://www.mt.co.kr/politics/2026/12/10/2026121000002283593"
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBEaXJpSjVhT0szZDFNR0wyTmN0SnYxN1lTU1BHM05wMm52YnpXUEhGWkZ0dFNPTmZHZVNPUjNqLU85QzEwSGxteDNPYmp4cVh0SjFvZk45aU9nZw?oc=5",
+"t": "2026-12-10T00:06+09:00",
+"tok": [
+"2500명",
+"노동자",
+"방글라데시",
+"의류",
+"인상",
+"정직",
+"최저임금",
+"통보",
+"합의",
+"해고"
+]
+},
+{
+"kind": "크게",
+"link": "https://www.yonhapnewstv.co.kr/news/AKR20261209235848exB",
+"t": "2026-12-10T00:06+09:00",
+"tok": [
+"노사",
+"유보",
+"잠정",
+"철도",
+"총파업",
+"코레일",
+"합의"
 ]
 }
 ]
