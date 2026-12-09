@@ -1,41 +1,6 @@
 {
-"updated": "2026-12-09T13:06+09:00",
+"updated": "2026-12-09T14:06+09:00",
 "items": [
-{
-"kind": "단독",
-"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008871957&plink=RSSLINK&cooper=RSSREADER",
-"t": "2026-12-01T14:06+09:00",
-"tok": [
-"곳곳",
-"명의",
-"불일치",
-"오류",
-"인정",
-"임차권",
-"재산신고",
-"전세",
-"홍익표"
-]
-},
-{
-"kind": "단독",
-"link": "https://www.hani.co.kr/arti/society/society_general/1289946.html",
-"t": "2026-12-01T14:06+09:00",
-"tok": [
-"31건",
-"감금",
-"공포",
-"모텔",
-"보복",
-"부산서",
-"생존자",
-"선원",
-"외국인",
-"추가",
-"추락",
-"확인"
-]
-},
 {
 "kind": "gov",
 "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791728",
@@ -9810,6 +9775,129 @@
 "월가",
 "인상",
 "잠든"
+]
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBwTm1Ia1lLVWxfN0FIUFdwYXNOd2lfa3hoN3JiakEyMUVNY0R1UkZraDJRVnhMbXdRZDhxc3VNWjJCUlZBbkZfUDczYTRjVmhJaDNPWXEwcUhfNW5JaG1RTEhQazVFVnRHTE1NTVk5Rk9KeTgtVTJJ0gFmQVVfeXFMTjB0bnJQTDZOb2V4aUwwZnB3T2lxLVM1WVlEU1JJZE01WFlnWVlIdVdRNjE5QTJyeEdHMmE1M256V080bzVzZDc5SDI0RDdvd1FadDMzeHNtMHl1QTVnMHlzYXlpYVhR?oc=5",
+"t": "2026-12-09T14:06+09:00",
+"tok": [
+"5당",
+"대법원장",
+"발의",
+"범여",
+"초유",
+"탄핵심판",
+"헌정사",
+"현실화"
+],
+"g": "https://www.donga.com/news/Politics/article/all/20261209/135167959/2"
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1NSy1WU1dKRk9oWWNidThlcXBzUG9MdzhLNUphOE5UZXZXU2s4U0NlbklKSFl5b2ZYOFQ0M204V2ZpSU5JNi1FZldSSkxZN1F2?oc=5",
+"t": "2026-12-09T14:06+09:00",
+"tok": [
+"계열사",
+"기금형",
+"동반출격",
+"선점",
+"퇴직연금",
+"하나금융"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5TZHBJRTdoSWFkc3F0eTZKbTFFZkZxWS1zeG1ZUjlreE9VTU43WEpOSFV1akZIVWVhc0h3YV9LLVgzWm9oaTB6TWRIQzM3RlpfZ1VUTF9BZV9WYkN6?oc=5",
+"t": "2026-12-09T14:06+09:00",
+"tok": [
+"20",
+"30",
+"간병비",
+"건강보험",
+"내년부터",
+"본인부담",
+"요양병원",
+"적용",
+"환자"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBwem1hcW5uWXBKT0lOVUVwQXBEMHVSVkZtSkl5UDBzeXRjVmtjS0VjMFNkLWR4TlRyQmFpZlJDS2ZOckZ6ZjhCcXRnMXB4VGV0SmdzUnp4cFUzS0JvTDdNSmFRNA?oc=5",
+"t": "2026-12-09T14:06+09:00",
+"tok": [
+"TF",
+"경쟁",
+"금융그룹",
+"기금형",
+"선점",
+"속속",
+"출범",
+"퇴직연금"
+]
+},
+{
+"kind": "주목",
+"link": "https://www.mt.co.kr/world/2026/12/09/2026120911477078987",
+"t": "2026-12-09T14:06+09:00",
+"tok": [
+"FOMC",
+"관건은",
+"금리인상은",
+"기술주",
+"기정사실",
+"뉴스프레소",
+"뉴욕증시",
+"반등에",
+"상승"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE00TnVrWHBVWFA1elpPRGc0QU9CTVJBckZvZy1qdDd2bF9CSS0zbnd3WmdVYWFNb3FLZGtQNXJCaHlmczBHQTBPMk5zQk5LT3czLWFjdGN2ekxicDdaMVVGVEI1Y2hmZw?oc=5",
+"t": "2026-12-09T14:06+09:00",
+"tok": [
+"4만",
+"511건",
+"가동",
+"달해",
+"보증금",
+"인정",
+"전세사기",
+"정부",
+"최소보장제",
+"피해"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5oZzExMVpfWWl6V241ZUJvQkRQVThDZXc2Z2NpRmh0ODFwNWc0OGVNUjBQeFBSYXA1SnM0WmpJMGxSQlVtSnhlY2hSaUJPVFVUVy1laWY1Q2t1TjFzakx0emU5R2hHVXVVbE1tZFlnaVNqdDjSAXdBVV95cUxPU05aak10Yjd5dnRSYVhmdWhnRFB0QzgwS0YwVUdKX291b3c2RENsWVduMmx2MUNqaFFOWDVBY3BBZERfR3gyaVg1YzY4WnVMNENUMVl0RlFuSldnbEE2em9JblFObWllazJKNzhCRklGYjc1Y2w4TQ?oc=5",
+"t": "2026-12-09T14:06+09:00",
+"tok": [
+"3명은",
+"40세",
+"4만2511건",
+"4명",
+"미만",
+"전세사기",
+"피해",
+"피해자"
+]
+},
+{
+"kind": "크게",
+"link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448694",
+"t": "2026-12-09T14:06+09:00",
+"tok": [
+"검토한",
+"국민배당",
+"민생예산",
+"박홍근",
+"보너스",
+"없다",
+"집중",
+"집행"
 ]
 }
 ]
