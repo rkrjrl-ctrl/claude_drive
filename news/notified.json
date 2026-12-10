@@ -1,115 +1,6 @@
 {
-"updated": "2026-12-10T16:06+09:00",
+"updated": "2026-12-10T17:06+09:00",
 "items": [
-{
-"kind": "단독",
-"link": "https://www.mt.co.kr/society/2026/12/02/2026120210212516856",
-"t": "2026-12-02T17:06+09:00",
-"tok": [
-"1호",
-"공소청",
-"신속",
-"심리",
-"요청",
-"이유는",
-"재항고",
-"주가조작"
-]
-},
-{
-"kind": "단독",
-"link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE90WlpiQjUwMjg4RVU0MG41ZkphcFFGbHZhX0c5LU9tZnVKZFdJbXhhdENDRGhZdnRNYUp1Nm1JQzlFVmlqcFNPb0tEbzZKSDdPNFpnaWNR?oc=5",
-"t": "2026-12-02T17:06+09:00",
-"tok": [
-"120억",
-"185억",
-"강남",
-"거래도",
-"부동산360",
-"신고가",
-"압구정",
-"이어",
-"줄누락",
-"증발"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE83RHdIRC1Za2hxMEdBT1Z5TFpxcl9pUFRrUTQ5dFI5UFU1TFotZUNWaVBXa1VaTVFKRE9KdGRIMDBmWUNlS0g0bk5BbExLRFJGZHZn?oc=5",
-"t": "2026-12-02T17:06+09:00",
-"tok": [
-"2240만원",
-"50대",
-"고의",
-"돕겠다며",
-"보험금",
-"실형",
-"지인",
-"챙긴",
-"추돌"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9GeUpyRDg1anhKY2dfc294X3VndDRMd1Q2bDF3NFZtRWRPTHVNbTYwbE1ZVW5KbnZJY2hISE5mVDcxVEQ5V0xPWDRteUR0c3V2RE1aTm4xb0ZtbGJFdFJSOUh6QjFVUUY0NVNpQzlqYnNGVUpO?oc=5",
-"t": "2026-12-02T17:06+09:00",
-"tok": [
-"NH증권",
-"im증권",
-"교보생명",
-"선정",
-"어디",
-"우수사업자",
-"퇴직연금",
-"하나은행"
-]
-},
-{
-"kind": "주목",
-"link": "https://www.mt.co.kr/stock/2026/12/02/2026120117404529981",
-"t": "2026-12-02T17:06+09:00",
-"tok": [
-"강화",
-"교보자산운용",
-"국민연금과",
-"열어",
-"전주권역지원센터",
-"협력"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5kbmR4R2xGdEpfOFRDOTZKMUFuV281S3pnOXZ1dEpUay1lWWlhU1g3WHh1eE5PTTNmOEdiRkRLT0FPRVAwQ0dvdVJXc3gxNDVkU2lj?oc=5",
-"t": "2026-12-02T17:06+09:00",
-"tok": [
-"13월의",
-"극대화",
-"꿀팁",
-"연말정산",
-"월급",
-"전략",
-"절세",
-"총정리",
-"환급금"
-]
-},
-{
-"kind": "크게",
-"link": "https://www.newsis.com/view/NISX20261202_0003892377",
-"t": "2026-12-02T17:06+09:00",
-"tok": [
-"11명",
-"미공개",
-"사모펀드",
-"상장사",
-"수백억",
-"임원",
-"적발",
-"정보",
-"챙긴",
-"코스닥"
-]
-},
 {
 "kind": "크게",
 "link": "https://view.asiae.co.kr/article/2026120217432411070",
@@ -10868,6 +10759,91 @@
 "여성",
 "자막뉴스",
 "체포"
+]
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9OdEY4OXV4V3hpQmRLdTZDeFBFa2E4SGtyXzRtNS1POTlHTno0bGhoemstY3l5elpHalVVaUR0Z2ZDT0ZDejNjWHNQcnRVMk1oek9BZGJEYS1NczllYzBzbDY0ZjJsckpncE4weVRUTQ?oc=5",
+"t": "2026-12-10T17:06+09:00",
+"tok": [
+"기준금리",
+"미국",
+"반등",
+"상승",
+"인상에도",
+"코스피"
+],
+"m": 1,
+"g": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9OdEY4OXV4V3hpQmRLdTZDeFBFa2E4SGtyXzRtNS1POTlHTno0bGhoemstY3l5elpHalVVaUR0Z2ZDT0ZDejNjWHNQcnRVMk1oek9BZGJEYS1NczllYzBzbDY0ZjJsckpncE4weVRUTQ?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE02MkUxNl9od3lZc0o0V1ZuWjBwRUN5aE9MLV9melJrN1UwYjY4b21XY0kxakV0OEpmSVFaWnFOS3lCX3ZncXpLYU43MW1tdw?oc=5",
+"t": "2026-12-10T17:06+09:00",
+"tok": [
+"1조원대",
+"공지",
+"불안",
+"비트코인",
+"사전",
+"업비트서",
+"없어",
+"이동",
+"투자자"
+],
+"g": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE02MkUxNl9od3lZc0o0V1ZuWjBwRUN5aE9MLV9melJrN1UwYjY4b21XY0kxakV0OEpmSVFaWnFOS3lCX3ZncXpLYU43MW1tdw?oc=5"
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0yM0prSDBmREFfOVlUZ1BudFl4NWJ4NW45YnpPZEMybExzM1VJLVpqTXlCXzBfbTJnRzFxUm1jcU1rYzY4Rk9Yc0Q2eFhEZlNyc2hwZjBLeDNZajRuN2hobzYzZlZuT09v?oc=5",
+"t": "2026-12-10T17:06+09:00",
+"tok": [
+"고3",
+"대상",
+"실시",
+"아카데미",
+"예방",
+"이천시",
+"전세사기",
+"찾아가는",
+"피해",
+"학생"
+]
+},
+{
+"kind": "크게",
+"link": "https://www.khan.co.kr/article/202612101539001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+"t": "2026-12-10T17:06+09:00",
+"tok": [
+"1등급",
+"3배",
+"76",
+"국어도",
+"수능",
+"수학",
+"쉬워져",
+"영어",
+"영향력",
+"정시",
+"지난해",
+"커질"
+]
+},
+{
+"kind": "크게",
+"link": "https://news.jtbc.co.kr/article/NB12332362",
+"t": "2026-12-10T17:06+09:00",
+"tok": [
+"2명씩",
+"475명",
+"4명",
+"만점자",
+"부정행위",
+"수능",
+"재학생",
+"제외",
+"졸업생",
+"채점"
 ]
 }
 ]
