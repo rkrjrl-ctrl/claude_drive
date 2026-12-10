@@ -1,484 +1,125 @@
 # 자동 감시 결과 (자동 생성 — 직접 수정 금지)
 
-- 실행일: 2026-12-09  /  감시 url 2334개  /  자료 2334건  /  이번에 확인 1986개(연속 실패로 쉼 348개, 시간 초과로 넘김 0개)
+- 실행일: 2026-12-10  /  감시 url 2334개  /  자료 2334건  /  이번에 확인 1990개(연속 실패로 쉼 344개, 시간 초과로 넘김 0개)
 - 이 파일은 **감지만** 한다. 원문 내용 확인·자료 갱신은 Claude Code가 한다.
 
-## 원문 변경 확정 (474건)
+## 원문 변경 확정 (115건)
 
-- MED-0120 — https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=7&idx=0
-- MED-0121 — https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=8&idx=0
-- MED-0122 — https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=2&idx=0
-- MED-0123 — https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=6&idx=0
-- MED-0141 — https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=26&idx=0
-- MED-0160 — https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=12&idx=0
-- MED-0161 — https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=4&idx=0
-- MED-0162 — https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=11&idx=0
-- MED-0163 — https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=15&idx=0
-- MED-0164 — https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=14&idx=0
-- MED-0165 — https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=10&idx=0
-- MED-0810 — https://medlineplus.gov/alzheimersdisease.html
-- MED-0813 — https://medlineplus.gov/ankylosingspondylitis.html
-- MED-0815 — https://medlineplus.gov/anxiety.html
-- MED-0820 — https://medlineplus.gov/arthritis.html
-- MED-0825 — https://medlineplus.gov/attentiondeficithyperactivitydisorder.html
-- MED-0831 — https://medlineplus.gov/bloodthinners.html
-- MED-0837 — https://medlineplus.gov/cancer.html
-- MED-0838 — https://medlineplus.gov/cancerchemotherapy.html
-- MED-0844 — https://medlineplus.gov/cervicalcancer.html
-- MED-0845 — https://medlineplus.gov/cervicalcancerscreening.html
-- MED-0849 — https://medlineplus.gov/cholesterollevelswhatyouneedtoknow.html
-- MED-0854 — https://medlineplus.gov/chronicpain.html
-- MED-0857 — https://medlineplus.gov/concussion.html
-- MED-0867 — https://medlineplus.gov/dementia.html
-- MED-0869 — https://medlineplus.gov/developmentaldisabilities.html
-- MED-0872 — https://medlineplus.gov/diabetescomplications.html
-- MED-0873 — https://medlineplus.gov/diabetesmedicines.html
-- MED-0875 — https://medlineplus.gov/diabetestype2.html
-- MED-0889 — https://medlineplus.gov/eosinophilicesophagitis.html
-- MED-0899 — https://medlineplus.gov/hdlthegoodcholesterol.html
-- MED-0903 — https://medlineplus.gov/heartdiseaseinwomen.html
-- MED-0904 — https://medlineplus.gov/heartdiseases.html
-- MED-0908 — https://medlineplus.gov/heartvalvediseases.html
-- MED-0914 — https://medlineplus.gov/hepatitisb.html
-- MED-0915 — https://medlineplus.gov/hepatitisc.html
-- MED-0925 — https://medlineplus.gov/howtopreventhighbloodpressure.html
-- MED-0927 — https://medlineplus.gov/hyperthyroidism.html
-- MED-0929 — https://medlineplus.gov/hypothyroidism.html
-- MED-0930 — https://medlineplus.gov/insomnia.html
-- MED-0935 — https://medlineplus.gov/kaposisarcoma.html
-- MED-0936 — https://medlineplus.gov/kawasakidisease.html
-- MED-0937 — https://medlineplus.gov/kneereplacement.html
-- MED-0940 — https://medlineplus.gov/legionnairesdisease.html
-- MED-0941 — https://medlineplus.gov/leukemia.html
-- MED-0943 — https://medlineplus.gov/lewybodydementia.html
-- MED-0944 — https://medlineplus.gov/lungcancer.html
-- MED-0946 — https://medlineplus.gov/menstruation.html
-- MED-0948 — https://medlineplus.gov/mentalhealth.html
-- MED-0950 — https://medlineplus.gov/migraine.html
-- MED-0953 — https://medlineplus.gov/multiplesclerosis.html
-- MED-0970 — https://medlineplus.gov/pain.html
-- MED-0971 — https://medlineplus.gov/panicdisorder.html
-- MED-0972 — https://medlineplus.gov/peripheralnervedisorders.html
-- MED-0974 — https://medlineplus.gov/pneumocystisinfections.html
-- MED-0978 — https://medlineplus.gov/posttraumaticstressdisorder.html
-- MED-0981 — https://medlineplus.gov/prenataltesting.html
-- MED-0982 — https://medlineplus.gov/primaryovarianinsufficiency.html
-- MED-0983 — https://medlineplus.gov/progressivesupranuclearpalsy.html
-- MED-0984 — https://medlineplus.gov/prostatecancer.html
-- MED-0994 — https://medlineplus.gov/respiratorysyncytialvirusinfections.html
-- MED-0996 — https://medlineplus.gov/rheumatoidarthritis.html
-- MED-0998 — https://medlineplus.gov/sarcoidosis.html
-- MED-1002 — https://medlineplus.gov/sjogrenssyndrome.html
-- MED-1005 — https://medlineplus.gov/spinalmuscularatrophy.html
-- MED-1007 — https://medlineplus.gov/stress.html
-- MED-1013 — https://medlineplus.gov/teendepression.html
-- MED-1014 — https://medlineplus.gov/testicularcancer.html
-- MED-1017 — https://medlineplus.gov/tremor.html
-- MED-1021 — https://medlineplus.gov/urinaryincontinence.html
-- MED-1025 — https://medlineplus.gov/westnilevirus.html
-- MED-1229 — https://www.data.go.kr/data/15074889/fileData.do
-- MED-1279 — https://pmc.ncbi.nlm.nih.gov/articles/PMC8918705/
-- MED-1280 — https://pmc.ncbi.nlm.nih.gov/articles/PMC9879460/
-- MED-1281 — https://pmc.ncbi.nlm.nih.gov/articles/PMC7987480/
-- MED-1283 — https://pmc.ncbi.nlm.nih.gov/articles/PMC12425673/
-- MED-1400 — https://www.ijthyroid.org/journal/view.html?doi=10.11106/ijt.2024.17.1.1
-- MED-1408 — https://www.nhs.uk/tests-and-treatments/bowel-cancer-screening/
-- MED-1409 — https://www.nhs.uk/tests-and-treatments/breast-screening-mammogram/
-- MED-1410 — https://www.nhs.uk/tests-and-treatments/cervical-screening/
-- MED-1411 — https://www.nhs.uk/tests-and-treatments/abdominal-aortic-aneurysm-screening/
-- MED-1412 — https://www.nhs.uk/tests-and-treatments/nhs-health-check/
-- MED-1413 — https://www.nhs.uk/tests-and-treatments/lung-cancer-screening/
-- MED-1414 — https://www.nhs.uk/tests-and-treatments/diabetic-eye-screening/
-- MED-1415 — https://www.nhs.uk/tests-and-treatments/psa-test/
-- MED-1416 — https://www.nhs.uk/conditions/kidney-cancer/
-- MED-1421 — https://pmc.ncbi.nlm.nih.gov/articles/PMC7324844/
-- MED-1422 — https://pmc.ncbi.nlm.nih.gov/articles/PMC7383009/
-- MED-1423 — https://pmc.ncbi.nlm.nih.gov/articles/PMC9606436/
-- MED-1457 — https://www.fss.or.kr/fss/bbs/B0000115/view.do?nttId=21919&menuNo=200504
-- MED-1465 — https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=13&idx=0
-- MED-1466 — https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=16&idx=0
-- MED-1467 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=229094&menuNo=201193&part=nttId229094
-- MED-1468 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=229093&menuNo=201193&part=nttId229093
-- MED-1469 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=131672&menuNo=201193&part=nttId131672
-- MED-1470 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64814&menuNo=201193&part=nttId64814
-- MED-1471 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64813&menuNo=201193&part=nttId64813
-- MED-1472 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64809&menuNo=201193&part=nttId64809
-- MED-1473 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64791&menuNo=201193&part=nttId64791
-- MED-1474 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64786&menuNo=201193&part=nttId64786
-- MED-1475 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64780&menuNo=201193&part=nttId64780
-- MED-1476 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64768&menuNo=201193&part=nttId64768
-- MED-1477 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64745&menuNo=201193&part=nttId64745
-- MED-1478 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64743&menuNo=201193&part=nttId64743
-- MED-1479 — https://www.fss.or.kr/fss/job/fncCnflPrcdnt/view.do?prcdntSlno=19&menuNo=201194&part=prcdntSlno19
-- MED-1480 — https://www.fss.or.kr/fss/job/fncCnflPrcdnt/view.do?prcdntSlno=17&menuNo=201194&part=prcdntSlno17
-- MED-1481 — https://www.fss.or.kr/fss/job/fncCnflPrcdnt/view.do?prcdntSlno=16&menuNo=201194&part=prcdntSlno16
-- MED-1482 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=232216&menuNo=200218&part=nttId232216
-- MED-1483 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=203005&menuNo=200218&part=nttId203005
-- MED-1484 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=217901&menuNo=200218&part=nttId217901
-- MED-1485 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=219361&menuNo=200218&part=nttId219361
-- MED-1486 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=218809&menuNo=200218&part=nttId218809
-- MED-1487 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=128&menuNo=201195&part=caseSlno128
-- MED-1488 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=125&menuNo=201195&part=caseSlno125
-- MED-1489 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=135&menuNo=201195&part=caseSlno135
-- MED-1490 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=101&menuNo=201195&part=caseSlno101
-- MED-1491 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=99&menuNo=201195&part=caseSlno99
-- MED-1492 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=162&menuNo=201195&part=caseSlno162
-- MED-1493 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=161&menuNo=201195&part=caseSlno161
-- MED-1494 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=160&menuNo=201195&part=caseSlno160
-- MED-1495 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=159&menuNo=201195&part=caseSlno159
-- MED-1496 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=158&menuNo=201195&part=caseSlno158
-- MED-1497 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=157&menuNo=201195&part=caseSlno157
-- MED-1498 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=156&menuNo=201195&part=caseSlno156
-- MED-1499 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=155&menuNo=201195&part=caseSlno155
-- MED-1500 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=163&menuNo=201195&part=caseSlno163
-- MED-1501 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=138&menuNo=201195&part=caseSlno138
-- MED-1502 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=75&menuNo=201195&part=caseSlno75
-- MED-1503 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=137&menuNo=201195&part=caseSlno137
-- MED-1504 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=136&menuNo=201195&part=caseSlno136
-- MED-1505 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=141&menuNo=201195&part=caseSlno141
-- MED-1506 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=140&menuNo=201195&part=caseSlno140
-- MED-1507 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=139&menuNo=201195&part=caseSlno139
-- MED-1508 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=149&menuNo=201195&part=caseSlno149
-- MED-1509 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=148&menuNo=201195&part=caseSlno148
-- MED-1510 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=146&menuNo=201195&part=caseSlno146
-- MED-1511 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=9&menuNo=201195&part=caseSlno9
-- MED-1512 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=4&menuNo=201195&part=caseSlno4
-- MED-1513 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=64&menuNo=201195&part=caseSlno64
-- MED-1514 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=54&menuNo=201195&part=caseSlno54
-- MED-1515 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=7&menuNo=201195&part=caseSlno7
-- MED-1516 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=59&menuNo=201195&part=caseSlno59
-- MED-1530 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=218168&menuNo=200218&part=nttId218168
-- MED-1531 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=225268&menuNo=200218&part=nttId225268
-- MED-1532 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=216706&menuNo=200218&part=nttId216706
-- MED-1533 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=217345&menuNo=200218&part=nttId217345
-- MED-1534 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=231823&menuNo=200218&part=nttId231823
-- MED-1535 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=216775&menuNo=200218&part=nttId216775
-- MED-1536 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=210197&menuNo=200218&part=nttId210197
-- MED-1636 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64681&menuNo=201193&part=nttId64681
-- MED-1637 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=113&menuNo=201195&part=caseSlno113
-- MED-1638 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=154&menuNo=201195&part=caseSlno154
-- MED-1639 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=151&menuNo=201195&part=caseSlno151
-- MED-1640 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=133&menuNo=201195&part=caseSlno133
-- MED-1641 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=132&menuNo=201195&part=caseSlno132
-- MED-1642 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=134&menuNo=201195&part=caseSlno134
-- MED-1643 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=18&menuNo=201195&part=caseSlno18
-- MED-1644 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=86&menuNo=201195&part=caseSlno86
-- MED-1645 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=82&menuNo=201195&part=caseSlno82
-- MED-1646 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=79&menuNo=201195&part=caseSlno79
-- MED-1647 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=61&menuNo=201195&part=caseSlno61
-- MED-1648 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=25&menuNo=201195&part=caseSlno25
-- MED-1649 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=15&menuNo=201195&part=caseSlno15
-- MED-1650 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=143&menuNo=201195&part=caseSlno143
-- MED-1656 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=217477&menuNo=200218&part=nttId217477
-- MED-1657 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=217705&menuNo=200218&part=nttId217705
-- MED-1658 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=207611&menuNo=200218&part=nttId207611
-- MED-1690 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64679&menuNo=201193&part=nttId64679
-- MED-1691 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64683&menuNo=201193&part=nttId64683
-- MED-1692 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64688&menuNo=201193&part=nttId64688
-- MED-1693 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64690&menuNo=201193&part=nttId64690
-- MED-1694 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64762&menuNo=201193&part=nttId64762
-- MED-1695 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64759&menuNo=201193&part=nttId64759
-- MED-1696 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64714&menuNo=201193&part=nttId64714
-- MED-1697 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64723&menuNo=201193&part=nttId64723
-- MED-1698 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64725&menuNo=201193&part=nttId64725
-- MED-1699 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64758&menuNo=201193&part=nttId64758
-- MED-1700 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64764&menuNo=201193&part=nttId64764
-- MED-1701 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64765&menuNo=201193&part=nttId64765
-- MED-1702 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64771&menuNo=201193&part=nttId64771
-- MED-1703 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64812&menuNo=201193&part=nttId64812
-- MED-1722 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=232597&menuNo=200218&part=nttId232597
-- MED-1723 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=192535&menuNo=200218&part=nttId192535
-- MED-1724 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=218960&menuNo=200218&part=nttId218960
-- MED-1725 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=217278&menuNo=200218&part=nttId217278
-- MED-1726 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=208935&menuNo=200218&part=nttId208935
-- MED-1727 — https://pub.insure.or.kr/loan/type/insLoan/list.do?part=life-insloan
-- MED-1728 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=217290&menuNo=200218&part=nttId217290
-- MED-1754 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64739&menuNo=201193&part=nttId64739
-- MED-1755 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64733&menuNo=201193&part=nttId64733
-- MED-1756 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64734&menuNo=201193&part=nttId64734
-- MED-1757 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64727&menuNo=201193&part=nttId64727
-- MED-1758 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64722&menuNo=201193&part=nttId64722
-- MED-1759 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64718&menuNo=201193&part=nttId64718
-- MED-1760 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64716&menuNo=201193&part=nttId64716
-- MED-1761 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64760&menuNo=201193&part=nttId64760
-- MED-1762 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64761&menuNo=201193&part=nttId64761
-- MED-1763 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64781&menuNo=201193&part=nttId64781
-- MED-1764 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64603&menuNo=201193&part=nttId64603
-- MED-1765 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64526&menuNo=201193&part=nttId64526
-- MED-1769 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=37099&menuNo=200218&part=nttId37099
-- MED-1770 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=188247&menuNo=200218&part=nttId188247
-- MED-1771 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64811&menuNo=201193&part=nttId64811
-- MED-1772 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64741&menuNo=201193&part=nttId64741
-- MED-1773 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64605&menuNo=201193&part=nttId64605
-- MED-1774 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64638&menuNo=201193&part=nttId64638
-- MED-1775 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64541&menuNo=201193&part=nttId64541
-- MED-1776 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64661&menuNo=201193&part=nttId64661
-- MED-1777 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64503&menuNo=201193&part=nttId64503
-- MED-1778 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64776&menuNo=201193&part=nttId64776
-- MED-1783 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=228836&menuNo=200218&part=nttId228836
-- MED-1793 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64654&menuNo=201193&part=nttId64654
-- MED-1794 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64641&menuNo=201193&part=nttId64641
-- MED-1795 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64644&menuNo=201193&part=nttId64644
-- MED-1796 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64574&menuNo=201193&part=nttId64574
-- MED-1797 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64611&menuNo=201193&part=nttId64611
-- MED-1798 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64631&menuNo=201193&part=nttId64631
-- MED-1799 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64624&menuNo=201193&part=nttId64624
-- MED-1800 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64487&menuNo=201193&part=nttId64487
-- MED-1801 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64702&menuNo=201193&part=nttId64702
-- MED-1802 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64551&menuNo=201193&part=nttId64551
-- MED-1803 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64532&menuNo=201193&part=nttId64532
-- MED-1804 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64596&menuNo=201193&part=nttId64596
-- MED-1805 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64537&menuNo=201193&part=nttId64537
-- MED-1806 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64677&menuNo=201193&part=nttId64677
-- MED-1807 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64674&menuNo=201193&part=nttId64674
-- MED-1808 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64663&menuNo=201193&part=nttId64663
-- MED-1809 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64639&menuNo=201193&part=nttId64639
-- MED-1810 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64489&menuNo=201193&part=nttId64489
-- MED-1811 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64543&menuNo=201193&part=nttId64543
-- MED-1812 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64632&menuNo=201193&part=nttId64632
-- MED-1813 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64587&menuNo=201193&part=nttId64587
-- MED-1814 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64568&menuNo=201193&part=nttId64568
-- MED-1815 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64556&menuNo=201193&part=nttId64556
-- MED-1816 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64544&menuNo=201193&part=nttId64544
-- MED-1817 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64542&menuNo=201193&part=nttId64542
-- MED-1818 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64579&menuNo=201193&part=nttId64579
-- MED-1819 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64570&menuNo=201193&part=nttId64570
-- MED-1824 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64588&menuNo=201193&part=nttId64588
-- MED-1825 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64517&menuNo=201193&part=nttId64517
-- MED-1826 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64496&menuNo=201193&part=nttId64496
-- MED-1827 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64480&menuNo=201193&part=nttId64480
-- MED-1828 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64666&menuNo=201193&part=nttId64666
-- MED-1829 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64667&menuNo=201193&part=nttId64667
-- MED-1832 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64509&menuNo=201193&part=nttId64509
-- MED-1833 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64481&menuNo=201193&part=nttId64481
-- MED-1834 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64545&menuNo=201193&part=nttId64545
-- MED-1835 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64516&menuNo=201193&part=nttId64516
-- MED-1836 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64518&menuNo=201193&part=nttId64518
-- MED-1837 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64597&menuNo=201193&part=nttId64597
-- MED-1838 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64521&menuNo=201193&part=nttId64521
-- MED-1839 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64477&menuNo=201193&part=nttId64477
-- MED-1840 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64433&menuNo=201193&part=nttId64433
-- MED-1841 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64429&menuNo=201193&part=nttId64429
-- MED-1842 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64454&menuNo=201193&part=nttId64454
-- MED-1843 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64469&menuNo=201193&part=nttId64469
-- MED-1844 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64701&menuNo=201193&part=nttId64701
-- MED-1845 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64441&menuNo=201193&part=nttId64441
-- MED-1846 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64432&menuNo=201193&part=nttId64432
-- MED-1847 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64461&menuNo=201193&part=nttId64461
-- MED-1848 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64438&menuNo=201193&part=nttId64438
-- MED-1849 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64457&menuNo=201193&part=nttId64457
-- MED-1850 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64434&menuNo=201193&part=nttId64434
-- MED-1858 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64470&menuNo=201193&part=nttId64470
-- MED-1859 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64471&menuNo=201193&part=nttId64471
-- MED-1860 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64467&menuNo=201193&part=nttId64467
-- MED-1861 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64498&menuNo=201193&part=nttId64498
-- MED-1862 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64522&menuNo=201193&part=nttId64522
-- MED-1863 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64466&menuNo=201193&part=nttId64466
-- MED-1864 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64439&menuNo=201193&part=nttId64439
-- MED-1865 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64511&menuNo=201193&part=nttId64511
-- MED-1866 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64497&menuNo=201193&part=nttId64497
-- MED-1867 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64472&menuNo=201193&part=nttId64472
-- MED-1868 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64453&menuNo=201193&part=nttId64453
-- MED-1869 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64377&menuNo=201193&part=nttId64377
-- MED-1870 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64376&menuNo=201193&part=nttId64376
-- MED-1871 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64375&menuNo=201193&part=nttId64375
-- MED-1872 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64374&menuNo=201193&part=nttId64374
-- MED-1873 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64426&menuNo=201193&part=nttId64426
-- MED-1874 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64673&menuNo=201193&part=nttId64673
-- MED-1875 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64668&menuNo=201193&part=nttId64668
-- MED-1876 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64424&menuNo=201193&part=nttId64424
-- MED-1877 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64333&menuNo=201193&part=nttId64333
-- MED-1878 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64289&menuNo=201193&part=nttId64289
-- MED-1879 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64353&menuNo=201193&part=nttId64353
-- MED-1880 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64422&menuNo=201193&part=nttId64422
-- MED-1881 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64724&menuNo=201193&part=nttId64724
-- MED-1882 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64332&menuNo=201193&part=nttId64332
-- MED-1883 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64287&menuNo=201193&part=nttId64287
-- MED-1884 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64318&menuNo=201193&part=nttId64318
-- MED-1885 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64804&menuNo=201193&part=nttId64804
-- MED-1886 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64653&menuNo=201193&part=nttId64653
-- MED-1887 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64345&menuNo=201193&part=nttId64345
-- MED-1888 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64290&menuNo=201193&part=nttId64290
-- MED-1889 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64336&menuNo=201193&part=nttId64336
-- MED-1890 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64261&menuNo=201193&part=nttId64261
-- MED-1891 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64249&menuNo=201193&part=nttId64249
-- MED-1892 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64769&menuNo=201193&part=nttId64769
-- MED-1893 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64540&menuNo=201193&part=nttId64540
-- MED-1894 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64340&menuNo=201193&part=nttId64340
-- MED-1895 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64349&menuNo=201193&part=nttId64349
-- MED-1896 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64423&menuNo=201193&part=nttId64423
-- MED-1897 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64785&menuNo=201193&part=nttId64785
-- MED-1898 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64784&menuNo=201193&part=nttId64784
-- MED-1899 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64680&menuNo=201193&part=nttId64680
-- MED-1900 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64750&menuNo=201193&part=nttId64750
-- MED-1901 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64799&menuNo=201193&part=nttId64799
-- MED-1902 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64732&menuNo=201193&part=nttId64732
-- MED-1903 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64726&menuNo=201193&part=nttId64726
-- MED-1904 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64246&menuNo=201193&part=nttId64246
-- MED-1905 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64251&menuNo=201193&part=nttId64251
-- MED-1906 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64268&menuNo=201193&part=nttId64268
-- MED-1907 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64258&menuNo=201193&part=nttId64258
-- MED-1908 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64324&menuNo=201193&part=nttId64324
-- MED-1909 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64286&menuNo=201193&part=nttId64286
-- MED-1910 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64420&menuNo=201193&part=nttId64420
-- MED-1911 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64363&menuNo=201193&part=nttId64363
-- MED-1912 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64266&menuNo=201193&part=nttId64266
-- MED-1913 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64275&menuNo=201193&part=nttId64275
-- MED-1914 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64279&menuNo=201193&part=nttId64279
-- MED-1915 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64327&menuNo=201193&part=nttId64327
-- MED-1916 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64331&menuNo=201193&part=nttId64331
-- MED-1917 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64337&menuNo=201193&part=nttId64337
-- MED-1918 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64352&menuNo=201193&part=nttId64352
-- MED-1919 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64640&menuNo=201193&part=nttId64640
-- MED-1920 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64678&menuNo=201193&part=nttId64678
-- MED-1921 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64687&menuNo=201193&part=nttId64687
-- MED-1922 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64695&menuNo=201193&part=nttId64695
-- MED-1923 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64328&menuNo=201193&part=nttId64328
-- MED-1924 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64326&menuNo=201193&part=nttId64326
-- MED-1925 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64259&menuNo=201193&part=nttId64259
-- MED-1926 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64335&menuNo=201193&part=nttId64335
-- MED-1927 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64338&menuNo=201193&part=nttId64338
-- MED-1928 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64346&menuNo=201193&part=nttId64346
-- MED-1929 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64348&menuNo=201193&part=nttId64348
-- MED-1930 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64370&menuNo=201193&part=nttId64370
-- MED-1931 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64373&menuNo=201193&part=nttId64373
-- MED-1932 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64565&menuNo=201193&part=nttId64565
-- MED-1933 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64606&menuNo=201193&part=nttId64606
-- MED-1934 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64620&menuNo=201193&part=nttId64620
-- MED-1935 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64625&menuNo=201193&part=nttId64625
-- MED-1936 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64664&menuNo=201193&part=nttId64664
-- MED-1937 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64684&menuNo=201193&part=nttId64684
-- MED-1938 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64691&menuNo=201193&part=nttId64691
-- MED-1939 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64817&menuNo=201193&part=nttId64817
-- MED-1940 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64243&menuNo=201193&part=nttId64243
-- MED-1941 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64262&menuNo=201193&part=nttId64262
-- MED-1942 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64244&menuNo=201193&part=nttId64244
-- MED-1943 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64263&menuNo=201193&part=nttId64263
-- MED-1944 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64264&menuNo=201193&part=nttId64264
-- MED-1945 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64265&menuNo=201193&part=nttId64265
-- MED-1946 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64267&menuNo=201193&part=nttId64267
-- MED-1947 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64271&menuNo=201193&part=nttId64271
-- MED-1948 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64274&menuNo=201193&part=nttId64274
-- MED-1949 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64252&menuNo=201193&part=nttId64252
-- MED-1950 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64253&menuNo=201193&part=nttId64253
-- MED-1951 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64278&menuNo=201193&part=nttId64278
-- MED-1952 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64280&menuNo=201193&part=nttId64280
-- MED-1953 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64282&menuNo=201193&part=nttId64282
-- MED-1954 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64283&menuNo=201193&part=nttId64283
-- MED-1955 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64284&menuNo=201193&part=nttId64284
-- MED-1956 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64319&menuNo=201193&part=nttId64319
-- MED-1957 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64297&menuNo=201193&part=nttId64297
-- MED-1958 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64299&menuNo=201193&part=nttId64299
-- MED-1959 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64350&menuNo=201193&part=nttId64350
-- MED-1960 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64354&menuNo=201193&part=nttId64354
-- MED-1961 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64357&menuNo=201193&part=nttId64357
-- MED-1962 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64356&menuNo=201193&part=nttId64356
-- MED-1963 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64371&menuNo=201193&part=nttId64371
-- MED-1964 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64459&menuNo=201193&part=nttId64459
-- MED-1965 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64445&menuNo=201193&part=nttId64445
-- MED-1966 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64436&menuNo=201193&part=nttId64436
-- MED-1967 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64428&menuNo=201193&part=nttId64428
-- MED-1968 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64536&menuNo=201193&part=nttId64536
-- MED-1969 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64567&menuNo=201193&part=nttId64567
-- MED-1970 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64566&menuNo=201193&part=nttId64566
-- MED-1971 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64578&menuNo=201193&part=nttId64578
-- MED-1972 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64602&menuNo=201193&part=nttId64602
-- MED-1973 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64601&menuNo=201193&part=nttId64601
-- MED-1974 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64610&menuNo=201193&part=nttId64610
-- MED-1975 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64615&menuNo=201193&part=nttId64615
-- MED-1976 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64633&menuNo=201193&part=nttId64633
-- MED-1977 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64648&menuNo=201193&part=nttId64648
-- MED-1978 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64686&menuNo=201193&part=nttId64686
-- MED-1979 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64693&menuNo=201193&part=nttId64693
-- MED-1980 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64694&menuNo=201193&part=nttId64694
-- MED-1981 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64699&menuNo=201193&part=nttId64699
-- MED-1982 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64731&menuNo=201193&part=nttId64731
-- MED-1983 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64744&menuNo=201193&part=nttId64744
-- MED-1984 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64751&menuNo=201193&part=nttId64751
-- MED-1985 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64256&menuNo=201193&part=nttId64256
-- MED-1986 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=237413&menuNo=200218&part=nttId237413
-- MED-1987 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=228833&menuNo=200218&part=nttId228833
-- MED-1988 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=228597&menuNo=200218&part=nttId228597
-- MED-1989 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=226318&menuNo=200218&part=nttId226318
-- MED-1990 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=230051&menuNo=200218&part=nttId230051
-- MED-2009 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=195182&menuNo=200218&part=nttId195182
-- MED-2010 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=129994&menuNo=200218&part=nttId129994
-- MED-2011 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=144&menuNo=201195&part=caseSlno144
-- MED-2012 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=78&menuNo=201195&part=caseSlno78
-- MED-2013 — https://www.fss.or.kr/fss/job/fncCnflMainPrcdnt/view.do?prcdntSlno=18&menuNo=201196&part=prcdntSlno18
-- MED-2018 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=216341&menuNo=200218&part=nttId216341
-- MED-2019 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=192849&menuNo=200218&part=nttId192849
-- MED-2020 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=188473&menuNo=200218&part=nttId188473
-- MED-2021 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=28&menuNo=201195&part=caseSlno28
-- MED-2050 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=13730&menuNo=200218&part=nttId13730
-- MED-2051 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=218925&menuNo=200218&part=nttId218925
-- MED-2052 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=152&menuNo=201195&part=caseSlno152
-- MED-2053 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=12634&menuNo=200218&part=nttId12634
-- MED-2054 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=6703&menuNo=200218&part=nttId6703
-- MED-2055 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=9460&menuNo=200218&part=nttId9460
-- MED-2058 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=58169&menuNo=200218&part=nttId58169
-- MED-2059 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=15732&menuNo=200218&part=nttId15732
-- MED-2060 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=13095&menuNo=200218&part=nttId13095
-- MED-2061 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=10968&menuNo=200218&part=nttId10968
-- MED-2062 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=137954&menuNo=200218&part=nttId137954
-- MED-2063 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=185&menuNo=201195&part=caseSlno185
-- MED-2064 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=182&menuNo=201195&part=caseSlno182
-- MED-2068 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=136165&menuNo=200218&part=nttId136165
-- MED-2069 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=110&menuNo=201195&part=caseSlno110
-- MED-2070 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=10277&menuNo=200218&part=nttId10277
-- MED-2071 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64442&menuNo=201193&part=nttId64442
-- MED-2072 — https://www.fss.or.kr/fss/job/fncCnflPrcdnt/view.do?prcdntSlno=6&menuNo=201194&part=prcdntSlno6
-- MED-2073 — https://www.fss.or.kr/fss/job/fncCnflPrcdnt/view.do?prcdntSlno=1&menuNo=201194&part=prcdntSlno1
-- MED-2074 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=13720&menuNo=200218&part=nttId13720
-- MED-2075 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=8293&menuNo=200218&part=nttId8293
-- MED-2078 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=10697&menuNo=200218&part=nttId10697
-- MED-2080 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=7887&menuNo=200218&part=nttId7887
-- MED-2081 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=138353&menuNo=200218&part=nttId138353
-- MED-2082 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=11412&menuNo=200218&part=nttId11412
-- MED-2083 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=11947&menuNo=200218&part=nttId11947
-- MED-2084 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=12942&menuNo=200218&part=nttId12942
-- MED-2085 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=115&menuNo=201195&part=caseSlno115
-- MED-2086 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=153&menuNo=201195&part=caseSlno153
-- MED-2087 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=66&menuNo=201195&part=caseSlno66
-- MED-2088 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64380&menuNo=201193&part=nttId64380
-- MED-2089 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64675&menuNo=201193&part=nttId64675
-- MED-2095 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=9377&menuNo=200218&part=nttId9377
-- MED-2102 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=11075&menuNo=200218&part=nttId11075
-- MED-2103 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=134985&menuNo=200218&part=nttId134985
-- MED-2104 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=134838&menuNo=200218&part=nttId134838
-- MED-2105 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=191817&menuNo=200218&part=nttId191817
-- MED-2106 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=195776&menuNo=200218&part=nttId195776
-- MED-2107 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=132618&menuNo=200218&part=nttId132618
-- MED-2108 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=55336&menuNo=200218&part=nttId55336
-- MED-2109 — https://www.fss.or.kr/fss/job/fncCnflPrcdnt/view.do?prcdntSlno=20&menuNo=201194&part=prcdntSlno20
-- MED-2112 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=15133&menuNo=200218&part=nttId15133
-- MED-2113 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=14924&menuNo=200218&part=nttId14924
-- MED-2114 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=14161&menuNo=200218&part=nttId14161
-- MED-2115 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=12497&menuNo=200218&part=nttId12497
-- MED-2116 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=10151&menuNo=200218&part=nttId10151
-- MED-2117 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=9308&menuNo=200218&part=nttId9308
-- MED-2118 — https://www.fss.or.kr/fss/job/fncCnflPrcdnt/view.do?prcdntSlno=15&menuNo=201194&part=prcdntSlno15
-- MED-2121 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=12180&menuNo=200218&part=nttId12180
-- MED-2132 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=15110&menuNo=200218&part=nttId15110
-- MED-2133 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=15323&menuNo=200218&part=nttId15323
-- MED-2134 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=15326&menuNo=200218&part=nttId15326
-- MED-2135 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=16016&menuNo=200218&part=nttId16016
-- MED-2136 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=16607&menuNo=200218&part=nttId16607
-- MED-2137 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=129212&menuNo=200218&part=nttId129212
-- MED-2138 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=58174&menuNo=200218&part=nttId58174
-- MED-2139 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=134742&menuNo=200218&part=nttId134742
-- MED-2140 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=188099&menuNo=200218&part=nttId188099
-- MED-2141 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=209033&menuNo=200218&part=nttId209033
-- MED-2142 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=16276&menuNo=200218&part=nttId16276
-- MED-2143 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=16491&menuNo=200218&part=nttId16491
-- MED-2144 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=16365&menuNo=200218&part=nttId16365
-- MED-2145 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=131101&menuNo=200218&part=nttId131101
-- MED-2146 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=136709&menuNo=200218&part=nttId136709
-- MED-2147 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=195920&menuNo=200218&part=nttId195920
-- MED-2193 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=57890&menuNo=200218&part=nttId57890
-- MED-2201 — https://www.kihasa.re.kr/news/event/view?seq=76736
-- MED-2310 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=193553&menuNo=200218
-- MED-2327 — https://fine.fss.or.kr/fine/main/contents.do?menuNo=900209&part=inherit-guide
+- MED-0568 — https://www.who.int/news-room/fact-sheets/detail/ageing-and-health
+- MED-0569 — https://www.who.int/news-room/fact-sheets/detail/alcohol
+- MED-0570 — https://www.who.int/news-room/fact-sheets/detail/anaemia
+- MED-0571 — https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance
+- MED-0572 — https://www.who.int/news-room/fact-sheets/detail/anxiety-disorders
+- MED-0573 — https://www.who.int/news-room/fact-sheets/detail/asthma
+- MED-0574 — https://www.who.int/news-room/fact-sheets/detail/autism-spectrum-disorders
+- MED-0575 — https://www.who.int/news-room/fact-sheets/detail/bipolar-disorder
+- MED-0576 — https://www.who.int/news-room/fact-sheets/detail/blindness-and-visual-impairment
+- MED-0577 — https://www.who.int/news-room/fact-sheets/detail/breast-cancer
+- MED-0578 — https://www.who.int/news-room/fact-sheets/detail/burns
+- MED-0579 — https://www.who.int/news-room/fact-sheets/detail/cancer
+- MED-0580 — https://www.who.int/news-room/fact-sheets/detail/cardiovascular-diseases-(cvds)
+- MED-0581 — https://www.who.int/news-room/fact-sheets/detail/cervical-cancer
+- MED-0583 — https://www.who.int/news-room/fact-sheets/detail/colorectal-cancer
+- MED-0584 — https://www.who.int/news-room/fact-sheets/detail/deafness-and-hearing-loss
+- MED-0586 — https://www.who.int/news-room/fact-sheets/detail/depression
+- MED-0587 — https://www.who.int/news-room/fact-sheets/detail/diabetes
+- MED-0588 — https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease
+- MED-0590 — https://www.who.int/news-room/fact-sheets/detail/endometriosis
+- MED-0591 — https://www.who.int/news-room/fact-sheets/detail/epilepsy
+- MED-0592 — https://www.who.int/news-room/fact-sheets/detail/falls
+- MED-0593 — https://www.who.int/news-room/fact-sheets/detail/fragility-fractures
+- MED-0594 — https://www.who.int/news-room/fact-sheets/detail/headache-disorders
+- MED-0595 — https://www.who.int/news-room/fact-sheets/detail/healthy-diet
+- MED-0596 — https://www.who.int/news-room/fact-sheets/detail/heart-attack
+- MED-0597 — https://www.who.int/news-room/fact-sheets/detail/hepatitis-b
+- MED-0598 — https://www.who.int/news-room/fact-sheets/detail/hepatitis-c
+- MED-0599 — https://www.who.int/news-room/fact-sheets/detail/hiv-aids
+- MED-0600 — https://www.who.int/news-room/fact-sheets/detail/human-papilloma-virus-and-cancer
+- MED-0601 — https://www.who.int/news-room/fact-sheets/detail/hypertension
+- MED-0602 — https://www.who.int/news-room/fact-sheets/detail/infertility
+- MED-0603 — https://www.who.int/news-room/fact-sheets/detail/influenza-(seasonal)
+- MED-0605 — https://www.who.int/news-room/fact-sheets/detail/low-back-pain
+- MED-0606 — https://www.who.int/news-room/fact-sheets/detail/lung-cancer
+- MED-0607 — https://www.who.int/news-room/fact-sheets/detail/measles
+- MED-0608 — https://www.who.int/news-room/fact-sheets/detail/menopause
+- MED-0609 — https://www.who.int/news-room/fact-sheets/detail/mental-disorders
+- MED-0610 — https://www.who.int/news-room/fact-sheets/detail/mpox
+- MED-0611 — https://www.who.int/news-room/fact-sheets/detail/multiple-sclerosis
+- MED-0612 — https://www.who.int/news-room/fact-sheets/detail/musculoskeletal-conditions
+- MED-0613 — https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight
+- MED-0614 — https://www.who.int/news-room/fact-sheets/detail/opioid-overdose
+- MED-0615 — https://www.who.int/news-room/fact-sheets/detail/oral-health
+- MED-0616 — https://www.who.int/news-room/fact-sheets/detail/osteoarthritis
+- MED-0617 — https://www.who.int/news-room/fact-sheets/detail/palliative-care
+- MED-0618 — https://www.who.int/news-room/fact-sheets/detail/parkinson-disease
+- MED-0619 — https://www.who.int/news-room/fact-sheets/detail/patient-safety
+- MED-0620 — https://www.who.int/news-room/fact-sheets/detail/physical-activity
+- MED-0621 — https://www.who.int/news-room/fact-sheets/detail/pneumonia
+- MED-0622 — https://www.who.int/news-room/fact-sheets/detail/polycystic-ovary-syndrome
+- MED-0623 — https://www.who.int/news-room/fact-sheets/detail/post-covid-19-condition-(long-covid)
+- MED-0624 — https://www.who.int/news-room/fact-sheets/detail/post-traumatic-stress-disorder
+- MED-0625 — https://www.who.int/news-room/fact-sheets/detail/pre-eclampsia
+- MED-0627 — https://www.who.int/news-room/fact-sheets/detail/rheumatoid-arthritis
+- MED-0628 — https://www.who.int/news-room/fact-sheets/detail/road-traffic-injuries
+- MED-0629 — https://www.who.int/news-room/fact-sheets/detail/schizophrenia
+- MED-0631 — https://www.who.int/news-room/fact-sheets/detail/sexually-transmitted-infections-(stis)
+- MED-0632 — https://www.who.int/news-room/fact-sheets/detail/shingles-(herpes-zoster)
+- MED-0633 — https://www.who.int/news-room/fact-sheets/detail/sickle-cell-disease
+- MED-0634 — https://www.who.int/news-room/fact-sheets/detail/sodium-reduction
+- MED-0636 — https://www.who.int/news-room/fact-sheets/detail/stroke
+- MED-0637 — https://www.who.int/news-room/fact-sheets/detail/sugars-and-dental-caries
+- MED-0638 — https://www.who.int/news-room/fact-sheets/detail/suicide
+- MED-0639 — https://www.who.int/news-room/fact-sheets/detail/syphilis
+- MED-0640 — https://www.who.int/news-room/fact-sheets/detail/tobacco
+- MED-0641 — https://www.who.int/news-room/fact-sheets/detail/trans-fat
+- MED-0642 — https://www.who.int/news-room/fact-sheets/detail/tuberculosis
+- MED-0669 — https://www.nice.org.uk/guidance/ng198
+- MED-0752 — https://www.nice.org.uk/guidance/ng45
+- MED-0805 — https://medlineplus.gov/acutelymphocyticleukemia.html
+- MED-0808 — https://medlineplus.gov/alpha1antitrypsindeficiency.html
+- MED-0824 — https://medlineplus.gov/atrialfibrillation.html
+- MED-0839 — https://medlineplus.gov/cancerimmunotherapy.html
+- MED-0847 — https://medlineplus.gov/childhoodleukemia.html
+- MED-0859 — https://medlineplus.gov/copd.html
+- MED-0862 — https://medlineplus.gov/cpr.html
+- MED-0886 — https://medlineplus.gov/emphysema.html
+- MED-0891 — https://medlineplus.gov/fibromyalgia.html
+- MED-0894 — https://medlineplus.gov/gastroenteritis.html
+- MED-0897 — https://medlineplus.gov/gout.html
+- MED-0907 — https://medlineplus.gov/heartsurgery.html
+- MED-0909 — https://medlineplus.gov/hemophilia.html
+- MED-0910 — https://medlineplus.gov/hemorrhagicstroke.html
+- MED-0918 — https://medlineplus.gov/hodgkinlymphoma.html
+- MED-0947 — https://medlineplus.gov/mentaldisorders.html
+- MED-0951 — https://medlineplus.gov/mitralvalveprolapse.html
+- MED-0957 — https://medlineplus.gov/myastheniagravis.html
+- MED-0961 — https://medlineplus.gov/obesity.html
+- MED-0964 — https://medlineplus.gov/oralcancer.html
+- MED-0967 — https://medlineplus.gov/ovariancancer.html
+- MED-0973 — https://medlineplus.gov/personalitydisorders.html
+- MED-0989 — https://medlineplus.gov/radiationtherapy.html
+- MED-0993 — https://medlineplus.gov/respiratoryfailure.html
+- MED-1003 — https://medlineplus.gov/sleepdisorders.html
+- MED-1006 — https://medlineplus.gov/steatoticliverdisease.html
+- MED-1009 — https://medlineplus.gov/strokerehabilitation.html
+- MED-1016 — https://medlineplus.gov/traumaticbraininjury.html
+- MED-1232 — https://www.data.go.kr/data/15117426/fileData.do
+- MED-1366 — https://www.who.int/news-room/fact-sheets/detail/noncommunicable-diseases
+- MED-1367 — https://www.who.int/news-room/fact-sheets/detail/the-top-10-causes-of-death
+- MED-1368 — https://www.who.int/news-room/fact-sheets/detail/cancer-in-children
+- MED-1370 — https://www.who.int/news-room/fact-sheets/detail/radon-and-health
+- MED-1371 — https://www.who.int/news-room/fact-sheets/detail/ultraviolet-radiation
+- MED-1372 — https://www.who.int/news-room/fact-sheets/detail/ambient-(outdoor)-air-quality-and-health
+- MED-1373 — https://www.who.int/news-room/fact-sheets/detail/household-air-pollution-and-health
+- MED-1374 — https://www.who.int/news-room/fact-sheets/detail/mental-health-strengthening-our-response
+- MED-1375 — https://www.who.int/news-room/fact-sheets/detail/mental-health-of-older-adults
+- MED-1376 — https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work
+- MED-1377 — https://www.who.int/news-room/fact-sheets/detail/meningitis
+- MED-1378 — https://www.who.int/news-room/fact-sheets/detail/rehabilitation
+- MED-1379 — https://www.who.int/news-room/fact-sheets/detail/disability-and-health
+- MED-1380 — https://www.who.int/news-room/fact-sheets/detail/universal-health-coverage-(uhc)
+- MED-1381 — https://www.who.int/news-room/fact-sheets/detail/hepatitis-d
+- MED-1399 — https://pmc.ncbi.nlm.nih.gov/articles/PMC6609748/
 
 ## 접속 3회 이상 연속 실패 (354건)
 
@@ -490,6 +131,7 @@
 - MED-0030 — 27회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-07, 7일마다 재시도) — https://www.nhis.or.kr/nhis/minwon/wbhapa01000m01.do?mode=view&articleNo=10946900
 - MED-0071 — 6회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-07, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C212/cancer/view.do?cancer_seq=3341&menu_seq=3354
 - MED-0073 — 16회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-07, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C212/cancer/view.do?cancer_seq=3341&menu_seq=3358
+- MED-0083 — 3회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-09, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C219/cancer/view.do?cancer_seq=3749&menu_seq=3761
 - MED-0084 — 4회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-07, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C219/cancer/view.do?cancer_seq=3749&menu_seq=3762
 - MED-0085 — 4회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-07, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C219/cancer/view.do?cancer_seq=3749&menu_seq=3765
 - MED-0086 — 4회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-07, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C219/cancer/view.do?cancer_seq=3749&menu_seq=3766
@@ -516,9 +158,6 @@
 - MED-0157 — 27회 — URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl (마지막 시도 2026-12-07, 7일마다 재시도) — https://www.seoulhp.com/seoul/cmmn/file/fileDown.do?atchFileId=79e740a49bff47a1aa20365c7d80153f&fileSn=4&menuNo=100136
 - MED-0167 — 8회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-12-08, 7일마다 재시도) — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=18847&chapter=2
 - MED-0168 — 8회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-12-08, 7일마다 재시도) — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=18847&chapter=3
-- MED-0170 — 4회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-12-03, 7일마다 재시도) — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=18847&chapter=7
-- MED-0174 — 4회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-12-03, 7일마다 재시도) — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=10288
-- MED-0176 — 4회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-12-03, 7일마다 재시도) — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=18575
 - MED-0186 — 4회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-12-06, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1187&cate=A
 - MED-0187 — 4회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-12-06, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1132&cate=A
 - MED-0188 — 4회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-12-06, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1175&cate=A
@@ -642,6 +281,8 @@
 - MED-1259 — 8회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-08, 7일마다 재시도) — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=8&apndBrdTyNo=5&apndBltNo=487&part=breast
 - MED-1260 — 8회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-08, 7일마다 재시도) — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=8&apndBrdTyNo=5&apndBltNo=487&part=liver
 - MED-1261 — 8회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-08, 7일마다 재시도) — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=8&apndBrdTyNo=5&apndBltNo=487&part=thyroid
+- MED-1262 — 8회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-09, 7일마다 재시도) — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=8&apndBrdTyNo=5&apndBltNo=487&part=prostate
+- MED-1263 — 8회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-09, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20250201&sno=6&mtgMtrRegSno=0005&part=xgeva
 - MED-1291 — 21회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-07, 7일마다 재시도) — https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=10849366&attachNo=369449&part=rare-neuro
 - MED-1292 — 21회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-07, 7일마다 재시도) — https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=10849366&attachNo=369449&part=rare-immune
 - MED-1317 — 6회 — HTTPError: HTTP Error 403: Forbidden (마지막 시도 2026-12-07, 7일마다 재시도) — https://www.nice.org.uk/guidance/ng28
@@ -683,22 +324,20 @@
 - MED-1388 — 7회 — HTTPError: HTTP Error 403: Forbidden (마지막 시도 2026-12-07, 7일마다 재시도) — https://www.nice.org.uk/guidance/ng211
 - MED-1389 — 11회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-07, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20240730&sno=4&mtgMtrRegSno=0006&part=mri
 - MED-1390 — 11회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-07, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20230701&sno=1&mtgMtrRegSno=0001&part=ultrasound
+- MED-1391 — 8회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-09, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20260701&sno=4&mtgMtrRegSno=0001&part=manualtherapy
 - MED-1392 — 11회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-07, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20151029&sno=2&mtgMtrRegSno=0001&part=eswl
 - MED-1393 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-07, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20110124&sno=2&mtgMtrRegSno=0008&part=varicose
-- MED-1397 — 4회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-12-03, 7일마다 재시도) — https://ksn.or.kr/bbs/skin/publication/download.php?code=g_guideline&number=2293
 - MED-1398 — 4회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-12-06, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1186&cate=A
 - MED-1401 — 21회 — UnicodeEncodeError: 'ascii' codec can't encode characters in position 25-30: ordinal not in range(12 (마지막 시도 2026-12-07, 7일마다 재시도) — https://cdn.medsoft.co.kr/309/data/recom/11/11차진료권고안.pdf
 - MED-1417 — 11회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-07, 7일마다 재시도) — https://www.hira.or.kr/ebooksc/2026/02/BZ202602273023260.pdf?part=nonpay-procedures
 - MED-1418 — 11회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-07, 7일마다 재시도) — https://www.hira.or.kr/ebooksc/2026/02/BZ202602273023260.pdf?part=cataract-drg
 - MED-1419 — 11회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-07, 7일마다 재시도) — https://www.hira.or.kr/ebooksc/2026/02/BZ202602273023260.pdf?part=highcost-nonpay
-- MED-1433 — 4회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-03, 7일마다 재시도) — https://www.hira.or.kr/ebooksc/2026/08/BZ202608113877543.pdf
 - MED-1434 — 11회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-07, 7일마다 재시도) — https://www.hira.or.kr/ebooksc/2026/02/BZ202602273023260.pdf?part=ltc-hospital
 - MED-1435 — 11회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-07, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20210114&sno=3&mtgMtrRegSno=0001&part=chuna
 - MED-1436 — 11회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-07, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20210701&sno=9&mtgMtrRegSno=0001&part=fdgpet
 - MED-1437 — 11회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-07, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20231201&sno=7&mtgMtrRegSno=0001&part=ngs
 - MED-1443 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-07, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20210216&sno=1&mtgMtrRegSno=0005&part=ltc-select
 - MED-1444 — 6회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-08, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20240912&sno=1&mtgMtrRegSno=0009&part=er-qa
-- MED-1446 — 3회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-03, 7일마다 재시도) — https://www.hira.or.kr/ebooksc/2026/02/BZ202602273023260.pdf?part=ward-fee
 - MED-1450 — 11회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-07, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20180628&sno=1&mtgMtrRegSno=0001&part=ward-history
 - MED-1461 — 21회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-07, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec07200m01.do?mode=view&articleNo=11012134
 - MED-1524 — 4회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-06, 7일마다 재시도) — https://kpub.knia.or.kr/etcDisc/inCompSale/longTermLossInsurance.do?part=nonlife-pay-summary
@@ -749,9 +388,9 @@
 - MED-1577 — 11회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-07, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=C50
 - MED-1578 — 10회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-07, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=C73
 - MED-1579 — 11회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-07, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=C22
+- MED-1580 — 8회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-09, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=C25
 - MED-1581 — 7회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-08, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=C61
 - MED-1582 — 7회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-08, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=I63
-- MED-1583 — 4회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-03, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=I21
 - MED-1584 — 8회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-07, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=F00-F01-F03-G30
 - MED-1598 — 11회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-07, 7일마다 재시도) — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=ward-ABZ01-02
 - MED-1600 — 11회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-07, 7일마다 재시도) — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=mri-HE1010-1090-1110-1150-1200-1260
@@ -777,7 +416,6 @@
 - MED-1672 — 20회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-07, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=ovary
 - MED-1673 — 20회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-07, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=hematologic
 - MED-1674 — 20회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-07, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=ckd
-- MED-1675 — 3회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-03, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=E11-E14
 - MED-1676 — 11회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-07, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=I10
 - MED-1677 — 8회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-07, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=H25-H26
 - MED-1678 — 11회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-07, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=M17
@@ -798,7 +436,6 @@
 - MED-1742 — 11회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-07, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=C67
 - MED-1743 — 11회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-07, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=C64
 - MED-1744 — 11회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-07, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=C53
-- MED-1745 — 3회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-03, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=N18
 - MED-1780 — 4회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-06, 7일마다 재시도) — https://kpub.knia.or.kr/productDisc/lostHealth/lostHealthIncreaseRate.do?part=standard
 - MED-1781 — 4회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-06, 7일마다 재시도) — https://kpub.knia.or.kr/productDisc/lostHealth/lostHealthIncreaseRate.do?part=retire
 - MED-1782 — 4회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-06, 7일마다 재시도) — https://kpub.knia.or.kr/productDisc/lostHealth/lostHealthIncreaseRate.do?part=preexisting
@@ -808,10 +445,10 @@
 - MED-1991 — 20회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-07, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=varicose-I83
 - MED-1992 — 11회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-07, 7일마다 재시도) — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=varicose-OY201-204-OZ303-305-308-EB489-EZ867
 - MED-1993 — 20회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-07, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=zoster-B02
-- MED-1994 — 3회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-03, 7일마다 재시도) — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=zoster-vaccine-3Z52003
 - MED-1995 — 11회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-07, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20130901&sno=1&mtgMtrRegSno=0433&part=zoster-antiviral
 - MED-1996 — 11회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-07, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20190901&sno=6&mtgMtrRegSno=0013&part=phn-pregabalin-gabapentin
 - MED-1999 — 20회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-07, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=skin-cancer-registration
+- MED-2000 — 8회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-09, 7일마다 재시도) — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=7&apndBrdTyNo=5&apndBltNo=487&part=melanoma
 - MED-2001 — 11회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-07, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20261001&sno=2&mtgMtrRegSno=0001&part=ruxolitinib-gvhd
 - MED-2002 — 11회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-07, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20261001&sno=2&mtgMtrRegSno=0002&part=cinnamon-gastritis
 - MED-2003 — 11회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-07, 7일마다 재시도) — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=dental-crown-UW607-613-UZ001
@@ -830,12 +467,16 @@
 - MED-2303 — 4회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-06, 7일마다 재시도) — https://consumer.knia.or.kr/disclosure/item/01.do?part=2026q3
 - MED-2304 — 4회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-06, 7일마다 재시도) — https://consumer.knia.or.kr/disclosure/item/09.do?part=2026q3
 - MED-2334 — 4회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-06, 7일마다 재시도) — https://kpub.knia.or.kr/etcDisc/cardPayment/cardPaymentIdx.do
-- MED-0083 — 3회 — URLError: <urlopen error timed out> — https://www.cancer.go.kr/lay1/program/S1T211C219/cancer/view.do?cancer_seq=3749&menu_seq=3761
-- MED-1262 — 8회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=8&apndBrdTyNo=5&apndBltNo=487&part=prostate
-- MED-1263 — 8회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20250201&sno=6&mtgMtrRegSno=0005&part=xgeva
-- MED-1391 — 8회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20260701&sno=4&mtgMtrRegSno=0001&part=manualtherapy
-- MED-1580 — 8회 — TimeoutError: The read operation timed out — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=C25
-- MED-2000 — 8회 — URLError: <urlopen error timed out> — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=7&apndBrdTyNo=5&apndBltNo=487&part=melanoma
+- MED-0081 — 3회 — URLError: <urlopen error timed out> — https://www.cancer.go.kr/lay1/program/S1T211C219/cancer/view.do?cancer_seq=3749&menu_seq=3754
+- MED-0174 — 5회 — URLError: <urlopen error timed out> — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=10288
+- MED-1397 — 5회 — TimeoutError: 총 20초 초과 — https://ksn.or.kr/bbs/skin/publication/download.php?code=g_guideline&number=2293
+- MED-1433 — 5회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/ebooksc/2026/08/BZ202608113877543.pdf
+- MED-1446 — 4회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/ebooksc/2026/02/BZ202602273023260.pdf?part=ward-fee
+- MED-1583 — 5회 — TimeoutError: The read operation timed out — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=I21
+- MED-1599 — 3회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=msk-MX122-SZ084-MY142-143
+- MED-1675 — 4회 — TimeoutError: The read operation timed out — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=E11-E14
+- MED-1745 — 4회 — TimeoutError: The read operation timed out — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=N18
+- MED-1994 — 4회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=zoster-vaccine-3Z52003
 
 ## 재확인 기한 도래·30일 이내 (55건)
 
@@ -895,22 +536,15 @@
 - 2026-12-31 MED-2033 [verified] 국민 간병 부담 완화 위한 입원서비스 정책 로드맵 논의 착수 — 간호·간병통합서비스 제도 혁신 협의체(보건복지부 보도참고자료, 2026-09-30)
 - 2026-12-31 MED-2301 [verified] 국민건강보험공단 공지 「2026년도 보험료율 기준 안내」(2025-12-26 등록) — 2026년 외국인 지역가입자 평균보험료 158,630원(전년 대비 3.80% 인상), 직장 보험료율 7.19%·재산 점수당 211.5원·장기요양보험료율 0.9448%; 공단 「재외국민 및 외국인 지역보험료 부과기준」 화면 — 산정액이 전년도 11월 말 전체 평균보험료보다 적으면 다음 해 1~12월에 평균보험료 부과, 영주(F-5)·결혼이민(F-6)은 내국인 기준, 유학생 50%·종교·인도적체류 30% 경감(소득 연 360만 원·과표재산 1억3,500만 원 이하)
 
-## PubMed 신규 가이드라인·RCT·메타분석 (2026-12-08 이후)
+## PubMed 신규 가이드라인·RCT·메타분석 (2026-12-09 이후)
 
 **위암**
 - School-based hygiene intervention to prevent Helicobacter Pylori infection among children (SHIP HOPE): a cluster-randomized controlled trial. (2026 Sep 19) https://pubmed.ncbi.nlm.nih.gov/43155591/
-- Endocan as a Potential Prognostic Biomarker in Gastric Cancer: A Systematic Review and Meta-analysis. (2026 Dec 8) https://pubmed.ncbi.nlm.nih.gov/43152927/
-- First-Line PD-1/PD-L1 Inhibitors Plus Chemotherapy for​ Advanced HER2-Negative Gastric and Gastroesophageal Junction Adenocarcinoma: A Systematic Review and Meta-Analysis of Phase III Randomized Trials​. (2026 Dec 8) https://pubmed.ncbi.nlm.nih.gov/43152909/
-**대장암**
-- Effects of Lactobacillus acidophilus probiotic supplementation on serum HGF levels and downstream signaling pathways in rectal cancer patients. (2026 Dec 8) https://pubmed.ncbi.nlm.nih.gov/43152881/
 **폐암**
+- Effect of thoracic paravertebral block with liposomal bupivacaine on quality of recovery after video-assisted thoracic surgery: a randomized controlled trial. (2026 Sep 21) https://pubmed.ncbi.nlm.nih.gov/43161701/
 - Low- Versus Standard-Dose Anti-PD-1 Immunotherapy for Non-Small Cell Lung Cancer: A Systematic Review and Reconstructed Pseudo-Individual Patient Data Meta-Analysis. (2026 Dec) https://pubmed.ncbi.nlm.nih.gov/43159640/
 **유방암**
-- Quality of Life With Ribociclib Among Patients With Advanced Breast Cancer: Secondary Analysis of Pooled Data From MONALEESA-2, -3, and -7. (2026 Dec 1) https://pubmed.ncbi.nlm.nih.gov/43153227/
-- Changes in Body Composition in Breast Cancer Survivors After a Lifestyle Intervention: A Post Hoc Analysis of the PREDICOP Randomized Clinical Trial. (2026 Dec 1) https://pubmed.ncbi.nlm.nih.gov/43153225/
-- Effectiveness of Pilates and Circuit-Based Exercise on Fatigue, Body Fat Percentage, Strength, and Quality of Life in Women Undergoing Hormone Therapy for Breast Cancer: A Secondary Analysis of a Randomized Controlled Trial. (2026) https://pubmed.ncbi.nlm.nih.gov/43152387/
-- The analgesic efficacy of erector spinae plane block for modified radical mastectomy: A meta-analysis of randomized controlled trials. (2026 Dec 4) https://pubmed.ncbi.nlm.nih.gov/43150445/
-- Antidepressants and breast cancer risk: a meta-analysis of exposure windows and cumulative use in nearly two million women. (2026 Sep 16) https://pubmed.ncbi.nlm.nih.gov/43150306/
+- Efficacy of weight management programs on weight outcomes among patients with breast cancer: A meta-analysis of randomized controlled trials. (2026 Dec) https://pubmed.ncbi.nlm.nih.gov/43162013/
 **간암**
 - Perioperative immune checkpoint blockade in hepatocellular carcinoma: a systematic review and meta-analysis of treatment effects and immune correlates of pathological response and recurrence. (2026) https://pubmed.ncbi.nlm.nih.gov/43156545/
 **전립선암**
