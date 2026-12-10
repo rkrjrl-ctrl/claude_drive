@@ -1,70 +1,6 @@
 {
-"updated": "2026-12-10T13:06+09:00",
+"updated": "2026-12-10T14:06+09:00",
 "items": [
-{
-"kind": "gov",
-"link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791960",
-"t": "2026-12-02T14:06+09:00",
-"tok": [
-"객관적인",
-"높이고",
-"더하겠습니다",
-"신뢰를",
-"역량을",
-"퇴직연금사업자의",
-"퇴직연금의",
-"평가로"
-]
-},
-{
-"kind": "단독",
-"link": "https://biz.chosun.com/industry/company/2026/12/02/CTWR25SWCRBBHNOGKLPJ2FFKAU/",
-"t": "2026-12-02T14:06+09:00",
-"tok": [
-"검토키로",
-"받는",
-"배터리",
-"보조금",
-"세액공제",
-"적자",
-"정부",
-"직접환급"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTnNOWE9IWF9mRjBsV0k2OGJCbHVEQWU4RWlkLUh1UmY4bW43NW1leWkzNVRsQi0wUlpzM1N3VFJGSV9LMmZDaHVWb08wZ2FKTjVZWTNOMUtXcWRaMzNvYUVYTzNZVXY2LWltcUhqd0NNaVBkOE1VOFdVemJ0M3JLdzZmZUp6ZlVfNHlCQnBnNXVmbVZfTDRTZWlzZWhjQndOeUVMeGRDQVV1QdIBX0FVX3lxTFB0ZEJLMjA1Y2w1d1JWcWRxVC10Y3dSdkkyTlU5dEQxTTE5azMzaFgtQjdiTDd6a01ETFFtV1RJaENYYTd0S29TUFFGUHgxNjMyZGxGajBpdlJ6M3ROcVBJ?oc=5",
-"t": "2026-12-02T14:06+09:00",
-"tok": [
-"45",
-"63",
-"감소",
-"건수",
-"경기남부서",
-"발생",
-"보이스피싱",
-"줄어",
-"피해액도"
-]
-},
-{
-"kind": "크게",
-"link": "https://www.chosun.com/economy/economy_general/2026/12/02/MB6TDGINY5B5XJQYGYHONJCMMU/",
-"t": "2026-12-02T14:06+09:00",
-"tok": [
-"개편하고",
-"국산",
-"많이",
-"보조금",
-"부여",
-"세액공제",
-"전기차",
-"정부",
-"제도",
-"타게",
-"혜택도"
-]
-},
 {
 "kind": "단독",
 "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1obk40Q3VEcDlRQ2c5elNJbjRuZlFXVUZZdFFLVDlGT0FnZ0dsYTNNREo1WGxUdEE3UTIydXdvX0I5RmQ2bVZnTjJ3SmV3ckh3VWxnQ3pn?oc=5",
@@ -10862,6 +10798,61 @@
 "조희대",
 "탄핵안",
 "표결"
+]
+},
+{
+"kind": "gov",
+"link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793162",
+"t": "2026-12-10T14:06+09:00",
+"tok": [
+"간절함이",
+"거짓",
+"구인광고",
+"대응",
+"덫이",
+"되지",
+"범죄의",
+"않도록",
+"예방부터",
+"일자리를",
+"차단까지",
+"찾는",
+"총력"
+]
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE42X2VUTm1ybnZmTzJwR205WGhEcFdLYXNaaHY2Q3pJaGwyMTNwVGhheWxjNmZ4ZEc2cmZaOVg1bVRsVlkzUG8tZzRuNlFEVHVtQWNRZnF5WXQzWE1VR0dFRzN5SEM4S0NwdXhHcQ?oc=5",
+"t": "2026-12-10T14:06+09:00",
+"tok": [
+"S요양병원",
+"경찰에",
+"고발장",
+"불법",
+"의혹",
+"제보자들",
+"제출",
+"탈법",
+"포항"
+],
+"g": "https://news.google.com/rss/articles/CBMibEFVX3lxTE42X2VUTm1ybnZmTzJwR205WGhEcFdLYXNaaHY2Q3pJaGwyMTNwVGhheWxjNmZ4ZEc2cmZaOVg1bVRsVlkzUG8tZzRuNlFEVHVtQWNRZnF5WXQzWE1VR0dFRzN5SEM4S0NwdXhHcQ?oc=5"
+},
+{
+"kind": "크게",
+"link": "https://www.mt.co.kr/finance/2026/12/10/2026121010494383777",
+"t": "2026-12-10T14:06+09:00",
+"tok": [
+"25억",
+"3주택",
+"4배",
+"4억",
+"대출",
+"올린다",
+"위험가중치",
+"은행",
+"주담대",
+"집값",
+"최대"
 ]
 }
 ]
