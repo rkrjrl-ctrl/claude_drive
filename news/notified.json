@@ -1,81 +1,6 @@
 {
-"updated": "2026-12-10T10:06+09:00",
+"updated": "2026-12-10T11:06+09:00",
 "items": [
-{
-"kind": "gov",
-"link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791908",
-"t": "2026-12-02T11:06+09:00",
-"tok": [
-"518건",
-"띄우기",
-"막는다",
-"미등기",
-"아파트",
-"전수",
-"조사",
-"집값",
-"허위거래"
-]
-},
-{
-"kind": "단독",
-"link": "http://www.edaily.co.kr/news/newspath.asp?newsid=02453446645674584",
-"t": "2026-12-02T11:06+09:00",
-"tok": [
-"구조화대출",
-"국내",
-"노린다",
-"부동산",
-"삼성SRA",
-"조성",
-"최초",
-"펀드"
-]
-},
-{
-"kind": "주목",
-"link": "https://view.asiae.co.kr/article/2026120207412400863",
-"t": "2026-12-02T11:06+09:00",
-"tok": [
-"CIO",
-"강면욱",
-"국민연금",
-"증안펀드",
-"투자관리위원장에"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1wT3IwLUFPblZkN3lkRmpJNDluZ1paMFJkNmNFWlNFd3hHRHJ6MUc2ZmhNMEZrUXZZZkRHMjNfZnRENWM5Z0NjNmxLUGN0Zlhw?oc=5",
-"t": "2026-12-02T11:06+09:00",
-"tok": [
-"3학년",
-"계약",
-"교육",
-"대상",
-"무엇을",
-"양평고",
-"예방",
-"전세사기",
-"확인할까"
-]
-},
-{
-"kind": "크게",
-"link": "https://www.mt.co.kr/economy/2026/12/02/2026120208115064642",
-"t": "2026-12-02T11:06+09:00",
-"tok": [
-"공공요금",
-"내년",
-"물가",
-"상승세",
-"완만할",
-"인상",
-"정부",
-"지방",
-"최소화"
-]
-},
 {
 "kind": "단독",
 "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8yUzlWZWwtRUd0MkNQOFJ3VUN3ZkNYcjlxX3JHd0lSY1QtUndMMG5Gdk1IcUhmOWlqV2VYMGVMYkQ0bC1BY3BkeDlQNFJMZTdnN3oweDF1NEZsMy1MVWtKb0RMUk5tVzF0UV9MYzR5OA?oc=5",
@@ -10642,6 +10567,309 @@
 "운행",
 "정상",
 "진압"
+]
+},
+{
+"kind": "속보",
+"link": "https://www.mt.co.kr/politics/2026/12/10/2026121010055545785",
+"t": "2026-12-10T11:06+09:00",
+"tok": [
+"계속",
+"긴장의",
+"놓지",
+"대통령",
+"말아야",
+"우려",
+"전월세"
+],
+"g": "https://www.mt.co.kr/politics/2026/12/10/2026121010055545785"
+},
+{
+"kind": "속보",
+"link": "https://www.yna.co.kr/view/AKR20261210070100001",
+"t": "2026-12-10T11:06+09:00",
+"tok": [
+"강남",
+"급격한",
+"대통령",
+"변동",
+"시장",
+"유의해야",
+"집값하락",
+"확산"
+],
+"g": "https://www.mt.co.kr/politics/2026/12/10/2026121010044219073"
+},
+{
+"kind": "속보",
+"link": "https://www.fnnews.com/news/202612101006019683",
+"t": "2026-12-10T11:06+09:00",
+"tok": [
+"강남",
+"대통령",
+"변화",
+"시장",
+"완연히",
+"집값",
+"하락세",
+"핵심지역",
+"확산",
+"흐름"
+],
+"g": "https://www.mt.co.kr/politics/2026/12/10/2026121010044219073"
+},
+{
+"kind": "속보",
+"link": "https://www.fnnews.com/news/202612101007138746",
+"t": "2026-12-10T11:06+09:00",
+"tok": [
+"가능성",
+"급격한",
+"긴장의",
+"대통령",
+"변동",
+"시장",
+"우려",
+"유의",
+"전월세"
+],
+"g": "https://www.mt.co.kr/politics/2026/12/10/2026121010044219073"
+},
+{
+"kind": "속보",
+"link": "https://www.yna.co.kr/view/AKR20261210070700001",
+"t": "2026-12-10T11:06+09:00",
+"tok": [
+"대통령",
+"부동산시장",
+"실질적",
+"안정적",
+"이어져야",
+"주거안정",
+"흐름"
+],
+"g": "https://www.yna.co.kr/view/AKR20261210070700001"
+},
+{
+"kind": "속보",
+"link": "https://www.mt.co.kr/politics/2026/12/10/2026121010132368089",
+"t": "2026-12-10T11:06+09:00",
+"tok": [
+"29",
+"3Q",
+"GDP",
+"급증",
+"대비",
+"대통령",
+"동기",
+"명목",
+"물결에",
+"변화",
+"소외",
+"전년",
+"청년들"
+],
+"g": "https://www.mt.co.kr/politics/2026/12/10/2026121010132368089"
+},
+{
+"kind": "속보",
+"link": "https://view.asiae.co.kr/article/2026121010270180301",
+"t": "2026-12-10T11:06+09:00",
+"tok": [
+"강남",
+"급격한",
+"대통령",
+"변동",
+"유의해야",
+"주요",
+"지역",
+"집값",
+"하락"
+],
+"g": "https://www.mt.co.kr/politics/2026/12/10/2026121010044219073"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1RZUVkMHlaMEk2S2pxYkk5OGFFQmhaaDhlTEtZTnhOZjNXcGlYZjFVUnJZNXlsM1JnUGdOeGtyX2JXSXh2eFZIU2w2V1Frb2dTdWJ1bDE5VW1pNFk?oc=5",
+"t": "2026-12-10T11:06+09:00",
+"tok": [
+"강남",
+"급격한",
+"다행",
+"대비해야",
+"대통령",
+"집값",
+"침체",
+"하락"
+],
+"g": "https://www.mt.co.kr/politics/2026/12/10/2026121010044219073"
+},
+{
+"kind": "속보",
+"link": "https://www.newsis.com/view/NISX20261210_0003903221",
+"t": "2026-12-10T11:06+09:00",
+"tok": [
+"과장",
+"근무",
+"니즈",
+"맞추다보니",
+"있어",
+"취재",
+"코스닥",
+"한준호",
+"허위"
+],
+"g": "https://www.newsis.com/view/NISX20261210_0003903221"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBBTnJrSUduS1lCaE0ybzVKQjVZQ29zcWJONUVMaktqT2tXN25BSENTOUpPYV9OZnMyaHdnWWE4bER3V1VEa1Bsd091UzhWRHM?oc=5",
+"t": "2026-12-10T11:06+09:00",
+"tok": [
+"과장",
+"내용",
+"보일",
+"부분",
+"상당",
+"시절",
+"인터뷰에",
+"코스닥",
+"한준호",
+"허위로"
+],
+"g": "https://www.newsis.com/view/NISX20261210_0003903221"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE93R2lQaHlta2laS1hRdVNmZWl1aDlSWHIybGRpT2M2T25DOVo2RFMyOGs1SEJ2NHpwUzZWVEdDcTI2NDVONE9PWWIzNFhMZ3RpMXZnWVVIWVR1RW5hV1R4TnB6N2htb0NlaEVVYg?oc=5",
+"t": "2026-12-10T11:06+09:00",
+"tok": [
+"6780만",
+"급등",
+"돌파",
+"비트코인"
+],
+"g": "https://news.google.com/rss/articles/CBMibEFVX3lxTE93R2lQaHlta2laS1hRdVNmZWl1aDlSWHIybGRpT2M2T25DOVo2RFMyOGs1SEJ2NHpwUzZWVEdDcTI2NDVONE9PWWIzNFhMZ3RpMXZnWVVIWVR1RW5hV1R4TnB6N2htb0NlaEVVYg?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://www.newsis.com/view/NISX20261210_0003903347",
+"t": "2026-12-10T11:06+09:00",
+"tok": [
+"14일",
+"내란",
+"대법원",
+"상고심",
+"선고",
+"이상민"
+],
+"g": "https://www.newsis.com/view/NISX20261210_0003903347"
+},
+{
+"kind": "속보",
+"link": "https://news.jtbc.co.kr/article/NB12332289",
+"t": "2026-12-10T11:06+09:00",
+"tok": [
+"11시",
+"14일",
+"내란사건",
+"대법원",
+"선고",
+"이상민"
+],
+"g": "https://www.newsis.com/view/NISX20261210_0003903347"
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5sU2Q0STROczIxU0hFZ2Y3SXgyT3JwdGRxNXNQbHpNaF85cmFKMnF5cHNhWGVRZUpGUlpjOXFpcHJLR1FHam5faDMtbE9NNkU0OU9RbF9FZmFxYWo5aGdF?oc=5",
+"t": "2026-12-10T11:06+09:00",
+"tok": [
+"1127억",
+"메리츠화재",
+"방지",
+"백내장",
+"보험사기",
+"성과",
+"손보사",
+"수술사기",
+"적발",
+"최우수"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBxUE5UaDBjYnJyNGFOV3hjbHBJSHI1R0J4ZWd0VmcwQWVyRGl4RGlicGkzRV9TRi11dlNBLVhmNXQtSkZiUGRuSlVoc0s3OTU0ZXZVc2tob1dnNXppdXdjbA?oc=5",
+"t": "2026-12-10T11:06+09:00",
+"tok": [
+"금감원장상",
+"받은",
+"보험사기",
+"신한라이프",
+"장기요양등급",
+"적발",
+"허위로"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1RN3hSZnFENlVlRmhxckczZVp3V0V6TDJvbzg2TnlfcmFjeGd0UWpzZFRPN05tMUV3Mkc3NXpUb0hmVFI4YUdOM25YWldveTNXNjJvSHp3?oc=5",
+"t": "2026-12-10T11:06+09:00",
+"tok": [
+"공로",
+"금감원장상",
+"금융사기계좌",
+"보이스피싱",
+"예방",
+"절반으로",
+"줄인",
+"토스뱅크"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5KeTk2Yk1kak9ycEFRWjNqYzhyVFdob1JNUWQ1d0JVeDZEVUtJOHlTWDBLaFh4TGVvZ2E4eHRveTg3c3FTdGJfX2hXM1dHMjR5R1d5dUFDS0ZOOVRUa2lrb1AyTkw5OV9CQk1VTld5VnlSZw?oc=5",
+"t": "2026-12-10T11:06+09:00",
+"tok": [
+"1억",
+"362명에",
+"예산군",
+"의료비",
+"이재민",
+"피해",
+"호우",
+"환급"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBoRDRxUVoyTVJ6ZGdXVUlTVWFtbHlZQW9iNmNfdkE1NEk3b1BOZHFVdFczY3VPTWQzaDZPN2JFM0tLT1JSaGRFbGx5TlBqUGt4Vy1HTmZFYXZyXzJGUEMtRDVPWEhSWFVhSHFOelR3?oc=5",
+"t": "2026-12-10T11:06+09:00",
+"tok": [
+"3억",
+"Sh수협은행",
+"금감원",
+"막은",
+"보이스피싱",
+"직원",
+"추가",
+"포상",
+"피해"
+]
+},
+{
+"kind": "크게",
+"link": "https://www.newsis.com/view/NISX20261210_0003903359",
+"t": "2026-12-10T11:06+09:00",
+"tok": [
+"급격한",
+"목소리",
+"반영하라",
+"변동",
+"부동산",
+"유의해야",
+"정년연장",
+"청년",
+"충분히"
 ]
 }
 ]
