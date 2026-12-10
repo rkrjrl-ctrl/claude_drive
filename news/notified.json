@@ -1,43 +1,6 @@
 {
-"updated": "2026-12-11T00:06+09:00",
+"updated": "2026-12-11T01:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9fY09va042Q0NBOE5fSU00Rmp6R1FPWUdWT3FuNUpXQ0FhbDdLRFd1ZThKN2JkNVdMT3l3RkVLdFNveVFrVHVpRGVyVTZ1Q1VIMzJoMC1JUF9CNUdZVVpEd0lQWndqZUxI?oc=5",
-"t": "2026-12-03T01:06+09:00",
-"tok": [
-"210포인트",
-"72",
-"나스닥",
-"뉴욕증시",
-"다우",
-"미국",
-"상승",
-"출발",
-"하락",
-"혼조세"
-],
-"m": 1,
-"g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9fY09va042Q0NBOE5fSU00Rmp6R1FPWUdWT3FuNUpXQ0FhbDdLRFd1ZThKN2JkNVdMT3l3RkVLdFNveVFrVHVpRGVyVTZ1Q1VIMzJoMC1JUF9CNUdZVVpEd0lQWndqZUxI?oc=5"
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ocUduTlZFZGNiSzFNdmxzYmRmOUNJaTBUUDVvSEJXSGFCRko4dGQyU0szZmlOQU9sckpHV0NYUDJ4UXQzUXIxeDZJVnhIVnc1WDg4RlF3c1B4ZEZsQ3NDbUc4RjBoQVVkT2pqZw?oc=5",
-"t": "2026-12-03T01:06+09:00",
-"tok": [
-"AI",
-"HBM",
-"SK하이닉스",
-"기업과",
-"긴장할",
-"반도체",
-"변수",
-"삼성전자",
-"손잡았다",
-"쓰는",
-"엔비디아"
-]
-},
 {
 "kind": "단독",
 "link": "https://www.donga.com/news/Society/article/all/20261202/135133794/2",
@@ -11256,6 +11219,37 @@
 "브로드컴",
 "상승",
 "증시"
+],
+"g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfNnBDQnQtQTVEcHZqazdmdXR3WEpIbWkyWmVNRkFUU0NrRU1zNS0wX2pwT0V3LUp0RzAxZ0NOTWVzbkNWc3JTNkFOQ1BpdFpsc2lPRGZTd1V2dkZPMlRNYzE4dE9kQXU4?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBzWU9ieVRmb2Z1Z0hWZXpNRWdYVlJPTjk2SkwtNHFDaDVxVUtmalFXOUdjVEhUanc3MVJ4QlVFR29SNXNKeFBzMDFPTW1YRklQZ3BOXzNsb9IBUkFVX3lxTE5iZlZUVFAwblFQeFpQVnJBOXRMYzlHZ1NJS1ZxRjZMc0ZWcFhHcmhkX05XN0o4SGYzdHNRaXRNWXJrZ0RzdmVBTnByQVM3U1BuMXc?oc=5",
+"t": "2026-12-11T01:06+09:00",
+"tok": [
+"11월",
+"CPI는",
+"근원",
+"상승",
+"소비자물가"
+],
+"g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfNnBDQnQtQTVEcHZqazdmdXR3WEpIbWkyWmVNRkFUU0NrRU1zNS0wX2pwT0V3LUp0RzAxZ0NOTWVzbkNWc3JTNkFOQ1BpdFpsc2lPRGZTd1V2dkZPMlRNYzE4dE9kQXU4?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5GbjhHSGU0WU5hYWJtZFBycFhBaXY4Z1NESnlRNEp2TU05cjJWU3l4ZmptaDlWLUJTMjM3R0NPcGZpc1lLXzRveW1BSHBnaERmd0dBY1R4ZDN1M0FEVE9kNEYydWE0MjJZ?oc=5",
+"t": "2026-12-11T01:06+09:00",
+"tok": [
+"11월",
+"CPI",
+"대비",
+"동월",
+"미국",
+"상승",
+"약세",
+"엔비디아",
+"전월",
+"하락에도"
 ],
 "g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfNnBDQnQtQTVEcHZqazdmdXR3WEpIbWkyWmVNRkFUU0NrRU1zNS0wX2pwT0V3LUp0RzAxZ0NOTWVzbkNWc3JTNkFOQ1BpdFpsc2lPRGZTd1V2dkZPMlRNYzE4dE9kQXU4?oc=5"
 }
