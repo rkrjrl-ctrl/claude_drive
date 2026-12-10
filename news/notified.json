@@ -1,77 +1,6 @@
 {
-"updated": "2026-12-10T11:06+09:00",
+"updated": "2026-12-10T12:06+09:00",
 "items": [
-{
-"kind": "단독",
-"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8yUzlWZWwtRUd0MkNQOFJ3VUN3ZkNYcjlxX3JHd0lSY1QtUndMMG5Gdk1IcUhmOWlqV2VYMGVMYkQ0bC1BY3BkeDlQNFJMZTdnN3oweDF1NEZsMy1MVWtKb0RMUk5tVzF0UV9MYzR5OA?oc=5",
-"t": "2026-12-02T12:06+09:00",
-"tok": [
-"200",
-"29조",
-"경고등",
-"기본자본",
-"뒤에",
-"보험사",
-"부실",
-"숨은",
-"증발",
-"착시",
-"킥스"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9HeU9aLUJzb1EtOFItRFRCOS1HMUZ0RU4zTTZoN2lYazQ5VTBKRkFJQkozXzVQU2RJb2w5a3VTeWtYV3hFQU1CbXpkckVHa2hHWXpXZVI3UFdCQzhwS2o1MVNFTS1JS0xv?oc=5",
-"t": "2026-12-02T12:06+09:00",
-"tok": [
-"90만명",
-"돌파",
-"미리보기",
-"연말정산",
-"예상",
-"취업자도",
-"토스인컴",
-"확인",
-"환급액"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1BMjFhaV9OWVA4MDJzYUxVZDRjWkN2OG9raTJOQTZYOU5UcFI0eE9FdlJ2NTFFTFhncmJyNE9mczF5Q1FoUUFERjI4TUxyZWNaMDRRNWd4dFZJTkl6VkNUSGVocG80TDk3Ni0za2hfaVDSAXRBVV95cUxNX09jMDJjZ2ZqUjUyaUZpLWtsOE5NejN2bVFPNEtJdTJOVmEzX3lrYWtubnFxV21SRFQ2SElIZGMzbWFKUFBVWTJaRmdLWDRLM3lmYnB5eGJ1bWNjMTI5SjZyOG5CRWRQQXZSdTIwckhkQllGaQ?oc=5",
-"t": "2026-12-02T12:06+09:00",
-"tok": [
-"200회",
-"LG유플러스",
-"교육",
-"넘었다",
-"보이스피싱",
-"예방",
-"피해",
-"현장"
-]
-},
-{
-"kind": "크게",
-"link": "https://www.hankyung.com/article/202612023476i",
-"t": "2026-12-02T12:06+09:00",
-"tok": [
-"60년",
-"610만",
-"누적",
-"다시",
-"버핏",
-"별세",
-"성적표",
-"수익률",
-"쓰다",
-"역사를",
-"오마하의",
-"워런",
-"월가의",
-"투자",
-"현인"
-]
-},
 {
 "kind": "gov",
 "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791934",
@@ -10870,6 +10799,72 @@
 "정년연장",
 "청년",
 "충분히"
+]
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5CTHRyYXIyemRoVERVUFhCcF95c1pTNUt3SjhBUXh1Y25BeVlFekRfb0g0QWUtbkVCdEk4T0xLSzh2MXFsdGFscW5nbU9FZlMxSV9KV0c5V1RWUQ?oc=5",
+"t": "2026-12-10T12:06+09:00",
+"tok": [
+"11시",
+"14일",
+"내란사건",
+"대법원",
+"선고",
+"이상민"
+],
+"g": "https://www.newsis.com/view/NISX20261210_0003903347"
+},
+{
+"kind": "속보",
+"link": "https://www.fnnews.com/news/202612101117432493",
+"t": "2026-12-10T12:06+09:00",
+"tok": [
+"과장",
+"근무",
+"니즈",
+"맞추다보니",
+"시절",
+"인터뷰",
+"있어",
+"취재",
+"코스닥",
+"한준호"
+],
+"g": "https://www.newsis.com/view/NISX20261210_0003903221"
+},
+{
+"kind": "속보",
+"link": "https://www.yna.co.kr/view/AKR20261210103600530",
+"t": "2026-12-10T12:06+09:00",
+"tok": [
+"못해",
+"반납",
+"송구",
+"수당",
+"육아휴직",
+"이용",
+"제대로",
+"필요시",
+"한준호"
+],
+"g": "https://www.yna.co.kr/view/AKR20261210103600530"
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE00X282YWxxcThwU0xWcFdLUzFtNnRCX3V0TkpoS2hjX1h4Sk1pN2cyZ1F3dXV6UnlOYndNaU8ybFNwdE5yZ0dNUU8xZWhyTzVwekpqanRwS2E5cW1wYlRLZmxJUlJHQQ?oc=5",
+"t": "2026-12-10T12:06+09:00",
+"tok": [
+"400선",
+"SK하이닉스",
+"강세",
+"급등",
+"미국",
+"반도체",
+"삼성전자",
+"코스피",
+"탈환",
+"훈풍에"
 ]
 }
 ]
