@@ -1,158 +1,6 @@
 {
-"updated": "2026-12-10T18:46+09:00",
+"updated": "2026-12-10T20:06+09:00",
 "items": [
-{
-"kind": "단독",
-"link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5KaTdTd0pUQVJLeERyQVlLUGNfSmZnckhZUjE4LWhmQWF5RjBVM2dHUG11bHp0dXpLblR2X2JNYlRQY0ZXYTRaZ3pNVFNYd2pkeFZTemxPTXlrb0pVNEl3?oc=5",
-"t": "2026-12-02T19:06+09:00",
-"tok": [
-"20년",
-"검토",
-"내년",
-"묶인",
-"변수로",
-"보험",
-"보험료",
-"위자료",
-"인상"
-]
-},
-{
-"kind": "속보",
-"link": "https://www.yna.co.kr/view/AKR20261202176700004",
-"t": "2026-12-02T19:06+09:00",
-"tok": [
-"DL그룹",
-"갑질",
-"강서경찰서",
-"경찰",
-"배당",
-"소집",
-"수사",
-"심야",
-"회장"
-],
-"g": "https://www.yna.co.kr/view/AKR20261202176700004"
-},
-{
-"kind": "속보",
-"link": "https://www.newsis.com/view/NISX20261202_0003893200",
-"t": "2026-12-02T19:06+09:00",
-"tok": [
-"DL",
-"갑질",
-"강서경찰서",
-"경찰",
-"논란",
-"배당",
-"수사",
-"이해욱",
-"착수",
-"회장"
-],
-"g": "https://www.yna.co.kr/view/AKR20261202176700004"
-},
-{
-"kind": "속보",
-"link": "https://biz.chosun.com/topics/topics_social/2026/12/02/22VYTDAGERFPJN6SAHNJOC6UHE/",
-"t": "2026-12-02T19:06+09:00",
-"tok": [
-"DL그룹",
-"갑질",
-"강서서",
-"경찰",
-"배당",
-"소집",
-"수사",
-"심야",
-"이해욱",
-"착수",
-"회장"
-],
-"g": "https://www.yna.co.kr/view/AKR20261202176700004"
-},
-{
-"kind": "속보",
-"link": "https://view.asiae.co.kr/article/2026120218334042782",
-"t": "2026-12-02T19:06+09:00",
-"tok": [
-"DL이해욱",
-"강서경찰서",
-"경찰",
-"고발건",
-"논란",
-"배당",
-"소집",
-"심야",
-"회장"
-],
-"g": "https://www.yna.co.kr/view/AKR20261202176700004"
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1NZkpnM2FlZUw5dVkwQTJCSjNxUHZrd21lTi01NU9sRkJrUkxKS0ZVUjZzSzZac194THFCZ1VmWkx6bVJDN2tSaTFDTnNxU3g0YllJa1pUcThFc1ItR3l0Y0UtONIBZ0FVX3lxTFBCam5DTWFnVnQ1VTcxN0RENHBTRVZXdlByeXMzU3BScWdCUWFianFqb1c5UWstTG5sb2EyRnpTZXNpTURzSEtScllZbDZQczB2UnZoak1DSWZXOHFaYWFtcjVXYkpRNDQ?oc=5",
-"t": "2026-12-02T19:06+09:00",
-"tok": [
-"2028년부터",
-"2037년",
-"65세",
-"의무화",
-"재고용",
-"정년",
-"추진",
-"퇴직자"
-]
-},
-{
-"kind": "주목",
-"link": "https://view.asiae.co.kr/article/2026120218043895295",
-"t": "2026-12-02T19:06+09:00",
-"tok": [
-"기본임금",
-"노사",
-"단체교섭",
-"인상",
-"조인식",
-"타결",
-"포스코"
-]
-},
-{
-"kind": "크게",
-"link": "https://www.fnnews.com/news/202612021825006106",
-"t": "2026-12-02T19:06+09:00",
-"tok": [
-"2000년",
-"반도체",
-"반등",
-"이후",
-"잠재성장률",
-"한은",
-"호황"
-]
-},
-{
-"kind": "크게",
-"link": "https://news.jtbc.co.kr/article/NB12330986",
-"t": "2026-12-02T20:06+09:00",
-"tok": [
-"1500건",
-"27억",
-"강화해야",
-"계약",
-"대통령",
-"대폭",
-"띄우기",
-"슬쩍",
-"신고가",
-"올린",
-"의심사례",
-"제재",
-"집값",
-"해제",
-"허위거래"
-]
-},
 {
 "kind": "주목",
 "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9mTHN1SGYxR1hjWmZfeTdGZ1R4N3NKNFhQLVJVRlNrd05ZWEZzOHhWZDNDam5EYzg1RTZyZnZ2QW1xVF9hLWNtOEFXV2RjMXNNdERwUzlqalBuUEZfU09DVS1n?oc=5",
@@ -11408,6 +11256,195 @@
 "탄도미사일이면",
 "합참"
 ]
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA4dXVXR3JSMlFMcENMclRlblhxME9TdElzZzYzWmx0SkdVbjg2alB3a2dDc2hKM183cnpoMFdYZHoxa3VnQ0dHdXNIR0dwYmNNME1YQTdB?oc=5",
+"t": "2026-12-10T20:06+09:00",
+"tok": [
+"2주",
+"강남",
+"낙폭",
+"부동산",
+"서울",
+"송파",
+"시그널",
+"아파트값",
+"연속",
+"침체",
+"하락",
+"확대"
+],
+"g": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA4dXVXR3JSMlFMcENMclRlblhxME9TdElzZzYzWmx0SkdVbjg2alB3a2dDc2hKM183cnpoMFdYZHoxa3VnQ0dHdXNIR0dwYmNNME1YQTdB?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://www.yna.co.kr/view/AKR20261210191200004",
+"t": "2026-12-10T20:06+09:00",
+"tok": [
+"대법원서",
+"소추의결서",
+"송달",
+"원장",
+"조희대",
+"탄핵",
+"퇴청"
+],
+"g": "https://www.newsis.com/view/NISX20261210_0003904404"
+},
+{
+"kind": "속보",
+"link": "https://www.yna.co.kr/view/AKR20261210160900004",
+"t": "2026-12-10T20:06+09:00",
+"tok": [
+"대법원장에",
+"소추의결서",
+"송달",
+"정지",
+"조희대",
+"직무",
+"탄핵"
+],
+"g": "https://www.newsis.com/view/NISX20261210_0003904404"
+},
+{
+"kind": "속보",
+"link": "https://www.fnnews.com/news/202612101916092395",
+"t": "2026-12-10T20:06+09:00",
+"tok": [
+"대법원장",
+"소추의결서",
+"송달받아",
+"정지",
+"조희대",
+"직무",
+"탄핵"
+],
+"g": "https://www.newsis.com/view/NISX20261210_0003904404"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA3eGtiTmY5cElONDlHN2RsaHg1MUFZeTFVNkgzSDBiRl9NSG9JTGRvUWlfeTJmLXZ5c3lRdm1jU1YwNUZORkNWUW11QmZZTGttUk9leEs2bDRpOG5QOGpGVXphSldxYUVJVGdCeFYyRVBheUd2aW840gF3QVVfeXFMTlRKd0JPand0QXhZdVlXSG03QmtKbGd5eHhwVk5RdjFLbzB5YjNqQnU5OGkwa09yZm96UEVSWXZrYlZ2MXF0aHBJX2ZMd2c2akFqSDJCc25pN3dlaTJJWmdJV2poQXB2c2JCbTlRRWpoNWFBY1pIRzA?oc=5",
+"t": "2026-12-10T20:06+09:00",
+"tok": [
+"권한",
+"대법원장",
+"대행",
+"소추의결서",
+"송달로",
+"정지",
+"조희대",
+"직무",
+"천대엽",
+"탄핵"
+],
+"g": "https://www.newsis.com/view/NISX20261210_0003904404"
+},
+{
+"kind": "속보",
+"link": "https://www.mt.co.kr/society/2026/12/10/2026121019170151641",
+"t": "2026-12-10T20:06+09:00",
+"tok": [
+"대법원장",
+"송달",
+"조희대",
+"직무정지",
+"탄핵소추의결서"
+],
+"g": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5mQVNiNFVMTGdpZzk4enhhY3NTTFllMk1sNWF4WUNQRkxwYWJoNk12VVJSd1VNcEZ1SFV4UDd2UGZFSW1ISDJXQXI1Q3NUOS1qeC0tSFdZUXZvRG1hSjVVX2hDdEk4ajZVcVN1NElHVURrOE5IZXBQOdIBeEFVX3lxTFBiQjZtMUVsbGZsbGl3ckRneWo3ZkNDaEE3VTY4VS1sQTZ0SkNaUlRRQXJqajZybDJzRkJVMFhlRnNNZU9pZ1NBOWNEdGpaWDNfTFJBa3JxVThSNFJ5bzhmbFhHdTluTWZpSUlLbUN3aXJPeG5DOHBGbg?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://www.yna.co.kr/view/AKR20261210147300004",
+"t": "2026-12-10T20:06+09:00",
+"tok": [
+"개시",
+"대법원장",
+"소추의결서",
+"심판",
+"접수",
+"탄핵",
+"헌재"
+],
+"g": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5mQVNiNFVMTGdpZzk4enhhY3NTTFllMk1sNWF4WUNQRkxwYWJoNk12VVJSd1VNcEZ1SFV4UDd2UGZFSW1ISDJXQXI1Q3NUOS1qeC0tSFdZUXZvRG1hSjVVX2hDdEk4ajZVcVN1NElHVURrOE5IZXBQOdIBeEFVX3lxTFBiQjZtMUVsbGZsbGl3ckRneWo3ZkNDaEE3VTY4VS1sQTZ0SkNaUlRRQXJqajZybDJzRkJVMFhlRnNNZU9pZ1NBOWNEdGpaWDNfTFJBa3JxVThSNFJ5bzhmbFhHdTluTWZpSUlLbUN3aXJPeG5DOHBGbg?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887642&plink=RSSLINK&cooper=RSSREADER",
+"t": "2026-12-10T20:06+09:00",
+"tok": [
+"1095일",
+"권한대행",
+"대법원장",
+"만에",
+"조희대",
+"직무정지",
+"천대엽",
+"취임"
+],
+"g": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5mQVNiNFVMTGdpZzk4enhhY3NTTFllMk1sNWF4WUNQRkxwYWJoNk12VVJSd1VNcEZ1SFV4UDd2UGZFSW1ISDJXQXI1Q3NUOS1qeC0tSFdZUXZvRG1hSjVVX2hDdEk4ajZVcVN1NElHVURrOE5IZXBQOdIBeEFVX3lxTFBiQjZtMUVsbGZsbGl3ckRneWo3ZkNDaEE3VTY4VS1sQTZ0SkNaUlRRQXJqajZybDJzRkJVMFhlRnNNZU9pZ1NBOWNEdGpaWDNfTFJBa3JxVThSNFJ5bzhmbFhHdTluTWZpSUlLbUN3aXJPeG5DOHBGbg?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://www.fnnews.com/news/202612101934524526",
+"t": "2026-12-10T20:06+09:00",
+"tok": [
+"2026헌나1",
+"대법원장",
+"사건",
+"사건번호",
+"접수",
+"조희대",
+"탄핵",
+"헌재"
+],
+"g": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5mQVNiNFVMTGdpZzk4enhhY3NTTFllMk1sNWF4WUNQRkxwYWJoNk12VVJSd1VNcEZ1SFV4UDd2UGZFSW1ISDJXQXI1Q3NUOS1qeC0tSFdZUXZvRG1hSjVVX2hDdEk4ajZVcVN1NElHVURrOE5IZXBQOdIBeEFVX3lxTFBiQjZtMUVsbGZsbGl3ckRneWo3ZkNDaEE3VTY4VS1sQTZ0SkNaUlRRQXJqajZybDJzRkJVMFhlRnNNZU9pZ1NBOWNEdGpaWDNfTFJBa3JxVThSNFJ5bzhmbFhHdTluTWZpSUlLbUN3aXJPeG5DOHBGbg?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://view.asiae.co.kr/article/2026121019401570716",
+"t": "2026-12-10T20:06+09:00",
+"tok": [
+"2026헌나1",
+"대법원장",
+"부여",
+"사건번호",
+"탄핵심판",
+"헌재"
+],
+"g": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5mQVNiNFVMTGdpZzk4enhhY3NTTFllMk1sNWF4WUNQRkxwYWJoNk12VVJSd1VNcEZ1SFV4UDd2UGZFSW1ISDJXQXI1Q3NUOS1qeC0tSFdZUXZvRG1hSjVVX2hDdEk4ajZVcVN1NElHVURrOE5IZXBQOdIBeEFVX3lxTFBiQjZtMUVsbGZsbGl3ckRneWo3ZkNDaEE3VTY4VS1sQTZ0SkNaUlRRQXJqajZybDJzRkJVMFhlRnNNZU9pZ1NBOWNEdGpaWDNfTFJBa3JxVThSNFJ5bzhmbFhHdTluTWZpSUlLbUN3aXJPeG5DOHBGbg?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://biz.chosun.com/topics/law_firm/2026/12/10/PF5EVTYIGFFQFHDGIFAG6MHVIA/",
+"t": "2026-12-10T20:06+09:00",
+"tok": [
+"7시",
+"9분",
+"대법원장",
+"오후",
+"정지",
+"조희대",
+"직무",
+"착수",
+"탄핵심판",
+"헌재"
+],
+"g": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5mQVNiNFVMTGdpZzk4enhhY3NTTFllMk1sNWF4WUNQRkxwYWJoNk12VVJSd1VNcEZ1SFV4UDd2UGZFSW1ISDJXQXI1Q3NUOS1qeC0tSFdZUXZvRG1hSjVVX2hDdEk4ajZVcVN1NElHVURrOE5IZXBQOdIBeEFVX3lxTFBiQjZtMUVsbGZsbGl3ckRneWo3ZkNDaEE3VTY4VS1sQTZ0SkNaUlRRQXJqajZybDJzRkJVMFhlRnNNZU9pZ1NBOWNEdGpaWDNfTFJBa3JxVThSNFJ5bzhmbFhHdTluTWZpSUlLbUN3aXJPeG5DOHBGbg?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://www.hani.co.kr/arti/society/society_general/1291486.html",
+"t": "2026-12-10T20:06+09:00",
+"tok": [
+"대법원장",
+"송달",
+"정지",
+"조희대",
+"직무",
+"탄핵소추의결서"
+],
+"g": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5mQVNiNFVMTGdpZzk4enhhY3NTTFllMk1sNWF4WUNQRkxwYWJoNk12VVJSd1VNcEZ1SFV4UDd2UGZFSW1ISDJXQXI1Q3NUOS1qeC0tSFdZUXZvRG1hSjVVX2hDdEk4ajZVcVN1NElHVURrOE5IZXBQOdIBeEFVX3lxTFBiQjZtMUVsbGZsbGl3ckRneWo3ZkNDaEE3VTY4VS1sQTZ0SkNaUlRRQXJqajZybDJzRkJVMFhlRnNNZU9pZ1NBOWNEdGpaWDNfTFJBa3JxVThSNFJ5bzhmbFhHdTluTWZpSUlLbUN3aXJPeG5DOHBGbg?oc=5"
 }
 ]
 }
