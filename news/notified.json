@@ -1,183 +1,6 @@
 {
-"updated": "2026-12-10T21:06+09:00",
+"updated": "2026-12-10T22:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://www.newsis.com/view/NISX20261202_0003893291",
-"t": "2026-12-02T22:06+09:00",
-"tok": [
-"2년",
-"가상자산",
-"개정안",
-"과세",
-"국회",
-"본회의",
-"소득세법",
-"유예",
-"통과"
-],
-"g": "https://www.newsis.com/view/NISX20261202_0003893291"
-},
-{
-"kind": "속보",
-"link": "https://www.newsis.com/view/NISX20261202_0003893288",
-"t": "2026-12-02T22:06+09:00",
-"tok": [
-"12억",
-"14억",
-"1주택",
-"개정안",
-"공제",
-"본회의",
-"실거주",
-"종부세법",
-"통과"
-],
-"g": "https://www.newsis.com/view/NISX20261202_0003893291"
-},
-{
-"kind": "속보",
-"link": "https://www.newsis.com/view/NISX20261202_0003893253",
-"t": "2026-12-02T22:06+09:00",
-"tok": [
-"국회",
-"누르기",
-"방지법",
-"본회의",
-"세액공제",
-"예산부수법안",
-"전기차",
-"주가",
-"통과"
-],
-"g": "https://www.newsis.com/view/NISX20261202_0003893291"
-},
-{
-"kind": "속보",
-"link": "https://www.yna.co.kr/view/AKR20261202189000001",
-"t": "2026-12-02T22:06+09:00",
-"tok": [
-"12억",
-"14억",
-"1주택",
-"거주",
-"공제",
-"법안",
-"본회의",
-"비거주",
-"종부세",
-"통과"
-],
-"g": "https://www.newsis.com/view/NISX20261202_0003893291"
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jOWtRRlUtRng2QnVSak5jaTdkT1YxeVFmNnlGSE9iX0M1Mkp2VHdaMG5qTlV0TXpacWtlUUsxVExZTkpNeTVqRjZtRHB2ZDBxZFFlNFFaUUkyNGM?oc=5",
-"t": "2026-12-02T22:06+09:00",
-"tok": [
-"12억",
-"14억",
-"1주택",
-"거주",
-"공제",
-"국회",
-"법안",
-"본회의",
-"비거주",
-"종부세",
-"통과"
-],
-"g": "https://www.newsis.com/view/NISX20261202_0003893291"
-},
-{
-"kind": "속보",
-"link": "https://www.fnnews.com/news/202612022140519724",
-"t": "2026-12-02T22:06+09:00",
-"tok": [
-"12억서",
-"14억",
-"1주택",
-"개정안",
-"공제",
-"본회의",
-"상향",
-"실거주",
-"종부세법",
-"통과"
-],
-"g": "https://www.newsis.com/view/NISX20261202_0003893291"
-},
-{
-"kind": "속보",
-"link": "https://www.edaily.co.kr/News/Read?newsId=04608406645674584",
-"t": "2026-12-02T22:06+09:00",
-"tok": [
-"12억",
-"14억",
-"1주택",
-"개정안",
-"공제",
-"국회",
-"본회의",
-"실거주",
-"종부세법",
-"통과"
-],
-"g": "https://www.newsis.com/view/NISX20261202_0003893291"
-},
-{
-"kind": "속보",
-"link": "https://www.edaily.co.kr/News/Read?newsId=04614966645674584",
-"t": "2026-12-02T22:06+09:00",
-"tok": [
-"2년",
-"가상자산",
-"과세",
-"본회의",
-"소득",
-"소득세법",
-"유예",
-"통과"
-],
-"g": "https://www.newsis.com/view/NISX20261202_0003893291"
-},
-{
-"kind": "속보",
-"link": "https://www.fnnews.com/news/202612022156010593",
-"t": "2026-12-02T22:06+09:00",
-"tok": [
-"8배",
-"국회",
-"누르기",
-"늘린다",
-"미만",
-"방지법",
-"상속세",
-"상장사",
-"저PBR",
-"주가",
-"통과"
-],
-"g": "https://www.newsis.com/view/NISX20261202_0003893291"
-},
-{
-"kind": "주목",
-"link": "https://www.khan.co.kr/article/202612022141005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-"t": "2026-12-02T22:06+09:00",
-"tok": [
-"20년",
-"걸려",
-"너무",
-"사서",
-"새로",
-"오래",
-"임대",
-"전월세",
-"정부",
-"짓는",
-"최장"
-]
-},
 {
 "kind": "속보",
 "link": "https://view.asiae.co.kr/article/2026120221285406978",
@@ -11440,6 +11263,23 @@
 "전기요금",
 "전수조사",
 "절감"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1wRnNrLXlpNFlEUzktbGN0ejVsd3RGLTdkS1hGcVlzR1VjRXBuWHpGVGxtMDRKeEFCdnV1MkFnNnpGdVFEcVQ3QjVneHdUUQ?oc=5",
+"t": "2026-12-10T22:06+09:00",
+"tok": [
+"60만원",
+"9만원",
+"국민연금",
+"까닭",
+"나선",
+"내라고",
+"버는데",
+"복지부",
+"알바로",
+"장관까지"
 ]
 }
 ]
