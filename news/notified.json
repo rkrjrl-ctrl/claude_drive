@@ -1,273 +1,6 @@
 {
-"updated": "2026-12-10T09:06+09:00",
+"updated": "2026-12-10T10:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://www.chosun.com/economy/money/2026/12/02/ICVYAO523ZB2XDCWR2NCCCT6MY/",
-"t": "2026-12-02T10:06+09:00",
-"tok": [
-"5400선",
-"87",
-"반도체주",
-"상승",
-"순풍에",
-"장중",
-"출발",
-"코스피",
-"회복"
-],
-"m": 1,
-"g": "https://www.chosun.com/economy/money/2026/12/02/ICVYAO523ZB2XDCWR2NCCCT6MY/"
-},
-{
-"kind": "속보",
-"link": "https://www.newsis.com/view/NISX20261202_0003891800",
-"t": "2026-12-02T10:06+09:00",
-"tok": [
-"1주만에",
-"당분간",
-"대법원",
-"드릴",
-"없다",
-"조희대",
-"출근"
-],
-"g": "https://www.newsis.com/view/NISX20261202_0003891800"
-},
-{
-"kind": "속보",
-"link": "https://www.yna.co.kr/view/AKR20261202047500001",
-"t": "2026-12-02T10:06+09:00",
-"tok": [
-"20",
-"30",
-"국채상환",
-"근거",
-"미래기금",
-"범위",
-"신설",
-"자체변경",
-"축소"
-],
-"g": "https://www.yna.co.kr/view/AKR20261202047500001"
-},
-{
-"kind": "속보",
-"link": "https://www.yna.co.kr/view/AKR20261202047700001",
-"t": "2026-12-02T10:06+09:00",
-"tok": [
-"17",
-"5조원",
-"국채",
-"미래대응기금",
-"발행",
-"순증",
-"재원",
-"축소",
-"활용"
-],
-"g": "https://www.yna.co.kr/view/AKR20261202047700001"
-},
-{
-"kind": "속보",
-"link": "https://www.fnnews.com/news/202612020925350224",
-"t": "2026-12-02T10:06+09:00",
-"tok": [
-"17",
-"5조",
-"국채",
-"내년도",
-"발행",
-"순증",
-"여야",
-"예산안",
-"축소",
-"합의"
-],
-"g": "https://www.yna.co.kr/view/AKR20261202047700001"
-},
-{
-"kind": "속보",
-"link": "https://www.edaily.co.kr/News/Read?newsId=02217286645674584",
-"t": "2026-12-02T10:06+09:00",
-"tok": [
-"20",
-"30",
-"국채상환",
-"근거",
-"마련",
-"미래기금",
-"범위",
-"여야",
-"자체변경"
-],
-"g": "https://www.yna.co.kr/view/AKR20261202047500001"
-},
-{
-"kind": "속보",
-"link": "https://www.mt.co.kr/society/2026/12/02/2026120209302479693",
-"t": "2026-12-02T10:06+09:00",
-"tok": [
-"20",
-"30",
-"국채상환",
-"근거",
-"미래대응기금",
-"변경범위",
-"신설",
-"여야",
-"축소"
-],
-"g": "https://www.yna.co.kr/view/AKR20261202047500001"
-},
-{
-"kind": "속보",
-"link": "https://www.mt.co.kr/society/2026/12/02/2026120209320358609",
-"t": "2026-12-02T10:06+09:00",
-"tok": [
-"강화",
-"여야",
-"역대",
-"예우",
-"인상",
-"참전명예수당",
-"최대규모",
-"특별한",
-"희생"
-],
-"g": "https://www.mt.co.kr/society/2026/12/02/2026120209320358609"
-},
-{
-"kind": "속보",
-"link": "https://www.mt.co.kr/stock/2026/12/02/2026120209421479721",
-"t": "2026-12-02T10:06+09:00",
-"tok": [
-"12거래일",
-"20만원",
-"만에",
-"삼성전자",
-"회복"
-],
-"g": "https://www.mt.co.kr/stock/2026/12/02/2026120209421479721"
-},
-{
-"kind": "속보",
-"link": "https://www.fnnews.com/news/202612020946538791",
-"t": "2026-12-02T10:06+09:00",
-"tok": [
-"15",
-"5조",
-"8조",
-"국채발행",
-"여야",
-"예산안",
-"지방재정",
-"지원",
-"추가",
-"축소",
-"합의"
-],
-"g": "https://www.yna.co.kr/view/AKR20261202047500001"
-},
-{
-"kind": "단독",
-"link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA0dDZ2ajNZUjFMdlM5THMzWkVGNERpSlpkcUNUU2k4LXJFbzBTZlNXOWpvOTFrWnZiYjlpVGtzaWluQTdKczA4VUFpOWYyRW5HamY5d0J3?oc=5",
-"t": "2026-12-02T10:06+09:00",
-"tok": [
-"40",
-"삭감",
-"살린다더니",
-"수련수당",
-"이달",
-"전공의",
-"필수의료"
-]
-},
-{
-"kind": "주목",
-"link": "https://www.mt.co.kr/policy/2026/12/02/2026120209493440405",
-"t": "2026-12-02T10:06+09:00",
-"tok": [
-"강화",
-"국민연금",
-"방문",
-"베트남",
-"연금수급권",
-"재외국민",
-"프랑스"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBTY29GaGRFVWlteVVVM0tBSVNVSzVWOEhBR0FaNmdERFpjWXBWcGV2bmtNTFhoRHB4emxEU0hkUDZibm01TkJ1REtwUQ?oc=5",
-"t": "2026-12-02T10:06+09:00",
-"tok": [
-"SK하이닉스",
-"금융",
-"급등",
-"매수",
-"반도체주",
-"삼성전자",
-"외국인"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBjSWQxd05KMU5xNzVPckxFQ3BkakpOSjBKV0d5RjVQRGJCNExsUmNfT1dDaEhfWEhXRzVhdUxKcFpWVUJHYklvRmhiRDFBb1NlRE5KUGZVczhORk5xSnZtQThn?oc=5",
-"t": "2026-12-02T10:06+09:00",
-"tok": [
-"공공이",
-"공급",
-"기존주택",
-"무주택자에",
-"빨리",
-"사들여",
-"임대",
-"전월세",
-"확대"
-]
-},
-{
-"kind": "크게",
-"link": "https://www.fnnews.com/news/202612020925271928",
-"t": "2026-12-02T10:06+09:00",
-"tok": [
-"근원물가",
-"내외",
-"높은",
-"오름세",
-"지속",
-"한은"
-]
-},
-{
-"kind": "크게",
-"link": "https://biz.chosun.com/policy/policy_sub/2026/12/02/TRL52N7U5VH67FHWZPMFZPTUNI/",
-"t": "2026-12-02T10:06+09:00",
-"tok": [
-"경제부총리",
-"달러",
-"돌파",
-"수출",
-"연간",
-"이형일",
-"전망"
-]
-},
-{
-"kind": "크게",
-"link": "https://www.newsis.com/view/NISX20261202_0003891850",
-"t": "2026-12-02T10:06+09:00",
-"tok": [
-"11월",
-"가공식품",
-"근원물가",
-"둔화",
-"물가",
-"서비스",
-"올라"
-]
-},
 {
 "kind": "gov",
 "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791908",
@@ -10758,6 +10491,157 @@
 "자율점검",
 "전세사기",
 "중개사무소"
+]
+},
+{
+"kind": "gov",
+"link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793072",
+"t": "2026-12-10T10:06+09:00",
+"tok": [
+"2027년",
+"20명",
+"건설노동자",
+"대학",
+"등록금",
+"선발",
+"자녀",
+"전액",
+"지원",
+"협성장학생"
+]
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDS0x4V1MxRnprb0hYak9TOHplWmNUUUNsckU0YVJCVEpRZTdacVRwUC11RHByRFNxSl9oMlplb1N4eTN3MXhHUWdLalFIb3hCRThOeDZLbXQ0YnNyS21DTWJOM2JIQV9R?oc=5",
+"t": "2026-12-10T10:06+09:00",
+"tok": [
+"11",
+"30",
+"FOMC",
+"강세",
+"금리",
+"급등",
+"마이크론",
+"반도체주",
+"상승",
+"엔비디아",
+"인상에도",
+"테슬라",
+"하락"
+],
+"g": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9FVk1BdUtYUl9ROWtBNmhtWnVMUGZlSDhWV3UwZ2tiSklhSjUzMW1waVhGM0xpTGxPcTRDVVRTV1dhU19rS1hMUVU3LXBkdlZFblpNYl9KakpWaDJHZDZQUENtMkdLcUZMZk9YN1FwSEN2aUV3NVJhdDdfUdIBgAFBVV95cUxOcVRCMUI5SVMtcFA1Y003VzdUTWQzbGJYTnd1UTFfQTh2cWhaVEZLOUN4RFJLVjZuR21wQkc0WFZyeXpXN0Vka1dncVdCTFd4NjJlMGxac2F6UUN2bW9tZzNkNktMNS0tUjEtbUNNdHFNUVMwMTJjQXF1TXo2STlfTw?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://www.mt.co.kr/politics/2026/12/10/2026121010044219073",
+"t": "2026-12-10T10:06+09:00",
+"tok": [
+"강남",
+"대통령",
+"중심으로",
+"지역",
+"집값",
+"하락세",
+"핵심",
+"확산"
+],
+"g": "https://www.mt.co.kr/politics/2026/12/10/2026121010044219073"
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wblFTdWZFTFVybHRRd1czZGxEVnF4SnYzUmRic0NCWWdQMXo0aUlnT0FnUTkySGo3Nk43YU1CbkFkUHNXRU02ajhFMW8zajdfLUV5bmkyb2Rrd9IBWEFVX3lxTE0yQ1MtS3hfZG9BSUhiWUN1bFFEVFhmZ29DWHJrbDRRZUtIYXlORFU2MVp0dGRlT1BGUl83WDVweklQd3pUdWJBVUowWTJCS2U4MkRWYXZiLTc?oc=5",
+"t": "2026-12-10T10:06+09:00",
+"tok": [
+"공정위",
+"나섰다",
+"담합",
+"의혹",
+"이번엔",
+"조사",
+"증권업계",
+"퇴직연금"
+]
+},
+{
+"kind": "주목",
+"link": "https://www.insjournal.co.kr/news/articleView.html?idxno=34357",
+"t": "2026-12-10T10:06+09:00",
+"tok": [
+"214",
+"27조원",
+"3분기",
+"ICS",
+"가용자본",
+"감소",
+"보험사",
+"소폭",
+"주가",
+"킥스",
+"하락",
+"하락에"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBtaEdYZkl3dFVITFpSdl9GWWE5czBWbFJaeWhfU01HUlprSGRfMFAwUHFuMW5LQ3dQcDUwN1FzbW8zZThwVmpBVFRuZE9peEh3QktDMHlUMTU3M3hBNU9iTDJtd0FBdjY2TW1OcS14c25MUm9GeHpxYUxB0gF6QVVfeXFMTU14WW1qWWEzMGxvMGpRN1hPcFVkeV81Szk1Y1pURklHbVgtcDR6VVYyOWwtcHJvbEVMU3NBUE5FS0t5Tm5ZUnI0OEM4VXlHVmhXdjR0ZnpaTXBqZ1NBUmZPZVFZQWVtUjdwNHlrVEhUWGpqVjhaelRkVUE?oc=5",
+"t": "2026-12-10T10:06+09:00",
+"tok": [
+"담합",
+"비슷하더라니",
+"수익률",
+"어쩐지",
+"조사",
+"퇴직연금"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5NQTc4Z2hqdF9HdFBna2MtTVdYNWdQVV9tRzhpMlU0M0pzQVBqZ2V2NlktOGJvRGtLNFlCa3hFcHBpa2NLcUxwQlpiRzM0djNhNFRmTW5kNVh5VHpVVHJOdHZUU1ZXWjhwTHlLRE5XOA?oc=5",
+"t": "2026-12-10T10:06+09:00",
+"tok": [
+"SK하이닉스",
+"금리",
+"급등",
+"동반",
+"삼성전자",
+"인상에도",
+"전망은",
+"주가동향",
+"증권가"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBxVzlDaW4yZnk0Zzd6RXNVMWxWaVRfQ1J1WHFVSFhqbFZFNFB0dHl3MHdvMDI1RDI1LTZFOWthY1k1R2FKeC1ka2pFNS1nX2xBcUlCSWRjSWtpcnhYanFLcUZWTXhqbVVsdko4?oc=5",
+"t": "2026-12-10T10:06+09:00",
+"tok": [
+"2026",
+"맞춤",
+"미리보기",
+"삼쩜삼",
+"안내",
+"연말정산",
+"예상",
+"절세법",
+"출시",
+"환급액"
+]
+},
+{
+"kind": "크게",
+"link": "https://www.newsis.com/view/NISX20261210_0003903105",
+"t": "2026-12-10T10:06+09:00",
+"tok": [
+"5호선",
+"광나루역",
+"구간",
+"선로",
+"연기",
+"열차",
+"완료",
+"운행",
+"정상",
+"진압"
 ]
 }
 ]
