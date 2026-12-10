@@ -1,260 +1,6 @@
 {
-"updated": "2026-12-10T15:06+09:00",
+"updated": "2026-12-10T16:06+09:00",
 "items": [
-{
-"kind": "gov",
-"link": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250285&menuNo=200218&pageIndex=1",
-"t": "2026-12-02T16:06+09:00",
-"tok": [
-"가상자산시장",
-"수사기관",
-"시세조종",
-"통보",
-"혐의자"
-]
-},
-{
-"kind": "gov",
-"link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791988",
-"t": "2026-12-02T16:06+09:00",
-"tok": [
-"12월",
-"3일부터",
-"가스비",
-"납품대금",
-"연동",
-"연료비도",
-"전기료"
-]
-},
-{
-"kind": "속보",
-"link": "https://www.newsis.com/view/NISX20261202_0003892725",
-"t": "2026-12-02T16:06+09:00",
-"tok": [
-"결정",
-"김건희",
-"대법원",
-"매관매직",
-"상고심",
-"생중계"
-],
-"g": "https://www.newsis.com/view/NISX20261202_0003892725"
-},
-{
-"kind": "단독",
-"link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBDb0l3S1RUZEVJU1ZsOTAwOElGRV9YUW9reEtDUU85alNYOFh0SGVxblNhUnhwSHM0LUJ1RGNLZHU0bkk2S0dmbG9PTVQyZTF6RUg1VkNOaVFKUHVwd1h1NGZndE1rMmgtMHFVZUxB?oc=5",
-"t": "2026-12-02T16:06+09:00",
-"tok": [
-"11월까지",
-"vs",
-"사측",
-"산후조리원",
-"설계사들",
-"유지",
-"특약",
-"판매",
-"한화손보"
-]
-},
-{
-"kind": "속보",
-"link": "https://www.yna.co.kr/view/AKR20261202139000004",
-"t": "2026-12-02T16:06+09:00",
-"tok": [
-"논의",
-"단독판사회의도",
-"대법원장",
-"서울중앙지법",
-"소집",
-"탄핵"
-],
-"g": "https://www.yna.co.kr/view/AKR20261202139000004"
-},
-{
-"kind": "속보",
-"link": "https://www.newsis.com/view/NISX20261202_0003892796",
-"t": "2026-12-02T16:06+09:00",
-"tok": [
-"1326",
-"1원",
-"2원",
-"달러",
-"마감",
-"오른",
-"환율"
-],
-"m": 1,
-"g": "https://www.newsis.com/view/NISX20261202_0003892796"
-},
-{
-"kind": "속보",
-"link": "https://www.newsis.com/view/NISX20261202_0003892756",
-"t": "2026-12-02T16:06+09:00",
-"tok": [
-"07",
-"20",
-"48포인트",
-"732",
-"마감",
-"오른",
-"코스닥"
-],
-"m": 1,
-"g": "https://www.newsis.com/view/NISX20261202_0003892796"
-},
-{
-"kind": "속보",
-"link": "https://www.newsis.com/view/NISX20261202_0003892753",
-"t": "2026-12-02T16:06+09:00",
-"tok": [
-"22",
-"28포인트",
-"5348",
-"64",
-"86",
-"마감",
-"오른",
-"코스피"
-],
-"m": 1,
-"g": "https://www.newsis.com/view/NISX20261202_0003892796"
-},
-{
-"kind": "단독",
-"link": "https://www.edaily.co.kr/News/Read?newsId=03509606645674584",
-"t": "2026-12-02T16:06+09:00",
-"tok": [
-"가상자산",
-"거래소",
-"금융위",
-"땜질",
-"법률검토",
-"운영",
-"지분규제"
-]
-},
-{
-"kind": "속보",
-"link": "https://www.edaily.co.kr/News/Read?newsId=03519446645674584",
-"t": "2026-12-02T16:06+09:00",
-"tok": [
-"22",
-"5348",
-"86",
-"마감",
-"보합",
-"오른",
-"코스닥은",
-"코스피"
-],
-"m": 1,
-"g": "https://www.newsis.com/view/NISX20261202_0003892796"
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBIOGpEdVZELTUwTWd5a3F3Qm90UDF5dXE3VDRHX2QwRlpLRlZlazcxQ2lKX3JSOEZSQTZwaVU2RWIwTm44dThZbUNJTTZfQ1dTMFNSYQ?oc=5",
-"t": "2026-12-02T16:06+09:00",
-"tok": [
-"07",
-"20",
-"48p",
-"732",
-"마감",
-"오른",
-"코스닥"
-],
-"m": 1,
-"g": "https://www.newsis.com/view/NISX20261202_0003892796"
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9PM1hicml3ZTJZUVFzelFDV0o3R0RoZ3piaU4xQUhHdk8zeGZWejFtYjZ2WjlESG9KV2NfNXhMVHNaeWtJRVhDSjdpMDFKZWtvNTBQOVlOTUpwc2xHbUhHMVNpZGx0a01JenRmSXhB?oc=5",
-"t": "2026-12-02T16:06+09:00",
-"tok": [
-"NH투자증권",
-"교보생명",
-"사업자",
-"우수",
-"퇴직연금",
-"하나은행"
-]
-},
-{
-"kind": "주목",
-"link": "https://view.asiae.co.kr/article/2026120215222887285",
-"t": "2026-12-02T16:06+09:00",
-"tok": [
-"4년",
-"고용부장관상",
-"연속",
-"우수",
-"퇴직연금사업자",
-"평가",
-"하나은행"
-]
-},
-{
-"kind": "주목",
-"link": "https://www.donga.com/news/Economy/article/all/20261202/135130770/1",
-"t": "2026-12-02T16:06+09:00",
-"tok": [
-"AI",
-"맞춤형",
-"상담",
-"서비스",
-"신한은행",
-"음성봇",
-"퇴직연금",
-"확대",
-"활용"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8ySWV4a0N5TU02VHpCc1NWOUVNVWUyOHI0ZjBXNVYtRTVqaXVsMVV1QlcxOC1XaG0wdjFVa0xpMGRjb3ZBdkNVMnlGRmNzeHFwTVE5Z0liRUotUTJfalJMZ2RmYVXSAWhBVV95cUxOaGgzLUlhX2xLOW4xam42S0w0U2hxR1hzQ0VVbjhhLW1jRTR0dkhYSEgzUmxPa0c1ZXZwNmtYRWYxTENWbHI5bG1lNlBQUWNNWTMyT0lzRFV1S0x5WlJzeVczM2syRkw4dw?oc=5",
-"t": "2026-12-02T16:06+09:00",
-"tok": [
-"63",
-"경찰",
-"급감",
-"보이스피싱",
-"집중단속으로",
-"피해액"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0ya0JibG9UX055dmFBNUhZZEFaalZUZzdKa21HUzFtYXl2MkpER2VxVzVmeDZ3XzJNd0labGtxMTByMkdvenpxMURnbkJvMkdCMjJ4Zy0tSm50bEZsZi1Id2VHcnB6eTVLLUhVWUJB?oc=5",
-"t": "2026-12-02T16:06+09:00",
-"tok": [
-"남부권",
-"당진시의회",
-"산업용",
-"수준",
-"적용",
-"전기요금",
-"지역",
-"촉구",
-"할인율"
-]
-},
-{
-"kind": "주목",
-"link": "https://www.mt.co.kr/industry/2026/12/02/2026120214183749362",
-"t": "2026-12-02T16:06+09:00",
-"tok": [
-"경제6단체",
-"법정",
-"위축",
-"일자리",
-"입법",
-"정년연장",
-"중단해야",
-"즉각",
-"청년"
-]
-},
 {
 "kind": "단독",
 "link": "https://www.mt.co.kr/society/2026/12/02/2026120210212516856",
@@ -10875,6 +10621,253 @@
 "죄송",
 "주사액에",
 "환자"
+]
+},
+{
+"kind": "단독",
+"link": "https://www.hankyung.com/article/202612101997i",
+"t": "2026-12-10T16:06+09:00",
+"tok": [
+"1차",
+"관세",
+"보전키로",
+"부품",
+"현대차그룹",
+"협력사"
+]
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5JNUlEQTRxblNQU2EyaWhid1g0ZjJ6NUN0U0NUbFFEVldoaHFSeVRNcWxSYkxjeUhHVEpEVEVVSnhhZThyb2hveWNvUWlNVk16R0JYUjV3NTNIWmV0Nk44VV9CSHN2ZXVWQWVHWg?oc=5",
+"t": "2026-12-10T16:06+09:00",
+"tok": [
+"2주째",
+"서울",
+"아파트",
+"하락"
+],
+"g": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5JNUlEQTRxblNQU2EyaWhid1g0ZjJ6NUN0U0NUbFFEVldoaHFSeVRNcWxSYkxjeUhHVEpEVEVVSnhhZThyb2hveWNvUWlNVk16R0JYUjV3NTNIWmV0Nk44VV9CSHN2ZXVWQWVHWg?oc=5"
+},
+{
+"kind": "단독",
+"link": "https://www.khan.co.kr/article/202612101501001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+"t": "2026-12-10T16:06+09:00",
+"tok": [
+"국회의원들",
+"대법원장",
+"반대",
+"밟아달라",
+"브레이크",
+"앞두고",
+"잇달아",
+"탄핵",
+"판사들",
+"표결"
+]
+},
+{
+"kind": "속보",
+"link": "https://www.newsis.com/view/NISX20261210_0003903966",
+"t": "2026-12-10T16:06+09:00",
+"tok": [
+"17",
+"47",
+"SK하닉",
+"마감",
+"삼성전자",
+"상승"
+],
+"g": "https://www.newsis.com/view/NISX20261210_0003903966"
+},
+{
+"kind": "속보",
+"link": "https://www.newsis.com/view/NISX20261210_0003903976",
+"t": "2026-12-10T16:06+09:00",
+"tok": [
+"1321",
+"2원",
+"3원",
+"달러",
+"마감",
+"오른",
+"환율"
+],
+"m": 1,
+"g": "https://www.newsis.com/view/NISX20261210_0003903976"
+},
+{
+"kind": "속보",
+"link": "https://www.newsis.com/view/NISX20261210_0003903965",
+"t": "2026-12-10T16:06+09:00",
+"tok": [
+"15포인트",
+"26",
+"733",
+"78",
+"마감",
+"오른",
+"코스닥"
+],
+"m": 1,
+"g": "https://www.newsis.com/view/NISX20261210_0003903976"
+},
+{
+"kind": "속보",
+"link": "https://www.newsis.com/view/NISX20261210_0003903964",
+"t": "2026-12-10T16:06+09:00",
+"tok": [
+"09",
+"21포인트",
+"5351",
+"71",
+"90",
+"마감",
+"오른",
+"코스피"
+],
+"m": 1,
+"g": "https://www.newsis.com/view/NISX20261210_0003903976"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObEg1OW5Zd19XTGRSTkxsbmhJajlQQWR3YUpacGxWRzkzVzktbUdZWklSTksycFU3bUdITzk5WFlTZnU2OHd4NWh6ZTczZnh4a2FmaEc0R0ZBbkpuQmxldnplNmQzTjljUUZOZURldzcwbFhsMlMtcFg0N3pqaUV0SA?oc=5",
+"t": "2026-12-10T16:06+09:00",
+"tok": [
+"5351선",
+"733선",
+"마감",
+"상승한",
+"오름폭",
+"줄여",
+"코스닥",
+"코스피"
+],
+"m": 1,
+"g": "https://www.newsis.com/view/NISX20261210_0003903976"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE41a3MxdGlVNnBhelZuODFuTzZCd0U5c0M2ZnJlSVZxMGwzTmRTZ1p4OVMtb1ZpWTB5dzNLUXFTb0JZaEZ0N0hmYW0xTHhuOGJFVTZ4WQ?oc=5",
+"t": "2026-12-10T16:06+09:00",
+"tok": [
+"15p",
+"26",
+"733",
+"78",
+"오른",
+"장마감",
+"코스닥"
+],
+"m": 1,
+"g": "https://www.newsis.com/view/NISX20261210_0003903976"
+},
+{
+"kind": "속보",
+"link": "https://www.chosun.com/economy/economy_general/2026/12/10/GBSGKMRUHAZTMNJQGRTGCZDGG4/",
+"t": "2026-12-10T16:06+09:00",
+"tok": [
+"1321",
+"2원",
+"3원",
+"달러",
+"오른",
+"환율"
+],
+"m": 1,
+"g": "https://www.newsis.com/view/NISX20261210_0003903976"
+},
+{
+"kind": "주목",
+"link": "https://www.mt.co.kr/stock/2026/12/10/2026121014400635625",
+"t": "2026-12-10T16:06+09:00",
+"tok": [
+"30조",
+"ELB",
+"담합",
+"빨간불",
+"연말",
+"자금조달",
+"조사",
+"증권사",
+"퇴직연금"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9BZjhxMlRqRC1xc3NHNFNpbEJsbDB4TlF1d2dSTU1ibWxYSG9uRGdCUllSTHJPemhXY19Oa2VzWWVWVHNDSkRMM05GUkRQc1A2SzlXZ2taSFBiVnZXMDdfdy0zeUNPYkR0Q0tNekJaYUZzQW5ObF8xcg?oc=5",
+"t": "2026-12-10T16:06+09:00",
+"tok": [
+"강세",
+"경계",
+"금리",
+"달러",
+"매파적",
+"약세",
+"엔화",
+"연준의",
+"이후",
+"인상",
+"트레이더들"
+]
+},
+{
+"kind": "주목",
+"link": "https://www.hani.co.kr/arti/economy/marketing/1291411.html",
+"t": "2026-12-10T16:06+09:00",
+"tok": [
+"20",
+"3천원으로",
+"내년",
+"도입",
+"분기배당",
+"이마트",
+"인상",
+"최저배당"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBUZVEzaGsyNzlma0J0UVRjOW1IQ3lhOTBqVVJKemV3ekVwZEtzZkVudlBEMWJOMFNKdmZNVUUzZE12UzFlOEpZSjhCY1pYM2NvM2VaU2xDNXh2UGFQd19TRVB2eFNiRnJs?oc=5",
+"t": "2026-12-10T16:06+09:00",
+"tok": [
+"강화",
+"공인중개사와",
+"부천시",
+"예방",
+"전세사기",
+"협력"
+]
+},
+{
+"kind": "크게",
+"link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5yaWJMa3BwT3A0MEhYeURRa3VSWVBCU19LUkhqejR1NzFDOGdWMks1VVA1X0lueGo0eUJodWR2WnF2blJEbFUzdTF6NFhGeHpVYnZyWDFB?oc=5",
+"t": "2026-12-10T16:06+09:00",
+"tok": [
+"337억",
+"388억",
+"내년",
+"달러",
+"바이오헬스",
+"수출",
+"전망"
+]
+},
+{
+"kind": "크게",
+"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008886668&plink=RSSLINK&cooper=RSSREADER",
+"t": "2026-12-10T16:06+09:00",
+"tok": [
+"10대",
+"20대",
+"긴급",
+"남성",
+"다리",
+"던져",
+"밑으로",
+"살인미수",
+"여성",
+"자막뉴스",
+"체포"
 ]
 }
 ]
