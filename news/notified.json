@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T18:06+09:00",
+"updated": "2026-12-10T18:46+09:00",
 "items": [
 {
 "kind": "단독",
@@ -10938,6 +10938,475 @@
 "연임",
 "인사",
 "추천"
+]
+},
+{
+"kind": "속보",
+"link": "https://www.yna.co.kr/view/AKR20261210173800001",
+"t": "2026-12-10T18:46+09:00",
+"tok": [
+"개의",
+"국회",
+"대법원장",
+"본회의",
+"조희대",
+"탄핵소추안",
+"표결"
+],
+"g": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5mQVNiNFVMTGdpZzk4enhhY3NTTFllMk1sNWF4WUNQRkxwYWJoNk12VVJSd1VNcEZ1SFV4UDd2UGZFSW1ISDJXQXI1Q3NUOS1qeC0tSFdZUXZvRG1hSjVVX2hDdEk4ajZVcVN1NElHVURrOE5IZXBQOdIBeEFVX3lxTFBiQjZtMUVsbGZsbGl3ckRneWo3ZkNDaEE3VTY4VS1sQTZ0SkNaUlRRQXJqajZybDJzRkJVMFhlRnNNZU9pZ1NBOWNEdGpaWDNfTFJBa3JxVThSNFJ5bzhmbFhHdTluTWZpSUlLbUN3aXJPeG5DOHBGbg?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://www.newsis.com/view/NISX20261210_0003903942",
+"t": "2026-12-10T18:46+09:00",
+"tok": [
+"국회",
+"대법원장",
+"돌입",
+"본회의",
+"상정",
+"조희대",
+"탄핵안",
+"표결"
+],
+"g": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5mQVNiNFVMTGdpZzk4enhhY3NTTFllMk1sNWF4WUNQRkxwYWJoNk12VVJSd1VNcEZ1SFV4UDd2UGZFSW1ISDJXQXI1Q3NUOS1qeC0tSFdZUXZvRG1hSjVVX2hDdEk4ajZVcVN1NElHVURrOE5IZXBQOdIBeEFVX3lxTFBiQjZtMUVsbGZsbGl3ckRneWo3ZkNDaEE3VTY4VS1sQTZ0SkNaUlRRQXJqajZybDJzRkJVMFhlRnNNZU9pZ1NBOWNEdGpaWDNfTFJBa3JxVThSNFJ5bzhmbFhHdTluTWZpSUlLbUN3aXJPeG5DOHBGbg?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://www.mt.co.kr/politics/2026/12/10/2026121017230379976",
+"t": "2026-12-10T18:46+09:00",
+"tok": [
+"국회",
+"대법원장",
+"상정",
+"잠시",
+"조희대",
+"탄핵안",
+"표결"
+],
+"g": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5mQVNiNFVMTGdpZzk4enhhY3NTTFllMk1sNWF4WUNQRkxwYWJoNk12VVJSd1VNcEZ1SFV4UDd2UGZFSW1ISDJXQXI1Q3NUOS1qeC0tSFdZUXZvRG1hSjVVX2hDdEk4ajZVcVN1NElHVURrOE5IZXBQOdIBeEFVX3lxTFBiQjZtMUVsbGZsbGl3ckRneWo3ZkNDaEE3VTY4VS1sQTZ0SkNaUlRRQXJqajZybDJzRkJVMFhlRnNNZU9pZ1NBOWNEdGpaWDNfTFJBa3JxVThSNFJ5bzhmbFhHdTluTWZpSUlLbUN3aXJPeG5DOHBGbg?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://view.asiae.co.kr/article/2026121017295514973",
+"t": "2026-12-10T18:46+09:00",
+"tok": [
+"국회",
+"대법원장",
+"돌입",
+"무기명투표",
+"본회의",
+"상정",
+"조희대",
+"탄핵소추안"
+],
+"g": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5mQVNiNFVMTGdpZzk4enhhY3NTTFllMk1sNWF4WUNQRkxwYWJoNk12VVJSd1VNcEZ1SFV4UDd2UGZFSW1ISDJXQXI1Q3NUOS1qeC0tSFdZUXZvRG1hSjVVX2hDdEk4ajZVcVN1NElHVURrOE5IZXBQOdIBeEFVX3lxTFBiQjZtMUVsbGZsbGl3ckRneWo3ZkNDaEE3VTY4VS1sQTZ0SkNaUlRRQXJqajZybDJzRkJVMFhlRnNNZU9pZ1NBOWNEdGpaWDNfTFJBa3JxVThSNFJ5bzhmbFhHdTluTWZpSUlLbUN3aXJPeG5DOHBGbg?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://www.newsis.com/view/NISX20261210_0003904340",
+"t": "2026-12-10T18:46+09:00",
+"tok": [
+"개표",
+"국회",
+"대법원장",
+"시작",
+"조희대",
+"종료",
+"탄핵안",
+"투표"
+],
+"g": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5mQVNiNFVMTGdpZzk4enhhY3NTTFllMk1sNWF4WUNQRkxwYWJoNk12VVJSd1VNcEZ1SFV4UDd2UGZFSW1ISDJXQXI1Q3NUOS1qeC0tSFdZUXZvRG1hSjVVX2hDdEk4ajZVcVN1NElHVURrOE5IZXBQOdIBeEFVX3lxTFBiQjZtMUVsbGZsbGl3ckRneWo3ZkNDaEE3VTY4VS1sQTZ0SkNaUlRRQXJqajZybDJzRkJVMFhlRnNNZU9pZ1NBOWNEdGpaWDNfTFJBa3JxVThSNFJ5bzhmbFhHdTluTWZpSUlLbUN3aXJPeG5DOHBGbg?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://www.yna.co.kr/view/AKR20261210135700001",
+"t": "2026-12-10T18:46+09:00",
+"tok": [
+"대법원장",
+"조희대",
+"주도로",
+"직무정지",
+"처리",
+"탄핵소추안"
+],
+"g": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5mQVNiNFVMTGdpZzk4enhhY3NTTFllMk1sNWF4WUNQRkxwYWJoNk12VVJSd1VNcEZ1SFV4UDd2UGZFSW1ISDJXQXI1Q3NUOS1qeC0tSFdZUXZvRG1hSjVVX2hDdEk4ajZVcVN1NElHVURrOE5IZXBQOdIBeEFVX3lxTFBiQjZtMUVsbGZsbGl3ckRneWo3ZkNDaEE3VTY4VS1sQTZ0SkNaUlRRQXJqajZybDJzRkJVMFhlRnNNZU9pZ1NBOWNEdGpaWDNfTFJBa3JxVThSNFJ5bzhmbFhHdTluTWZpSUlLbUN3aXJPeG5DOHBGbg?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://www.yna.co.kr/view/AKR20261210135300001",
+"t": "2026-12-10T18:46+09:00",
+"tok": [
+"개시",
+"국회",
+"대법원장",
+"사상",
+"절차",
+"초유",
+"탄핵심판",
+"탄핵안",
+"통과"
+],
+"g": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5mQVNiNFVMTGdpZzk4enhhY3NTTFllMk1sNWF4WUNQRkxwYWJoNk12VVJSd1VNcEZ1SFV4UDd2UGZFSW1ISDJXQXI1Q3NUOS1qeC0tSFdZUXZvRG1hSjVVX2hDdEk4ajZVcVN1NElHVURrOE5IZXBQOdIBeEFVX3lxTFBiQjZtMUVsbGZsbGl3ckRneWo3ZkNDaEE3VTY4VS1sQTZ0SkNaUlRRQXJqajZybDJzRkJVMFhlRnNNZU9pZ1NBOWNEdGpaWDNfTFJBa3JxVThSNFJ5bzhmbFhHdTluTWZpSUlLbUN3aXJPeG5DOHBGbg?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://www.newsis.com/view/NISX20261210_0003904328",
+"t": "2026-12-10T18:46+09:00",
+"tok": [
+"국회",
+"대법원장",
+"본회의",
+"의결",
+"조희대",
+"탄핵소추안",
+"탄핵안",
+"통과",
+"헌정사"
+],
+"g": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5mQVNiNFVMTGdpZzk4enhhY3NTTFllMk1sNWF4WUNQRkxwYWJoNk12VVJSd1VNcEZ1SFV4UDd2UGZFSW1ISDJXQXI1Q3NUOS1qeC0tSFdZUXZvRG1hSjVVX2hDdEk4ajZVcVN1NElHVURrOE5IZXBQOdIBeEFVX3lxTFBiQjZtMUVsbGZsbGl3ckRneWo3ZkNDaEE3VTY4VS1sQTZ0SkNaUlRRQXJqajZybDJzRkJVMFhlRnNNZU9pZ1NBOWNEdGpaWDNfTFJBa3JxVThSNFJ5bzhmbFhHdTluTWZpSUlLbUN3aXJPeG5DOHBGbg?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://www.fnnews.com/news/202612101731152584",
+"t": "2026-12-10T18:46+09:00",
+"tok": [
+"국회",
+"대법원장",
+"본회의",
+"조희대",
+"탄핵소추안",
+"통과"
+],
+"g": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5mQVNiNFVMTGdpZzk4enhhY3NTTFllMk1sNWF4WUNQRkxwYWJoNk12VVJSd1VNcEZ1SFV4UDd2UGZFSW1ISDJXQXI1Q3NUOS1qeC0tSFdZUXZvRG1hSjVVX2hDdEk4ajZVcVN1NElHVURrOE5IZXBQOdIBeEFVX3lxTFBiQjZtMUVsbGZsbGl3ckRneWo3ZkNDaEE3VTY4VS1sQTZ0SkNaUlRRQXJqajZybDJzRkJVMFhlRnNNZU9pZ1NBOWNEdGpaWDNfTFJBa3JxVThSNFJ5bzhmbFhHdTluTWZpSUlLbUN3aXJPeG5DOHBGbg?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://www.donga.com/news/Politics/article/all/20261210/135178142/2",
+"t": "2026-12-10T18:46+09:00",
+"tok": [
+"가결",
+"대법원장",
+"조희대",
+"직무정지",
+"초유의",
+"탄핵안",
+"헌정사"
+],
+"g": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5mQVNiNFVMTGdpZzk4enhhY3NTTFllMk1sNWF4WUNQRkxwYWJoNk12VVJSd1VNcEZ1SFV4UDd2UGZFSW1ISDJXQXI1Q3NUOS1qeC0tSFdZUXZvRG1hSjVVX2hDdEk4ajZVcVN1NElHVURrOE5IZXBQOdIBeEFVX3lxTFBiQjZtMUVsbGZsbGl3ckRneWo3ZkNDaEE3VTY4VS1sQTZ0SkNaUlRRQXJqajZybDJzRkJVMFhlRnNNZU9pZ1NBOWNEdGpaWDNfTFJBa3JxVThSNFJ5bzhmbFhHdTluTWZpSUlLbUN3aXJPeG5DOHBGbg?oc=5"
+},
+{
+"kind": "단독",
+"link": "https://www.hankyung.com/article/2026121026801",
+"t": "2026-12-10T18:46+09:00",
+"tok": [
+"2조",
+"HD현대",
+"국산",
+"규모",
+"수출",
+"잠수함",
+"초읽기",
+"페루에"
+]
+},
+{
+"kind": "속보",
+"link": "https://view.asiae.co.kr/article/2026121018024779485",
+"t": "2026-12-10T18:46+09:00",
+"tok": [
+"대법원장",
+"사상",
+"조희대",
+"초유",
+"탄핵심판",
+"탄핵안",
+"통과",
+"현실화"
+],
+"g": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5mQVNiNFVMTGdpZzk4enhhY3NTTFllMk1sNWF4WUNQRkxwYWJoNk12VVJSd1VNcEZ1SFV4UDd2UGZFSW1ISDJXQXI1Q3NUOS1qeC0tSFdZUXZvRG1hSjVVX2hDdEk4ajZVcVN1NElHVURrOE5IZXBQOdIBeEFVX3lxTFBiQjZtMUVsbGZsbGl3ckRneWo3ZkNDaEE3VTY4VS1sQTZ0SkNaUlRRQXJqajZybDJzRkJVMFhlRnNNZU9pZ1NBOWNEdGpaWDNfTFJBa3JxVThSNFJ5bzhmbFhHdTluTWZpSUlLbUN3aXJPeG5DOHBGbg?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887526&plink=RSSLINK&cooper=RSSREADER",
+"t": "2026-12-10T18:46+09:00",
+"tok": [
+"개시",
+"국회",
+"대법원장",
+"사상",
+"절차",
+"조희대",
+"초유",
+"탄핵심판",
+"탄핵안",
+"통과"
+],
+"g": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5mQVNiNFVMTGdpZzk4enhhY3NTTFllMk1sNWF4WUNQRkxwYWJoNk12VVJSd1VNcEZ1SFV4UDd2UGZFSW1ISDJXQXI1Q3NUOS1qeC0tSFdZUXZvRG1hSjVVX2hDdEk4ajZVcVN1NElHVURrOE5IZXBQOdIBeEFVX3lxTFBiQjZtMUVsbGZsbGl3ckRneWo3ZkNDaEE3VTY4VS1sQTZ0SkNaUlRRQXJqajZybDJzRkJVMFhlRnNNZU9pZ1NBOWNEdGpaWDNfTFJBa3JxVThSNFJ5bzhmbFhHdTluTWZpSUlLbUN3aXJPeG5DOHBGbg?oc=5"
+},
+{
+"kind": "단독",
+"link": "https://www.hankyung.com/article/2026121026821",
+"t": "2026-12-10T18:46+09:00",
+"tok": [
+"대미관세",
+"보전",
+"뿌리",
+"산업",
+"생태계",
+"지켜야",
+"현대차그룹",
+"협력사"
+]
+},
+{
+"kind": "속보",
+"link": "https://www.newsis.com/view/NISX20261210_0003904360",
+"t": "2026-12-10T18:46+09:00",
+"tok": [
+"대국민",
+"대법원장",
+"발표",
+"입장",
+"잠시",
+"조희대"
+],
+"g": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5mQVNiNFVMTGdpZzk4enhhY3NTTFllMk1sNWF4WUNQRkxwYWJoNk12VVJSd1VNcEZ1SFV4UDd2UGZFSW1ISDJXQXI1Q3NUOS1qeC0tSFdZUXZvRG1hSjVVX2hDdEk4ajZVcVN1NElHVURrOE5IZXBQOdIBeEFVX3lxTFBiQjZtMUVsbGZsbGl3ckRneWo3ZkNDaEE3VTY4VS1sQTZ0SkNaUlRRQXJqajZybDJzRkJVMFhlRnNNZU9pZ1NBOWNEdGpaWDNfTFJBa3JxVThSNFJ5bzhmbFhHdTluTWZpSUlLbUN3aXJPeG5DOHBGbg?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://www.mt.co.kr/society/2026/12/10/2026121018290576982",
+"t": "2026-12-10T18:46+09:00",
+"tok": [
+"대법원장",
+"송구하다",
+"심려끼친",
+"조희대"
+],
+"g": "https://www.mt.co.kr/society/2026/12/10/2026121018290576982"
+},
+{
+"kind": "속보",
+"link": "https://www.mt.co.kr/society/2026/12/10/2026121018275832848",
+"t": "2026-12-10T18:46+09:00",
+"tok": [
+"대법원장",
+"대통령",
+"사건",
+"없다",
+"이재명",
+"재판",
+"절차",
+"조희대",
+"하자"
+],
+"g": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5mQVNiNFVMTGdpZzk4enhhY3NTTFllMk1sNWF4WUNQRkxwYWJoNk12VVJSd1VNcEZ1SFV4UDd2UGZFSW1ISDJXQXI1Q3NUOS1qeC0tSFdZUXZvRG1hSjVVX2hDdEk4ajZVcVN1NElHVURrOE5IZXBQOdIBeEFVX3lxTFBiQjZtMUVsbGZsbGl3ckRneWo3ZkNDaEE3VTY4VS1sQTZ0SkNaUlRRQXJqajZybDJzRkJVMFhlRnNNZU9pZ1NBOWNEdGpaWDNfTFJBa3JxVThSNFJ5bzhmbFhHdTluTWZpSUlLbUN3aXJPeG5DOHBGbg?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://www.mt.co.kr/society/2026/12/10/2026121018323728516",
+"t": "2026-12-10T18:46+09:00",
+"tok": [
+"당시",
+"대법원장",
+"비상계엄",
+"위법",
+"위헌",
+"조희대",
+"지적했다"
+],
+"g": "https://www.mt.co.kr/society/2026/12/10/2026121018323728516"
+},
+{
+"kind": "속보",
+"link": "https://www.mt.co.kr/society/2026/12/10/2026121018231465748",
+"t": "2026-12-10T18:46+09:00",
+"tok": [
+"대법관",
+"대법원장",
+"못한",
+"재제청",
+"조희대",
+"청와대와",
+"합의"
+],
+"g": "https://www.mt.co.kr/society/2026/12/10/2026121018231465748"
+},
+{
+"kind": "속보",
+"link": "https://www.mt.co.kr/society/2026/12/10/2026121018244376599",
+"t": "2026-12-10T18:46+09:00",
+"tok": [
+"격려금",
+"관행",
+"대법관",
+"대법원장",
+"따라",
+"법률",
+"아냐",
+"위반",
+"조희대",
+"지급",
+"헌법"
+],
+"g": "https://www.mt.co.kr/society/2026/12/10/2026121018231465748"
+},
+{
+"kind": "속보",
+"link": "https://view.asiae.co.kr/article/2026121018363504462",
+"t": "2026-12-10T18:46+09:00",
+"tok": [
+"대국민",
+"대법원",
+"대법원장",
+"발표",
+"입장",
+"조희대",
+"회견장서"
+],
+"g": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5mQVNiNFVMTGdpZzk4enhhY3NTTFllMk1sNWF4WUNQRkxwYWJoNk12VVJSd1VNcEZ1SFV4UDd2UGZFSW1ISDJXQXI1Q3NUOS1qeC0tSFdZUXZvRG1hSjVVX2hDdEk4ajZVcVN1NElHVURrOE5IZXBQOdIBeEFVX3lxTFBiQjZtMUVsbGZsbGl3ckRneWo3ZkNDaEE3VTY4VS1sQTZ0SkNaUlRRQXJqajZybDJzRkJVMFhlRnNNZU9pZ1NBOWNEdGpaWDNfTFJBa3JxVThSNFJ5bzhmbFhHdTluTWZpSUlLbUN3aXJPeG5DOHBGbg?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://www.mt.co.kr/society/2026/12/10/2026121018251097422",
+"t": "2026-12-10T18:46+09:00",
+"tok": [
+"기능",
+"대법원장",
+"사법부",
+"위축",
+"재판",
+"조희대",
+"차질",
+"탄핵으로"
+],
+"g": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5mQVNiNFVMTGdpZzk4enhhY3NTTFllMk1sNWF4WUNQRkxwYWJoNk12VVJSd1VNcEZ1SFV4UDd2UGZFSW1ISDJXQXI1Q3NUOS1qeC0tSFdZUXZvRG1hSjVVX2hDdEk4ajZVcVN1NElHVURrOE5IZXBQOdIBeEFVX3lxTFBiQjZtMUVsbGZsbGl3ckRneWo3ZkNDaEE3VTY4VS1sQTZ0SkNaUlRRQXJqajZybDJzRkJVMFhlRnNNZU9pZ1NBOWNEdGpaWDNfTFJBa3JxVThSNFJ5bzhmbFhHdTluTWZpSUlLbUN3aXJPeG5DOHBGbg?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://www.fnnews.com/news/202612101838125092",
+"t": "2026-12-10T18:46+09:00",
+"tok": [
+"끼쳐드린",
+"대법원장",
+"송구",
+"심려",
+"인해",
+"저로",
+"조희대"
+],
+"g": "https://www.fnnews.com/news/202612101838125092"
+},
+{
+"kind": "속보",
+"link": "https://www.fnnews.com/news/202612101838116672",
+"t": "2026-12-10T18:46+09:00",
+"tok": [
+"간부회의서",
+"대법원장",
+"불기소",
+"비상계엄",
+"수사에서",
+"응하지",
+"일체",
+"지시",
+"특검"
+],
+"g": "https://www.mt.co.kr/society/2026/12/10/2026121018323728516"
+},
+{
+"kind": "속보",
+"link": "https://www.fnnews.com/news/202612101839301330",
+"t": "2026-12-10T18:46+09:00",
+"tok": [
+"대법원장",
+"독립",
+"사법권",
+"재판",
+"절차",
+"지적",
+"침해",
+"탄핵사유"
+],
+"g": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5mQVNiNFVMTGdpZzk4enhhY3NTTFllMk1sNWF4WUNQRkxwYWJoNk12VVJSd1VNcEZ1SFV4UDd2UGZFSW1ISDJXQXI1Q3NUOS1qeC0tSFdZUXZvRG1hSjVVX2hDdEk4ajZVcVN1NElHVURrOE5IZXBQOdIBeEFVX3lxTFBiQjZtMUVsbGZsbGl3ckRneWo3ZkNDaEE3VTY4VS1sQTZ0SkNaUlRRQXJqajZybDJzRkJVMFhlRnNNZU9pZ1NBOWNEdGpaWDNfTFJBa3JxVThSNFJ5bzhmbFhHdTluTWZpSUlLbUN3aXJPeG5DOHBGbg?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://www.newsis.com/view/NISX20261210_0003904404",
+"t": "2026-12-10T18:46+09:00",
+"tok": [
+"공관서",
+"대법원서",
+"받을",
+"송달",
+"조희대",
+"탄핵소추의결서",
+"퇴청"
+],
+"g": "https://www.newsis.com/view/NISX20261210_0003904404"
+},
+{
+"kind": "속보",
+"link": "https://www.newsis.com/view/NISX20261210_0003904402",
+"t": "2026-12-10T18:46+09:00",
+"tok": [
+"가결에",
+"고유권한",
+"대법원장",
+"절차",
+"존중",
+"탄핵안",
+"행사",
+"헌법기관",
+"헌법적"
+],
+"g": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5mQVNiNFVMTGdpZzk4enhhY3NTTFllMk1sNWF4WUNQRkxwYWJoNk12VVJSd1VNcEZ1SFV4UDd2UGZFSW1ISDJXQXI1Q3NUOS1qeC0tSFdZUXZvRG1hSjVVX2hDdEk4ajZVcVN1NElHVURrOE5IZXBQOdIBeEFVX3lxTFBiQjZtMUVsbGZsbGl3ckRneWo3ZkNDaEE3VTY4VS1sQTZ0SkNaUlRRQXJqajZybDJzRkJVMFhlRnNNZU9pZ1NBOWNEdGpaWDNfTFJBa3JxVThSNFJ5bzhmbFhHdTluTWZpSUlLbUN3aXJPeG5DOHBGbg?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://www.fnnews.com/news/202612101841552575",
+"t": "2026-12-10T18:46+09:00",
+"tok": [
+"대법원장",
+"의결에",
+"절차",
+"조희대",
+"존중",
+"청와대",
+"탄핵안",
+"헌법적"
+],
+"g": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5mQVNiNFVMTGdpZzk4enhhY3NTTFllMk1sNWF4WUNQRkxwYWJoNk12VVJSd1VNcEZ1SFV4UDd2UGZFSW1ISDJXQXI1Q3NUOS1qeC0tSFdZUXZvRG1hSjVVX2hDdEk4ajZVcVN1NElHVURrOE5IZXBQOdIBeEFVX3lxTFBiQjZtMUVsbGZsbGl3ckRneWo3ZkNDaEE3VTY4VS1sQTZ0SkNaUlRRQXJqajZybDJzRkJVMFhlRnNNZU9pZ1NBOWNEdGpaWDNfTFJBa3JxVThSNFJ5bzhmbFhHdTluTWZpSUlLbUN3aXJPeG5DOHBGbg?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://www.hani.co.kr/arti/society/society_general/1291466.html",
+"t": "2026-12-10T18:46+09:00",
+"tok": [
+"각계",
+"대법원장",
+"우려에도",
+"유감",
+"의결",
+"조희대",
+"탄핵"
+],
+"g": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5mQVNiNFVMTGdpZzk4enhhY3NTTFllMk1sNWF4WUNQRkxwYWJoNk12VVJSd1VNcEZ1SFV4UDd2UGZFSW1ISDJXQXI1Q3NUOS1qeC0tSFdZUXZvRG1hSjVVX2hDdEk4ajZVcVN1NElHVURrOE5IZXBQOdIBeEFVX3lxTFBiQjZtMUVsbGZsbGl3ckRneWo3ZkNDaEE3VTY4VS1sQTZ0SkNaUlRRQXJqajZybDJzRkJVMFhlRnNNZU9pZ1NBOWNEdGpaWDNfTFJBa3JxVThSNFJ5bzhmbFhHdTluTWZpSUlLbUN3aXJPeG5DOHBGbg?oc=5"
+},
+{
+"kind": "크게",
+"link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5jb1NPOFpvS1BSbFNzdTNxZzZlRXBlVG01b0hXUFFYMmE4ZjY0YUJWTzVqNV9SSndBOGlJVzRhLXRXa3hoMVR1Y09yT3luU0lOTU40a2J6Tk05NFVCeVRlbjJkOWNfSEdZa201Q1N4LVlBM3l2UEFrY9IBeEFVX3lxTFA2YlJYNUw1YkpwUGktQjRaYTdRaW1GdXFWUXhVdVhQNUE5alJEdU1vUG1zQkhpUUJSOEVwOGFsSmZqWDdTOFprMzM4ZGppWmVfZXVwVC1ReXBMVHo4MVhEdmFWQUpNZmpCQTJfYW0xY1lkT2R4dy02Rg?oc=5",
+"t": "2026-12-10T18:46+09:00",
+"tok": [
+"동해로",
+"미상",
+"발사",
+"발사체",
+"북한",
+"연속",
+"이틀",
+"탄도미사일이면",
+"합참"
 ]
 }
 ]
