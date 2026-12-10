@@ -1,87 +1,6 @@
 {
-"updated": "2026-12-10T12:06+09:00",
+"updated": "2026-12-10T13:06+09:00",
 "items": [
-{
-"kind": "gov",
-"link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791934",
-"t": "2026-12-02T13:06+09:00",
-"tok": [
-"서비스",
-"안내",
-"연말정산을",
-"이용",
-"일괄제공",
-"편리하게"
-]
-},
-{
-"kind": "단독",
-"link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1aNVU1bWszWDlpNFFoODdONGtEc0ZrZnJuOVdzTmVLX25lNnNQLTIzZENnTXA3a0swaThqaFIyRzM4aWVEamRtbTVvVVpQSWNxNGdsaGJuUGJOX2s?oc=5",
-"t": "2026-12-02T13:06+09:00",
-"tok": [
-"Club",
-"Global",
-"Money",
-"발부",
-"법무부",
-"소환장",
-"수사",
-"엔비디아에",
-"요청",
-"협조"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9OR1dScnZSVmxBTjZWLWdCWFk4dWNZV0NfM1VtRGcydnUwZExUNXY5SWd5anBkNDJnMnRtOWtpLUdOR2dodWhka0FYYzBGOXNMc2JsSl9SUlNqbFdGZDFnWVcwcWJJWkVG?oc=5",
-"t": "2026-12-02T13:06+09:00",
-"tok": [
-"공모전",
-"대상",
-"모바일신분증",
-"서비스",
-"안심계약",
-"예방",
-"전세사기",
-"행안부"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5hTXFESWhyTlFlRDdRZ0RGNVFIcWtDeFRXRFNfSm8zanZCNTV4RzV4MTdndl9XeGY1UTB1TDN3eFI3ODVIUHByM090VQ?oc=5",
-"t": "2026-12-02T13:06+09:00",
-"tok": [
-"14일까지",
-"1월",
-"간소화",
-"경제",
-"신청",
-"연말정산",
-"자동",
-"자료",
-"전달",
-"회사로"
-]
-},
-{
-"kind": "크게",
-"link": "https://www.newsis.com/view/NISX20261202_0003891883",
-"t": "2026-12-02T13:06+09:00",
-"tok": [
-"103",
-"5차",
-"60",
-"6조원",
-"계획",
-"규모",
-"당정",
-"반영",
-"비수도권",
-"사업",
-"철도망",
-"확정"
-]
-},
 {
 "kind": "gov",
 "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791960",
@@ -10865,6 +10784,84 @@
 "코스피",
 "탈환",
 "훈풍에"
+]
+},
+{
+"kind": "gov",
+"link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793148",
+"t": "2026-12-10T13:06+09:00",
+"tok": [
+"가로막는",
+"나선다",
+"비관세장벽",
+"수출",
+"정부",
+"푸드",
+"해소에"
+]
+},
+{
+"kind": "단독",
+"link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xNVV1UlcxeFRndUxjelRTZWtjTUIzUllmcTVIRW81cXctMy1mVF81eW5PZUh1RDJLVm92OHVpWU9TSjRDblFpZ3lWQm80UVZUYV9YV3ZXRGd1RUk?oc=5",
+"t": "2026-12-10T13:06+09:00",
+"tok": [
+"근거",
+"내년",
+"도매가격",
+"마련",
+"재점화",
+"전기요금제",
+"지역별",
+"차등화"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5PNkhnbWg2RWhUV2NGOGs0QksyVW8zMmFrYnpld3l5UGJYQ043cjFpOC1aU0Y4cU5fbDl5WkFsX0djSlJHUy00T1dXMzZSamExaGNNSWNmZXg3dlliQ1FqUkFFUG5FdkVlNjYzU3hkQ3Q?oc=5",
+"t": "2026-12-10T13:06+09:00",
+"tok": [
+"CPI",
+"금값",
+"금리",
+"시사",
+"연준",
+"인상",
+"주목",
+"추가",
+"투자자들",
+"혼조"
+]
+},
+{
+"kind": "주목",
+"link": "https://www.mt.co.kr/policy/2026/12/10/2026121011364150298",
+"t": "2026-12-10T13:06+09:00",
+"tok": [
+"못해",
+"반납",
+"사용",
+"송구",
+"수당",
+"육아휴직",
+"제대로",
+"필요하면",
+"하겠다",
+"한준호"
+]
+},
+{
+"kind": "크게",
+"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008886752&plink=RSSLINK&cooper=RSSREADER",
+"t": "2026-12-10T13:06+09:00",
+"tok": [
+"4시",
+"국회",
+"대법원장",
+"본회의",
+"오후",
+"조희대",
+"탄핵안",
+"표결"
 ]
 }
 ]
