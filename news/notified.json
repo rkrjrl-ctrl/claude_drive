@@ -1,62 +1,6 @@
 {
-"updated": "2026-12-10T23:06+09:00",
+"updated": "2026-12-11T00:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://www.newsis.com/view/NISX20261202_0003893347",
-"t": "2026-12-03T00:06+09:00",
-"tok": [
-"AI주",
-"뉴욕증시",
-"약세",
-"여파에",
-"의회",
-"젠슨",
-"증언",
-"출발",
-"혼조"
-],
-"m": 1,
-"g": "https://www.newsis.com/view/NISX20261202_0003893347"
-},
-{
-"kind": "속보",
-"link": "https://www.fnnews.com/news/202612022312455618",
-"t": "2026-12-03T00:06+09:00",
-"tok": [
-"1조",
-"5조",
-"825조",
-"감축",
-"국채",
-"내년도",
-"본회의",
-"예산",
-"정부안보다",
-"증액",
-"추가",
-"통과"
-],
-"g": "https://www.newsis.com/view/NISX20261202_0003893291"
-},
-{
-"kind": "속보",
-"link": "https://www.hani.co.kr/arti/politics/politics_general/1290278.html",
-"t": "2026-12-03T00:06+09:00",
-"tok": [
-"10",
-"5조",
-"8조",
-"국채",
-"늘려",
-"미래기금",
-"상환",
-"여야",
-"절충",
-"지방교부세"
-],
-"g": "https://www.newsis.com/view/NISX20261202_0003893291"
-},
 {
 "kind": "속보",
 "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9fY09va042Q0NBOE5fSU00Rmp6R1FPWUdWT3FuNUpXQ0FhbDdLRFd1ZThKN2JkNVdMT3l3RkVLdFNveVFrVHVpRGVyVTZ1Q1VIMzJoMC1JUF9CNUdZVVpEd0lQWndqZUxI?oc=5",
@@ -11262,6 +11206,56 @@
 "예상치",
 "일치",
 "전년"
+],
+"g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfNnBDQnQtQTVEcHZqazdmdXR3WEpIbWkyWmVNRkFUU0NrRU1zNS0wX2pwT0V3LUp0RzAxZ0NOTWVzbkNWc3JTNkFOQ1BpdFpsc2lPRGZTd1V2dkZPMlRNYzE4dE9kQXU4?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOREZJM3M4QkhwUDRUMGVSU0RzN3lHcjdJV29PLXlqOFFYa3Z6TUxDcFJ0WXYwcnF1bTRxVTBNREM0alZSYkt1TTNGU2Jfa3o5cmlhV3BWZmpCNEhjdGY1TGNsclRPYzQxOXM0elhuWDBoOXcwNHR2MjBIWXhXXzA2UA?oc=5",
+"t": "2026-12-11T00:06+09:00",
+"tok": [
+"11월",
+"CPI",
+"근원",
+"넉달",
+"만에",
+"전년",
+"전월",
+"최저"
+],
+"g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfNnBDQnQtQTVEcHZqazdmdXR3WEpIbWkyWmVNRkFUU0NrRU1zNS0wX2pwT0V3LUp0RzAxZ0NOTWVzbkNWc3JTNkFOQ1BpdFpsc2lPRGZTd1V2dkZPMlRNYzE4dE9kQXU4?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://www.newsis.com/view/NISX20261210_0003904556",
+"t": "2026-12-11T00:06+09:00",
+"tok": [
+"금리",
+"뉴욕증시",
+"우려",
+"인상",
+"인플레",
+"추가",
+"출발",
+"하락"
+],
+"m": 1,
+"g": "https://www.newsis.com/view/NISX20261210_0003904556"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5EX0toLVoxR3NvZ19KYmc2Mk1kSW5GY1BZTjVHaXFTNWc3dW5aRXhLTy1zVjNHa2xZeERWTVNkQWpUMXRsaXJCWEhnc2pTVDZKRzQxZ294dWZSNDlBUzV2ajQ1YzNiTXlI?oc=5",
+"t": "2026-12-11T00:06+09:00",
+"tok": [
+"11월",
+"CPI",
+"강세",
+"마이크론",
+"미국",
+"방향성은",
+"브로드컴",
+"상승",
+"증시"
 ],
 "g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfNnBDQnQtQTVEcHZqazdmdXR3WEpIbWkyWmVNRkFUU0NrRU1zNS0wX2pwT0V3LUp0RzAxZ0NOTWVzbkNWc3JTNkFOQ1BpdFpsc2lPRGZTd1V2dkZPMlRNYzE4dE9kQXU4?oc=5"
 }
