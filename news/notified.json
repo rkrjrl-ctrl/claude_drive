@@ -1,39 +1,6 @@
 {
-"updated": "2026-12-11T05:06+09:00",
+"updated": "2026-12-11T06:06+09:00",
 "items": [
-{
-"kind": "단독",
-"link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE15czJSc3libUF1VGkzMlp0enhPYll1RzYxcnl3WF9PbXUtWDdNRTRyU0xmY0NqT25pZXpKcUF3YVA3VG5NWW1NcUdueEpmQ2lZS0tNTmp3?oc=5",
-"t": "2026-12-03T06:06+09:00",
-"tok": [
-"3곳",
-"국립대병원",
-"미달",
-"신설",
-"우려",
-"의대",
-"의사",
-"인력난",
-"절반",
-"충원"
-]
-},
-{
-"kind": "단독",
-"link": "https://www.khan.co.kr/article/202612030600021/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
-"t": "2026-12-03T06:06+09:00",
-"tok": [
-"공급",
-"구룡마을",
-"대상",
-"법원",
-"분양권",
-"비주택",
-"아냐",
-"판결",
-"판잣집은"
-]
-},
 {
 "kind": "속보",
 "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9XYVRHRU94X1VqTDE4dVExVVBhaG04Mld0bko0akpNSWVnQlFzMzVabXgwaDkwY1d5TkZjU19TZ3poSUVJekNJX3V0OGYzSUYtaUpncVJxc0s5ZTJYbEhmSXdhQlFOdUk?oc=5",
@@ -11250,6 +11217,54 @@
 "탄핵",
 "특별보고관",
 "판결"
+]
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE84cnVtVEE3LTZMMzBLTkRYTnl2U190dVV3dUd6R0pXZTJUWGJsT3I2elRCZmp6YjQzRWllVWFXeUtCZTFHZExIMjBTYUZTZUhSM1hqSThvbU95dEpISjl5WE1ablB4dGhGcm0zQ2tHOE95ZHpP?oc=5",
+"t": "2026-12-11T06:06+09:00",
+"tok": [
+"12",
+"WTI",
+"국제유가",
+"혼조"
+],
+"g": "https://news.google.com/rss/articles/CBMidEFVX3lxTE84cnVtVEE3LTZMMzBLTkRYTnl2U190dVV3dUd6R0pXZTJUWGJsT3I2elRCZmp6YjQzRWllVWFXeUtCZTFHZExIMjBTYUZTZUhSM1hqSThvbU95dEpISjl5WE1ablB4dGhGcm0zQ2tHOE95ZHpP?oc=5"
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5GdlNOMHRYSm55SEYyS3RsMmE2d3dLa2FJd21HdUtGbnhXWG1vZkxWTTFNT2VPNDhRT093RGhuSUFrN1pKRVZPVjNpUnZ0TS1p?oc=5",
+"t": "2026-12-11T06:06+09:00",
+"tok": [
+"2조3000억달러",
+"금리",
+"손실",
+"연준",
+"인하",
+"증시",
+"촉구",
+"탓에",
+"트럼프"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBwS0cyUXlsUWtyeUdNVWd1Qk5sR2llWGRYZnp5VVpXOUtwSFo1OU4zdmVKcWJYdDg5NDFLdzdxd3k5RUdUTmRIbGZ6UlU1a2M1c3RRREJVVmdHVzgyaGtkdTdrZFY4Ullyd1RkYW0zYmtaZlF6?oc=5",
+"t": "2026-12-11T06:06+09:00",
+"tok": [
+"14억원",
+"1주택자",
+"2027",
+"공제",
+"다주택자",
+"달라지는",
+"부동산",
+"세제",
+"실거주",
+"양도세",
+"완화",
+"종부세",
+"중과"
 ]
 }
 ]
