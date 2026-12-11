@@ -1,50 +1,6 @@
 {
-"updated": "2026-12-11T09:06+09:00",
+"updated": "2026-12-11T10:06+09:00",
 "items": [
-{
-"kind": "단독",
-"link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE93Y2poMG00RHhfWHBsTTZkc0JnbDBXeDlJcFpyVFVaRTlUWXlVWTYzdkdqRldKejhiSEEtd19qRkVxRGZtOWhsQktFUzR0VTdqVklnbjQxV0ltYm5nbDRGdXlPQQ?oc=5",
-"t": "2026-12-03T10:06+09:00",
-"tok": [
-"BNB체인",
-"BPN과",
-"스테이블코인",
-"우리은행",
-"착수",
-"테스트",
-"해외송금",
-"협력"
-]
-},
-{
-"kind": "주목",
-"link": "https://www.edaily.co.kr/News/Read?newsId=02328806645674912",
-"t": "2026-12-03T10:06+09:00",
-"tok": [
-"21억원",
-"96명에",
-"국민연금",
-"성과급",
-"얼마길래",
-"연내",
-"지급",
-"직원"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBaUnpUWkxTb3B6bXJDVDVfRklyakl1aEs4Z0lBYTE0endLcTBZUkg1RE1BOHhWYU1vWXZFVFQxWTM0akJPZkNJQ2I5b0s4Rnh2cEpFX2g5TkNsdmdRSFBfOFRETGtyYURWNm5kOA?oc=5",
-"t": "2026-12-03T10:06+09:00",
-"tok": [
-"건강보험",
-"급여",
-"레질리아",
-"사피엔",
-"에드워즈라이프사이언시스코리아",
-"울트라",
-"적용"
-]
-},
 {
 "kind": "단독",
 "link": "https://view.asiae.co.kr/article/2026120309215344453",
@@ -11187,6 +11143,294 @@
 ],
 "m": 1,
 "g": "https://www.newsis.com/view/NISX20261211_0003904813"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ST05OU0RnZGVQa2l5Sk5hMzViOWxkZTdrM1RHNkxuOTl5WEJqb0FVZE1KdTZtcnAyYk5iUjFXbzlvRGx2LXFTcDVxOENmaU01X0NleVBiOG9SeHhIeFh3SFJpN0Z0NFVV?oc=5",
+"t": "2026-12-11T10:06+09:00",
+"tok": [
+"148",
+"57대",
+"933",
+"경쟁률",
+"기관",
+"상장",
+"엔키화이트햇",
+"주가",
+"코스닥"
+],
+"g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ST05OU0RnZGVQa2l5Sk5hMzViOWxkZTdrM1RHNkxuOTl5WEJqb0FVZE1KdTZtcnAyYk5iUjFXbzlvRGx2LXFTcDVxOENmaU01X0NleVBiOG9SeHhIeFh3SFJpN0Z0NFVV?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://www.yna.co.kr/view/AKR20261211037800008",
+"t": "2026-12-11T10:06+09:00",
+"tok": [
+"급락에",
+"매도",
+"발동",
+"사이드카",
+"코스피"
+],
+"m": 1,
+"g": "https://www.yna.co.kr/view/AKR20261211037800008"
+},
+{
+"kind": "속보",
+"link": "https://www.mt.co.kr/stock/2026/12/11/2026121109090189625",
+"t": "2026-12-11T10:06+09:00",
+"tok": [
+"35번째",
+"급락에",
+"매도",
+"발동",
+"사이드카",
+"코스피"
+],
+"m": 1,
+"g": "https://www.yna.co.kr/view/AKR20261211037800008"
+},
+{
+"kind": "속보",
+"link": "https://www.fnnews.com/news/202612110908482530",
+"t": "2026-12-11T10:06+09:00",
+"tok": [
+"과대",
+"급락",
+"낙폭",
+"매도",
+"발동",
+"사이드카",
+"여파",
+"증시",
+"코스피"
+],
+"m": 1,
+"g": "https://www.yna.co.kr/view/AKR20261211037800008"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9pUkFiT1hhT19uWEdfcW81NmctTWl0Vl85bDNtekQtc1hUcm1jX2phczdFT2h3cEl2UlRkaHZ4U3Z1Z3NMWWswUnhfaG0xRUhpRkNCTUhqdWZpOVNrTDFsR0o0VGx0LUpGTGdQdDFn?oc=5",
+"t": "2026-12-11T10:06+09:00",
+"tok": [
+"SK하이닉스",
+"급락에",
+"동반",
+"매도",
+"사이드카",
+"삼성전자",
+"코스피"
+],
+"g": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9pUkFiT1hhT19uWEdfcW81NmctTWl0Vl85bDNtekQtc1hUcm1jX2phczdFT2h3cEl2UlRkaHZ4U3Z1Z3NMWWswUnhfaG0xRUhpRkNCTUhqdWZpOVNrTDFsR0o0VGx0LUpGTGdQdDFn?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://www.mt.co.kr/economy/2026/12/11/2026121108335195901",
+"t": "2026-12-11T10:06+09:00",
+"tok": [
+"10일",
+"12월",
+"243",
+"377억달러",
+"반도체",
+"수출"
+],
+"g": "https://www.mt.co.kr/economy/2026/12/11/2026121108335195901"
+},
+{
+"kind": "속보",
+"link": "https://view.asiae.co.kr/article/2026121109290158172",
+"t": "2026-12-11T10:06+09:00",
+"tok": [
+"10일",
+"12월",
+"377억달러",
+"83",
+"수출",
+"전년"
+],
+"g": "https://www.mt.co.kr/economy/2026/12/11/2026121108335195901"
+},
+{
+"kind": "속보",
+"link": "https://view.asiae.co.kr/article/2026121109305569820",
+"t": "2026-12-11T10:06+09:00",
+"tok": [
+"1조895억달러",
+"65",
+"누적수출",
+"전년"
+],
+"g": "https://www.mt.co.kr/economy/2026/12/11/2026121108335195901"
+},
+{
+"kind": "속보",
+"link": "https://biz.chosun.com/policy/policy_sub/2026/12/11/VJNZ45ERLRASHJ73MBQ4NHE5OY/",
+"t": "2026-12-11T10:06+09:00",
+"tok": [
+"10일",
+"12월",
+"244",
+"377억달러",
+"급증",
+"반도체",
+"수출"
+],
+"g": "https://www.mt.co.kr/economy/2026/12/11/2026121108335195901"
+},
+{
+"kind": "속보",
+"link": "https://www.yonhapnewstv.co.kr/news/AKR20261211094144HJV",
+"t": "2026-12-11T10:06+09:00",
+"tok": [
+"10일",
+"12월",
+"377억",
+"83",
+"달러",
+"수출",
+"일평균",
+"증가"
+],
+"g": "https://www.mt.co.kr/economy/2026/12/11/2026121108335195901"
+},
+{
+"kind": "속보",
+"link": "https://www.fnnews.com/news/202612110941550079",
+"t": "2026-12-11T10:06+09:00",
+"tok": [
+"10일",
+"12월",
+"377억달러",
+"83",
+"늘어",
+"수출"
+],
+"g": "https://www.mt.co.kr/economy/2026/12/11/2026121108335195901"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5SaVpDZktXcmhBOGtaZldQZndRT2hHVkhJbGZTVld4RjdlZ0E0SEFOeWFUOUd5S3hIREpLNmVZZ1Z6b3Y3SGxrSGlOOVNxTTF0bS00czZkSGMzTmty?oc=5",
+"t": "2026-12-11T10:06+09:00",
+"tok": [
+"10일",
+"12월",
+"243",
+"377억달러",
+"반도체",
+"수출",
+"역대",
+"최대"
+],
+"g": "https://www.mt.co.kr/economy/2026/12/11/2026121108335195901"
+},
+{
+"kind": "속보",
+"link": "https://www.sedaily.com/article/20125504",
+"t": "2026-12-11T10:06+09:00",
+"tok": [
+"12월",
+"181억",
+"377억",
+"달러",
+"반도체도",
+"수출",
+"신기록",
+"역대",
+"최대"
+],
+"g": "https://www.mt.co.kr/economy/2026/12/11/2026121108335195901"
+},
+{
+"kind": "속보",
+"link": "https://www.hani.co.kr/arti/economy/economy_general/1291550.html",
+"t": "2026-12-11T10:06+09:00",
+"tok": [
+"5100대",
+"7분",
+"AI",
+"개장",
+"만에",
+"매도",
+"사이드카",
+"우려에",
+"자금난",
+"코스피"
+],
+"m": 1,
+"g": "https://www.yna.co.kr/view/AKR20261211037800008"
+},
+{
+"kind": "주목",
+"link": "https://view.asiae.co.kr/article/2026121109541838530",
+"t": "2026-12-11T10:06+09:00",
+"tok": [
+"ETF",
+"NH농협은행",
+"당일매매",
+"서비스",
+"시작",
+"퇴직연금"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5yRmNTanRCakw0QWJ3UlFoQVFyak0yRC1qUVJPRm1kWWZuZGJZb3dTVHdObEJJNVBxcVZ2VGpVMDd5d3dvOVN5cG1ELUdmbkpoTUhSU0F3RWFINTNndDFibk4xbzNGcjM2?oc=5",
+"t": "2026-12-11T10:06+09:00",
+"tok": [
+"CPI",
+"금리",
+"급락에",
+"매도",
+"미국",
+"발동",
+"사이드카",
+"인상",
+"충격",
+"코스피"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9LbGhtMVVCbUhILXNYVGh1Um42WDZTT0VoVDB1VHRxUW9CVnMxQm1IQTcwM2tOTENyVnRwUm1qNTZtM1FHTUxCLTRHa2tKQQ?oc=5",
+"t": "2026-12-11T10:06+09:00",
+"tok": [
+"SK하이닉스",
+"급락해",
+"매도",
+"사이드카",
+"코스피",
+"하락"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBSVDRsS05LeTlmbkRNY3Rrc1VTVnhOVmdYczVjLWJ5c2Y2LWJvMmU2S180a0txdllpVXJucVZrSThaaHpWQ2t0OU5GdjZ3d0kzYngyclYxdUV5cEh6enlQX0lpUVJZLV9UdWpDdW9B?oc=5",
+"t": "2026-12-11T10:06+09:00",
+"tok": [
+"31",
+"82",
+"95",
+"SK하이닉스",
+"급락",
+"삼성전자",
+"와르르",
+"장초반",
+"코스피"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQTNCUjg2ZUpTQnVSVDVYMF9NT3lKLXdGdWZkWTBJVmdNZUlUZm9iUzFPZEZlYldmNzBQZ0RLWlJEVC1Wdm1tdWVTLUJ4Rm9laEVoUHpqb3puMDAtY0tYcTdOM25SMXhyRlBFZ1ZaTG1nQTI3M01oV0VoeDJUS0VGS29IUDk?oc=5",
+"t": "2026-12-11T10:06+09:00",
+"tok": [
+"ETF",
+"SK하이닉스",
+"돌파",
+"분배율",
+"삼성전자",
+"특별배당에"
+]
 }
 ]
 }
