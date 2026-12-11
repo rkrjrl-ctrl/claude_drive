@@ -1,59 +1,6 @@
 {
-"updated": "2026-12-12T00:06+09:00",
+"updated": "2026-12-12T01:07+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://www.newsis.com/view/NISX20261203_0003895225",
-"t": "2026-12-04T01:06+09:00",
-"tok": [
-"기술",
-"뉴욕증시",
-"다우",
-"보안",
-"암호",
-"약세",
-"엔비디아",
-"우려에",
-"출발",
-"하락"
-],
-"m": 1,
-"g": "https://www.newsis.com/view/NISX20261203_0003895225"
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1od09rY2xmS1QzbUhjalJWV0l4dUp5b1N4eXhGSTl0dW5jalN5SXBnbEpRZEg3cVpGVkJxXzA3ZlhWYUhVRHlrb2NVTUxscHcxTFpWbjd6ODltQW1PV05rWWpYWUt6LWtk?oc=5",
-"t": "2026-12-04T01:06+09:00",
-"tok": [
-"459포인트",
-"뉴욕증시",
-"다우",
-"러셀2000도",
-"미국",
-"밀려",
-"약세",
-"일제히",
-"하락"
-],
-"m": 1,
-"g": "https://www.newsis.com/view/NISX20261203_0003895225"
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBId3ZLNnFjaVV2NVNCX3A2Sk14NHg1MFNCOEo5UW5UZ2lXc0dTQ0NuT0d0SzBkRDBsTmdPazVsaHhrWVJjMEVEUEdVN0JHSktlLUVQVG9GTkNWZ0FyN2czM1N1bjZHZ2ot?oc=5",
-"t": "2026-12-04T01:06+09:00",
-"tok": [
-"15",
-"739달러",
-"급락",
-"돌파",
-"마이크론",
-"스트래티지",
-"엔비디아",
-"하락"
-],
-"g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBId3ZLNnFjaVV2NVNCX3A2Sk14NHg1MFNCOEo5UW5UZ2lXc0dTQ0NuT0d0SzBkRDBsTmdPazVsaHhrWVJjMEVEUEdVN0JHSktlLUVQVG9GTkNWZ0FyN2czM1N1bjZHZ2ot?oc=5"
-},
 {
 "kind": "주목",
 "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xejRlMHV5SUthUFpON3dRME8xWm9yaTNXamM5QWxrWkFWSnZLallOcnRLMHFDb1RBNmowUmk0VjRZa3lkc3k3ZTlWdG5pSXZSUUdUT2xhSHVTNmF1YU1lQTJpSHg4MVpGemFRSg?oc=5",
@@ -11531,6 +11478,42 @@
 ],
 "m": 1,
 "g": "https://www.newsis.com/view/NISX20261211_0003906183"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE10eGhnYkh0RWU3VVp5QlZVSTNNWHhpcjl0NWlJV010X1F5WXBlanNWTHhkZUxZNUY1bDlHLU56UzRYMVlpNTE0U3lGZWdCYVpNNzgxTkJudjRicVR5X25vVnRYQ2xiLWVq?oc=5",
+"t": "2026-12-12T01:07+09:00",
+"tok": [
+"P500",
+"나스닥",
+"뉴욕증시",
+"다우",
+"미국",
+"상승",
+"약세",
+"혼조세",
+"홀로"
+],
+"m": 1,
+"g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE10eGhnYkh0RWU3VVp5QlZVSTNNWHhpcjl0NWlJV010X1F5WXBlanNWTHhkZUxZNUY1bDlHLU56UzRYMVlpNTE0U3lGZWdCYVpNNzgxTkJudjRicVR5X25vVnRYQ2xiLWVq?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5hc01HMkI4NE0tMERuZ1lrMHNlWERiY292V2ZMTEFmbFd3NHdVNVBlb0ZyejZ6cHhsU1hVUzRMUE5FYU1JTXYzeGdUdWpfdDNmYXkzb21LaHpQYm82LVNsOC1NRGNVMzdN?oc=5",
+"t": "2026-12-12T01:07+09:00",
+"tok": [
+"뉴욕증시",
+"마이크론",
+"미국",
+"브로드컴",
+"상승",
+"엔비디아",
+"테슬라",
+"하락",
+"혼조세"
+],
+"m": 1,
+"g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE10eGhnYkh0RWU3VVp5QlZVSTNNWHhpcjl0NWlJV010X1F5WXBlanNWTHhkZUxZNUY1bDlHLU56UzRYMVlpNTE0U3lGZWdCYVpNNzgxTkJudjRicVR5X25vVnRYQ2xiLWVq?oc=5"
 }
 ]
 }
