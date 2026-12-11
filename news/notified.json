@@ -1,58 +1,6 @@
 {
-"updated": "2026-12-11T10:06+09:00",
+"updated": "2026-12-11T11:06+09:00",
 "items": [
-{
-"kind": "단독",
-"link": "https://view.asiae.co.kr/article/2026120309215344453",
-"t": "2026-12-03T11:06+09:00",
-"tok": [
-"Next",
-"Why",
-"공급망도",
-"긴급회의",
-"로봇",
-"반도체",
-"수출통제에",
-"이어",
-"정부",
-"흔든다"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA2aUtQVmFKTFhsSHZZVmVGdy12NjVPRnVPNUtJVmVQY2dVbXBWblFMNzRQR3lLNzZhaXYwX1dZcGM5c1hlelViTk90bEdVREpNWFJQRjBkVTRwQTF4b2RVaElkRjk5YmhiS2c?oc=5",
-"t": "2026-12-03T11:06+09:00",
-"tok": [
-"1위",
-"2026",
-"NH투자증권",
-"교보생명",
-"발표",
-"업권별",
-"퇴직연금사업자",
-"평가",
-"하나은행"
-]
-},
-{
-"kind": "주목",
-"link": "https://view.asiae.co.kr/article/2026120218030690375",
-"t": "2026-12-03T11:06+09:00",
-"tok": [
-"30억짜리",
-"35억원",
-"계약",
-"과태료",
-"국토부",
-"띄우기",
-"손질",
-"솜방망이",
-"아파트",
-"집값",
-"착수",
-"취소"
-]
-},
 {
 "kind": "gov",
 "link": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250314&menuNo=200218&pageIndex=1",
@@ -11430,6 +11378,51 @@
 "분배율",
 "삼성전자",
 "특별배당에"
+]
+},
+{
+"kind": "속보",
+"link": "https://www.hankyung.com/article/2026121137637",
+"t": "2026-12-11T11:06+09:00",
+"tok": [
+"10일",
+"12월",
+"377억달러",
+"83",
+"늘어",
+"수출",
+"일평균"
+],
+"g": "https://www.mt.co.kr/economy/2026/12/11/2026121108335195901"
+},
+{
+"kind": "단독",
+"link": "https://view.asiae.co.kr/article/2026120917001858912",
+"t": "2026-12-11T11:06+09:00",
+"tok": [
+"공소장",
+"공소청도",
+"기소",
+"쉬운",
+"이어",
+"이지리드",
+"지적장애인",
+"판결문"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5rdDNrX3huRUg0VXZUczBnUE82QVc1a0tjY0JGdUhUR0cwTk9Dek95d1JLVFFyb1FBOXNhYjR5UDVXZ055WHZLRDU0VDRTR1VjblhMTFF5WFhwcDA2WERvaTV6M09JQVB1WlVxRnJzbmU?oc=5",
+"t": "2026-12-11T11:06+09:00",
+"tok": [
+"감액",
+"국민연금",
+"발의",
+"방지법",
+"산재급여",
+"의원",
+"이수진",
+"확정"
 ]
 }
 ]
