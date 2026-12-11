@@ -1,19 +1,6 @@
 {
-"updated": "2026-12-11T18:06+09:00",
+"updated": "2026-12-11T19:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA1WnhVS2NaTlFjelNqdi1PYXo1bXFXNXNxZUpXZ2RkM29FSlJLVkRLX1gtNl9RUVJQVG5kLUt5VHB6aXFqaHppczZOc1RpMFBw?oc=5",
-"t": "2026-12-03T19:06+09:00",
-"tok": [
-"5만5000달러도",
-"붕괴",
-"비트코인",
-"심화",
-"하락세"
-],
-"g": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA1WnhVS2NaTlFjelNqdi1PYXo1bXFXNXNxZUpXZ2RkM29FSlJLVkRLX1gtNl9RUVJQVG5kLUt5VHB6aXFqaHppczZOc1RpMFBw?oc=5"
-},
 {
 "kind": "주목",
 "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1wOFRKRFBYX3NrdTRIVEJFLUM3VDZSWFZQUWt1RVlncm9fQmdCOGhYeTJPY1A4SUR0OWRPR183NDR1cnpSY0lhOWdxR2o3em1nbks3QTdLaU5XS05mVzhHOWxSNUEzc25yU2JXRW5yR1HSAXRBVV95cUxPUDlJRzdZd2hjeG1DeHZRZXVNbF9UcWROT2tWVDdBeDFtMWpTbnpsN3VUR19iOUNNTzNERFpST01xNEVVNWJQeUVDNWpSR0xSeEctRUVXOVNkcWNwSGRMUzBjNDgtM0NMYWNJdHA3RkdBRFZHZA?oc=5",
@@ -11458,6 +11445,95 @@
 "올리면",
 "전세계",
 "질문에"
+]
+},
+{
+"kind": "단독",
+"link": "https://www.hani.co.kr/arti/society/society_general/1291674.html",
+"t": "2026-12-11T19:06+09:00",
+"tok": [
+"AI",
+"기승",
+"사기",
+"심리",
+"악용",
+"약점",
+"잡힌",
+"장비",
+"커닝",
+"피해자"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9HVVVQUjZVaFFyLXdwRFh0cmx5Q0JJSWo1MU1OamxWcUpxcUV3d0FadGVILURSdWRsLUczcldhRkNRRDRrUFlOR01VV2lqd3c1QXdNOGdpNFVoYlY4WUlEcF9SZ1ZJYktBRWZCVVVCRTlaZw?oc=5",
+"t": "2026-12-11T19:06+09:00",
+"tok": [
+"60원",
+"경쟁력",
+"고려",
+"동시",
+"리터당",
+"민생안정",
+"석유",
+"수출",
+"인하",
+"정유업계",
+"최고가격"
+]
+},
+{
+"kind": "크게",
+"link": "https://www.chosun.com/economy/stock-finance/2026/12/11/GKJ223SNRRBXDIILMZG46P64LY/",
+"t": "2026-12-11T19:06+09:00",
+"tok": [
+"11월",
+"20조원",
+"237조원",
+"들어",
+"빠져",
+"순유출",
+"역대",
+"외국인",
+"자금",
+"주식",
+"주식서만",
+"채권서",
+"최대",
+"한국"
+]
+},
+{
+"kind": "크게",
+"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008889360&plink=RSSLINK&cooper=RSSREADER",
+"t": "2026-12-11T19:06+09:00",
+"tok": [
+"21일",
+"논의",
+"소집",
+"유감",
+"임시회의",
+"전국법관대표",
+"조희대",
+"탄핵",
+"표명"
+]
+},
+{
+"kind": "크게",
+"link": "https://news.jtbc.co.kr/article/NB12332580",
+"t": "2026-12-11T19:06+09:00",
+"tok": [
+"1명",
+"2명",
+"급발진",
+"돌진",
+"부상",
+"사망",
+"승용차",
+"약수역",
+"운전자",
+"주장"
 ]
 }
 ]
