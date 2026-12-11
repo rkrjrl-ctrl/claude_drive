@@ -1,87 +1,6 @@
 {
-"updated": "2026-12-11T13:06+09:00",
+"updated": "2026-12-11T14:07+09:00",
 "items": [
-{
-"kind": "gov",
-"link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792155",
-"t": "2026-12-03T14:06+09:00",
-"tok": [
-"관세청",
-"내수기업",
-"돕는",
-"모두의",
-"소상공인",
-"수출",
-"종합대책",
-"추진",
-"해외진출"
-]
-},
-{
-"kind": "속보",
-"link": "https://www.newsis.com/view/NISX20261203_0003894383",
-"t": "2026-12-03T14:06+09:00",
-"tok": [
-"94주",
-"마감",
-"상승",
-"서울",
-"아파트값",
-"연속",
-"전환",
-"하락"
-],
-"g": "https://www.newsis.com/view/NISX20261203_0003894383"
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5RM01Rc2hOdHZJZ1RVSHpISWRwZEQxRURkWGpmTDYwQW8yeGJsbEdPTG9YRXdnMzJXZGNhaEEtNzZqRU5pMkZwUjZNWTdWRGVmMU1fZlZHNjVBOVZyS2FWMnNoY3R1WThDYjlqY01sY3B5ZnhQclhsZWJObHc?oc=5",
-"t": "2026-12-03T14:06+09:00",
-"tok": [
-"5년",
-"금자탑",
-"미래에셋증권",
-"업권",
-"연속",
-"우수사업자",
-"유일",
-"퇴직연금"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1Edm53RTlRdzB4WThBZnVndzF2X0lFWlBLV1ExZnJjSkx3LWxSaE45ZW5uZm9pUEVraWM5UHdSNUk4R0FKMWRYTzNkRFdlWDVEN1c2SkZ1VFg2RHo1b1Y1N25lcGhUT0tEdkxoOWVpLTBVTVU?oc=5",
-"t": "2026-12-03T14:06+09:00",
-"tok": [
-"공제",
-"뱅크샐러드",
-"서비스",
-"알려주는",
-"연말정산",
-"예상",
-"추가",
-"출시",
-"환급액"
-]
-},
-{
-"kind": "크게",
-"link": "https://www.khan.co.kr/article/202612031301001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
-"t": "2026-12-03T14:06+09:00",
-"tok": [
-"12",
-"2년",
-"권고",
-"내란",
-"대국민",
-"돼서야",
-"방어권",
-"보장",
-"사과",
-"윤석열",
-"인권위"
-]
-},
 {
 "kind": "속보",
 "link": "https://www.yna.co.kr/view/AKR20261203122000004",
@@ -11267,6 +11186,37 @@
 "판결",
 "헌법학",
 "후퇴"
+]
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9fdU9yQjdoNjFMcmdtcGxkVGpYcktfb3ltbmZTMjE5cE5zSEh6RUNtWGl3NWwtcFlhNkwtMUppemw4VHlDSFdZWGlUUGVhbEtIYTlTWXNSQnloQjFXLTl1T29zMms3MXhnMFdYb0N3?oc=5",
+"t": "2026-12-11T14:07+09:00",
+"tok": [
+"급락",
+"기술주",
+"대만",
+"아시아",
+"증시",
+"폭락"
+],
+"g": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9fdU9yQjdoNjFMcmdtcGxkVGpYcktfb3ltbmZTMjE5cE5zSEh6RUNtWGl3NWwtcFlhNkwtMUppemw4VHlDSFdZWGlUUGVhbEtIYTlTWXNSQnloQjFXLTl1T29zMms3MXhnMFdYb0N3?oc=5"
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBQNE9qTW9aZW5qWjBHb0VUVXVJYmpTRDY4ejMtV1lYVkNZOUcydzdtN1ZYcHVxU1pNZDhTajdmZ2otd3NkankyejFQTTF5QzF1dWE0dEpVSllSTVM4MkxEU0lzNNIBbEFVX3lxTE5fb0VXeHpqU0cxYjJ5djd2RWxYQVNXemRJLWRuSUtqVWhDVDktWnUyaFhJV1lYOXBtYkY5UndHdFRrZG1qaEtPUG9WZmJvZUE0WXNrd0lXSHhzT2JObDhlWkJaOXVPTWFCZDdPUw?oc=5",
+"t": "2026-12-11T14:07+09:00",
+"tok": [
+"300종",
+"ETF",
+"NH농협은행",
+"가능",
+"당일",
+"매도",
+"연말까지",
+"재투자",
+"퇴직연금",
+"확대"
 ]
 }
 ]
