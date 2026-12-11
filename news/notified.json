@@ -1,101 +1,6 @@
 {
-"updated": "2026-12-11T15:06+09:00",
+"updated": "2026-12-11T16:07+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://www.newsis.com/view/NISX20261203_0003894683",
-"t": "2026-12-03T16:06+09:00",
-"tok": [
-"169",
-"17",
-"27",
-"41포인트",
-"5518",
-"마감",
-"오른",
-"코스피"
-],
-"m": 1,
-"g": "https://www.newsis.com/view/NISX20261203_0003894683"
-},
-{
-"kind": "속보",
-"link": "https://www.edaily.co.kr/News/Read?newsId=03608006645674912",
-"t": "2026-12-03T16:06+09:00",
-"tok": [
-"5518선",
-"6일째",
-"급등",
-"덕에",
-"돌아온",
-"랠리",
-"외국인",
-"코스피"
-],
-"m": 1,
-"g": "https://www.newsis.com/view/NISX20261203_0003894683"
-},
-{
-"kind": "속보",
-"link": "https://www.newsis.com/view/NISX20261203_0003894687",
-"t": "2026-12-03T16:06+09:00",
-"tok": [
-"13",
-"23",
-"27",
-"756",
-"93포인트",
-"마감",
-"오른",
-"코스닥"
-],
-"m": 1,
-"g": "https://www.newsis.com/view/NISX20261203_0003894683"
-},
-{
-"kind": "단독",
-"link": "https://www.edaily.co.kr/News/Read?newsId=03614566645674912",
-"t": "2026-12-03T16:06+09:00",
-"tok": [
-"1주택자",
-"갈린다",
-"내년부터",
-"비거주",
-"연장",
-"전세대출",
-"제한"
-]
-},
-{
-"kind": "속보",
-"link": "https://www.newsis.com/view/NISX20261203_0003894705",
-"t": "2026-12-03T16:06+09:00",
-"tok": [
-"1321",
-"3원",
-"9원",
-"내린",
-"달러",
-"마감",
-"환율"
-],
-"m": 1,
-"g": "https://www.newsis.com/view/NISX20261203_0003894683"
-},
-{
-"kind": "크게",
-"link": "https://www.chosun.com/economy/industry-company/2026/12/03/WSPGP6IQ6NBBFKKZSIUZB3UXVI/",
-"t": "2026-12-03T16:06+09:00",
-"tok": [
-"돌려준다",
-"반납받은",
-"불황",
-"삼성중공업",
-"수퍼사이클",
-"임금",
-"퇴직자에게도"
-]
-},
 {
 "kind": "속보",
 "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBOTWQwYlQ3d3hjMzcyOHI2a2Q2TERFWjJnQ0ZtaldwcVhDLWpnZE5mN3laTmJVX1JzRV96Q1pIWlRjSWpMQWxXUmxTV2pmUGNOckt2aVhEQThtX25PWWQtSWx3YXUtdkRWYUdJQw?oc=5",
@@ -11238,6 +11143,413 @@
 "줄어",
 "채용",
 "청년"
+]
+},
+{
+"kind": "속보",
+"link": "https://www.yna.co.kr/view/AKR20261211115600004",
+"t": "2026-12-11T16:07+09:00",
+"tok": [
+"배당",
+"비공개",
+"재판관",
+"조희대",
+"주심",
+"탄핵심판",
+"헌재"
+],
+"g": "https://www.newsis.com/view/NISX20261211_0003905629"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1RVGRxQnhrNFc4a3ROZHZQNFZzM3NGMDdpdWVxSlA3d2JobzVlWU0wTWFnMVczaXlIVEJQQXJwckJ3OFlJaVpHX2xwemFsQVV5X1c2d2NReVNmcnFWMmVOd21LMEt3aE14cXVQUWdyT1dQRUZIekhv0gF3QVVfeXFMTUozTHFMZ1FZX0xuUG9sNlA4c21RSzZZdXgwRWRrR3Y5YXNzNHZSQkpNc0FNX0lnSGtYRGhFV2dyS2tOQ0lKSV9hSXoyQlpTUzZ4c0xtXzFWUURJZmVSRENsRG1CX1F0VnlHOVN2QVpXNlItNEswZ2M?oc=5",
+"t": "2026-12-11T16:07+09:00",
+"tok": [
+"배당",
+"비공개",
+"재판장",
+"조희대",
+"주심",
+"탄핵심판",
+"헌재"
+],
+"g": "https://www.newsis.com/view/NISX20261211_0003905629"
+},
+{
+"kind": "단독",
+"link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBQMjJWa1lOd085Zm4ySGxCRDVtc2FuSmFpbGRjQ0xmUVZsMGhTWHVDcl9MWWFZVEt6WlBGTXM2ZUhhQjdSNDB5Tnp2VGxOQTV5RTBVRWtCMWFBQjE1YmktOEdLaw?oc=5",
+"t": "2026-12-11T16:07+09:00",
+"tok": [
+"밀착지원",
+"부동산원",
+"성북",
+"안양",
+"운영",
+"전역",
+"정비사업",
+"주택정책지원단"
+]
+},
+{
+"kind": "속보",
+"link": "https://www.newsis.com/view/NISX20261211_0003905691",
+"t": "2026-12-11T16:07+09:00",
+"tok": [
+"대법원장",
+"대행",
+"심정",
+"참담한",
+"탄핵소추에",
+"헌정사"
+],
+"g": "https://www.newsis.com/view/NISX20261211_0003905691"
+},
+{
+"kind": "속보",
+"link": "https://www.mt.co.kr/society/2026/12/11/2026121115260869026",
+"t": "2026-12-11T16:07+09:00",
+"tok": [
+"긴급",
+"대법관회의",
+"대법원장",
+"대행",
+"소집",
+"심정",
+"참담한",
+"천대엽",
+"탄핵에"
+],
+"g": "https://www.newsis.com/view/NISX20261211_0003905691"
+},
+{
+"kind": "속보",
+"link": "https://www.yna.co.kr/view/AKR20261211122500004",
+"t": "2026-12-11T16:07+09:00",
+"tok": [
+"거쳐",
+"권한대행",
+"권한범위",
+"논의",
+"대법원장",
+"정하겠다",
+"천대엽"
+],
+"g": "https://www.newsis.com/view/NISX20261211_0003905691"
+},
+{
+"kind": "속보",
+"link": "https://www.yna.co.kr/view/AKR20261211122400004",
+"t": "2026-12-11T16:07+09:00",
+"tok": [
+"권한대행",
+"긴급",
+"대법관회의",
+"대법원장",
+"소집",
+"오전",
+"천대엽"
+],
+"g": "https://www.newsis.com/view/NISX20261211_0003905691"
+},
+{
+"kind": "속보",
+"link": "https://www.newsis.com/view/NISX20261211_0003905700",
+"t": "2026-12-11T16:07+09:00",
+"tok": [
+"권한",
+"논의",
+"대법원장",
+"대행",
+"방안",
+"범위",
+"운영",
+"전합",
+"추후",
+"행사"
+],
+"g": "https://www.newsis.com/view/NISX20261211_0003905691"
+},
+{
+"kind": "속보",
+"link": "https://www.yna.co.kr/view/AKR20261211122900004",
+"t": "2026-12-11T16:07+09:00",
+"tok": [
+"검토",
+"권한대행",
+"논의",
+"대법원장",
+"운영방안",
+"전합",
+"천대엽",
+"추가"
+],
+"g": "https://www.newsis.com/view/NISX20261211_0003905691"
+},
+{
+"kind": "속보",
+"link": "https://www.newsis.com/view/NISX20261211_0003905707",
+"t": "2026-12-11T16:07+09:00",
+"tok": [
+"국민",
+"당부",
+"대법원장",
+"대행",
+"독립",
+"법관",
+"사법",
+"신뢰",
+"지켜져"
+],
+"g": "https://www.newsis.com/view/NISX20261211_0003905691"
+},
+{
+"kind": "속보",
+"link": "https://view.asiae.co.kr/article/2026121115314439101",
+"t": "2026-12-11T16:07+09:00",
+"tok": [
+"공관에서",
+"대리인",
+"대법원장",
+"받아",
+"선임계는",
+"아직",
+"접수통지서",
+"조희대",
+"헌재"
+],
+"g": "https://view.asiae.co.kr/article/2026121115314439101"
+},
+{
+"kind": "속보",
+"link": "https://www.yna.co.kr/view/AKR20261211124400008",
+"t": "2026-12-11T16:07+09:00",
+"tok": [
+"064",
+"검은",
+"금요일",
+"급락한",
+"마감",
+"코스피"
+],
+"m": 1,
+"g": "https://www.yna.co.kr/view/AKR20261211124400008"
+},
+{
+"kind": "속보",
+"link": "https://www.newsis.com/view/NISX20261211_0003905723",
+"t": "2026-12-11T16:07+09:00",
+"tok": [
+"25",
+"53",
+"707",
+"88",
+"90포인트",
+"내린",
+"마감",
+"코스닥"
+],
+"m": 1,
+"g": "https://www.yna.co.kr/view/AKR20261211124400008"
+},
+{
+"kind": "속보",
+"link": "https://www.newsis.com/view/NISX20261211_0003905722",
+"t": "2026-12-11T16:07+09:00",
+"tok": [
+"286",
+"32",
+"36",
+"5064",
+"77포인트",
+"내린",
+"마감",
+"코스피"
+],
+"m": 1,
+"g": "https://www.yna.co.kr/view/AKR20261211124400008"
+},
+{
+"kind": "속보",
+"link": "https://view.asiae.co.kr/article/2026121115332654775",
+"t": "2026-12-11T16:07+09:00",
+"tok": [
+"검토",
+"권한대행",
+"권한범위",
+"논의",
+"대법원장",
+"운영방안",
+"전합",
+"천대엽",
+"추가"
+],
+"g": "https://www.newsis.com/view/NISX20261211_0003905691"
+},
+{
+"kind": "단독",
+"link": "https://www.sedaily.com/article/20125674",
+"t": "2026-12-11T16:07+09:00",
+"tok": [
+"7년",
+"근속",
+"대상",
+"돌입",
+"롯데손보",
+"이상도",
+"희망퇴직"
+]
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORjZINEpia3JXOHBSc2I5MEREV054QW5oc3EwODNSN3NSWmpfSUEzLWQ1VlN6N3oxdzBDNGZrVlUtVGFwTmdVLVR4Q1JNU1hVNWJpYmI2VXg4RjJnRzZ0djk0bzBOTTh1UHFZVGxKSnp2c3RLX21JRU9jNkVydG5NdzFUaUZpd9IBmgFBVV95cUxOS0NMS0dzNkE0ZzQycExnSW9xWFhSYVFiQUVOaTFocEp5TUt4SGt4cDcxV3dyQURTeDgzYkwyejY5WFlfUU1hVTRodlNxOWlJc2VEc2FJUXk2QkJQRm9GRWNJZXRQX2w5cWVkclRXaU9RV1lKb042eVJBQUpxVXZyS01CUWJ1RVVyZEJjY0NxUng3TlFOQWNZekFB?oc=5",
+"t": "2026-12-11T16:07+09:00",
+"tok": [
+"1327",
+"5원",
+"7원",
+"달러",
+"오른",
+"환율"
+],
+"m": 1,
+"g": "https://www.yna.co.kr/view/AKR20261211124400008"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTHpRTFdOdC0zeWlRYUFZbGdEUThpalNMQ0Z3S3JBRnRvUW8yZERPSmVPNm94dks2eXRvbGxOT1ZQYVJvc01RMC1KOUZLRVZZWWtKT3FkZXlBRzVsd3luTk1USVV5TnJyNW51UzZ6RWFEc3RyUk9Ebmg4dWlTeHpINg?oc=5",
+"t": "2026-12-11T16:07+09:00",
+"tok": [
+"32",
+"36",
+"5064",
+"53",
+"급락한",
+"코스닥도",
+"코스피"
+],
+"m": 1,
+"g": "https://www.yna.co.kr/view/AKR20261211124400008"
+},
+{
+"kind": "속보",
+"link": "https://www.fnnews.com/news/202612111535363109",
+"t": "2026-12-11T16:07+09:00",
+"tok": [
+"32",
+"36",
+"5064",
+"AI",
+"검은",
+"금요일",
+"마감",
+"미국",
+"충격에",
+"코스피",
+"하락"
+],
+"m": 1,
+"g": "https://www.yna.co.kr/view/AKR20261211124400008"
+},
+{
+"kind": "속보",
+"link": "https://www.khan.co.kr/article/202612111537011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+"t": "2026-12-11T16:07+09:00",
+"tok": [
+"검토",
+"결정",
+"권한",
+"권한대행",
+"긴급",
+"대법관",
+"대법원장",
+"범위",
+"신중",
+"운영안",
+"전합",
+"천대엽",
+"회의"
+],
+"g": "https://www.newsis.com/view/NISX20261211_0003905691"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8wZ1R5UEYxQ2YxdF9yMkZUUWNhemgzY2xLSkdHOXQ3alctejVCekM3Zm42WXNIWVpXM0hjRlVIenJTLXFBLUF0ZG9Vc2s4Z0xNbHJaVWR3d1pqY1NldmdZZmJ5d1Y5Z1YxQXZjYklBU184VFHSAXdBVV95cUxPWm9IQkN5UnFvZ1hwb0d5MDl0WjBzWC1HOHpMSzVNYWNWUC1DQV9VN3FxZzlfcWRKOW5QbFRCS0NJa2tILVctWXZsa3oxUHBDRy1rejM2MlNadGJuWXJvU3BPU0NkYTNLNmtrd0hzNmpmZ2Fnd0p6UQ?oc=5",
+"t": "2026-12-11T16:07+09:00",
+"tok": [
+"36",
+"Again",
+"급락",
+"블랙",
+"코스피",
+"프라이데이"
+],
+"m": 1,
+"g": "https://www.yna.co.kr/view/AKR20261211124400008"
+},
+{
+"kind": "속보",
+"link": "https://www.nocutnews.co.kr/news/6620613",
+"t": "2026-12-11T16:07+09:00",
+"tok": [
+"32",
+"5064",
+"급락한",
+"마감",
+"코스닥도",
+"코스피"
+],
+"m": 1,
+"g": "https://www.yna.co.kr/view/AKR20261211124400008"
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQLVFYZlBaV2t5LTM5SWhHZjMtZEYzeXEwekp4aUw3SG44eFNUTUpJZjF0SzhOUEdjQ2JRbUd4ellxaUhxaHBtVDVKdzFfYXJ0cWhlSmdYS0hveUQ0cXU3OHdzOFdhbVZtX0lRU3ZodTBBTmdvNlNYcDExWkNlMG1fVnlPMWIwRnpLYlNfZWtR?oc=5",
+"t": "2026-12-11T16:07+09:00",
+"tok": [
+"30년",
+"고함도",
+"나라",
+"노려",
+"뭐냐",
+"법은",
+"법정서",
+"보험금",
+"살해",
+"징역",
+"친동생",
+"탈북민"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE94Um5EQkF0VmZNQ2ExR3JfR0tteUpPMU5GQVA1VVJvTktVUTg0MXN5N3B0YkhZQXV2Q0xKaHY1eWE4N3V1SzFIMFRXdkJaSFIyYS1iRnVNeFRiS1Vs?oc=5",
+"t": "2026-12-11T16:07+09:00",
+"tok": [
+"IR",
+"가능할까",
+"개인",
+"의무화",
+"접근",
+"정보",
+"추진",
+"코스닥",
+"투자자도"
+]
+},
+{
+"kind": "크게",
+"link": "https://www.insnews.co.kr/news/articleView.html?idxno=94379",
+"t": "2026-12-11T16:07+09:00",
+"tok": [
+"계약",
+"보험업",
+"본격화",
+"인수",
+"지분",
+"진출",
+"체결",
+"카디프생명",
+"한투"
 ]
 }
 ]
