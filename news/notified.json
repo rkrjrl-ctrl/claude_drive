@@ -1,138 +1,6 @@
 {
-"updated": "2026-12-11T17:06+09:00",
+"updated": "2026-12-11T18:06+09:00",
 "items": [
-{
-"kind": "단독",
-"link": "https://www.fnnews.com/news/202612030956171948",
-"t": "2026-12-03T18:06+09:00",
-"tok": [
-"공개",
-"나온다",
-"데이터센터",
-"보험",
-"요율",
-"이달"
-]
-},
-{
-"kind": "단독",
-"link": "https://www.fnnews.com/news/202612031331084957",
-"t": "2026-12-03T18:06+09:00",
-"tok": [
-"AI",
-"데이터센터",
-"먹거리",
-"보험시장",
-"부상",
-"손보사",
-"열린다"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9kSWZGZjkxaU9pWnJSTTBwMVFtcHFlVmpYYlRaQkhBaVY3U0VJZVY4QkVfY2ZIeTBHYWR5dTVnTVpoOFlyU3dGSFN4Z3NGT1FRbElfa0p5bHVlQ3EwVC10T3pfaXZsVzFEVFlycmZuSlVjSkk?oc=5",
-"t": "2026-12-03T18:06+09:00",
-"tok": [
-"1세대보다",
-"4세대",
-"59만원",
-"강화",
-"관리",
-"금감원",
-"리스크",
-"실손보험",
-"연간",
-"의료비",
-"적어",
-"제3자"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1JRjEtTVpUbS1VdVE3MkEwbjVabDFiQUs5Q29rVldFZnJXSzVPeURGOS0yOTNYWHlsU1A5N0dXUHNLenJBOTYyREs3VXdObnBBTlk5Y0pHZk45MDlhWW5Xd3F5Tm1xZDZaejFJRWVObnhFUQ?oc=5",
-"t": "2026-12-03T18:06+09:00",
-"tok": [
-"1000랙",
-"HBM4",
-"SK하이닉스",
-"기대",
-"돌파",
-"루빈",
-"베라",
-"삼성전자",
-"수혜",
-"엔비디아"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA3UEIxOVdaZDlwN0JUaFYyWGMzV2t3SHJfWHFvQm11eGQ0RzRjSWxpMmNoVTFIZEJURWJOcmlGa1ZBRUV4clFHMk85QlJNUEwtU1V2aVdSNVBiS0p6Tng3d1VudkpENFdkUWtN?oc=5",
-"t": "2026-12-03T18:06+09:00",
-"tok": [
-"153조3397억원",
-"강화",
-"내년",
-"돌봄",
-"복지부",
-"양육",
-"예산",
-"지원",
-"필수의료",
-"확정"
-]
-},
-{
-"kind": "크게",
-"link": "https://www.edaily.co.kr/News/Read?newsId=04254166645674912",
-"t": "2026-12-03T18:06+09:00",
-"tok": [
-"1조원",
-"SK바이오팜",
-"과제",
-"규모",
-"뇌전증",
-"도입",
-"신약",
-"완료",
-"임상보류",
-"해제"
-]
-},
-{
-"kind": "크게",
-"link": "https://www.hani.co.kr/arti/society/society_general/1290428.html",
-"t": "2026-12-03T18:06+09:00",
-"tok": [
-"3대",
-"9년",
-"가능성",
-"김건희",
-"매관매직까지",
-"의혹에",
-"징역",
-"추가",
-"형량",
-"확정"
-]
-},
-{
-"kind": "크게",
-"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008876424&plink=RSSLINK&cooper=RSSREADER",
-"t": "2026-12-03T18:06+09:00",
-"tok": [
-"2년에",
-"계엄",
-"기도문",
-"다스려",
-"대적",
-"부부",
-"세력",
-"옥중",
-"윤석열",
-"자막뉴스",
-"주시옵소서"
-]
-},
 {
 "kind": "속보",
 "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA1WnhVS2NaTlFjelNqdi1PYXo1bXFXNXNxZUpXZ2RkM29FSlJLVkRLX1gtNl9RUVJQVG5kLUt5VHB6aXFqaHppczZOc1RpMFBw?oc=5",
@@ -11510,6 +11378,86 @@
 "매수",
 "바로",
 "퇴직연금"
+]
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8talpLUVFEMUZMTHp0VC1tUWozbzdIbkcxUm1DdVM1d0MteXpGdzhtM09lTFFhNjRkQWVQbEtRazdNQVNNSW9IMm1EdjBGMXhsUlROcER4UQ?oc=5",
+"t": "2026-12-11T18:06+09:00",
+"tok": [
+"SK하이닉스",
+"급락",
+"마감",
+"코스피",
+"털썩"
+],
+"m": 1,
+"g": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8talpLUVFEMUZMTHp0VC1tUWozbzdIbkcxUm1DdVM1d0MteXpGdzhtM09lTFFhNjRkQWVQbEtRazdNQVNNSW9IMm1EdjBGMXhsUlROcER4UQ?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://www.newsis.com/view/NISX20261211_0003905991",
+"t": "2026-12-11T18:06+09:00",
+"tok": [
+"14일",
+"결정",
+"내란",
+"대법원",
+"상고심",
+"생중계",
+"선고",
+"이상민",
+"혐의"
+],
+"g": "https://www.newsis.com/view/NISX20261211_0003905991"
+},
+{
+"kind": "속보",
+"link": "https://view.asiae.co.kr/article/2026121117555469454",
+"t": "2026-12-11T18:06+09:00",
+"tok": [
+"14일",
+"결정",
+"내란사건",
+"대법원",
+"상고심",
+"생중계",
+"이상민"
+],
+"g": "https://www.newsis.com/view/NISX20261211_0003905991"
+},
+{
+"kind": "주목",
+"link": "https://www.khan.co.kr/article/202612111800001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+"t": "2026-12-11T18:06+09:00",
+"tok": [
+"60원씩",
+"6개월",
+"경유",
+"등유",
+"만에",
+"석유",
+"인하",
+"최고가격",
+"휘발유"
+]
+},
+{
+"kind": "크게",
+"link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449247",
+"t": "2026-12-11T18:06+09:00",
+"tok": [
+"같은",
+"그렇지는",
+"금리",
+"반드시",
+"속도",
+"신현송",
+"않아",
+"올리는지",
+"올리면",
+"전세계",
+"질문에"
 ]
 }
 ]
