@@ -1,151 +1,6 @@
 {
-"updated": "2026-12-12T09:06+09:00",
+"updated": "2026-12-12T10:06+09:00",
 "items": [
-{
-"kind": "gov",
-"link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792318",
-"t": "2026-12-04T10:06+09:00",
-"tok": [
-"개선까지",
-"보훈대상자",
-"안전",
-"원스톱",
-"점검부터",
-"주택",
-"지원",
-"환경"
-]
-},
-{
-"kind": "gov",
-"link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792315",
-"t": "2026-12-04T10:06+09:00",
-"tok": [
-"감사패",
-"관세청",
-"규제",
-"받아",
-"블렌딩",
-"석유제품",
-"업계로부터",
-"탱크터미널",
-"혁신으로",
-"환적"
-]
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPS2dfOVhsV2NyaHBjYnJkWXhkZFBobTcwVFk0U2RwbUJpVVk2Zy1XMV9QTE9odjAyX244TVk1YV9VOUJMRDNidDVmZW5tc1ZpYmZxOUZ1RGpfYU9Ob1pEM0NwdXFWX3FCc01LbER0eG5VTVVHcmpLUDB3alp1aFNUSzZOaHhNWG9MV204?oc=5",
-"t": "2026-12-04T10:06+09:00",
-"tok": [
-"근무도",
-"꾸며",
-"도움받아",
-"받아",
-"부정급여",
-"사장",
-"아내",
-"안한",
-"육아휴직",
-"직원",
-"출산휴가",
-"했다",
-"회사",
-"회사서"
-],
-"g": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPS2dfOVhsV2NyaHBjYnJkWXhkZFBobTcwVFk0U2RwbUJpVVk2Zy1XMV9QTE9odjAyX244TVk1YV9VOUJMRDNidDVmZW5tc1ZpYmZxOUZ1RGpfYU9Ob1pEM0NwdXFWX3FCc01LbER0eG5VTVVHcmpLUDB3alp1aFNUSzZOaHhNWG9MV204?oc=5"
-},
-{
-"kind": "속보",
-"link": "https://www.mt.co.kr/stock/2026/12/04/2026120409330765487",
-"t": "2026-12-04T10:06+09:00",
-"tok": [
-"140만원대",
-"22일거래일",
-"SK하이닉스",
-"상승하며",
-"회복"
-],
-"g": "https://www.mt.co.kr/stock/2026/12/04/2026120409330765487"
-},
-{
-"kind": "단독",
-"link": "https://www.sedaily.com/article/20122683",
-"t": "2026-12-04T10:06+09:00",
-"tok": [
-"TF",
-"구성",
-"수술대",
-"연준식",
-"올린다",
-"인사",
-"조직문화",
-"한은"
-]
-},
-{
-"kind": "속보",
-"link": "https://view.asiae.co.kr/article/2026120409431392084",
-"t": "2026-12-04T10:06+09:00",
-"tok": [
-"기사들",
-"서울버스",
-"승소",
-"우신버스",
-"일부",
-"통상임금",
-"판결"
-],
-"g": "https://view.asiae.co.kr/article/2026120409431392084"
-},
-{
-"kind": "속보",
-"link": "https://biz.chosun.com/topics/topics_social/2026/12/04/3URUVHSADNAJVDMKQSHKIEAP2I/",
-"t": "2026-12-04T10:06+09:00",
-"tok": [
-"기사들",
-"삼성여객",
-"서울버스",
-"승소",
-"우신버스",
-"일부",
-"통상임금",
-"판결"
-],
-"g": "https://view.asiae.co.kr/article/2026120409431392084"
-},
-{
-"kind": "속보",
-"link": "https://biz.chosun.com/topics/topics_social/2026/12/04/FZ4YAEGFLZDYJLWJQ44JN3LU2I/",
-"t": "2026-12-04T10:06+09:00",
-"tok": [
-"209시간",
-"기각",
-"서울버스",
-"인정",
-"주휴수당",
-"청구는",
-"통상임금"
-],
-"g": "https://view.asiae.co.kr/article/2026120409431392084"
-},
-{
-"kind": "크게",
-"link": "https://www.fnnews.com/news/202612040929366249",
-"t": "2026-12-04T10:06+09:00",
-"tok": [
-"10만개로",
-"검토",
-"고용",
-"당정",
-"영향",
-"인턴십",
-"정년연장",
-"채용연계",
-"청년",
-"확대"
-]
-},
 {
 "kind": "gov",
 "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792332",
@@ -11206,6 +11061,18 @@
 "반등",
 "브렌트유",
 "하락"
+]
+},
+{
+"kind": "단독",
+"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOWtNcGs1X3FpNGpURVpLY0VacEx3UEdEenU0ME93anMxeU5qMHdNc0ZTdDRYZmtscWZ3X05zem9IOFJ0d05HVGJsMkhQYnh1WS1tNjFvSHRsTWVfN3A2Tlhqb1RSQ3ptaFJpYkN3VUtMVDJrcV8zVTd5MF9xa0VZZGZVMERNYWtUTEE2Zmo3QmU?oc=5",
+"t": "2026-12-12T10:06+09:00",
+"tok": [
+"대법원장",
+"서영교는",
+"시켜놓고",
+"탄핵소추",
+"해외출장"
 ]
 }
 ]
