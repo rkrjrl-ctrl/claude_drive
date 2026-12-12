@@ -1,177 +1,6 @@
 {
-"updated": "2026-12-12T15:06+09:00",
+"updated": "2026-12-12T16:06+09:00",
 "items": [
-{
-"kind": "단독",
-"link": "https://www.hankyung.com/article/202612049813g",
-"t": "2026-12-04T16:06+09:00",
-"tok": [
-"뒤집혔다",
-"들어준",
-"루이비통",
-"리폼",
-"분쟁",
-"이유",
-"판결"
-]
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1xNk05RkNzTV9iMnRNNGJOTDFZU3pnWHpEXzhRNm52QkhzX25YZ0dVcXIzNngtdXhFVVhYMVVwOWllekhsTEFaZlY1bEFvR3A5Y0hJMGh1ZUtCa2RRZk9Qdld0bXpSTk9p?oc=5",
-"t": "2026-12-04T16:06+09:00",
-"tok": [
-"AI발",
-"매도",
-"발동",
-"사이드카",
-"오픈",
-"이어",
-"충격에",
-"코스닥",
-"코스피도"
-],
-"g": "https://www.edaily.co.kr/News/Read?newsId=03158646645675240"
-},
-{
-"kind": "속보",
-"link": "https://www.newsis.com/view/NISX20261204_0003896365",
-"t": "2026-12-04T16:06+09:00",
-"tok": [
-"1322",
-"4원",
-"7원",
-"달러",
-"마감",
-"오른",
-"환율"
-],
-"m": 1,
-"g": "https://www.newsis.com/view/NISX20261204_0003896365"
-},
-{
-"kind": "속보",
-"link": "https://www.newsis.com/view/NISX20261204_0003896338",
-"t": "2026-12-04T16:06+09:00",
-"tok": [
-"01",
-"276",
-"5241",
-"55",
-"72포인트",
-"내린",
-"마감",
-"코스피"
-],
-"m": 1,
-"g": "https://www.newsis.com/view/NISX20261204_0003896365"
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOa25xRkJCdllxOGFmbC1wRTlqd0hiYnRKcUNlR0tGaWVHOXJ1Qy1ISm9uQXFlQ2huSVBxdTVuVWFUbTZmRDlmTGdZVnpPUmFldTJURFVIZG8zWHBaaHAtVEplVXA4SFlwX1F4a1N2V2dhQ19FVGxDemQ5OElTcWx1dw?oc=5",
-"t": "2026-12-04T16:06+09:00",
-"tok": [
-"01",
-"39",
-"5241",
-"55",
-"711",
-"내린",
-"코스닥은",
-"코스피"
-],
-"m": 1,
-"g": "https://www.newsis.com/view/NISX20261204_0003896365"
-},
-{
-"kind": "속보",
-"link": "https://www.yna.co.kr/view/AKR20261204124100008",
-"t": "2026-12-04T16:06+09:00",
-"tok": [
-"7거래일만에",
-"급락",
-"꺾여",
-"마감",
-"상승세",
-"코스피"
-],
-"m": 1,
-"g": "https://www.newsis.com/view/NISX20261204_0003896365"
-},
-{
-"kind": "속보",
-"link": "https://www.newsis.com/view/NISX20261204_0003896341",
-"t": "2026-12-04T16:06+09:00",
-"tok": [
-"39",
-"44",
-"711",
-"74포인트",
-"92",
-"내린",
-"마감",
-"코스닥"
-],
-"m": 1,
-"g": "https://www.newsis.com/view/NISX20261204_0003896365"
-},
-{
-"kind": "속보",
-"link": "https://www.nocutnews.co.kr/news/6617300",
-"t": "2026-12-04T16:06+09:00",
-"tok": [
-"5241",
-"급락한",
-"마감",
-"코스닥도",
-"코스피",
-"하락"
-],
-"m": 1,
-"g": "https://www.newsis.com/view/NISX20261204_0003896365"
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8wVEpjRWx2MXRQUEQtUWUtNnhhWEhFbTdCNnZmX1FIaXUyNjlpdkZITnBoX1pSYjB0d3lrU2xIaW5ybldlR0lPdXlnTW9fMUQ1OGNJVGZKT0FEazBoWEE?oc=5",
-"t": "2026-12-04T16:06+09:00",
-"tok": [
-"5천7백선",
-"급락",
-"매도사이드카",
-"앞두고",
-"코스닥",
-"코스피"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9WU1FWbXNKb1RSVm5mUUpqS3N6b2piNld6TmZqdWozRmJwYldSVlU4TS1ndllZMXpsV1VwRHA4TGQzUHYyS1lFS0p6TmVkWE16VTNqLWxZS0tobFV1eFQzcFgyTEJ4VzDSAWdBVV95cUxPVlNRVm1zSm9UUlZuZlFKaktzem9qYjZXek5manVqM0ZicGJXUlZVOE0tZ3ZZWTF6bFdVcERwOExkM1B2MktZRUtKek5lZFhNelUzai1sWUtLaGxVdXhUM3BYMkxCeFcw?oc=5",
-"t": "2026-12-04T16:06+09:00",
-"tok": [
-"55채",
-"88건",
-"갭투기까지",
-"바지",
-"의심",
-"임대인",
-"적발",
-"전세사기"
-]
-},
-{
-"kind": "크게",
-"link": "https://www.fnnews.com/news/202612041552061654",
-"t": "2026-12-04T16:06+09:00",
-"tok": [
-"23년",
-"2심서",
-"감형",
-"무인기",
-"일반이적",
-"징역",
-"평양",
-"혐의"
-]
-},
 {
 "kind": "속보",
 "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBhYXBhT05Nck9UVVlGWnF2Tm1aQlIxNm5xYzNBZ1JmaF9HbTI5NlJQOXp0cUFoeE8xS09RRFpYSnh4OHVZcjl3Tk9TdWJMTWZ1OTd6R1g2dl9QRTE5d212c2M3TVljREpu?oc=5",
@@ -10358,6 +10187,40 @@
 "최고가",
 "하락",
 "휘발유"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SUS1NTUlHaWxxOFdpd1NDSldycHYwSFNNYVdQWGVtSmxodmV5OHhWcG1EMHZJM3FvaUNoUUhkOW5OeXYxTkhrNU54V3ZORGNwWk9BT1hxR3dmWXliQTNLX3lHM2VpZw?oc=5",
+"t": "2026-12-12T16:06+09:00",
+"tok": [
+"10조",
+"35만",
+"79만원",
+"가족이",
+"간병",
+"간병비",
+"건보가",
+"급여",
+"나눈다",
+"떠안던",
+"요양병원"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1sOUw5WVNLNkhTT1RKajJhcUNoT1RGU21IZWFtUnE3UDdNQWtxREVOWjk5STBiZGc4aWo1akdZWW0zNEh6dVpPUEFTQ3NRWkNoREx1TFcyNkFFaHpLYV9YSjZ2MnUzeGc?oc=5",
+"t": "2026-12-12T16:06+09:00",
+"tok": [
+"간병비",
+"간병인",
+"개선",
+"건보",
+"병행해야",
+"요양병원",
+"적용",
+"처우",
+"환영"
 ]
 }
 ]
