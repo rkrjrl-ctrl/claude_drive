@@ -1,91 +1,6 @@
 {
-"updated": "2026-12-12T22:06+09:00",
+"updated": "2026-12-12T23:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE90SjRBa2FhaGNlZkRnaDVIT3lTbzlzXzdTeW9qbmQ1dVRuWFhqcFprR2hnMElqd2Y1MTYxTlA4Sy1tQjUwWlVIMVQtRm8ta3Y5dGZMblo5eFZfLTItaUY4cWNHejZjd3Bx?oc=5",
-"t": "2026-12-04T23:06+09:00",
-"tok": [
-"11월",
-"6000명",
-"감소",
-"고용",
-"금리",
-"되나",
-"미국",
-"변수",
-"비농업",
-"실업률",
-"전망"
-],
-"g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE90SjRBa2FhaGNlZkRnaDVIT3lTbzlzXzdTeW9qbmQ1dVRuWFhqcFprR2hnMElqd2Y1MTYxTlA4Sy1tQjUwWlVIMVQtRm8ta3Y5dGZMblo5eFZfLTItaUY4cWNHejZjd3Bx?oc=5"
-},
-{
-"kind": "속보",
-"link": "https://www.newsis.com/view/NISX20261204_0003896823",
-"t": "2026-12-04T23:06+09:00",
-"tok": [
-"11월",
-"6000개",
-"감소",
-"미국",
-"사업체",
-"실업률",
-"일자리"
-],
-"g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE90SjRBa2FhaGNlZkRnaDVIT3lTbzlzXzdTeW9qbmQ1dVRuWFhqcFprR2hnMElqd2Y1MTYxTlA4Sy1tQjUwWlVIMVQtRm8ta3Y5dGZMblo5eFZfLTItaUY4cWNHejZjd3Bx?oc=5"
-},
-{
-"kind": "속보",
-"link": "https://www.fnnews.com/news/202612042236125637",
-"t": "2026-12-04T23:06+09:00",
-"tok": [
-"11월",
-"6000명",
-"감소",
-"고용",
-"비농업",
-"실업률",
-"예상치",
-"크게",
-"하회"
-],
-"g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE90SjRBa2FhaGNlZkRnaDVIT3lTbzlzXzdTeW9qbmQ1dVRuWFhqcFprR2hnMElqd2Y1MTYxTlA4Sy1tQjUwWlVIMVQtRm8ta3Y5dGZMblo5eFZfLTItaUY4cWNHejZjd3Bx?oc=5"
-},
-{
-"kind": "주목",
-"link": "https://www.fnnews.com/news/202612042253266096",
-"t": "2026-12-04T23:06+09:00",
-"tok": [
-"11월",
-"6000명",
-"감소",
-"고용",
-"비농업",
-"실업률",
-"예상",
-"일자리",
-"충격"
-]
-},
-{
-"kind": "크게",
-"link": "https://view.asiae.co.kr/article/2026120418191295263",
-"t": "2026-12-04T23:06+09:00",
-"tok": [
-"35세",
-"경찰",
-"공개",
-"김건학",
-"살인범은",
-"세종",
-"얼굴",
-"이름",
-"전격",
-"중학교",
-"흉기"
-]
-},
 {
 "kind": "속보",
 "link": "https://www.hankyung.com/article/2026120408677",
@@ -9947,6 +9862,24 @@
 "있다",
 "재산",
 "전세사기"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1HaDNpMkwtU29aVnFmWWhLSG5wWGdEQkdCY2FJUm5TcGtnOXNPenE2UkVIcU9FMl9xTE5jSEtPd0FtTVVoZU55RUh3MDVJbWd4RURiMjJGck9vcUxDNEk4aWtOQnlQczZTVUpCOEluN2tKTUlpM0UxR3JmUlo?oc=5",
+"t": "2026-12-12T23:06+09:00",
+"tok": [
+"10",
+"2027년",
+"4대보험과",
+"700원",
+"개편",
+"고용보험",
+"국민연금",
+"인상",
+"총정리",
+"최저임금",
+"확정"
 ]
 }
 ]
