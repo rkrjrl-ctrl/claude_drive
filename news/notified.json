@@ -1,82 +1,6 @@
 {
-"updated": "2026-12-12T11:06+09:00",
+"updated": "2026-12-12T12:06+09:00",
 "items": [
-{
-"kind": "gov",
-"link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792341",
-"t": "2026-12-04T12:06+09:00",
-"tok": [
-"7년",
-"도전한",
-"미래의",
-"배양육에",
-"성과",
-"시장으로",
-"식량",
-"이제부터"
-]
-},
-{
-"kind": "단독",
-"link": "https://view.asiae.co.kr/article/2026120410092245921",
-"t": "2026-12-04T12:06+09:00",
-"tok": [
-"1인가구",
-"바우처",
-"수급자도",
-"에너지복지",
-"요금할인",
-"저소득",
-"정부",
-"중장년",
-"청년",
-"추진",
-"통합개편"
-]
-},
-{
-"kind": "속보",
-"link": "https://www.yna.co.kr/view/AKR20261204081200008",
-"t": "2026-12-04T12:06+09:00",
-"tok": [
-"보합권",
-"장중",
-"코스닥",
-"코스피",
-"하락",
-"하락전환해"
-],
-"m": 1,
-"g": "https://www.yna.co.kr/view/AKR20261204081200008"
-},
-{
-"kind": "속보",
-"link": "https://www.newsis.com/view/NISX20261204_0003895950",
-"t": "2026-12-04T12:06+09:00",
-"tok": [
-"낙폭확대",
-"전환",
-"코스닥은",
-"코스피",
-"하락"
-],
-"m": 1,
-"g": "https://www.yna.co.kr/view/AKR20261204081200008"
-},
-{
-"kind": "단독",
-"link": "https://www.mt.co.kr/stock/2026/12/04/2026120408535950563",
-"t": "2026-12-04T12:06+09:00",
-"tok": [
-"당국",
-"동전ETF",
-"병합",
-"분할",
-"제도화",
-"추진",
-"황제ETF"
-]
-},
 {
 "kind": "단독",
 "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5xdHVFWVJtNEpVYTI1MVIwaEVXZWd5bjVCYks1TnNpc2NCQnpPTUlzVjcybHRxTnpGTmV0MzNraWV2WE8xcVZ4NDh4bXNsUnZpU0JkYVhfa1JMWEtPNk9xV0I4YTB0dl9UU1E?oc=5",
@@ -10862,6 +10786,51 @@
 "전세사기",
 "피해금으로",
 "함께한"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5od2pRTXJRenR6bzFWdDM3c1BWRFFvUVNMaW45T2FUQ19KV3ViVENJLUJDaHBVWGRtUkprM3lzZkdYT1RsVHZyMUw2S3otc2pQVE50bTZUdHRnYXFDUkdiT2NB?oc=5",
+"t": "2026-12-12T12:06+09:00",
+"tok": [
+"10",
+"국민연금",
+"보험료율",
+"새해",
+"인상",
+"자영업자",
+"지원책",
+"청년",
+"확대"
+]
+},
+{
+"kind": "주목",
+"link": "https://www.chosun.com/economy/economy_general/2026/12/12/5Z7XBWW4T5GVDI2VDQDPST2C4Y/",
+"t": "2026-12-12T12:06+09:00",
+"tok": [
+"53조원",
+"ETF에",
+"반도체",
+"야간거래",
+"증시",
+"집중"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54RmdPQTc5dXJwTWxuekJ1UGI5eEZSNlhCSWd3bENlTGpFNHUwcU9ITGpSQ0xuVkVkYVloc2RlbzFmUklnX3V4RWdXNDZZSEtkQ3JRSDN6bTF1Sl9ReXlVdzNoTXd5MVBTMFRITnBlONIBc0FVX3lxTE9DUV8xbmVtb1ZIS0FtbVd2bjRuZGF2MF96RGxZVnk3SVZWeWNJMi02RXdMb3JlVE85VjhLX0tpV0F1X2tLZ25WeFRuNkZlUl9mRG9WMUF3ZldXLWhTV0wzNk9kcW5rNVlsOU5OSGNCNlZkNkU?oc=5",
+"t": "2026-12-12T12:06+09:00",
+"tok": [
+"30주째",
+"60원",
+"가격",
+"석유",
+"오늘부터",
+"인하",
+"최고가",
+"하락",
+"휘발유"
 ]
 }
 ]
