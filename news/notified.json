@@ -1,149 +1,6 @@
 {
-"updated": "2026-12-12T08:06+09:00",
+"updated": "2026-12-12T09:06+09:00",
 "items": [
-{
-"kind": "단독",
-"link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85NHlCTFRmOEw2SkhaT2VXYVJvU01DaFF1QThCUVJNUVpFT096b2tpMlFXanlNbEVQaFBGc2lBaGpRaHM5RnBjOXh0XzZndkNTNEQtRWJ6ODFwYVE?oc=5",
-"t": "2026-12-04T09:06+09:00",
-"tok": [
-"Club",
-"Global",
-"Money",
-"막는다",
-"보상",
-"엔비디아",
-"이탈",
-"인력",
-"주식",
-"직원들에",
-"특별"
-]
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE16RXVrN0p2X2p1TEU0OU9jVjJBbVQ5NTFBbzUzUmFWUTVQWlEyNi1pV1FXUVdZTExWMHkzSzZ4WWF0UXZNeHlxeGE0cU1XUXVjY3hQTUY5RWREeERTSmtsZU1YNE4zbFdIQnF6bnFlanNlbXVwdmtZeEo3c9IBgAFBVV95cUxPcXljcG10LXdLZThNVXBjXzJPOVUxSXVJTVgtakR0R3M4LUJreS1zdGJoSXZ4OV9fOGFsUVhHbDlOUmRPdUpCRVA0OURLR3lzYVNZaFpwMlhXNGZENkhDdjNwSVM0bWVUdTRUQ0V0Z3F5VzdyTXJWVmlrQ1gxcEFJMQ?oc=5",
-"t": "2026-12-04T09:06+09:00",
-"tok": [
-"SK하이닉스",
-"강세",
-"급등",
-"동반",
-"반도체주",
-"삼성전자",
-"영향",
-"프리마켓서"
-],
-"g": "https://news.google.com/rss/articles/CBMie0FVX3lxTE16RXVrN0p2X2p1TEU0OU9jVjJBbVQ5NTFBbzUzUmFWUTVQWlEyNi1pV1FXUVdZTExWMHkzSzZ4WWF0UXZNeHlxeGE0cU1XUXVjY3hQTUY5RWREeERTSmtsZU1YNE4zbFdIQnF6bnFlanNlbXVwdmtZeEo3c9IBgAFBVV95cUxPcXljcG10LXdLZThNVXBjXzJPOVUxSXVJTVgtakR0R3M4LUJreS1zdGJoSXZ4OV9fOGFsUVhHbDlOUmRPdUpCRVA0OURLR3lzYVNZaFpwMlhXNGZENkhDdjNwSVM0bWVUdTRUQ0V0Z3F5VzdyTXJWVmlrQ1gxcEFJMQ?oc=5"
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB1Mnl2SDlsR3p6eDU3bHlhVTRWcG8tZThoTml4U0dIYmRlbExBMER0ckhqcC0yZTBtdy0wRnN1R1lRTHhkUm1kOU91UW1fZEZVWUNpdTc5NHBSdw?oc=5",
-"t": "2026-12-04T09:06+09:00",
-"tok": [
-"51",
-"5619",
-"83",
-"개장",
-"상승한",
-"코스피"
-],
-"m": 1,
-"g": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB1Mnl2SDlsR3p6eDU3bHlhVTRWcG8tZThoTml4U0dIYmRlbExBMER0ckhqcC0yZTBtdy0wRnN1R1lRTHhkUm1kOU91UW1fZEZVWUNpdTc5NHBSdw?oc=5"
-},
-{
-"kind": "속보",
-"link": "https://www.newsis.com/view/NISX20261204_0003895439",
-"t": "2026-12-04T09:06+09:00",
-"tok": [
-"101",
-"24포인트",
-"51",
-"5619",
-"83",
-"개장",
-"오른",
-"코스피"
-],
-"m": 1,
-"g": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB1Mnl2SDlsR3p6eDU3bHlhVTRWcG8tZThoTml4U0dIYmRlbExBMER0ckhqcC0yZTBtdy0wRnN1R1lRTHhkUm1kOU91UW1fZEZVWUNpdTc5NHBSdw?oc=5"
-},
-{
-"kind": "속보",
-"link": "https://www.fnnews.com/news/202612040901007312",
-"t": "2026-12-04T09:06+09:00",
-"tok": [
-"5600선",
-"83",
-"상승",
-"출발",
-"코스피",
-"회복"
-],
-"m": 1,
-"g": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB1Mnl2SDlsR3p6eDU3bHlhVTRWcG8tZThoTml4U0dIYmRlbExBMER0ckhqcC0yZTBtdy0wRnN1R1lRTHhkUm1kOU91UW1fZEZVWUNpdTc5NHBSdw?oc=5"
-},
-{
-"kind": "속보",
-"link": "http://www.edaily.co.kr/news/newspath.asp?newsid=02027046645675240",
-"t": "2026-12-04T09:06+09:00",
-"tok": [
-"51",
-"5619",
-"758",
-"77",
-"83",
-"오른",
-"코스닥은",
-"코스피"
-],
-"m": 1,
-"g": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB1Mnl2SDlsR3p6eDU3bHlhVTRWcG8tZThoTml4U0dIYmRlbExBMER0ckhqcC0yZTBtdy0wRnN1R1lRTHhkUm1kOU91UW1fZEZVWUNpdTc5NHBSdw?oc=5"
-},
-{
-"kind": "속보",
-"link": "https://www.newsis.com/view/NISX20261204_0003895442",
-"t": "2026-12-04T09:06+09:00",
-"tok": [
-"35",
-"64포인트",
-"758",
-"77",
-"개장",
-"오른",
-"코스닥"
-],
-"m": 1,
-"g": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB1Mnl2SDlsR3p6eDU3bHlhVTRWcG8tZThoTml4U0dIYmRlbExBMER0ckhqcC0yZTBtdy0wRnN1R1lRTHhkUm1kOU91UW1fZEZVWUNpdTc5NHBSdw?oc=5"
-},
-{
-"kind": "속보",
-"link": "https://biz.chosun.com/stock/stock_general/2026/12/04/GBSTANBUGJRTGOLBHEYDQNZUMY/",
-"t": "2026-12-04T09:06+09:00",
-"tok": [
-"51",
-"5619",
-"83",
-"오른",
-"출발",
-"코스피"
-],
-"m": 1,
-"g": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB1Mnl2SDlsR3p6eDU3bHlhVTRWcG8tZThoTml4U0dIYmRlbExBMER0ckhqcC0yZTBtdy0wRnN1R1lRTHhkUm1kOU91UW1fZEZVWUNpdTc5NHBSdw?oc=5"
-},
-{
-"kind": "크게",
-"link": "https://www.yna.co.kr/view/AKR20261203179500504",
-"t": "2026-12-04T09:06+09:00",
-"tok": [
-"개입시",
-"논의",
-"분쟁",
-"브런슨",
-"어떻게",
-"차단할지",
-"한반도"
-]
-},
 {
 "kind": "gov",
 "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792318",
@@ -11317,6 +11174,39 @@
 "브렌트유"
 ],
 "g": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAxb1pqcnphV3B2RlRvOEVBb1VkV2FNZWFEazdCc2NHaWhpYUt6ZHlDTXB4TDJ4ZEowRi1LdXFzUWdXcElIVHR5dERxSGtHVkZ6eXBvOQ?oc=5"
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE82UWljUUdLczctQUw2WlFjNmJ1bnBBaVZBTmh4U2NHdXF0aXdtbnNjdkdjbEZ6QlMyQnBlRkV1Z2Z4Rm92TVBsT056VU1pMmJQbjdXUVJyYmRWbUU4ZlV3WVYyVWt6aW05X2Fz?oc=5",
+"t": "2026-12-12T09:06+09:00",
+"tok": [
+"건강보험",
+"결찰술",
+"급여",
+"바나나클립",
+"신의료기술",
+"이어",
+"이용한",
+"인정",
+"적용",
+"치핵",
+"클립",
+"휴빅사이언스"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9RQkQ4YzBmcHhvcXhWUEFEZm9fWTBIUjRiV0tESDFXd25wY1J0VFhSdVBvMVZKNzV2clJtcEV2UkplaENnTnZrWVpZYV9CYkF1M2NXZjFSNVdGOFlVVDRnX1RqeUNhcnM?oc=5",
+"t": "2026-12-12T09:06+09:00",
+"tok": [
+"급락",
+"뉴욕증시",
+"다우",
+"반도체",
+"반등",
+"브렌트유",
+"하락"
+]
 }
 ]
 }
