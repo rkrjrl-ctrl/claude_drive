@@ -1,119 +1,6 @@
 {
-"updated": "2026-12-12T17:06+09:00",
+"updated": "2026-12-12T18:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://www.yna.co.kr/view/AKR20261204155900002",
-"t": "2026-12-04T18:06+09:00",
-"tok": [
-"가능성",
-"뱅킹",
-"산업은행",
-"시스템",
-"유출",
-"정황",
-"조사",
-"퇴직연금",
-"해킹"
-],
-"g": "https://www.yna.co.kr/view/AKR20261204155900002"
-},
-{
-"kind": "속보",
-"link": "https://www.newsis.com/view/NISX20261204_0003896682",
-"t": "2026-12-04T18:06+09:00",
-"tok": [
-"뱅킹",
-"산업은행",
-"시스템",
-"정황",
-"퇴직연금",
-"해킹"
-],
-"g": "https://www.yna.co.kr/view/AKR20261204155900002"
-},
-{
-"kind": "주목",
-"link": "https://www.chosun.com/economy/economy_general/2026/12/04/YXYAITSTXFHAJKEK5GTFLDG5DU/",
-"t": "2026-12-04T18:06+09:00",
-"tok": [
-"가능성",
-"가입자",
-"국책은행인",
-"산업은행도",
-"유출",
-"정보",
-"퇴직연금",
-"피해",
-"해킹"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1iS01JT0MtdzVjd2ZCYUNzRXNwTTlVVnRzZzZZaFFXckVqczdva3lJSlVKcUE2dEFIV0xfLWNNTUpjSmRjUHY4VHItbWZobEdmZUE2NnB3UjExdmk0ekRsM2JQaFNOa0NmbTFsbkw3eEdqUQ?oc=5",
-"t": "2026-12-04T18:06+09:00",
-"tok": [
-"5천억원",
-"SK하이닉스",
-"공매도",
-"급락",
-"돌파",
-"삼성전자",
-"주가"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE44UlR2WXRNVjdPNTJEQ3VxMjZpTmd4anBlZHBOazdMVnlxbnNhRTdCV3oyck1SUXdGQWNEU0Q2Zm1ld21yeHBwN19qcnFCT3NyTkY4RlVmeThjQlBVanFpTDRPNEFiRHRkZGZHVVQwdzHSAXBBVV95cUxOOFJUdll0TVY3TzUyREN1cTI2aU5neGpwZWRwTms3TFZ5cW5zYUU3Qld6MnJNUlF3RkFjRFNENmZtZXdtcnhwcDdfanJxQk9zck5GOEZVZnk4Y0JQVWpxaUw0TzRBYkR0ZGRmR1VUMHcx?oc=5",
-"t": "2026-12-04T18:06+09:00",
-"tok": [
-"1조",
-"HD현대중공업",
-"LS",
-"SK하이닉스",
-"달러",
-"달성",
-"삼성전자",
-"삼양식품",
-"수출",
-"수출의",
-"영예",
-"주역",
-"효성"
-]
-},
-{
-"kind": "크게",
-"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878360&plink=RSSLINK&cooper=RSSREADER",
-"t": "2026-12-04T18:06+09:00",
-"tok": [
-"1심",
-"1월",
-"22일",
-"2년",
-"구형",
-"국힘",
-"김건희",
-"선고",
-"입당",
-"징역",
-"통일교인"
-]
-},
-{
-"kind": "크게",
-"link": "https://www.hani.co.kr/arti/society/society_general/1290595.html",
-"t": "2026-12-04T18:06+09:00",
-"tok": [
-"논의",
-"독립",
-"사법권",
-"입장",
-"전국법원장회의",
-"조희대",
-"탄핵"
-]
-},
 {
 "kind": "속보",
 "link": "https://view.asiae.co.kr/article/2026120418005046843",
@@ -10097,6 +9984,41 @@
 "적용",
 "처우",
 "환영"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8zdlZFNjkwQkxabGc5bU1pZWQ2Z0U0Y1ZzVGVScWFJb3I4bmtkSDUzSTdtMU1FZTBiVEI5cEJTandVY1JTTVl3SFRsNjRPTlNIZ0FZS2RiNWJ6MlFsR2Nhelo5TVF5QQ?oc=5",
+"t": "2026-12-12T18:06+09:00",
+"tok": [
+"8억",
+"감춰진",
+"그것이",
+"넘어져",
+"뒤에",
+"보험금",
+"숯불에",
+"실명",
+"싶다",
+"알고",
+"죽음"
+]
+},
+{
+"kind": "크게",
+"link": "https://news.jtbc.co.kr/article/NB12332682",
+"t": "2026-12-12T18:06+09:00",
+"tok": [
+"2년",
+"계엄",
+"규탄했던",
+"대법원장",
+"대학생들",
+"반대",
+"삼권분립",
+"이번엔",
+"지켜야",
+"탄핵"
 ]
 }
 ]
