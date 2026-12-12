@@ -1,50 +1,6 @@
 {
-"updated": "2026-12-13T06:06+09:00",
+"updated": "2026-12-13T07:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVTZ3ZHYxeG51emRsWVB2cUFfT3FZQ01wT1JTV1RJVUlOZjVwLWExN3U3YWtjM183VGlra3JiMXUxaElkYnE5ZDZJRGtLMWVxVktGU0E1VWFtOGFHS2dSam8xZU0zaElfVGpKTWgtUTNSUDdDSl92MHNVeWlSS1JHZA?oc=5",
-"t": "2026-12-05T07:06+09:00",
-"tok": [
-"5만달러",
-"나스닥",
-"붕괴",
-"비트코인",
-"악재에",
-"엔비디아",
-"오픈AI"
-],
-"m": 1,
-"g": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVTZ3ZHYxeG51emRsWVB2cUFfT3FZQ01wT1JTV1RJVUlOZjVwLWExN3U3YWtjM183VGlra3JiMXUxaElkYnE5ZDZJRGtLMWVxVktGU0E1VWFtOGFHS2dSam8xZU0zaElfVGpKTWgtUTNSUDdDSl92MHNVeWlSS1JHZA?oc=5"
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE53UkhOb3BXZDdyaDNodUFiVEV0c09pc0FWa3lUQTBSVFV6Z1NpQzNvYjNDNV9rQkFiTkFmckI2Q2p5RzF5bzVLRDNER3daWWFXNnpZTg?oc=5",
-"t": "2026-12-05T07:06+09:00",
-"tok": [
-"43",
-"WTI",
-"국제유가",
-"하락"
-],
-"g": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE53UkhOb3BXZDdyaDNodUFiVEV0c09pc0FWa3lUQTBSVFV6Z1NpQzNvYjNDNV9rQkFiTkFmckI2Q2p5RzF5bzVLRDNER3daWWFXNnpZTg?oc=5"
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBoZ0FYcWN4MjNKNFVreGRNQm5VQVV4akpuclcycVA5dnF1eWxIbUZ2eFFzRzBRa2E0S3A0VlEtcEEzUXVZenpXTFhqQQ?oc=5",
-"t": "2026-12-05T07:06+09:00",
-"tok": [
-"FOMC",
-"거듭",
-"경제",
-"금리",
-"압박",
-"앞두고",
-"연준에",
-"인하",
-"트럼프"
-]
-},
 {
 "kind": "속보",
 "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE14dHp4Vy1nMEdxdWxSREV5NEgzZjRCYUJDdDl2RVlFdmNQcmVydzEwOFhBR2oxREhTVVhGLXAtTnptNGFOeXRHT1hR?oc=5",
@@ -9837,6 +9793,23 @@
 "실명",
 "여동생",
 "의문의"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBMM3M3RjhmUDE3SWc3eGdVZlR4Y1hmME5PNzlzd0czZTREMkp1SXZBaDZpX0N5NTBhTGN2d29LU0lYU1Q0NXAzeDNXeWhvM1NXYXBuVWZNN0JsVHRUTzVNNTFoYkNMUm5s?oc=5",
+"t": "2026-12-13T07:06+09:00",
+"tok": [
+"과오",
+"국민연금공단",
+"몽골과",
+"부정",
+"수급권",
+"연금",
+"예방",
+"지급",
+"협력",
+"확인"
 ]
 }
 ]
