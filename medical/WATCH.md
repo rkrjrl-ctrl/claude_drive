@@ -1,36 +1,181 @@
 # 자동 감시 결과 (자동 생성 — 직접 수정 금지)
 
-- 실행일: 2026-12-11  /  감시 url 2334개  /  자료 2334건  /  이번에 확인 1981개(연속 실패로 쉼 353개, 시간 초과로 넘김 0개)
+- 실행일: 2026-12-12  /  감시 url 2334개  /  자료 2334건  /  이번에 확인 1978개(연속 실패로 쉼 356개, 시간 초과로 넘김 0개)
 - 이 파일은 **감지만** 한다. 원문 내용 확인·자료 갱신은 Claude Code가 한다.
 
-## 원문 변경 확정 (24건)
+## 원문 변경 확정 (169건)
 
-- MED-0290 — https://pmc.ncbi.nlm.nih.gov/articles/PMC12971177/
-- MED-0503 — https://www.cancer.gov/types/thyroid/hp/thyroid-treatment-pdq
-- MED-0582 — https://www.who.int/news-room/fact-sheets/detail/chronic-obstructive-pulmonary-disease-(copd)
-- MED-0816 — https://medlineplus.gov/aorticaneurysm.html
-- MED-0829 — https://medlineplus.gov/bloodglucose.html
-- MED-0840 — https://medlineplus.gov/cancerlivingwithcancer.html
-- MED-0844 — https://medlineplus.gov/cervicalcancer.html
-- MED-0845 — https://medlineplus.gov/cervicalcancerscreening.html
-- MED-0852 — https://medlineplus.gov/chroniclymphocyticleukemia.html
-- MED-0866 — https://medlineplus.gov/delirium.html
-- MED-0870 — https://medlineplus.gov/diabetes.html
-- MED-0899 — https://medlineplus.gov/hdlthegoodcholesterol.html
-- MED-0917 — https://medlineplus.gov/highcholesterolinchildrenandteens.html
-- MED-0931 — https://medlineplus.gov/ischemicstroke.html
-- MED-0984 — https://medlineplus.gov/prostatecancer.html
-- MED-1013 — https://medlineplus.gov/teendepression.html
-- MED-1017 — https://medlineplus.gov/tremor.html
-- MED-1021 — https://medlineplus.gov/urinaryincontinence.html
-- MED-1026 — https://medlineplus.gov/whoopingcough.html
-- MED-1229 — https://www.data.go.kr/data/15074889/fileData.do
-- MED-1369 — https://www.who.int/news-room/fact-sheets/detail/asbestos
-- MED-1711 — https://www.law.go.kr/precInfoP.do?precSeq=81989&part=prec81989
-- MED-1731 — https://pmc.ncbi.nlm.nih.gov/articles/PMC10846995/
-- MED-2046 — https://www.law.go.kr/precInfoP.do?precSeq=172633&part=prec172633
+- MED-0015 — https://www.mohw.go.kr/menu.es?mid=a10706050100
+- MED-0274 — https://pmc.ncbi.nlm.nih.gov/articles/PMC13646841/
+- MED-0277 — https://pmc.ncbi.nlm.nih.gov/articles/PMC13555224/
+- MED-0282 — https://pmc.ncbi.nlm.nih.gov/articles/PMC12230268/
+- MED-0570 — https://www.who.int/news-room/fact-sheets/detail/anaemia
+- MED-0572 — https://www.who.int/news-room/fact-sheets/detail/anxiety-disorders
+- MED-0574 — https://www.who.int/news-room/fact-sheets/detail/autism-spectrum-disorders
+- MED-0578 — https://www.who.int/news-room/fact-sheets/detail/burns
+- MED-0584 — https://www.who.int/news-room/fact-sheets/detail/deafness-and-hearing-loss
+- MED-0585 — https://www.who.int/news-room/fact-sheets/detail/dementia
+- MED-0586 — https://www.who.int/news-room/fact-sheets/detail/depression
+- MED-0589 — https://www.who.int/news-room/fact-sheets/detail/dyslipidaemia
+- MED-0593 — https://www.who.int/news-room/fact-sheets/detail/fragility-fractures
+- MED-0597 — https://www.who.int/news-room/fact-sheets/detail/hepatitis-b
+- MED-0598 — https://www.who.int/news-room/fact-sheets/detail/hepatitis-c
+- MED-0600 — https://www.who.int/news-room/fact-sheets/detail/human-papilloma-virus-and-cancer
+- MED-0604 — https://www.who.int/news-room/fact-sheets/detail/kidney-disease
+- MED-0605 — https://www.who.int/news-room/fact-sheets/detail/low-back-pain
+- MED-0610 — https://www.who.int/news-room/fact-sheets/detail/mpox
+- MED-0611 — https://www.who.int/news-room/fact-sheets/detail/multiple-sclerosis
+- MED-0617 — https://www.who.int/news-room/fact-sheets/detail/palliative-care
+- MED-0621 — https://www.who.int/news-room/fact-sheets/detail/pneumonia
+- MED-0623 — https://www.who.int/news-room/fact-sheets/detail/post-covid-19-condition-(long-covid)
+- MED-0624 — https://www.who.int/news-room/fact-sheets/detail/post-traumatic-stress-disorder
+- MED-0625 — https://www.who.int/news-room/fact-sheets/detail/pre-eclampsia
+- MED-0626 — https://www.who.int/news-room/fact-sheets/detail/rheumatic-heart-disease
+- MED-0630 — https://www.who.int/news-room/fact-sheets/detail/sepsis
+- MED-0631 — https://www.who.int/news-room/fact-sheets/detail/sexually-transmitted-infections-(stis)
+- MED-0634 — https://www.who.int/news-room/fact-sheets/detail/sodium-reduction
+- MED-0635 — https://www.who.int/news-room/fact-sheets/detail/spinal-cord-injury
+- MED-0640 — https://www.who.int/news-room/fact-sheets/detail/tobacco
+- MED-0669 — https://www.nice.org.uk/guidance/ng198
+- MED-0697 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/breast-cancer-screening
+- MED-0698 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/breastfeeding-primary-care-interventions
+- MED-0702 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/colorectal-cancer-screening
+- MED-0717 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/iron-deficiency-anemia-in-pregnant-women-screening-and-supplementation
+- MED-0721 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/lung-cancer-screening
+- MED-0723 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/obesity-in-children-and-adolescents-screening
+- MED-0725 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/oral-health-adults-screening-preventive-interventions
+- MED-0737 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/speech-and-language-delay-and-disorders-in-children-age-5-and-younger-screening
+- MED-0752 — https://www.nice.org.uk/guidance/ng45
+- MED-0807 — https://medlineplus.gov/adrenalglanddisorders.html
+- MED-0813 — https://medlineplus.gov/ankylosingspondylitis.html
+- MED-0815 — https://medlineplus.gov/anxiety.html
+- MED-0820 — https://medlineplus.gov/arthritis.html
+- MED-0828 — https://medlineplus.gov/bloodclots.html
+- MED-0831 — https://medlineplus.gov/bloodthinners.html
+- MED-0834 — https://medlineplus.gov/breastcancer.html
+- MED-0838 — https://medlineplus.gov/cancerchemotherapy.html
+- MED-0839 — https://medlineplus.gov/cancerimmunotherapy.html
+- MED-0841 — https://medlineplus.gov/carpaltunnelsyndrome.html
+- MED-0847 — https://medlineplus.gov/childhoodleukemia.html
+- MED-0851 — https://medlineplus.gov/chronicbronchitis.html
+- MED-0854 — https://medlineplus.gov/chronicpain.html
+- MED-0856 — https://medlineplus.gov/colorectalcancer.html
+- MED-0859 — https://medlineplus.gov/copd.html
+- MED-0860 — https://medlineplus.gov/coronaryarterybypasssurgery.html
+- MED-0864 — https://medlineplus.gov/ctscans.html
+- MED-0872 — https://medlineplus.gov/diabetescomplications.html
+- MED-0875 — https://medlineplus.gov/diabetestype2.html
+- MED-0877 — https://medlineplus.gov/diabeticeyeproblems.html
+- MED-0879 — https://medlineplus.gov/diabeticheartdisease.html
+- MED-0883 — https://medlineplus.gov/diverticulosisanddiverticulitis.html
+- MED-0887 — https://medlineplus.gov/encephalitis.html
+- MED-0893 — https://medlineplus.gov/fractures.html
+- MED-0894 — https://medlineplus.gov/gastroenteritis.html
+- MED-0902 — https://medlineplus.gov/heartattack.html
+- MED-0903 — https://medlineplus.gov/heartdiseaseinwomen.html
+- MED-0904 — https://medlineplus.gov/heartdiseases.html
+- MED-0912 — https://medlineplus.gov/hepatitis.html
+- MED-0913 — https://medlineplus.gov/hepatitisa.html
+- MED-0919 — https://medlineplus.gov/hormonetherapyformenopause.html
+- MED-0921 — https://medlineplus.gov/howtolowercholesterol.html
+- MED-0926 — https://medlineplus.gov/hyperglycemia.html
+- MED-0928 — https://medlineplus.gov/hypoglycemia.html
+- MED-0933 — https://medlineplus.gov/jointdisorders.html
+- MED-0936 — https://medlineplus.gov/kawasakidisease.html
+- MED-0937 — https://medlineplus.gov/kneereplacement.html
+- MED-0949 — https://medlineplus.gov/metabolicsyndrome.html
+- MED-0950 — https://medlineplus.gov/migraine.html
+- MED-0952 — https://medlineplus.gov/mriscans.html
+- MED-0955 — https://medlineplus.gov/musculardystrophy.html
+- MED-0966 — https://medlineplus.gov/osteoporosis.html
+- MED-0973 — https://medlineplus.gov/personalitydisorders.html
+- MED-0974 — https://medlineplus.gov/pneumocystisinfections.html
+- MED-0977 — https://medlineplus.gov/polycysticovarysyndrome.html
+- MED-0983 — https://medlineplus.gov/progressivesupranuclearpalsy.html
+- MED-0986 — https://medlineplus.gov/pulmonaryembolism.html
+- MED-0987 — https://medlineplus.gov/pulmonaryhypertension.html
+- MED-0993 — https://medlineplus.gov/respiratoryfailure.html
+- MED-0997 — https://medlineplus.gov/rotatorcuffinjuries.html
+- MED-0998 — https://medlineplus.gov/sarcoidosis.html
+- MED-1002 — https://medlineplus.gov/sjogrenssyndrome.html
+- MED-1007 — https://medlineplus.gov/stress.html
+- MED-1008 — https://medlineplus.gov/stroke.html
+- MED-1010 — https://medlineplus.gov/stuttering.html
+- MED-1016 — https://medlineplus.gov/traumaticbraininjury.html
+- MED-1025 — https://medlineplus.gov/westnilevirus.html
+- MED-1109 — https://pmc.ncbi.nlm.nih.gov/articles/PMC8419613/
+- MED-1110 — https://pmc.ncbi.nlm.nih.gov/articles/PMC11739644/
+- MED-1111 — https://pmc.ncbi.nlm.nih.gov/articles/PMC12230267/
+- MED-1116 — https://pmc.ncbi.nlm.nih.gov/articles/PMC10323161/
+- MED-1123 — https://pmc.ncbi.nlm.nih.gov/articles/PMC5853198/
+- MED-1125 — https://pmc.ncbi.nlm.nih.gov/articles/PMC13655289/
+- MED-1126 — https://pmc.ncbi.nlm.nih.gov/articles/PMC13655467/
+- MED-1230 — https://www.data.go.kr/data/15144293/fileData.do
+- MED-1270 — https://pmc.ncbi.nlm.nih.gov/articles/PMC6901690/
+- MED-1271 — https://pmc.ncbi.nlm.nih.gov/articles/PMC6310769/
+- MED-1272 — https://pmc.ncbi.nlm.nih.gov/articles/PMC11739646/
+- MED-1273 — https://pmc.ncbi.nlm.nih.gov/articles/PMC6960041/
+- MED-1274 — https://pmc.ncbi.nlm.nih.gov/articles/PMC7820646/
+- MED-1275 — https://pmc.ncbi.nlm.nih.gov/articles/PMC8246015/
+- MED-1276 — https://pmc.ncbi.nlm.nih.gov/articles/PMC11458495/
+- MED-1277 — https://pmc.ncbi.nlm.nih.gov/articles/PMC5895837/
+- MED-1278 — https://pmc.ncbi.nlm.nih.gov/articles/PMC12230392/
+- MED-1293 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/osteoporosis-screening
+- MED-1296 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/aspirin-to-prevent-cardiovascular-disease-preventive-medication
+- MED-1323 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/syphilis-infection-in-pregnancy-screening
+- MED-1367 — https://www.who.int/news-room/fact-sheets/detail/the-top-10-causes-of-death
+- MED-1368 — https://www.who.int/news-room/fact-sheets/detail/cancer-in-children
+- MED-1372 — https://www.who.int/news-room/fact-sheets/detail/ambient-(outdoor)-air-quality-and-health
+- MED-1376 — https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work
+- MED-1377 — https://www.who.int/news-room/fact-sheets/detail/meningitis
+- MED-1378 — https://www.who.int/news-room/fact-sheets/detail/rehabilitation
+- MED-1380 — https://www.who.int/news-room/fact-sheets/detail/universal-health-coverage-(uhc)
+- MED-1381 — https://www.who.int/news-room/fact-sheets/detail/hepatitis-d
+- MED-1408 — https://www.nhs.uk/tests-and-treatments/bowel-cancer-screening/
+- MED-1412 — https://www.nhs.uk/tests-and-treatments/nhs-health-check/
+- MED-1421 — https://pmc.ncbi.nlm.nih.gov/articles/PMC7324844/
+- MED-1422 — https://pmc.ncbi.nlm.nih.gov/articles/PMC7383009/
+- MED-1423 — https://pmc.ncbi.nlm.nih.gov/articles/PMC9606436/
+- MED-1449 — https://www.mohw.go.kr/board.es?mid=a10501010100&bid=0003&act=view&list_no=1484804&part=herbal-pilot
+- MED-1456 — https://www.fsc.go.kr/no010101/76157
+- MED-1463 — https://pmc.ncbi.nlm.nih.gov/articles/PMC13093029/
+- MED-1473 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64791&menuNo=201193&part=nttId64791
+- MED-1607 — https://mods.go.kr/board.es?act=view&bid=246&list_no=437418&mid=a10301010000&part=kcd9-overview
+- MED-1622 — https://www.law.go.kr/precInfoP.do?precSeq=238453&part=prec238453
+- MED-1629 — https://www.law.go.kr/precInfoP.do?precSeq=240965&part=prec240965
+- MED-1635 — https://www.law.go.kr/precInfoP.do?precSeq=604041&part=prec604041
+- MED-1688 — https://www.fsc.go.kr/no010101/86831
+- MED-1704 — https://www.law.go.kr/precInfoP.do?precSeq=226781&part=prec226781
+- MED-1709 — https://www.law.go.kr/precInfoP.do?precSeq=240283&part=prec240283
+- MED-1750 — https://www.fsc.go.kr/no010101/84272
+- MED-1751 — https://www.fsc.go.kr/po020201/84273
+- MED-1752 — https://www.fsc.go.kr/no010101/85456
+- MED-1753 — https://www.fsc.go.kr/no010101/86709
+- MED-1823 — https://www.fsc.go.kr/no010101/79680
+- MED-2039 — https://www.fsc.go.kr/no010101/73088
+- MED-2041 — https://www.fsc.go.kr/no010101/71166
+- MED-2042 — https://www.fsc.go.kr/no010101/83985
+- MED-2093 — https://www.law.go.kr/precInfoP.do?precSeq=606493&part=prec606493
+- MED-2094 — https://www.law.go.kr/precInfoP.do?precSeq=204231&part=prec204231
+- MED-2097 — https://www.law.go.kr/precInfoP.do?precSeq=210793&part=prec210793
+- MED-2098 — https://www.law.go.kr/precInfoP.do?precSeq=192963&part=prec192963
+- MED-2099 — https://www.law.go.kr/precInfoP.do?precSeq=235567&part=prec235567
+- MED-2100 — https://www.law.go.kr/precInfoP.do?precSeq=228553&part=prec228553
+- MED-2101 — https://www.law.go.kr/precInfoP.do?precSeq=199851&part=prec199851
+- MED-2110 — https://www.law.go.kr/precInfoP.do?precSeq=233945&part=prec233945
+- MED-2190 — https://www.law.go.kr/precInfoP.do?precSeq=222621&part=prec222621
+- MED-2191 — https://www.law.go.kr/precInfoP.do?precSeq=607205&part=prec607205
+- MED-2192 — https://www.law.go.kr/precInfoP.do?precSeq=616499&part=prec616499
+- MED-2234 — https://www.law.go.kr/precInfoP.do?precSeq=234339&part=prec234339
+- MED-2306 — https://www.fsc.go.kr/no010101/73428
+- MED-2307 — https://www.fsc.go.kr/no010101/82452
+- MED-2308 — https://www.fsc.go.kr/no010101/86831?part=consumer-protection
+- MED-2319 — https://www.fsc.go.kr/no010101/73753
+- MED-2320 — https://www.fsc.go.kr/no010101/76503
+- MED-2324 — https://www.fsc.go.kr/po020201/75644
+- MED-2325 — https://www.fsc.go.kr/no010101/87270
 
-## 접속 3회 이상 연속 실패 (356건)
+## 접속 3회 이상 연속 실패 (360건)
 
 - MED-0010 — 27회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-07, 7일마다 재시도) — https://www.nhis.or.kr/renewal_popup/poster/20260608_poster_longdesc_1.html
 - MED-0014 — 11회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-07, 7일마다 재시도) — https://www.hira.or.kr/bbsDummy.do?brdBltNo=45666&brdScnBltNo=4&pgmid=HIRAA030023080000
@@ -48,6 +193,7 @@
 - MED-0087 — 3회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-08, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C219/cancer/view.do?cancer_seq=3749&menu_seq=3767
 - MED-0088 — 4회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-07, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C220/cancer/view.do?cancer_seq=3773&menu_seq=3785
 - MED-0089 — 4회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-07, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C220/cancer/view.do?cancer_seq=3773&menu_seq=3786
+- MED-0092 — 3회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-11, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C220/cancer/view.do?cancer_seq=3773&menu_seq=3791
 - MED-0093 — 4회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-07, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C213/cancer/view.do?cancer_seq=4661&menu_seq=4672
 - MED-0094 — 8회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-08, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C214/cancer/view.do?cancer_seq=3797&menu_seq=3808
 - MED-0095 — 4회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-07, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C215/cancer/view.do?cancer_seq=5237&menu_seq=5248
@@ -55,6 +201,7 @@
 - MED-0098 — 11회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-07, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C218/cancer/view.do?cancer_seq=4949&menu_seq=4960
 - MED-0099 — 13회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-07, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C212/cancer/view.do?cancer_seq=3341&menu_seq=3352
 - MED-0100 — 13회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-07, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C221/cancer/view.do?cancer_seq=5117&menu_seq=5128
+- MED-0101 — 3회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-11, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C220/cancer/view.do?cancer_seq=3773&menu_seq=3784
 - MED-0102 — 4회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-08, 7일마다 재시도) — https://www.cancer.go.kr/lay1/S1T261C262/contents.do
 - MED-0108 — 13회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-07, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C213/cancer/view.do?cancer_seq=4661&menu_seq=4666
 - MED-0109 — 7회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-08, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C214/cancer/view.do?cancer_seq=3797&menu_seq=3802
@@ -188,6 +335,7 @@
 - MED-1255 — 11회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-07, 7일마다 재시도) — https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA030023010000&brdScnBltNo=4&brdBltNo=45654
 - MED-1256 — 8회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-08, 7일마다 재시도) — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=8&apndBrdTyNo=5&apndBltNo=487&part=gastric
 - MED-1257 — 8회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-08, 7일마다 재시도) — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=8&apndBrdTyNo=5&apndBltNo=487&part=colorectal
+- MED-1258 — 4회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-11, 7일마다 재시도) — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=8&apndBrdTyNo=5&apndBltNo=487&part=lung
 - MED-1259 — 8회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-08, 7일마다 재시도) — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=8&apndBrdTyNo=5&apndBltNo=487&part=breast
 - MED-1260 — 8회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-08, 7일마다 재시도) — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=8&apndBrdTyNo=5&apndBltNo=487&part=liver
 - MED-1261 — 8회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-08, 7일마다 재시도) — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=8&apndBrdTyNo=5&apndBltNo=487&part=thyroid
@@ -385,11 +533,12 @@
 - MED-2303 — 4회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-06, 7일마다 재시도) — https://consumer.knia.or.kr/disclosure/item/01.do?part=2026q3
 - MED-2304 — 4회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-06, 7일마다 재시도) — https://consumer.knia.or.kr/disclosure/item/09.do?part=2026q3
 - MED-2334 — 4회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-06, 7일마다 재시도) — https://kpub.knia.or.kr/etcDisc/cardPayment/cardPaymentIdx.do
-- MED-0092 — 3회 — URLError: <urlopen error timed out> — https://www.cancer.go.kr/lay1/program/S1T211C220/cancer/view.do?cancer_seq=3773&menu_seq=3791
-- MED-0101 — 3회 — URLError: <urlopen error timed out> — https://www.cancer.go.kr/lay1/program/S1T211C220/cancer/view.do?cancer_seq=3773&menu_seq=3784
-- MED-1258 — 4회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=8&apndBrdTyNo=5&apndBltNo=487&part=lung
+- MED-0154 — 3회 — TimeoutError: 총 20초 초과 — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=17106
+- MED-0169 — 3회 — TimeoutError: 총 20초 초과 — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=18847&chapter=4-6
+- MED-0172 — 3회 — TimeoutError: 총 20초 초과 — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=18579
+- MED-0175 — 3회 — TimeoutError: 총 20초 초과 — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=10597
 
-## 재확인 기한 도래·30일 이내 (55건)
+## 재확인 기한 도래·30일 이내 (61건)
 
 - 2026-12-01 MED-1254 [verified] 「요양급여의 적용기준 및 방법에 관한 세부사항(약제)」 현행 고시 확인 — 보건복지부고시 제2026-222호(2026-10-29 발령, 2026-11-01 시행, 일부개정): 스프라바토나잘스프레이·보노프라잔 2종·옥스루모주 신설, 고가의약품 급여관리 기준·에독사반(명칭)·크리스비타·아일리아·루센티스(망막정맥폐쇄 황반부종으로 확대)·보톡스·프레비미스 변경, 국가법령정보센터에는 개정문만 있고 통합 전문은 없음  ⚠ 기한 지남
 - 2026-12-01 MED-1256 [verified] 심평원 허가초과 항암요법 목록(기준일 2026-10-15) 위암 항목 — 신청기관에 한해 인정된 허가초과 요법 5개(펨브롤리주맙 3·4차 이상·EBV 양성 2차·MSI-H 1차 ECOG 2-3, 니볼루맙+이필리무맙 MSI-H 수술 전후, 수술 전후 FLOT 계열) 모두 약값 전액 본인부담(100/100), 불승인 요법 36개(PD-L1 양성 1차 펨브롤리주맙 단독·75세 이상 니볼루맙 단독·HIPEC 등)  ⚠ 기한 지남
@@ -403,30 +552,30 @@
 - 2026-12-01 MED-1420 [verified] 「선별급여 지정 및 실시 등에 관한 기준」(보건복지부 고시 제2026-200호, 2026-10-01 시행) [별표 2]·[별표 2의2] 선별급여 목록 정리 — 현행 선별급여 172개 항목(행위 105: 본인부담 50% 34·80% 47·90% 24 / 치료재료 67: 50% 25·80% 33·90% 9, 일부 항목은 조건별 복수 부담률), 평가주기 5년 134·3년 37·1년 1, 별표 2의2 도수치료 95%, 급여중지 4·비급여 전환 12항목  ⚠ 기한 지남
 - 2026-12-01 MED-1448 [verified] 비대면진료 시범사업 지침(보건복지부 공고 제2026-825호, 2026-11-01 시행, 의료기관용) — 의원급 중심(의사가 안전하다고 판단한 환자, 초·재진 구분 없음), 병원급은 1년 안 대면진료한 희귀질환 산정특례자·30일 안 대면진료한 수술·치료 후 관리 환자·제1형 당뇨병 환자만, 의료기관별 비대면진료 비율 월 30% 이하, 외래진찰료 + 비대면진료 시범사업 관리료(의과 40.34점, 2026년 단가로 의원 3,860원·병원 3,380원, 동일 환자 월 2회까지, 종별·야간 등 가산 없음), 본인부담은 시행령 제19조 일반 원칙, 마약류·오남용·사후피임·비만치료제(에페글레나타이드 추가) 처방 금지  ⚠ 기한 지남
 - 2026-12-01 MED-1449 [verified] 첩약 건강보험 적용 2단계 시범사업 지침(보건복지부 공고 제2025-150호, 2025-02-27 시행, 사업기간 2024-04~2026-12) — 시범기관(한의원·한방병원·한방 진료과목 병원·종합병원, 상급종합 제외) 외래에서 6개 질환(안면신경마비·뇌혈관질환 후유증·월경통·알레르기비염·기능성 소화불량·요추 추간판탈출증)에 치료용 첩약, 본인부담 종합병원 50%·병원·한방병원 40%·한의원·(한)약국 30%, 질환별 연간 20일 초과분 전액 본인부담, 연간 2개 질환, 1회 최대 10일분, 한의사 1인당 1일 8건·월 60건·연 600건  ⚠ 기한 지남
-- 2026-12-11 MED-0103 [verified] 재난적의료비 지원에 관한 법률 시행령: 의료비 범위·지원대상·지원기준(시행 2025-07-19)
-- 2026-12-11 MED-0104 [verified] 본인일부부담금 산정특례에 관한 기준(보건복지부고시): 본문 조항(암 산정특례 포함)
-- 2026-12-11 MED-0105 [verified] 재난적의료비 지원에 관한 법률: 목적·지원대상·지급범위·지급신청(시행 2023-09-29)
-- 2026-12-11 MED-0106 [verified] 재난적의료비 지원을 위한 기준 등에 관한 고시: 기준 금액·지원대상자 요건·지원 비율(시행 2026-07-01)
-- 2026-12-11 MED-0107 [verified] 연명의료결정법과 시행규칙: 호스피스 대상(말기환자·대상 질환)·신청·비용
-- 2026-12-11 MED-0145 [superseded] 뇌졸중 진료지침 — 이차예방 위험인자 조절: 고혈압
-- 2026-12-11 MED-0146 [superseded] 뇌졸중 진료지침 — 이차예방 항혈소판제: 아스피린
-- 2026-12-11 MED-0147 [superseded] 뇌졸중 진료지침 — 급성기 일반 보존치료: 혈압 관리
-- 2026-12-11 MED-0152 [superseded] 이상지질혈증 진료지침 제5판(2022) 요약 슬라이드 — 분류 기준, 위험도별 LDL 목표, 치료 전략
-- 2026-12-11 MED-0157 [superseded] 일차 의료용 근거기반 이상지질혈증 권고 요약 정보(2018 발행, 2021 2차 부분개정)
-- 2026-12-11 MED-0160 [verified] 자궁경부암 진료권고안 2023: 치료(국가암진료지침, 대한부인종양학회) — 배경·치료 개요
-- 2026-12-11 MED-0162 [verified] 난소암 진료권고안 2023: 치료(국가암진료지침, 대한부인종양학회) — 배경·치료 개요
-- 2026-12-11 MED-0163 [verified] 자궁체부암 진단과 치료 2023(국가암진료지침, 대한부인종양학회) — 역학·진단·치료 개요
-- 2026-12-11 MED-0174 [superseded] 금연 진료지침 2017 — 요약본(금연의 이득, 상담, 니코틴대체제·바레니클린·부프로피온, 특수 상황)
-- 2026-12-11 MED-0218 [superseded] 코로나19 환자 치료를 위한 최신 근거기반 다학제 임상진료지침(living guideline, 2021 판) — 약물·호흡/중환자·소아·진단검사·영상 권고 요약
-- 2026-12-11 MED-0219 [superseded] 만성기침 진료지침(2018, 대한천식알레르기학회) — 비특이적 만성기침의 경험적 치료와 호기산화질소, 성인·소아청소년
-- 2026-12-11 MED-0228 [superseded] 한국 위암 치료 가이드라인 2018 — 근거 중심 다학제 접근법 권고 22개 요약
-- 2026-12-11 MED-0239 [superseded] 2021 당뇨병 진료지침(제7판) — 진단 기준·성인 혈당조절 목표·2형당뇨병 약제 선택 권고 요약(구판)
-- 2026-12-11 MED-0241 [superseded] 일차 의료용 근거기반 이상지질혈증 권고 요약본(대한의학회·질병관리청, 2017 개정 참여본) — 진단기준·위험군별 LDL-C 목표·약물·특수상황 권고 요약(구판)
-- 2026-12-11 MED-0242 [superseded] 일차 의료용 근거기반 고혈압 권고 요약본(대한의학회, 2019-12 개정판·2022 부분개정 표기) — 혈압 분류·진단·목표혈압·생활요법·약물요법·특수상황 권고 요약(구판)
-- 2026-12-11 MED-0243 [superseded] 위암표준진료권고안 — 진단·수술·내시경치료·항암화학요법·방사선치료·병리 22개 권고 요약(구판)
-- 2026-12-11 MED-0244 [superseded] 대장암진료권고안 v.1.0 — 진단 병기검사·결장암·직장암·전이성 대장암 치료 권고 요약(구판)
-- 2026-12-11 MED-0250 [superseded] HIV/AIDS 진료지침(개정) — 기회감염증 지침 개요, 초기 평가·ART 시작 시기·치료 원칙 권고 요약(2014년 11월 기준, 구판)
-- 2026-12-11 MED-0251 [superseded] 한국인을 위한 당뇨병 임상 진료지침 — 진단 기준·혈당 조절 목표·2형 당뇨병 약제 치료 권고 요약(2015, 구판)
+- 2026-12-11 MED-0103 [verified] 재난적의료비 지원에 관한 법률 시행령: 의료비 범위·지원대상·지원기준(시행 2025-07-19)  ⚠ 기한 지남
+- 2026-12-11 MED-0104 [verified] 본인일부부담금 산정특례에 관한 기준(보건복지부고시): 본문 조항(암 산정특례 포함)  ⚠ 기한 지남
+- 2026-12-11 MED-0105 [verified] 재난적의료비 지원에 관한 법률: 목적·지원대상·지급범위·지급신청(시행 2023-09-29)  ⚠ 기한 지남
+- 2026-12-11 MED-0106 [verified] 재난적의료비 지원을 위한 기준 등에 관한 고시: 기준 금액·지원대상자 요건·지원 비율(시행 2026-07-01)  ⚠ 기한 지남
+- 2026-12-11 MED-0107 [verified] 연명의료결정법과 시행규칙: 호스피스 대상(말기환자·대상 질환)·신청·비용  ⚠ 기한 지남
+- 2026-12-11 MED-0145 [superseded] 뇌졸중 진료지침 — 이차예방 위험인자 조절: 고혈압  ⚠ 기한 지남
+- 2026-12-11 MED-0146 [superseded] 뇌졸중 진료지침 — 이차예방 항혈소판제: 아스피린  ⚠ 기한 지남
+- 2026-12-11 MED-0147 [superseded] 뇌졸중 진료지침 — 급성기 일반 보존치료: 혈압 관리  ⚠ 기한 지남
+- 2026-12-11 MED-0152 [superseded] 이상지질혈증 진료지침 제5판(2022) 요약 슬라이드 — 분류 기준, 위험도별 LDL 목표, 치료 전략  ⚠ 기한 지남
+- 2026-12-11 MED-0157 [superseded] 일차 의료용 근거기반 이상지질혈증 권고 요약 정보(2018 발행, 2021 2차 부분개정)  ⚠ 기한 지남
+- 2026-12-11 MED-0160 [verified] 자궁경부암 진료권고안 2023: 치료(국가암진료지침, 대한부인종양학회) — 배경·치료 개요  ⚠ 기한 지남
+- 2026-12-11 MED-0162 [verified] 난소암 진료권고안 2023: 치료(국가암진료지침, 대한부인종양학회) — 배경·치료 개요  ⚠ 기한 지남
+- 2026-12-11 MED-0163 [verified] 자궁체부암 진단과 치료 2023(국가암진료지침, 대한부인종양학회) — 역학·진단·치료 개요  ⚠ 기한 지남
+- 2026-12-11 MED-0174 [superseded] 금연 진료지침 2017 — 요약본(금연의 이득, 상담, 니코틴대체제·바레니클린·부프로피온, 특수 상황)  ⚠ 기한 지남
+- 2026-12-11 MED-0218 [superseded] 코로나19 환자 치료를 위한 최신 근거기반 다학제 임상진료지침(living guideline, 2021 판) — 약물·호흡/중환자·소아·진단검사·영상 권고 요약  ⚠ 기한 지남
+- 2026-12-11 MED-0219 [superseded] 만성기침 진료지침(2018, 대한천식알레르기학회) — 비특이적 만성기침의 경험적 치료와 호기산화질소, 성인·소아청소년  ⚠ 기한 지남
+- 2026-12-11 MED-0228 [superseded] 한국 위암 치료 가이드라인 2018 — 근거 중심 다학제 접근법 권고 22개 요약  ⚠ 기한 지남
+- 2026-12-11 MED-0239 [superseded] 2021 당뇨병 진료지침(제7판) — 진단 기준·성인 혈당조절 목표·2형당뇨병 약제 선택 권고 요약(구판)  ⚠ 기한 지남
+- 2026-12-11 MED-0241 [superseded] 일차 의료용 근거기반 이상지질혈증 권고 요약본(대한의학회·질병관리청, 2017 개정 참여본) — 진단기준·위험군별 LDL-C 목표·약물·특수상황 권고 요약(구판)  ⚠ 기한 지남
+- 2026-12-11 MED-0242 [superseded] 일차 의료용 근거기반 고혈압 권고 요약본(대한의학회, 2019-12 개정판·2022 부분개정 표기) — 혈압 분류·진단·목표혈압·생활요법·약물요법·특수상황 권고 요약(구판)  ⚠ 기한 지남
+- 2026-12-11 MED-0243 [superseded] 위암표준진료권고안 — 진단·수술·내시경치료·항암화학요법·방사선치료·병리 22개 권고 요약(구판)  ⚠ 기한 지남
+- 2026-12-11 MED-0244 [superseded] 대장암진료권고안 v.1.0 — 진단 병기검사·결장암·직장암·전이성 대장암 치료 권고 요약(구판)  ⚠ 기한 지남
+- 2026-12-11 MED-0250 [superseded] HIV/AIDS 진료지침(개정) — 기회감염증 지침 개요, 초기 평가·ART 시작 시기·치료 원칙 권고 요약(2014년 11월 기준, 구판)  ⚠ 기한 지남
+- 2026-12-11 MED-0251 [superseded] 한국인을 위한 당뇨병 임상 진료지침 — 진단 기준·혈당 조절 목표·2형 당뇨병 약제 치료 권고 요약(2015, 구판)  ⚠ 기한 지남
 - 2026-12-16 MED-0551 [superseded] 우울장애 약물치료 알고리즘 KMAP-DD 2021 — 해외 치료지침(WFSBP·BAP·CANMAT·RANZCP)과의 비교 리뷰(2022) 요약
 - 2026-12-16 MED-0554 [superseded] 2018 대한고혈압학회 고혈압 진료지침 Part I 역학 — 혈압 분류, 심혈관 위험, 국내 유병률·인지·치료·조절률, 대사증후군, 백의고혈압·가면고혈압(구판)
 - 2026-12-16 MED-0555 [superseded] 2018 대한고혈압학회 고혈압 진료지침 Part II 진단·치료 — 혈압 측정, 평가·위험도 분류, 치료 시작 시점, 목표혈압, 생활요법, 약물치료 원칙(구판)
@@ -446,15 +595,18 @@
 - 2026-12-31 MED-2030 [verified] 요양병원 의료혁신 및 간병서비스 제도화 위한 대국민 토론회 — 올해 중 계획 확정, 내년 상반기 시행 예정(보건복지부 보도자료, 2026-07-28)
 - 2026-12-31 MED-2033 [verified] 국민 간병 부담 완화 위한 입원서비스 정책 로드맵 논의 착수 — 간호·간병통합서비스 제도 혁신 협의체(보건복지부 보도참고자료, 2026-09-30)
 - 2026-12-31 MED-2301 [verified] 국민건강보험공단 공지 「2026년도 보험료율 기준 안내」(2025-12-26 등록) — 2026년 외국인 지역가입자 평균보험료 158,630원(전년 대비 3.80% 인상), 직장 보험료율 7.19%·재산 점수당 211.5원·장기요양보험료율 0.9448%; 공단 「재외국민 및 외국인 지역보험료 부과기준」 화면 — 산정액이 전년도 11월 말 전체 평균보험료보다 적으면 다음 해 1~12월에 평균보험료 부과, 영주(F-5)·결혼이민(F-6)은 내국인 기준, 유학생 50%·종교·인도적체류 30% 경감(소득 연 360만 원·과표재산 1억3,500만 원 이하)
+- 2027-01-11 MED-0010 [verified] 암 산정특례: 적용범위·신청·재등록
+- 2027-01-11 MED-0015 [verified] 보건복지부 암환자 의료비 지원 사업
+- 2027-01-11 MED-0017 [verified] 재난적의료비 지급신청 기한·서류
+- 2027-01-11 MED-0030 [verified] 본인부담상한제: 대상·진료연도별 상한액·신청방법
+- 2027-01-11 MED-0031 [verified] 입원형 호스피스: 대상·입원절차·비용(국내)
+- 2027-01-11 MED-0102 [verified] 국가암검진 사업: 암종별 대상·주기·검진방법(2026년 기준)
 
-## PubMed 신규 가이드라인·RCT·메타분석 (2026-12-10 이후)
+## PubMed 신규 가이드라인·RCT·메타분석 (2026-12-11 이후)
 
-**폐암**
-- Effect of thoracic paravertebral block with liposomal bupivacaine on quality of recovery after video-assisted thoracic surgery: a randomized controlled trial. (2026 Sep 21) https://pubmed.ncbi.nlm.nih.gov/43161701/
 **유방암**
 - Breast Cancer Screening Position Statement. (2026 Dec 11) https://pubmed.ncbi.nlm.nih.gov/43170776/
 - Breast Cancer Screening Position Statement. (2026 Dec 11) https://pubmed.ncbi.nlm.nih.gov/43170753/
-- Efficacy of weight management programs on weight outcomes among patients with breast cancer: A meta-analysis of randomized controlled trials. (2026 Dec) https://pubmed.ncbi.nlm.nih.gov/43162013/
 
 ## 아직 감시하지 않는 것
 
