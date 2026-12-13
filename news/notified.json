@@ -1,19 +1,6 @@
 {
-"updated": "2026-12-13T13:06+09:00",
+"updated": "2026-12-13T14:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBTRkxVREkwWkFhR2VFV0pIUE0tTkxXZWdlWkF2ckREdzU1cHNZdVNwc3h5WHBhN3RRN2dsQWwtRlRCYUpFRV8wVV9CckJVaEZIMTFz0gFYQVVfeXFMTm1kN0lQR2V5LWFPcHEwdl9OZHgzYjE4a05pTjhxM0NyTnl2ZU5kcVJEWFpNZzljT1RmX01xZ2EyTFFLR040U05tYW9XcDlKSU9qSlVvY1FzMw?oc=5",
-"t": "2026-12-05T14:06+09:00",
-"tok": [
-"300",
-"공장",
-"관세",
-"안지으면",
-"트럼프"
-],
-"g": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBTRkxVREkwWkFhR2VFV0pIUE0tTkxXZWdlWkF2ckREdzU1cHNZdVNwc3h5WHBhN3RRN2dsQWwtRlRCYUpFRV8wVV9CckJVaEZIMTFz0gFYQVVfeXFMTm1kN0lQR2V5LWFPcHEwdl9OZHgzYjE4a05pTjhxM0NyTnl2ZU5kcVJEWFpNZzljT1RmX01xZ2EyTFFLR040U05tYW9XcDlKSU9qSlVvY1FzMw?oc=5"
-},
 {
 "kind": "주목",
 "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE83MllqSWs3MjEtSEhGVDRFYzh1SUNsa3BiY1o3NktKb2FHTGpiYzEtempZSHZ4eFhMcE4xSFFuU0trRGNPQ3ZFWTdhdXgtbkxBc3dIWklLRVR4UHVRY3JCSjJzUTlpdVBC?oc=5",
@@ -9760,6 +9747,23 @@
 "스미싱",
 "주의보",
 "택배비"
+]
+},
+{
+"kind": "크게",
+"link": "https://www.newsis.com/view/NISX20261213_0003906764",
+"t": "2026-12-13T14:06+09:00",
+"tok": [
+"내년도",
+"대통령",
+"부동산",
+"서울",
+"세금은",
+"정상화",
+"종부세",
+"주요지역",
+"줄어들",
+"투기"
 ]
 }
 ]
