@@ -1,181 +1,72 @@
 # 자동 감시 결과 (자동 생성 — 직접 수정 금지)
 
-- 실행일: 2026-12-12  /  감시 url 2334개  /  자료 2334건  /  이번에 확인 1978개(연속 실패로 쉼 356개, 시간 초과로 넘김 0개)
+- 실행일: 2026-12-13  /  감시 url 2334개  /  자료 2334건  /  이번에 확인 2069개(연속 실패로 쉼 265개, 시간 초과로 넘김 0개)
 - 이 파일은 **감지만** 한다. 원문 내용 확인·자료 갱신은 Claude Code가 한다.
 
-## 원문 변경 확정 (169건)
+## 원문 변경 확정 (60건)
 
-- MED-0015 — https://www.mohw.go.kr/menu.es?mid=a10706050100
-- MED-0274 — https://pmc.ncbi.nlm.nih.gov/articles/PMC13646841/
-- MED-0277 — https://pmc.ncbi.nlm.nih.gov/articles/PMC13555224/
-- MED-0282 — https://pmc.ncbi.nlm.nih.gov/articles/PMC12230268/
-- MED-0570 — https://www.who.int/news-room/fact-sheets/detail/anaemia
-- MED-0572 — https://www.who.int/news-room/fact-sheets/detail/anxiety-disorders
-- MED-0574 — https://www.who.int/news-room/fact-sheets/detail/autism-spectrum-disorders
-- MED-0578 — https://www.who.int/news-room/fact-sheets/detail/burns
-- MED-0584 — https://www.who.int/news-room/fact-sheets/detail/deafness-and-hearing-loss
-- MED-0585 — https://www.who.int/news-room/fact-sheets/detail/dementia
-- MED-0586 — https://www.who.int/news-room/fact-sheets/detail/depression
-- MED-0589 — https://www.who.int/news-room/fact-sheets/detail/dyslipidaemia
-- MED-0593 — https://www.who.int/news-room/fact-sheets/detail/fragility-fractures
-- MED-0597 — https://www.who.int/news-room/fact-sheets/detail/hepatitis-b
-- MED-0598 — https://www.who.int/news-room/fact-sheets/detail/hepatitis-c
-- MED-0600 — https://www.who.int/news-room/fact-sheets/detail/human-papilloma-virus-and-cancer
-- MED-0604 — https://www.who.int/news-room/fact-sheets/detail/kidney-disease
-- MED-0605 — https://www.who.int/news-room/fact-sheets/detail/low-back-pain
-- MED-0610 — https://www.who.int/news-room/fact-sheets/detail/mpox
-- MED-0611 — https://www.who.int/news-room/fact-sheets/detail/multiple-sclerosis
-- MED-0617 — https://www.who.int/news-room/fact-sheets/detail/palliative-care
-- MED-0621 — https://www.who.int/news-room/fact-sheets/detail/pneumonia
-- MED-0623 — https://www.who.int/news-room/fact-sheets/detail/post-covid-19-condition-(long-covid)
-- MED-0624 — https://www.who.int/news-room/fact-sheets/detail/post-traumatic-stress-disorder
-- MED-0625 — https://www.who.int/news-room/fact-sheets/detail/pre-eclampsia
-- MED-0626 — https://www.who.int/news-room/fact-sheets/detail/rheumatic-heart-disease
-- MED-0630 — https://www.who.int/news-room/fact-sheets/detail/sepsis
-- MED-0631 — https://www.who.int/news-room/fact-sheets/detail/sexually-transmitted-infections-(stis)
-- MED-0634 — https://www.who.int/news-room/fact-sheets/detail/sodium-reduction
-- MED-0635 — https://www.who.int/news-room/fact-sheets/detail/spinal-cord-injury
-- MED-0640 — https://www.who.int/news-room/fact-sheets/detail/tobacco
-- MED-0669 — https://www.nice.org.uk/guidance/ng198
-- MED-0697 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/breast-cancer-screening
-- MED-0698 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/breastfeeding-primary-care-interventions
-- MED-0702 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/colorectal-cancer-screening
-- MED-0717 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/iron-deficiency-anemia-in-pregnant-women-screening-and-supplementation
-- MED-0721 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/lung-cancer-screening
-- MED-0723 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/obesity-in-children-and-adolescents-screening
-- MED-0725 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/oral-health-adults-screening-preventive-interventions
-- MED-0737 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/speech-and-language-delay-and-disorders-in-children-age-5-and-younger-screening
-- MED-0752 — https://www.nice.org.uk/guidance/ng45
-- MED-0807 — https://medlineplus.gov/adrenalglanddisorders.html
-- MED-0813 — https://medlineplus.gov/ankylosingspondylitis.html
-- MED-0815 — https://medlineplus.gov/anxiety.html
-- MED-0820 — https://medlineplus.gov/arthritis.html
-- MED-0828 — https://medlineplus.gov/bloodclots.html
-- MED-0831 — https://medlineplus.gov/bloodthinners.html
-- MED-0834 — https://medlineplus.gov/breastcancer.html
-- MED-0838 — https://medlineplus.gov/cancerchemotherapy.html
-- MED-0839 — https://medlineplus.gov/cancerimmunotherapy.html
-- MED-0841 — https://medlineplus.gov/carpaltunnelsyndrome.html
-- MED-0847 — https://medlineplus.gov/childhoodleukemia.html
-- MED-0851 — https://medlineplus.gov/chronicbronchitis.html
-- MED-0854 — https://medlineplus.gov/chronicpain.html
-- MED-0856 — https://medlineplus.gov/colorectalcancer.html
-- MED-0859 — https://medlineplus.gov/copd.html
-- MED-0860 — https://medlineplus.gov/coronaryarterybypasssurgery.html
-- MED-0864 — https://medlineplus.gov/ctscans.html
-- MED-0872 — https://medlineplus.gov/diabetescomplications.html
-- MED-0875 — https://medlineplus.gov/diabetestype2.html
-- MED-0877 — https://medlineplus.gov/diabeticeyeproblems.html
-- MED-0879 — https://medlineplus.gov/diabeticheartdisease.html
-- MED-0883 — https://medlineplus.gov/diverticulosisanddiverticulitis.html
-- MED-0887 — https://medlineplus.gov/encephalitis.html
-- MED-0893 — https://medlineplus.gov/fractures.html
-- MED-0894 — https://medlineplus.gov/gastroenteritis.html
-- MED-0902 — https://medlineplus.gov/heartattack.html
-- MED-0903 — https://medlineplus.gov/heartdiseaseinwomen.html
-- MED-0904 — https://medlineplus.gov/heartdiseases.html
-- MED-0912 — https://medlineplus.gov/hepatitis.html
-- MED-0913 — https://medlineplus.gov/hepatitisa.html
-- MED-0919 — https://medlineplus.gov/hormonetherapyformenopause.html
-- MED-0921 — https://medlineplus.gov/howtolowercholesterol.html
-- MED-0926 — https://medlineplus.gov/hyperglycemia.html
-- MED-0928 — https://medlineplus.gov/hypoglycemia.html
-- MED-0933 — https://medlineplus.gov/jointdisorders.html
-- MED-0936 — https://medlineplus.gov/kawasakidisease.html
-- MED-0937 — https://medlineplus.gov/kneereplacement.html
-- MED-0949 — https://medlineplus.gov/metabolicsyndrome.html
-- MED-0950 — https://medlineplus.gov/migraine.html
-- MED-0952 — https://medlineplus.gov/mriscans.html
-- MED-0955 — https://medlineplus.gov/musculardystrophy.html
-- MED-0966 — https://medlineplus.gov/osteoporosis.html
-- MED-0973 — https://medlineplus.gov/personalitydisorders.html
-- MED-0974 — https://medlineplus.gov/pneumocystisinfections.html
-- MED-0977 — https://medlineplus.gov/polycysticovarysyndrome.html
-- MED-0983 — https://medlineplus.gov/progressivesupranuclearpalsy.html
-- MED-0986 — https://medlineplus.gov/pulmonaryembolism.html
-- MED-0987 — https://medlineplus.gov/pulmonaryhypertension.html
-- MED-0993 — https://medlineplus.gov/respiratoryfailure.html
-- MED-0997 — https://medlineplus.gov/rotatorcuffinjuries.html
-- MED-0998 — https://medlineplus.gov/sarcoidosis.html
-- MED-1002 — https://medlineplus.gov/sjogrenssyndrome.html
-- MED-1007 — https://medlineplus.gov/stress.html
-- MED-1008 — https://medlineplus.gov/stroke.html
-- MED-1010 — https://medlineplus.gov/stuttering.html
-- MED-1016 — https://medlineplus.gov/traumaticbraininjury.html
-- MED-1025 — https://medlineplus.gov/westnilevirus.html
-- MED-1109 — https://pmc.ncbi.nlm.nih.gov/articles/PMC8419613/
-- MED-1110 — https://pmc.ncbi.nlm.nih.gov/articles/PMC11739644/
-- MED-1111 — https://pmc.ncbi.nlm.nih.gov/articles/PMC12230267/
-- MED-1116 — https://pmc.ncbi.nlm.nih.gov/articles/PMC10323161/
-- MED-1123 — https://pmc.ncbi.nlm.nih.gov/articles/PMC5853198/
-- MED-1125 — https://pmc.ncbi.nlm.nih.gov/articles/PMC13655289/
-- MED-1126 — https://pmc.ncbi.nlm.nih.gov/articles/PMC13655467/
-- MED-1230 — https://www.data.go.kr/data/15144293/fileData.do
-- MED-1270 — https://pmc.ncbi.nlm.nih.gov/articles/PMC6901690/
-- MED-1271 — https://pmc.ncbi.nlm.nih.gov/articles/PMC6310769/
-- MED-1272 — https://pmc.ncbi.nlm.nih.gov/articles/PMC11739646/
-- MED-1273 — https://pmc.ncbi.nlm.nih.gov/articles/PMC6960041/
-- MED-1274 — https://pmc.ncbi.nlm.nih.gov/articles/PMC7820646/
-- MED-1275 — https://pmc.ncbi.nlm.nih.gov/articles/PMC8246015/
-- MED-1276 — https://pmc.ncbi.nlm.nih.gov/articles/PMC11458495/
-- MED-1277 — https://pmc.ncbi.nlm.nih.gov/articles/PMC5895837/
-- MED-1278 — https://pmc.ncbi.nlm.nih.gov/articles/PMC12230392/
-- MED-1293 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/osteoporosis-screening
-- MED-1296 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/aspirin-to-prevent-cardiovascular-disease-preventive-medication
-- MED-1323 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/syphilis-infection-in-pregnancy-screening
-- MED-1367 — https://www.who.int/news-room/fact-sheets/detail/the-top-10-causes-of-death
-- MED-1368 — https://www.who.int/news-room/fact-sheets/detail/cancer-in-children
-- MED-1372 — https://www.who.int/news-room/fact-sheets/detail/ambient-(outdoor)-air-quality-and-health
-- MED-1376 — https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work
-- MED-1377 — https://www.who.int/news-room/fact-sheets/detail/meningitis
-- MED-1378 — https://www.who.int/news-room/fact-sheets/detail/rehabilitation
-- MED-1380 — https://www.who.int/news-room/fact-sheets/detail/universal-health-coverage-(uhc)
-- MED-1381 — https://www.who.int/news-room/fact-sheets/detail/hepatitis-d
-- MED-1408 — https://www.nhs.uk/tests-and-treatments/bowel-cancer-screening/
-- MED-1412 — https://www.nhs.uk/tests-and-treatments/nhs-health-check/
-- MED-1421 — https://pmc.ncbi.nlm.nih.gov/articles/PMC7324844/
-- MED-1422 — https://pmc.ncbi.nlm.nih.gov/articles/PMC7383009/
-- MED-1423 — https://pmc.ncbi.nlm.nih.gov/articles/PMC9606436/
-- MED-1449 — https://www.mohw.go.kr/board.es?mid=a10501010100&bid=0003&act=view&list_no=1484804&part=herbal-pilot
-- MED-1456 — https://www.fsc.go.kr/no010101/76157
-- MED-1463 — https://pmc.ncbi.nlm.nih.gov/articles/PMC13093029/
-- MED-1473 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64791&menuNo=201193&part=nttId64791
-- MED-1607 — https://mods.go.kr/board.es?act=view&bid=246&list_no=437418&mid=a10301010000&part=kcd9-overview
-- MED-1622 — https://www.law.go.kr/precInfoP.do?precSeq=238453&part=prec238453
-- MED-1629 — https://www.law.go.kr/precInfoP.do?precSeq=240965&part=prec240965
-- MED-1635 — https://www.law.go.kr/precInfoP.do?precSeq=604041&part=prec604041
-- MED-1688 — https://www.fsc.go.kr/no010101/86831
-- MED-1704 — https://www.law.go.kr/precInfoP.do?precSeq=226781&part=prec226781
-- MED-1709 — https://www.law.go.kr/precInfoP.do?precSeq=240283&part=prec240283
-- MED-1750 — https://www.fsc.go.kr/no010101/84272
-- MED-1751 — https://www.fsc.go.kr/po020201/84273
-- MED-1752 — https://www.fsc.go.kr/no010101/85456
-- MED-1753 — https://www.fsc.go.kr/no010101/86709
-- MED-1823 — https://www.fsc.go.kr/no010101/79680
-- MED-2039 — https://www.fsc.go.kr/no010101/73088
-- MED-2041 — https://www.fsc.go.kr/no010101/71166
-- MED-2042 — https://www.fsc.go.kr/no010101/83985
-- MED-2093 — https://www.law.go.kr/precInfoP.do?precSeq=606493&part=prec606493
-- MED-2094 — https://www.law.go.kr/precInfoP.do?precSeq=204231&part=prec204231
-- MED-2097 — https://www.law.go.kr/precInfoP.do?precSeq=210793&part=prec210793
-- MED-2098 — https://www.law.go.kr/precInfoP.do?precSeq=192963&part=prec192963
-- MED-2099 — https://www.law.go.kr/precInfoP.do?precSeq=235567&part=prec235567
-- MED-2100 — https://www.law.go.kr/precInfoP.do?precSeq=228553&part=prec228553
-- MED-2101 — https://www.law.go.kr/precInfoP.do?precSeq=199851&part=prec199851
-- MED-2110 — https://www.law.go.kr/precInfoP.do?precSeq=233945&part=prec233945
-- MED-2190 — https://www.law.go.kr/precInfoP.do?precSeq=222621&part=prec222621
-- MED-2191 — https://www.law.go.kr/precInfoP.do?precSeq=607205&part=prec607205
-- MED-2192 — https://www.law.go.kr/precInfoP.do?precSeq=616499&part=prec616499
-- MED-2234 — https://www.law.go.kr/precInfoP.do?precSeq=234339&part=prec234339
-- MED-2306 — https://www.fsc.go.kr/no010101/73428
-- MED-2307 — https://www.fsc.go.kr/no010101/82452
-- MED-2308 — https://www.fsc.go.kr/no010101/86831?part=consumer-protection
-- MED-2319 — https://www.fsc.go.kr/no010101/73753
-- MED-2320 — https://www.fsc.go.kr/no010101/76503
-- MED-2324 — https://www.fsc.go.kr/po020201/75644
-- MED-2325 — https://www.fsc.go.kr/no010101/87270
+- MED-0272 — https://pmc.ncbi.nlm.nih.gov/articles/PMC12270580/
+- MED-0289 — https://pmc.ncbi.nlm.nih.gov/articles/PMC13009690/
+- MED-0290 — https://pmc.ncbi.nlm.nih.gov/articles/PMC12971177/
+- MED-0613 — https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight
+- MED-0628 — https://www.who.int/news-room/fact-sheets/detail/road-traffic-injuries
+- MED-0796 — https://www.nice.org.uk/guidance/ng231
+- MED-0805 — https://medlineplus.gov/acutelymphocyticleukemia.html
+- MED-0808 — https://medlineplus.gov/alpha1antitrypsindeficiency.html
+- MED-0809 — https://medlineplus.gov/alzheimerscaregivers.html
+- MED-0810 — https://medlineplus.gov/alzheimersdisease.html
+- MED-0816 — https://medlineplus.gov/aorticaneurysm.html
+- MED-0827 — https://medlineplus.gov/birdflu.html
+- MED-0829 — https://medlineplus.gov/bloodglucose.html
+- MED-0830 — https://medlineplus.gov/bloodpressuremedicines.html
+- MED-0836 — https://medlineplus.gov/calcium.html
+- MED-0842 — https://medlineplus.gov/celiacdisease.html
+- MED-0844 — https://medlineplus.gov/cervicalcancer.html
+- MED-0846 — https://medlineplus.gov/chestinjuriesanddisorders.html
+- MED-0852 — https://medlineplus.gov/chroniclymphocyticleukemia.html
+- MED-0853 — https://medlineplus.gov/chronicmyeloidleukemia.html
+- MED-0857 — https://medlineplus.gov/concussion.html
+- MED-0865 — https://medlineplus.gov/dehydration.html
+- MED-0868 — https://medlineplus.gov/depression.html
+- MED-0869 — https://medlineplus.gov/developmentaldisabilities.html
+- MED-0880 — https://medlineplus.gov/diagnosticimaging.html
+- MED-0881 — https://medlineplus.gov/diarrhea.html
+- MED-0888 — https://medlineplus.gov/endocarditis.html
+- MED-0891 — https://medlineplus.gov/fibromyalgia.html
+- MED-0897 — https://medlineplus.gov/gout.html
+- MED-0900 — https://medlineplus.gov/headandneckcancer.html
+- MED-0909 — https://medlineplus.gov/hemophilia.html
+- MED-0911 — https://medlineplus.gov/hemorrhoids.html
+- MED-0914 — https://medlineplus.gov/hepatitisb.html
+- MED-0915 — https://medlineplus.gov/hepatitisc.html
+- MED-0916 — https://medlineplus.gov/highbloodpressure.html
+- MED-0918 — https://medlineplus.gov/hodgkinlymphoma.html
+- MED-0929 — https://medlineplus.gov/hypothyroidism.html
+- MED-0938 — https://medlineplus.gov/ldlthebadcholesterol.html
+- MED-0943 — https://medlineplus.gov/lewybodydementia.html
+- MED-0946 — https://medlineplus.gov/menstruation.html
+- MED-0948 — https://medlineplus.gov/mentalhealth.html
+- MED-0957 — https://medlineplus.gov/myastheniagravis.html
+- MED-0958 — https://medlineplus.gov/nauseaandvomiting.html
+- MED-0959 — https://medlineplus.gov/neuroblastoma.html
+- MED-0961 — https://medlineplus.gov/obesity.html
+- MED-0967 — https://medlineplus.gov/ovariancancer.html
+- MED-0975 — https://medlineplus.gov/pneumonia.html
+- MED-0976 — https://medlineplus.gov/polioandpostpoliosyndrome.html
+- MED-0978 — https://medlineplus.gov/posttraumaticstressdisorder.html
+- MED-0999 — https://medlineplus.gov/selfharm.html
+- MED-1009 — https://medlineplus.gov/strokerehabilitation.html
+- MED-1015 — https://medlineplus.gov/thyroidcancer.html
+- MED-1017 — https://medlineplus.gov/tremor.html
+- MED-1021 — https://medlineplus.gov/urinaryincontinence.html
+- MED-1026 — https://medlineplus.gov/whoopingcough.html
+- MED-1113 — https://pmc.ncbi.nlm.nih.gov/articles/PMC11621661/
+- MED-1114 — https://pmc.ncbi.nlm.nih.gov/articles/PMC9925153/
+- MED-1228 — https://www.data.go.kr/data/15104692/fileData.do
+- MED-1229 — https://www.data.go.kr/data/15074889/fileData.do
+- MED-1608 — https://mods.go.kr/board.es?act=view&bid=246&list_no=437418&mid=a10301010000&part=kcd9-neoplasm-morphology
 
-## 접속 3회 이상 연속 실패 (360건)
+## 접속 3회 이상 연속 실패 (280건)
 
 - MED-0010 — 27회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-07, 7일마다 재시도) — https://www.nhis.or.kr/renewal_popup/poster/20260608_poster_longdesc_1.html
 - MED-0014 — 11회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-07, 7일마다 재시도) — https://www.hira.or.kr/bbsDummy.do?brdBltNo=45666&brdScnBltNo=4&pgmid=HIRAA030023080000
@@ -212,86 +103,14 @@
 - MED-0114 — 17회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-07, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C212/cancer/view.do?cancer_seq=3341&menu_seq=3346
 - MED-0115 — 8회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-08, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C221/cancer/view.do?cancer_seq=5117&menu_seq=5122
 - MED-0117 — 14회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-07, 7일마다 재시도) — https://www.cancer.go.kr/lay1/S1T648C650/contents.do
+- MED-0154 — 3회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-12-12, 7일마다 재시도) — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=17106
 - MED-0157 — 27회 — URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl (마지막 시도 2026-12-07, 7일마다 재시도) — https://www.seoulhp.com/seoul/cmmn/file/fileDown.do?atchFileId=79e740a49bff47a1aa20365c7d80153f&fileSn=4&menuNo=100136
 - MED-0167 — 8회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-12-08, 7일마다 재시도) — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=18847&chapter=2
 - MED-0168 — 8회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-12-08, 7일마다 재시도) — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=18847&chapter=3
+- MED-0169 — 3회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-12-12, 7일마다 재시도) — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=18847&chapter=4-6
+- MED-0172 — 3회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-12-12, 7일마다 재시도) — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=18579
 - MED-0174 — 5회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-10, 7일마다 재시도) — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=10288
-- MED-0186 — 4회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-12-06, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1187&cate=A
-- MED-0187 — 4회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-12-06, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1132&cate=A
-- MED-0188 — 4회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-12-06, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1175&cate=A
-- MED-0189 — 4회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-12-06, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1172&cate=A
-- MED-0190 — 4회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-12-06, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1135&cate=A
-- MED-0191 — 4회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-12-06, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1145&cate=A
-- MED-0192 — 4회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-12-06, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1159&cate=A
-- MED-0193 — 4회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-12-06, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1154&cate=A
-- MED-0194 — 4회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-12-06, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1151&cate=A
-- MED-0195 — 4회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-12-06, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1178&cate=A
-- MED-0196 — 4회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-12-06, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1170&cate=A
-- MED-0197 — 4회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-12-06, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1160&cate=A
-- MED-0198 — 4회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-12-06, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1148&cate=A
-- MED-0199 — 4회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-12-06, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1161&cate=A
-- MED-0200 — 4회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-12-06, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1149&cate=A
-- MED-0201 — 4회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-12-06, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1108&cate=A
-- MED-0202 — 4회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-12-06, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1128&cate=A
-- MED-0203 — 4회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-12-06, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1124&cate=A
-- MED-0204 — 4회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-12-06, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1111&cate=A
-- MED-0205 — 4회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-12-06, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1087&cate=A
-- MED-0206 — 4회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-12-06, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1118&cate=A
-- MED-0207 — 4회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-12-06, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1140&cate=A
-- MED-0208 — 4회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-12-06, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1146&cate=A
-- MED-0209 — 4회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-12-06, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1171&cate=A
-- MED-0210 — 4회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-12-06, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1173&cate=A
-- MED-0213 — 4회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-12-06, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1112&cate=A
-- MED-0214 — 4회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-12-06, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1107&cate=A
-- MED-0215 — 4회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-12-06, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1095&cate=A
-- MED-0216 — 4회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-12-06, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1119&cate=A
-- MED-0217 — 4회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-12-06, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1117&cate=A
-- MED-0218 — 4회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-12-06, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1130&cate=A
-- MED-0219 — 4회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-12-06, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1076&cate=A
-- MED-0220 — 4회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-12-06, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1138&cate=A
-- MED-0221 — 4회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-12-06, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1150&cate=A
-- MED-0222 — 4회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-12-06, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1136&cate=A
-- MED-0223 — 4회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-12-06, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1129&cate=A
-- MED-0224 — 4회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-12-06, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1085&cate=A
-- MED-0225 — 4회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-12-06, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1113&cate=A
-- MED-0226 — 4회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-12-06, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1077&cate=A
-- MED-0227 — 4회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-12-06, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1082&cate=A
-- MED-0228 — 4회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-12-06, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1106&cate=A
-- MED-0229 — 4회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-12-06, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1092&cate=A
-- MED-0230 — 4회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-12-06, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1094&cate=A
-- MED-0231 — 4회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-12-06, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1084&cate=A
-- MED-0232 — 4회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-12-06, 7일마다 재시도) — https://www.guideline.or.kr/func/download_chronic.php?number=701
-- MED-0233 — 4회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-12-06, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1147&cate=A
-- MED-0234 — 4회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-12-06, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1067&cate=A
-- MED-0235 — 4회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-12-06, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1139&cate=A
-- MED-0236 — 4회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-12-06, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1126&cate=A
-- MED-0237 — 4회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-12-06, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1072&cate=A
-- MED-0238 — 4회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-12-06, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1068&cate=A
-- MED-0239 — 4회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-12-06, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1122&cate=A
-- MED-0240 — 4회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-12-06, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1177&cate=A
-- MED-0241 — 4회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-12-06, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=57&cate=A
-- MED-0242 — 4회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-12-06, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=44&cate=A
-- MED-0243 — 4회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-12-06, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=34&cate=A
-- MED-0244 — 4회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-12-06, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=36&cate=A
-- MED-0245 — 4회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-12-06, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=51&cate=B
-- MED-0246 — 4회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-12-06, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=42&cate=B
-- MED-0247 — 4회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-12-06, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=53&cate=B
-- MED-0248 — 4회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-12-06, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=52&cate=B
-- MED-0249 — 4회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-12-06, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=43&cate=B
-- MED-0250 — 4회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-12-06, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=50&cate=A
-- MED-0251 — 4회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-12-06, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=45&cate=A
-- MED-0252 — 4회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-12-06, 7일마다 재시도) — https://www.gastrokorea.org/bbs2/index.php?code=guide2&number=2205&mode=view
-- MED-0253 — 4회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-12-06, 7일마다 재시도) — https://www.gastrokorea.org/bbs2/index.php?code=guide2&number=2012&mode=view
-- MED-0254 — 4회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-12-06, 7일마다 재시도) — https://www.gastrokorea.org/bbs2/index.php?code=guide2&number=2297&mode=view
-- MED-0255 — 4회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-12-06, 7일마다 재시도) — https://www.gastrokorea.org/bbs2/index.php?code=guide2&number=2018&mode=view
-- MED-0256 — 4회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-12-06, 7일마다 재시도) — https://www.gastrokorea.org/bbs2/index.php?code=guide2&number=2016&mode=view
-- MED-0257 — 4회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-12-06, 7일마다 재시도) — https://www.gastrokorea.org/bbs2/index.php?code=guide2&number=2006&mode=view
-- MED-0258 — 4회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-12-06, 7일마다 재시도) — https://www.gastrokorea.org/bbs2/index.php?code=guide2&number=2005&mode=view
-- MED-0476 — 4회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-12-06, 7일마다 재시도) — https://www.gastrokorea.org/bbs2/index.php?code=guide2&number=2395&mode=view
-- MED-0482 — 4회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-12-06, 7일마다 재시도) — https://www.gastrokorea.org/bbs2/index.php?code=guide2&number=2019&mode=view
-- MED-0483 — 4회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-12-06, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=56&cate=A
-- MED-0484 — 4회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-12-06, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=24&cate=A
-- MED-0485 — 4회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-12-06, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=47&cate=A
+- MED-0175 — 3회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-12-12, 7일마다 재시도) — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=10597
 - MED-1028 — 22회 — UnicodeEncodeError: 'ascii' codec can't encode characters in position 16-18: ordinal not in range(12 (마지막 시도 2026-12-07, 7일마다 재시도) — https://ilsan.m.chamc.co.kr/asset/file/유방암_진료권고안(2023).pdf?chapter=1
 - MED-1029 — 22회 — UnicodeEncodeError: 'ascii' codec can't encode characters in position 16-18: ordinal not in range(12 (마지막 시도 2026-12-07, 7일마다 재시도) — https://ilsan.m.chamc.co.kr/asset/file/유방암_진료권고안(2023).pdf?chapter=2
 - MED-1030 — 22회 — UnicodeEncodeError: 'ascii' codec can't encode characters in position 16-18: ordinal not in range(12 (마지막 시도 2026-12-07, 7일마다 재시도) — https://ilsan.m.chamc.co.kr/asset/file/유방암_진료권고안(2023).pdf?chapter=3
@@ -320,9 +139,6 @@
 - MED-1223 — 21회 — HTTPError: HTTP Error 400: Bad Request (마지막 시도 2026-12-07, 7일마다 재시도) — https://www.comwel.or.kr/comwel/info/laws/rule.jsp?mode=view&article_no=1074159&board_no=69
 - MED-1224 — 21회 — HTTPError: HTTP Error 400: Bad Request (마지막 시도 2026-12-07, 7일마다 재시도) — https://www.comwel.or.kr/comwel/info/data/stat/stat.jsp?mode=view&article_no=2239962&board_no=219
 - MED-1226 — 21회 — HTTPError: HTTP Error 400: Bad Request (마지막 시도 2026-12-07, 7일마다 재시도) — https://www.comwel.or.kr/comwel/info/laws/rule.jsp?mode=view&article_no=794538&board_no=69
-- MED-1236 — 4회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-12-06, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1174&cate=A
-- MED-1237 — 4회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-12-06, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1188&cate=A
-- MED-1238 — 4회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-12-06, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1169&cate=A
 - MED-1245 — 21회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-07, 7일마다 재시도) — https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA030014050000&brdScnBltNo=4&brdBltNo=1710
 - MED-1246 — 11회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-07, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20260801&sno=1&mtgMtrRegSno=0001
 - MED-1247 — 11회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-07, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20240301&sno=1&mtgMtrRegSno=0004&part=pcsk9
@@ -371,7 +187,6 @@
 - MED-1347 — 11회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-07, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20251101&sno=1&mtgMtrRegSno=0001&part=hbv
 - MED-1348 — 11회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-07, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20200501&sno=3&mtgMtrRegSno=0007&part=hyaluronate
 - MED-1349 — 11회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-07, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20210101&sno=15&mtgMtrRegSno=0001&part=zoledronic
-- MED-1360 — 4회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-12-06, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1189&cate=A
 - MED-1365 — 21회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-07, 7일마다 재시도) — https://www.nhis.or.kr/announce/wbhaec11503m01.do
 - MED-1382 — 6회 — HTTPError: HTTP Error 403: Forbidden (마지막 시도 2026-12-07, 7일마다 재시도) — https://www.nice.org.uk/guidance/ng254
 - MED-1383 — 6회 — HTTPError: HTTP Error 403: Forbidden (마지막 시도 2026-12-07, 7일마다 재시도) — https://www.nice.org.uk/guidance/ng255
@@ -386,7 +201,6 @@
 - MED-1392 — 11회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-07, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20151029&sno=2&mtgMtrRegSno=0001&part=eswl
 - MED-1393 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-07, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20110124&sno=2&mtgMtrRegSno=0008&part=varicose
 - MED-1397 — 5회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-12-10, 7일마다 재시도) — https://ksn.or.kr/bbs/skin/publication/download.php?code=g_guideline&number=2293
-- MED-1398 — 4회 — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)> (마지막 시도 2026-12-06, 7일마다 재시도) — https://www.guideline.or.kr/guide/view.php?number=1186&cate=A
 - MED-1401 — 21회 — UnicodeEncodeError: 'ascii' codec can't encode characters in position 25-30: ordinal not in range(12 (마지막 시도 2026-12-07, 7일마다 재시도) — https://cdn.medsoft.co.kr/309/data/recom/11/11차진료권고안.pdf
 - MED-1417 — 11회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-07, 7일마다 재시도) — https://www.hira.or.kr/ebooksc/2026/02/BZ202602273023260.pdf?part=nonpay-procedures
 - MED-1418 — 11회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-07, 7일마다 재시도) — https://www.hira.or.kr/ebooksc/2026/02/BZ202602273023260.pdf?part=cataract-drg
@@ -401,12 +215,6 @@
 - MED-1446 — 4회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-10, 7일마다 재시도) — https://www.hira.or.kr/ebooksc/2026/02/BZ202602273023260.pdf?part=ward-fee
 - MED-1450 — 11회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-07, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20180628&sno=1&mtgMtrRegSno=0001&part=ward-history
 - MED-1461 — 21회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-07, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec07200m01.do?mode=view&articleNo=11012134
-- MED-1524 — 4회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-06, 7일마다 재시도) — https://kpub.knia.or.kr/etcDisc/inCompSale/longTermLossInsurance.do?part=nonlife-pay-summary
-- MED-1525 — 4회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-06, 7일마다 재시도) — https://kpub.knia.or.kr/etcDisc/inCompSale/longTermLossInsurance.do?part=nonlife-unpaid-reason
-- MED-1526 — 4회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-06, 7일마다 재시도) — https://kpub.knia.or.kr/etcDisc/medical/mdlcCnsut.do
-- MED-1527 — 4회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-06, 7일마다 재시도) — https://kpub.knia.or.kr/etcDisc/suit/insuranceClaimPay.do
-- MED-1528 — 4회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-06, 7일마다 재시도) — https://consumer.knia.or.kr/disclosure/item/01.do
-- MED-1529 — 4회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-06, 7일마다 재시도) — https://consumer.knia.or.kr/disclosure/item/09.do
 - MED-1538 — 21회 — HTTPError: HTTP Error 400: Bad Request (마지막 시도 2026-12-07, 7일마다 재시도) — https://incos.kidi.or.kr:5443/insLife/selStattbleDetail.do?part=stattbl10150
 - MED-1539 — 21회 — HTTPError: HTTP Error 400: Bad Request (마지막 시도 2026-12-07, 7일마다 재시도) — https://incos.kidi.or.kr:5443/insLife/selStattbleDetail.do?part=stattbl10160
 - MED-1540 — 21회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-07, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaea01600m01.do?mode=view&articleNo=11008085
@@ -460,11 +268,9 @@
 - MED-1601 — 11회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-07, 7일마다 재시도) — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=us-EB414-421-423-441-442-455-EZ987
 - MED-1602 — 11회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-07, 7일마다 재시도) — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=robot-QZ966
 - MED-1603 — 11회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-07, 7일마다 재시도) — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=iol-BI0208EB-0209EB-0207LN-0208LN
-- MED-1651 — 4회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-06, 7일마다 재시도) — https://kpub.knia.or.kr/etcDisc/inCompSale/carInsurance.do?part=nonlife-car
 - MED-1653 — 20회 — HTTPError: HTTP Error 400: Bad Request (마지막 시도 2026-12-07, 7일마다 재시도) — https://incos.kidi.or.kr:5443/insLife/selStattbleDetail.do?part=stattbl10170
 - MED-1654 — 20회 — HTTPError: HTTP Error 400: Bad Request (마지막 시도 2026-12-07, 7일마다 재시도) — https://incos.kidi.or.kr:5443/insLife/selStattbleDetail.do?part=stattbl10080
 - MED-1655 — 20회 — HTTPError: HTTP Error 400: Bad Request (마지막 시도 2026-12-07, 7일마다 재시도) — https://incos.kidi.or.kr:5443/insLife/selStattbleDetail.do?part=stattbl10140
-- MED-1660 — 4회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-06, 7일마다 재시도) — https://kpub.knia.or.kr/etcDisc/inCompSale/compDiscInsSale.do?part=nonlife-missell
 - MED-1661 — 20회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-07, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=hemorrhage
 - MED-1662 — 20회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-07, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=angina
 - MED-1663 — 20회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-07, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=heartfailure
@@ -501,9 +307,6 @@
 - MED-1743 — 11회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-07, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=C64
 - MED-1744 — 11회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-07, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=C53
 - MED-1745 — 4회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-10, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=N18
-- MED-1780 — 4회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-06, 7일마다 재시도) — https://kpub.knia.or.kr/productDisc/lostHealth/lostHealthIncreaseRate.do?part=standard
-- MED-1781 — 4회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-06, 7일마다 재시도) — https://kpub.knia.or.kr/productDisc/lostHealth/lostHealthIncreaseRate.do?part=retire
-- MED-1782 — 4회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-06, 7일마다 재시도) — https://kpub.knia.or.kr/productDisc/lostHealth/lostHealthIncreaseRate.do?part=preexisting
 - MED-1786 — 20회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-07, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=age-cost
 - MED-1830 — 6회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-08, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olapDiagBhvInfoTab1.do?part=O7020
 - MED-1831 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-07, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olapDiagBhvInfoTab1.do?part=SZ084-R3505
@@ -530,13 +333,21 @@
 - MED-2217 — 18회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-07, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaea01600m01.do?mode=view&articleNo=11005254
 - MED-2255 — 11회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-07, 7일마다 재시도) — https://www.hira.or.kr/dummy.do?pgmid=HIRAA020020000005
 - MED-2301 — 8회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-08, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaea01000m01.do?mode=view&articleNo=11008009
-- MED-2303 — 4회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-06, 7일마다 재시도) — https://consumer.knia.or.kr/disclosure/item/01.do?part=2026q3
-- MED-2304 — 4회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-06, 7일마다 재시도) — https://consumer.knia.or.kr/disclosure/item/09.do?part=2026q3
-- MED-2334 — 4회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-06, 7일마다 재시도) — https://kpub.knia.or.kr/etcDisc/cardPayment/cardPaymentIdx.do
-- MED-0154 — 3회 — TimeoutError: 총 20초 초과 — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=17106
-- MED-0169 — 3회 — TimeoutError: 총 20초 초과 — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=18847&chapter=4-6
-- MED-0172 — 3회 — TimeoutError: 총 20초 초과 — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=18579
-- MED-0175 — 3회 — TimeoutError: 총 20초 초과 — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=10597
+- MED-0232 — 5회 — TimeoutError: 총 20초 초과 — https://www.guideline.or.kr/func/download_chronic.php?number=701
+- MED-1524 — 5회 — URLError: <urlopen error timed out> — https://kpub.knia.or.kr/etcDisc/inCompSale/longTermLossInsurance.do?part=nonlife-pay-summary
+- MED-1525 — 5회 — URLError: <urlopen error timed out> — https://kpub.knia.or.kr/etcDisc/inCompSale/longTermLossInsurance.do?part=nonlife-unpaid-reason
+- MED-1526 — 5회 — URLError: <urlopen error timed out> — https://kpub.knia.or.kr/etcDisc/medical/mdlcCnsut.do
+- MED-1527 — 5회 — URLError: <urlopen error timed out> — https://kpub.knia.or.kr/etcDisc/suit/insuranceClaimPay.do
+- MED-1528 — 5회 — URLError: <urlopen error timed out> — https://consumer.knia.or.kr/disclosure/item/01.do
+- MED-1529 — 5회 — URLError: <urlopen error timed out> — https://consumer.knia.or.kr/disclosure/item/09.do
+- MED-1651 — 5회 — URLError: <urlopen error timed out> — https://kpub.knia.or.kr/etcDisc/inCompSale/carInsurance.do?part=nonlife-car
+- MED-1660 — 5회 — URLError: <urlopen error timed out> — https://kpub.knia.or.kr/etcDisc/inCompSale/compDiscInsSale.do?part=nonlife-missell
+- MED-1780 — 5회 — URLError: <urlopen error timed out> — https://kpub.knia.or.kr/productDisc/lostHealth/lostHealthIncreaseRate.do?part=standard
+- MED-1781 — 5회 — URLError: <urlopen error timed out> — https://kpub.knia.or.kr/productDisc/lostHealth/lostHealthIncreaseRate.do?part=retire
+- MED-1782 — 5회 — URLError: <urlopen error timed out> — https://kpub.knia.or.kr/productDisc/lostHealth/lostHealthIncreaseRate.do?part=preexisting
+- MED-2303 — 5회 — URLError: <urlopen error timed out> — https://consumer.knia.or.kr/disclosure/item/01.do?part=2026q3
+- MED-2304 — 5회 — URLError: <urlopen error timed out> — https://consumer.knia.or.kr/disclosure/item/09.do?part=2026q3
+- MED-2334 — 5회 — URLError: <urlopen error timed out> — https://kpub.knia.or.kr/etcDisc/cardPayment/cardPaymentIdx.do
 
 ## 재확인 기한 도래·30일 이내 (61건)
 
@@ -602,11 +413,9 @@
 - 2027-01-11 MED-0031 [verified] 입원형 호스피스: 대상·입원절차·비용(국내)
 - 2027-01-11 MED-0102 [verified] 국가암검진 사업: 암종별 대상·주기·검진방법(2026년 기준)
 
-## PubMed 신규 가이드라인·RCT·메타분석 (2026-12-11 이후)
+## PubMed 신규 가이드라인·RCT·메타분석 (2026-12-12 이후)
 
-**유방암**
-- Breast Cancer Screening Position Statement. (2026 Dec 11) https://pubmed.ncbi.nlm.nih.gov/43170776/
-- Breast Cancer Screening Position Statement. (2026 Dec 11) https://pubmed.ncbi.nlm.nih.gov/43170753/
+- 없음
 
 ## 아직 감시하지 않는 것
 
