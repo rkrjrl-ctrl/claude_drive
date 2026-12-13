@@ -1,41 +1,6 @@
 {
-"updated": "2026-12-13T17:06+09:00",
+"updated": "2026-12-13T18:06+09:00",
 "items": [
-{
-"kind": "단독",
-"link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1iSHVvM2tMVTRnQ2w1YW1DcFNQWmFQM2g3OEt0YV93M1JiVF9WcC1ldTk3Z2pUelNuV3FmbXB6NkFhMHQycXVWdk9KYUdoOGprZFZLczl4bnFHa01Wd2V0ZHJPRXlKVThwSzdFYU1sUklDaEZnT3I4?oc=5",
-"t": "2026-12-05T18:06+09:00",
-"tok": [
-"AI",
-"MS",
-"데이터센터",
-"설립",
-"엔비디아",
-"추론",
-"추진",
-"한화",
-"합작법인",
-"협력",
-"확대"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1IUlNxTVJZSDYtWG9iTHM3cTFrR2Nmd1VySXJBMTZ6ajZ0M2VkZ2Y2eXNHVHJJaTlvdmJfR000OUVRLVR0NndkdlhkNUJ1T1doNVh2aFJzNG9OXzBtYWVTZkgxUGRBZW9C?oc=5",
-"t": "2026-12-05T18:06+09:00",
-"tok": [
-"5500선",
-"금리",
-"변수",
-"불안",
-"엔비디아",
-"월가",
-"인상",
-"청문회",
-"코스피",
-"회복에도"
-]
-},
 {
 "kind": "주목",
 "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1wbVZXenpsUGdMOW9Cd3NkMFJzUGZFR0xVUk5ndnNaMVMtQ0NmWmNjZUVGNG1sV2dpdlAwS2dVYlVBOW5mSzQ5VGFkeWVNV0VkbkFZNk5rQk5pTGhjbFpRS2ZlcFRQNDIz?oc=5",
@@ -9826,6 +9791,25 @@
 "약수역",
 "염려",
 "운전자"
+]
+},
+{
+"kind": "크게",
+"link": "https://www.newsis.com/view/NISX20261213_0003906804",
+"t": "2026-12-13T18:06+09:00",
+"tok": [
+"규탄",
+"내란",
+"뉴시스Pic",
+"대법원장",
+"독재",
+"면할",
+"부역한",
+"시위",
+"없을",
+"오세훈",
+"책임",
+"탄핵"
 ]
 }
 ]
