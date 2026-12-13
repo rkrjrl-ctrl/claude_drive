@@ -1,21 +1,6 @@
 {
-"updated": "2026-12-13T16:06+09:00",
+"updated": "2026-12-13T17:06+09:00",
 "items": [
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE83MllqSWs3MjEtSEhGVDRFYzh1SUNsa3BiY1o3NktKb2FHTGpiYzEtempZSHZ4eFhMcE4xSFFuU0trRGNPQ3ZFWTdhdXgtbkxBc3dIWklLRVR4UHVRY3JCSjJzUTlpdVBC?oc=5",
-"t": "2026-12-05T17:06+09:00",
-"tok": [
-"148만5000원",
-"IRP",
-"마감",
-"세액공제",
-"연금저축",
-"연말",
-"절세",
-"최대"
-]
-},
 {
 "kind": "단독",
 "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1iSHVvM2tMVTRnQ2w1YW1DcFNQWmFQM2g3OEt0YV93M1JiVF9WcC1ldTk3Z2pUelNuV3FmbXB6NkFhMHQycXVWdk9KYUdoOGprZFZLczl4bnFHa01Wd2V0ZHJPRXlKVThwSzdFYU1sUklDaEZnT3I4?oc=5",
@@ -9764,6 +9749,83 @@
 "주요지역",
 "줄어들",
 "투기"
+]
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9rUVF2dk00Zlp1Qmk0V2QzTVJKS09weUJtandqUDFJejViUmxSMEYzUHFKQjYyd3Nab3RsR09PMnU2WHk2NWhyWVo3ZmtzUEMzWnZWOHk4TXhkd1g5cXZVNnpNMG9qcmNkWVpzYw?oc=5",
+"t": "2026-12-13T17:06+09:00",
+"tok": [
+"HBM",
+"SK하이닉스",
+"껑충",
+"맹추격",
+"삼성전자",
+"점유율"
+],
+"g": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9rUVF2dk00Zlp1Qmk0V2QzTVJKS09weUJtandqUDFJejViUmxSMEYzUHFKQjYyd3Nab3RsR09PMnU2WHk2NWhyWVo3ZmtzUEMzWnZWOHk4TXhkd1g5cXZVNnpNMG9qcmNkWVpzYw?oc=5"
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE83Y0w0d09BcEJaSWkwZ2trOTR6TXVxSE5YelpDZFE0ZVRZcW95WlJlb2RuckNRZEd4Zm9NYlhJbnJMREVLYmR0bWxtbFYxTDd6LXJkUFlvN20wcTUtdks1dEQybGlQNVlzcldYbg?oc=5",
+"t": "2026-12-13T17:06+09:00",
+"tok": [
+"고3",
+"교육",
+"대상",
+"대전",
+"동구",
+"부동산",
+"예방",
+"전세사기",
+"피해",
+"학생"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE84UEQ4MnJmY3F6TS1mWkRHY1BnMWtwaEFaTkE4VFdrQU92WEpobHNRTUstVE5hRm4zSmNRRkhNbXVwaEJIUHFFQzIzd3htRVQ3WmtobU9ocklzZlp2WnVZZlNEWERUVEJDZUFz?oc=5",
+"t": "2026-12-13T17:06+09:00",
+"tok": [
+"7억원",
+"골드센터수성점",
+"막아",
+"보이스피싱",
+"유안타증권",
+"직원",
+"피해"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE53YTh1emVCZXBYanB6clo5WkdTTkJ3ZUl6NUIwWEtfVmFEeDZjQ3dvS1oxSkdldWdMVlFEYld0NmFjeUp5Q3RQamJmNHlYQXYtSVpEVXhiTGsySHJ0TURDNnJEa3BiaFpvcGc?oc=5",
+"t": "2026-12-13T17:06+09:00",
+"tok": [
+"교통범칙금",
+"금감원",
+"발령",
+"사칭",
+"소비자경보",
+"스미싱",
+"잇따라",
+"택배비"
+]
+},
+{
+"kind": "크게",
+"link": "https://www.hani.co.kr/arti/society/society_general/1291783.html",
+"t": "2026-12-13T17:06+09:00",
+"tok": [
+"2명",
+"60대",
+"구속",
+"도망할",
+"돌진",
+"사고",
+"사망",
+"약수역",
+"염려",
+"운전자"
 ]
 }
 ]
