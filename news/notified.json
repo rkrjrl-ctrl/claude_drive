@@ -1,22 +1,6 @@
 {
-"updated": "2026-12-14T18:06+09:00",
+"updated": "2026-12-14T19:06+09:00",
 "items": [
-{
-"kind": "단독",
-"link": "https://www.hankyung.com/article/2026120623651",
-"t": "2026-12-06T19:06+09:00",
-"tok": [
-"1호",
-"배당",
-"석화재편",
-"여수",
-"열쇠는",
-"차등",
-"최종",
-"타결",
-"타협"
-]
-},
 {
 "kind": "단독",
 "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9kN1kwMUFsOFMtLVQyMmZXSlMwVmxvQzRma0QzYTdYUUhyMmRReEdfX3AzS1RvN291TFdWdFBtQXlkOXp4cndfZXI3am9SUmhoVUZxZXV3?oc=5",
@@ -10944,6 +10928,85 @@
 "이상",
 "자택",
 "특검"
+]
+},
+{
+"kind": "속보",
+"link": "https://www.newsis.com/view/NISX20261214_0003908565",
+"t": "2026-12-14T19:06+09:00",
+"tok": [
+"깊은",
+"대법원장",
+"서울고법",
+"우려와",
+"유감",
+"탄핵소추에"
+],
+"g": "https://view.asiae.co.kr/article/2026121417393468257"
+},
+{
+"kind": "속보",
+"link": "https://www.khan.co.kr/article/202612141826001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+"t": "2026-12-14T19:06+09:00",
+"tok": [
+"깊은",
+"대법원장",
+"서울고법",
+"우려와",
+"유감",
+"직무정지에",
+"탄핵소추",
+"판사들"
+],
+"g": "https://view.asiae.co.kr/article/2026121417393468257"
+},
+{
+"kind": "주목",
+"link": "https://biz.chosun.com/industry/company/2026/12/14/W5W4KESH6NAILDRTKGQRNDDBJM/",
+"t": "2026-12-14T19:06+09:00",
+"tok": [
+"5개월여",
+"60원",
+"떨어지나",
+"만에",
+"석유",
+"언제부터",
+"인하",
+"주유소",
+"최고가격",
+"판매가는"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Va0ZZVS1ueHRPRzdFQ1FTXzFTRWg2VjNtaUQ3Tk1pVnpObFpzc09XQW5janQ3VE1zd25WLVFSZ1lLWmFvMjZUZ0hqbzZncnFabUpWZjR5elM2OUp2anZDNDBoUUpCVndLRkE?oc=5",
+"t": "2026-12-14T19:06+09:00",
+"tok": [
+"1억",
+"경주",
+"농협",
+"눈썰미",
+"막았다",
+"보이스피싱",
+"직원의",
+"피해"
+]
+},
+{
+"kind": "크게",
+"link": "https://www.khan.co.kr/article/202612141739001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+"t": "2026-12-14T19:06+09:00",
+"tok": [
+"1호선",
+"방학역",
+"부근",
+"사다리차",
+"양방향",
+"운행",
+"의정부",
+"전도",
+"정지",
+"창동역"
 ]
 }
 ]
