@@ -1,36 +1,6 @@
 {
-"updated": "2026-12-14T13:06+09:00",
+"updated": "2026-12-14T14:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Ka2VJMEYwNjRVWk1KNEdiTHVYMTF3aFUwaWpob1hBOG1NNndvbFh2Y003RVRLUVVnSTc0UkZoZ210blgwR21DMHNKLUdjT1lkUWpCcDhFZHJmcm9DcWdIckJ4UHM4dFXSAVhBVV95cUxQYUtncTNRTHRtTldYeGhSemVtb1l3NEM3c084SzM4SmRXRzVKLTNsUnpSU1ZtbDF0dEVxMGppOGNiaUlkZmtQQlY0d0xsTElCMHl6TmFFQ3lF?oc=5",
-"t": "2026-12-06T14:06+09:00",
-"tok": [
-"개인정보",
-"금감원",
-"대부중개사이트서",
-"등록증",
-"불법거래",
-"위조",
-"적발"
-],
-"g": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Ka2VJMEYwNjRVWk1KNEdiTHVYMTF3aFUwaWpob1hBOG1NNndvbFh2Y003RVRLUVVnSTc0UkZoZ210blgwR21DMHNKLUdjT1lkUWpCcDhFZHJmcm9DcWdIckJ4UHM4dFXSAVhBVV95cUxQYUtncTNRTHRtTldYeGhSemVtb1l3NEM3c084SzM4SmRXRzVKLTNsUnpSU1ZtbDF0dEVxMGppOGNiaUlkZmtQQlY0d0xsTElCMHl6TmFFQ3lF?oc=5"
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBtbDQ1MTVQRVJfM1A0NlBoNEIzRDgyM1lOdEFTcGxWNUpwbVlpb2FmQXI0em5FbU53LWd0cnozQnkwQWl0SFM2Q0xtQlFiZjJCNGlnRHg0VmhxQkkxbFE4X29GZ2dqSkQzSDhsbg?oc=5",
-"t": "2026-12-06T14:06+09:00",
-"tok": [
-"공제",
-"방법까지",
-"뱅크샐러드",
-"알려준다",
-"연말정산",
-"예상",
-"추가",
-"환급액부터"
-]
-},
 {
 "kind": "크게",
 "link": "https://www.newsis.com/view/NISX20261206_0003897354",
@@ -10396,6 +10366,58 @@
 "행안위",
 "행안장관",
 "후보"
+]
+},
+{
+"kind": "gov",
+"link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793641",
+"t": "2026-12-14T14:06+09:00",
+"tok": [
+"6개월",
+"국민이",
+"당부",
+"만의",
+"반영",
+"수급안정",
+"신속",
+"유통단계",
+"인하",
+"있도록",
+"체감할",
+"총력",
+"최고가격"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5MRXNTT3Zlak1ReGc4cGpTVUcwNTBRcEM1Mm13NHNON21iY2dqU0RFSndJajF1Skc1d0dpLURCN1YwQ2V6UjljRGs2aWItb1lYV3A0MkNiT04yYWNIeld0OC1DWXdOZw?oc=5",
+"t": "2026-12-14T14:06+09:00",
+"tok": [
+"4월부터",
+"60쪽",
+"개편",
+"내년",
+"보험",
+"보험료",
+"상품설명서",
+"장에",
+"한눈에",
+"해약환급금"
+]
+},
+{
+"kind": "크게",
+"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008891838&plink=RSSLINK&cooper=RSSREADER",
+"t": "2026-12-14T14:06+09:00",
+"tok": [
+"경찰",
+"고려대",
+"리트",
+"만점자",
+"수능시험지",
+"수사",
+"입학",
+"확보"
 ]
 }
 ]
