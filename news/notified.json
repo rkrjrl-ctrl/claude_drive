@@ -1,57 +1,6 @@
 {
-"updated": "2026-12-14T09:06+09:00",
+"updated": "2026-12-14T10:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5iRkdQNVhRZGdoWnhQUTB4dFA5THBncW1fLTIxbkZZbEdPYXNOUjJWb2JwUWlUbW1ITnNXWXdIbWFsQjV5eWdCQ1F3LUloMTAzeTh1OU9nUHdVVHIzOEkyVC0zT3BGai1D?oc=5",
-"t": "2026-12-06T10:06+09:00",
-"tok": [
-"WTI",
-"국제유가",
-"보합"
-],
-"g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5iRkdQNVhRZGdoWnhQUTB4dFA5THBncW1fLTIxbkZZbEdPYXNOUjJWb2JwUWlUbW1ITnNXWXdIbWFsQjV5eWdCQ1F3LUloMTAzeTh1OU9nUHdVVHIzOEkyVC0zT3BGai1D?oc=5"
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5jUkhsYVdCY1Y2OFJjUzJjV0pORGJ3Rm1VdDFzTWYwMHBkWU1OX0hTQmtqZG05QWxsRmxsSjYyeXNIZXBKdGs3M0p3QkZGb0V6aVg4VDFqSkIySmstb0hrd0Y1anp4TmZl?oc=5",
-"t": "2026-12-06T10:06+09:00",
-"tok": [
-"WTI",
-"국제유가",
-"마감",
-"하락"
-],
-"g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5iRkdQNVhRZGdoWnhQUTB4dFA5THBncW1fLTIxbkZZbEdPYXNOUjJWb2JwUWlUbW1ITnNXWXdIbWFsQjV5eWdCQ1F3LUloMTAzeTh1OU9nUHdVVHIzOEkyVC0zT3BGai1D?oc=5"
-},
-{
-"kind": "단독",
-"link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBxeXBPeFdNQjVKNi1hYUxKNjZpVW02N3NOYUVVUGVHVXlTWDJWR0xpbWNuLXRqTTcyU2lFY3dCR2swU3l2UmZUTmRBSmRVUXl20gFUQVVfeXFMT3lXM3hLMDBFN2E2T2p3TG8tU0ExbFcxMzBaTE4zajVVNl9CTGo3WEZodmtlR3RxZnN6UDNmeHpiLWx6NVktZnJHQWdqSHliOFk1X0pP?oc=5",
-"t": "2026-12-06T10:06+09:00",
-"tok": [
-"16만명",
-"5만",
-"62세",
-"63세로",
-"나이",
-"늦춰진",
-"받는",
-"연금",
-"임의계속가입자"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE41WThiUTRidE4wNFAwdWM1LWdYS05mOURLMy00MlFWRWxkbDZEeWMtQThqdjlYMFlTVmFlb0gxSHkyQTRLRXJaYzJuMzRkV2V3OFdJaDVzOTZXQ2FxdWc?oc=5",
-"t": "2026-12-06T10:06+09:00",
-"tok": [
-"경기",
-"모범사례",
-"예방",
-"전세사기",
-"찾습니다"
-]
-},
 {
 "kind": "크게",
 "link": "https://biz.chosun.com/industry/company/2026/12/06/IFLNKUS7RJFKXN2NVO6PBH7FZQ/",
@@ -9965,6 +9914,96 @@
 "에너지바우처",
 "연말까지",
 "연장"
+]
+},
+{
+"kind": "gov",
+"link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793530",
+"t": "2026-12-14T10:06+09:00",
+"tok": [
+"기준은",
+"기한",
+"늘리고",
+"명확히",
+"신청",
+"안심상속",
+"원스톱서비스",
+"행안부"
+]
+},
+{
+"kind": "속보",
+"link": "https://www.hankyung.com/article/2026121474706",
+"t": "2026-12-14T10:06+09:00",
+"tok": [
+"5100선",
+"95",
+"상승",
+"위로",
+"출발",
+"코스피"
+],
+"m": 1,
+"g": "https://www.hankyung.com/article/2026121474706"
+},
+{
+"kind": "단독",
+"link": "https://www.fnnews.com/news/202612140845086916",
+"t": "2026-12-14T10:06+09:00",
+"tok": [
+"기준",
+"마련",
+"반도체",
+"반입",
+"보안",
+"사내",
+"삼성",
+"스마트글래스",
+"제한",
+"착수"
+]
+},
+{
+"kind": "주목",
+"link": "https://www.econovill.com/news/articleView.html?idxno=760659",
+"t": "2026-12-14T10:06+09:00",
+"tok": [
+"대웅제약",
+"신약",
+"포트폴리오",
+"항암",
+"확대"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5zSWpBcEJUNkhkZm1VcWVYT3UyRktyT3FMSm5wMV9EUmlOWHJzMTcwYklqYVRTdjV5ckZqYm5tY2pyZC1wVjVVVkwxMFhlOGwweGZiY1NlRDJObF90UnAw?oc=5",
+"t": "2026-12-14T10:06+09:00",
+"tok": [
+"MTS",
+"iM증권",
+"국내",
+"단기사채",
+"도입",
+"매매",
+"서비스",
+"장외채권",
+"통한"
+]
+},
+{
+"kind": "크게",
+"link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBhejFSWk5YV1d3eldKdmoxMUFKRUNzM3VzZnhkSVNiLUswclBCQUstaGRPTTRqWnFsblZqNXBRRVl2MXhlXzJUeVVnQ25IVnpPRjJkd3VFb1J4cEhCcXVoT05qaDNDTWl0aFVUbGdPVWM3MTlrRDVjQdIBeEFVX3lxTE1VcXIwdkUtUzR1LXd0a09TTDFjTXhoUHFUdGNUT1I4aHp3SHlFSWM3anlPOHdiRTFSZ0lvaTlGeUlvWURCX3pYdTlaUTR4OGNFaTVKYkcwSDhUVndDN2VTYVV3Q0hISnR1Q0o4ekRobmdHNVo1R18tWA?oc=5",
+"t": "2026-12-14T10:06+09:00",
+"tok": [
+"30cm",
+"강원",
+"날씨",
+"남부",
+"산지",
+"제주에",
+"최대",
+"폭설"
 ]
 }
 ]
