@@ -1,62 +1,6 @@
 {
-"updated": "2026-12-14T16:06+09:00",
+"updated": "2026-12-14T17:01+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4xeE1wVlFkVkItVXp6UzBTY05xUUptRG0tMy1CZkgyOElERlhfVDcyOXlJVDBOREcxcHdZdXFScVRMTUZYbmQwSVpKZWVocExTOERqMkE3VGRwbHhsaGZPUzhsN0JSb1BB?oc=5",
-"t": "2026-12-06T16:47+09:00",
-"tok": [
-"00",
-"16",
-"74p",
-"내린",
-"코스닥"
-],
-"m": 1,
-"g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4xeE1wVlFkVkItVXp6UzBTY05xUUptRG0tMy1CZkgyOElERlhfVDcyOXlJVDBOREcxcHdZdXFScVRMTUZYbmQwSVpKZWVocExTOERqMkE3VGRwbHhsaGZPUzhsN0JSb1BB?oc=5"
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0xRlV1UkdSMnBpQ3FmUmN2blQ4YWUyM3RaQV9jRWluR0ExeVF0MEQ2LTdJQjdDdExRTkQ1QjQtYnAzeGFPZ28xdnN3RGhackI0bDVyd055d0tzWEoweG9JdnJVSHlRaFBX?oc=5",
-"t": "2026-12-06T16:47+09:00",
-"tok": [
-"11",
-"19",
-"20p",
-"내린",
-"코스닥"
-],
-"m": 1,
-"g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4xeE1wVlFkVkItVXp6UzBTY05xUUptRG0tMy1CZkgyOElERlhfVDcyOXlJVDBOREcxcHdZdXFScVRMTUZYbmQwSVpKZWVocExTOERqMkE3VGRwbHhsaGZPUzhsN0JSb1BB?oc=5"
-},
-{
-"kind": "단독",
-"link": "https://www.fnnews.com/news/202612031402363750",
-"t": "2026-12-06T16:47+09:00",
-"tok": [
-"반토막",
-"보조금",
-"외친",
-"재생에너지",
-"정부",
-"태양광",
-"확대"
-]
-},
-{
-"kind": "크게",
-"link": "https://www.yna.co.kr/view/AKR20261206035500004",
-"t": "2026-12-06T16:47+09:00",
-"tok": [
-"4만명",
-"개인정보",
-"검사도",
-"공소청",
-"복지사이트",
-"유출",
-"털렸다"
-]
-},
 {
 "kind": "속보",
 "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1CZnA2VWNwaGZrem43WjRLcjJoRXUxWlY3djNUbGtSWHU3UzhfcUY0YUFDODJMQjlaLVltN3RMZ3NUY0FoX1ZYTE83RjBadHhiaGw0RjZ0eDV1ZV9oZ3E3NF93LWwyM1RX?oc=5",
@@ -10754,6 +10698,134 @@
 "조희대",
 "탄핵심판",
 "헌재소장"
+]
+},
+{
+"kind": "단독",
+"link": "https://www.mt.co.kr/stock/2026/12/14/2026121415350288634",
+"t": "2026-12-14T17:01+09:00",
+"tok": [
+"5900억",
+"공급망",
+"교공",
+"국내",
+"국민연금",
+"베팅",
+"보유",
+"삼성",
+"에어퍼스트"
+]
+},
+{
+"kind": "단독",
+"link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1za1kzZjRzd0pHRDdiclJZRHBBY1R5TjJSRmNlallXUjFmSGxtdFJOVW9fbUZ6bFpBb180TU5qUFVSc0E0el9sWktaTnd1LVA3aDlxcXZYNHdJRjVqMFZCVGhSMkVWdTl6cWM3WmU1MXRDWHJRZVUxZWNDSdIBgAFBVV95cUxNLXlIaVY1LWYzRXRvaDhvTDJkclNVWGRFZ2hkcU5PMXk3bDY1SVJSMm1NcTh5UWpjZEVmamc4U2JwSjRYbzY1N09pQU1TTnMxWkxRYk9XTjN4a0JFV3FxUlBCRERwTGNkd0NqMDNSandYeE9xdHAxTUJqcHUwM2pKeQ?oc=5",
+"t": "2026-12-14T17:01+09:00",
+"tok": [
+"7억",
+"공인",
+"대출",
+"대통령",
+"매매",
+"번졌다",
+"서민",
+"아파트도",
+"주택까지",
+"집주인"
+]
+},
+{
+"kind": "단독",
+"link": "https://www.hani.co.kr/arti/economy/finance/1291934.html",
+"t": "2026-12-14T17:01+09:00",
+"tok": [
+"10년",
+"80",
+"가계부채",
+"관리지표",
+"만에",
+"비율",
+"손본다",
+"이하",
+"정부",
+"지적에",
+"착시효과"
+]
+},
+{
+"kind": "단독",
+"link": "https://view.asiae.co.kr/article/2026121415125759904",
+"t": "2026-12-14T17:01+09:00",
+"tok": [
+"1조",
+"KIC",
+"국민연금",
+"데이터센터",
+"베팅",
+"엣지",
+"펀드에"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBUOHRfSmRsRG1uRkp6T1QxRUJPbnRoNHk1cUJOOEEwMzJZdk5hdE5zRHJIS3lnUjVJeFp1UkI0REdhMHQ1UmQ3X2tWU3hyOXlncmYzTTN4Vlp6MXF1WWRqdFJsMnE2RHlhUld2TnltTnBBa0E?oc=5",
+"t": "2026-12-14T17:01+09:00",
+"tok": [
+"69억",
+"ETF에",
+"금리",
+"달러",
+"비트코인",
+"연준",
+"유입",
+"인상",
+"투자자",
+"피델리티"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5KTkF0LXg2X3RMdndCVWprV1RQendEZVFIaDAxQXdTVGktMGl0LWZKVFpGNkc4TVM5LVcwcng4ek0zTE80a0hLRHVuTlFvUEJk?oc=5",
+"t": "2026-12-14T17:01+09:00",
+"tok": [
+"70세",
+"내년부터",
+"대중교통비",
+"신규",
+"어르신",
+"전액",
+"환급"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE80ODdJYndTZUU2aXdMc0plLUtuZWJKb2RWMEUzME5CNTFIY3g3RmFUTTVMMGQ3WkFrQ3dqekI3eVNhc1d6MUVDdUFieC1SV3BWZ3VrRlV6YXExX05MUmtrQdIBeEFVX3lxTE1udGRLSllBZnc4bFdrdURMUFR5TDgtR1VISkhtOUprYTlEcUpIZjJLdUtUVURFRE5TMXRaUmd0SkhMNXVxOGRBZDBzV2tLTUxZa285NnIyUEgyNUpCRkhiNEtjNlpmNUdFQUF3SFdhR1AxSkZ3U3d6RA?oc=5",
+"t": "2026-12-14T17:01+09:00",
+"tok": [
+"2억",
+"감사장",
+"경찰",
+"논산농협",
+"보이스피싱",
+"예방",
+"원대",
+"직원",
+"피해"
+]
+},
+{
+"kind": "크게",
+"link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449415",
+"t": "2026-12-14T17:01+09:00",
+"tok": [
+"국민배당",
+"김민석",
+"꺼내든",
+"다시",
+"대책",
+"초과세수",
+"특단",
+"필요",
+"활용한"
 ]
 }
 ]
