@@ -1,37 +1,6 @@
 {
-"updated": "2026-12-14T21:06+09:00",
+"updated": "2026-12-14T22:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB1aFlCVTVzcTlqVW5XYXJFY2hKYmtiR0JESjRKcmRvQ3laN1Z4WXBiVkN6aEpTOXRielZWcGhNS2dLSmtRakExeXVudw?oc=5",
-"t": "2026-12-06T22:06+09:00",
-"tok": [
-"기준금리",
-"방침",
-"인상",
-"일본은행"
-],
-"g": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB1aFlCVTVzcTlqVW5XYXJFY2hKYmtiR0JESjRKcmRvQ3laN1Z4WXBiVkN6aEpTOXRielZWcGhNS2dLSmtRakExeXVudw?oc=5"
-},
-{
-"kind": "크게",
-"link": "https://www.khan.co.kr/article/202612061921001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
-"t": "2026-12-06T22:06+09:00",
-"tok": [
-"감귤",
-"깨지고",
-"서귀포에",
-"수확철",
-"쏟아진",
-"우박",
-"유리창",
-"잇따라",
-"제주",
-"차량",
-"탁구공만",
-"피해"
-]
-},
 {
 "kind": "단독",
 "link": "https://www.donga.com/news/Society/article/all/20261207/135152153/2",
@@ -11096,6 +11065,38 @@
 "최저임금",
 "통계",
 "한국"
+]
+},
+{
+"kind": "크게",
+"link": "https://www.khan.co.kr/article/202612142110015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+"t": "2026-12-14T22:06+09:00",
+"tok": [
+"65세",
+"국가",
+"근로자",
+"긍정효과",
+"연장",
+"은퇴자",
+"재정",
+"정년",
+"한은"
+]
+},
+{
+"kind": "크게",
+"link": "https://www.khan.co.kr/article/202612141940001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+"t": "2026-12-14T22:06+09:00",
+"tok": [
+"50대",
+"구속",
+"동료",
+"밀어",
+"숨지게",
+"앞둔",
+"정년퇴직",
+"직장",
+"차도로"
 ]
 }
 ]
