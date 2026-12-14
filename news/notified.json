@@ -1,22 +1,6 @@
 {
-"updated": "2026-12-14T19:06+09:00",
+"updated": "2026-12-14T20:06+09:00",
 "items": [
-{
-"kind": "단독",
-"link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9kN1kwMUFsOFMtLVQyMmZXSlMwVmxvQzRma0QzYTdYUUhyMmRReEdfX3AzS1RvN291TFdWdFBtQXlkOXp4cndfZXI3am9SUmhoVUZxZXV3?oc=5",
-"t": "2026-12-06T20:06+09:00",
-"tok": [
-"D램",
-"고용량",
-"너무",
-"모바일",
-"비싸",
-"생산",
-"않기로",
-"팔린다",
-"하이닉스"
-]
-},
 {
 "kind": "속보",
 "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB1aFlCVTVzcTlqVW5XYXJFY2hKYmtiR0JESjRKcmRvQ3laN1Z4WXBiVkN6aEpTOXRielZWcGhNS2dLSmtRakExeXVudw?oc=5",
@@ -11007,6 +10991,69 @@
 "전도",
 "정지",
 "창동역"
+]
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOczJxWGkzaVZnRmpRQTJNdlBTN29Hdll5dVFHYVRqVXhLdEZDbVY0a1hLZ1NET1Mzcl9jVWdlbUJQNkRwV01wZXRMT3FvYVBla1JJeUlmSGl3VnVkLTVYcEpWY0phRks2T2pac0tQVEc1ZjB3S1hhaEpNaHg2MG1fOU1wNDVLelE?oc=5",
+"t": "2026-12-14T20:06+09:00",
+"tok": [
+"단호히",
+"대법원장",
+"반대",
+"사법권",
+"서울가정법원",
+"침해하는",
+"탄핵",
+"판사들"
+],
+"g": "https://view.asiae.co.kr/article/2026121417393468257"
+},
+{
+"kind": "속보",
+"link": "https://www.fnnews.com/news/202612141910102352",
+"t": "2026-12-14T20:06+09:00",
+"tok": [
+"깊은",
+"대법원장",
+"부장판사들",
+"서울북부지법",
+"유감",
+"조희대",
+"초유의",
+"탄핵",
+"탄핵소추"
+],
+"g": "https://view.asiae.co.kr/article/2026121417393468257"
+},
+{
+"kind": "속보",
+"link": "https://www.newsis.com/view/NISX20261214_0003908624",
+"t": "2026-12-14T20:06+09:00",
+"tok": [
+"1만2000명",
+"법무부",
+"신청",
+"여행허가",
+"외국인",
+"유출",
+"정보",
+"홈페이지서"
+],
+"g": "https://www.newsis.com/view/NISX20261214_0003908624"
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5EZ2c4UmNXVjA1MFBrdFMwYzFqdVJGVU1BMDExOFcyNGVPX2RjRU9xTUFESlFTNU9HVnhZWFc4WEM1b1ZXbDRVNm9QUQ?oc=5",
+"t": "2026-12-14T20:06+09:00",
+"tok": [
+"10만명",
+"넘어",
+"복지부",
+"신청",
+"연금보험료",
+"집계",
+"청년"
 ]
 }
 ]
