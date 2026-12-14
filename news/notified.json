@@ -1,49 +1,6 @@
 {
-"updated": "2026-12-15T04:06+09:00",
+"updated": "2026-12-15T06:06+09:00",
 "items": [
-{
-"kind": "단독",
-"link": "https://www.donga.com/news/Society/article/all/20261207/135152153/2",
-"t": "2026-12-07T05:06+09:00",
-"tok": [
-"4년간",
-"대치동",
-"부부",
-"숨진",
-"아파트",
-"안전조사",
-"안해",
-"화재로"
-]
-},
-{
-"kind": "단독",
-"link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBOOGpZekZIeElQa2U4YmpIcXEyUnNUM3N0YlRPV2ZRQWFCSFF2Q0tHTkJ1S2FMYzc2Skpub2NfTXpQS2RDY2xHQk93bnI1MWVwRldLVUFB?oc=5",
-"t": "2026-12-07T05:06+09:00",
-"tok": [
-"나혼산",
-"못했다",
-"보호자",
-"사각지대",
-"수면마취",
-"암환자",
-"없어"
-]
-},
-{
-"kind": "단독",
-"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRTlhUlczUFRaR2ZLdkh4Y1p4bklKZEZwMGFRdnBxUTluT0Z2M1RJWDJBQ05pS3hqQlJZa2MxWHhSbkQ1U2ZNVDlIVzdrQkhtbGg1eUh1Q3U2UUR3aVljRFZuZ2xqV3N6UWg4T0FVX085ekNCaXBuamNJVlA4WlNHNg?oc=5",
-"t": "2026-12-07T06:06+09:00",
-"tok": [
-"경영계에",
-"마무리",
-"설계",
-"양대노총",
-"연합형",
-"제안",
-"퇴직연금"
-]
-},
 {
 "kind": "크게",
 "link": "https://www.hankyung.com/article/2026120727687",
@@ -11190,6 +11147,110 @@
 "한국"
 ],
 "g": "https://www.fnnews.com/news/202612150203396208"
+},
+{
+"kind": "gov",
+"link": "https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11067771&menuNo=200691",
+"t": "2026-12-15T06:06+09:00",
+"tok": [
+"11월",
+"2026년",
+"무역지수",
+"수출입물가지수",
+"잠정"
+]
+},
+{
+"kind": "속보",
+"link": "https://www.newsis.com/view/NISX20261215_0003908750",
+"t": "2026-12-15T06:06+09:00",
+"tok": [
+"IAEA",
+"교육",
+"멜라니아",
+"전세계",
+"트럼프",
+"평화적이용",
+"학생에",
+"합의",
+"핵의"
+],
+"g": "https://www.newsis.com/view/NISX20261215_0003908750"
+},
+{
+"kind": "단독",
+"link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBhVVZHLXlaUTIwSWlhQWtuMGJHbkdwWWI4enhCN2RlTzhNQ0xfLVVmTWNDMzVlQjMyNElMTE5NZ1pOVGw2SWRhVlFOTHdqdERoNlJscjhyU3ZhVHBh?oc=5",
+"t": "2026-12-15T06:06+09:00",
+"tok": [
+"14",
+"공매도",
+"과징금",
+"당국",
+"부과",
+"불법",
+"엄벌한다더니"
+]
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBVTVhub0VJVGhSV3I2QW9QRjZDRnpFMDVaSHl1ZHVCQmF0ZnUzalhPbU1yblE1bjBvVTg3TFdGRlM1LUJJZXlPS0ZxQVJSRjM1OGxjVkdtRUtZdXcyR3UtQXJieENHS2Qxb05TRzJZODg3cFJt?oc=5",
+"t": "2026-12-15T06:06+09:00",
+"tok": [
+"41",
+"WTI",
+"국제유가",
+"상승"
+],
+"g": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBVTVhub0VJVGhSV3I2QW9QRjZDRnpFMDVaSHl1ZHVCQmF0ZnUzalhPbU1yblE1bjBvVTg3TFdGRlM1LUJJZXlPS0ZxQVJSRjM1OGxjVkdtRUtZdXcyR3UtQXJieENHS2Qxb05TRzJZODg3cFJt?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://www.newsis.com/view/NISX20261215_0003908754",
+"t": "2026-12-15T06:06+09:00",
+"tok": [
+"기술주",
+"나스닥",
+"뉴욕증시",
+"마감",
+"약세에",
+"은행주",
+"하락"
+],
+"m": 1,
+"g": "https://www.newsis.com/view/NISX20261215_0003908754"
+},
+{
+"kind": "주목",
+"link": "https://www.donga.com/news/Society/article/all/20261214/135199133/2",
+"t": "2026-12-15T06:06+09:00",
+"tok": [
+"1심",
+"30년",
+"간접증거",
+"노려",
+"동생",
+"보험금",
+"살해",
+"혐의"
+]
+},
+{
+"kind": "크게",
+"link": "http://www.edaily.co.kr/news/newspath.asp?newsid=01148006645678848",
+"t": "2026-12-15T06:06+09:00",
+"tok": [
+"G20",
+"vs",
+"관세",
+"덕분",
+"면전",
+"반박",
+"보호주의로",
+"시진핑",
+"지켜",
+"첫날",
+"트럼프"
+]
 }
 ]
 }
