@@ -1,285 +1,653 @@
 # 자동 감시 결과 (자동 생성 — 직접 수정 금지)
 
-- 실행일: 2026-12-14  /  감시 url 2334개  /  자료 2334건  /  이번에 확인 2274개(연속 실패로 쉼 60개, 시간 초과로 넘김 0개)
+- 실행일: 2026-12-15  /  감시 url 2334개  /  자료 2334건  /  이번에 확인 2121개(연속 실패로 쉼 213개, 시간 초과로 넘김 0개)
 - 이 파일은 **감지만** 한다. 원문 내용 확인·자료 갱신은 Claude Code가 한다.
 
-## 원문 변경 확정 (35건)
+## 원문 변경 확정 (398건)
 
-- MED-0120 — https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=7&idx=0
-- MED-0121 — https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=8&idx=0
-- MED-0122 — https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=2&idx=0
-- MED-0123 — https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=6&idx=0
-- MED-0141 — https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=26&idx=0
-- MED-0160 — https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=12&idx=0
-- MED-0161 — https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=4&idx=0
-- MED-0162 — https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=11&idx=0
-- MED-0163 — https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=15&idx=0
-- MED-0164 — https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=14&idx=0
-- MED-0165 — https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=10&idx=0
-- MED-0284 — https://pmc.ncbi.nlm.nih.gov/articles/PMC12766015/
-- MED-0759 — https://www.nice.org.uk/guidance/ng78
-- MED-0795 — https://www.nice.org.uk/guidance/ng230
-- MED-1264 — https://pmc.ncbi.nlm.nih.gov/articles/PMC13430407/
-- MED-1265 — https://pmc.ncbi.nlm.nih.gov/articles/PMC7160350/
-- MED-1266 — https://pmc.ncbi.nlm.nih.gov/articles/PMC10079515/
-- MED-1267 — https://pmc.ncbi.nlm.nih.gov/articles/PMC12620694/
-- MED-1268 — https://pmc.ncbi.nlm.nih.gov/articles/PMC6435847/
-- MED-1269 — https://pmc.ncbi.nlm.nih.gov/articles/PMC11261187/
-- MED-1271 — https://pmc.ncbi.nlm.nih.gov/articles/PMC6310769/
-- MED-1272 — https://pmc.ncbi.nlm.nih.gov/articles/PMC11739646/
-- MED-1273 — https://pmc.ncbi.nlm.nih.gov/articles/PMC6960041/
-- MED-1274 — https://pmc.ncbi.nlm.nih.gov/articles/PMC7820646/
-- MED-1275 — https://pmc.ncbi.nlm.nih.gov/articles/PMC8246015/
-- MED-1276 — https://pmc.ncbi.nlm.nih.gov/articles/PMC11458495/
-- MED-1277 — https://pmc.ncbi.nlm.nih.gov/articles/PMC5895837/
-- MED-1278 — https://pmc.ncbi.nlm.nih.gov/articles/PMC12230392/
-- MED-1281 — https://pmc.ncbi.nlm.nih.gov/articles/PMC7987480/
-- MED-1282 — https://pmc.ncbi.nlm.nih.gov/articles/PMC10792381/
-- MED-1400 — https://www.ijthyroid.org/journal/view.html?doi=10.11106/ijt.2024.17.1.1
-- MED-1465 — https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=13&idx=0
-- MED-1466 — https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=16&idx=0
-- MED-1731 — https://pmc.ncbi.nlm.nih.gov/articles/PMC10846995/
-- MED-2201 — https://www.kihasa.re.kr/news/event/view?seq=76736
+- MED-0273 — https://pmc.ncbi.nlm.nih.gov/articles/PMC13197191/
+- MED-0278 — https://pmc.ncbi.nlm.nih.gov/articles/PMC13277415/
+- MED-0279 — https://pmc.ncbi.nlm.nih.gov/articles/PMC13277413/
+- MED-0280 — https://pmc.ncbi.nlm.nih.gov/articles/PMC13285305/
+- MED-0281 — https://pmc.ncbi.nlm.nih.gov/articles/PMC13277410/
+- MED-0588 — https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease
+- MED-0747 — https://www.nice.org.uk/guidance/ng19
+- MED-0796 — https://www.nice.org.uk/guidance/ng231
+- MED-1108 — https://pmc.ncbi.nlm.nih.gov/articles/PMC11794292/
+- MED-1115 — https://pmc.ncbi.nlm.nih.gov/articles/PMC9515735/
+- MED-1117 — https://pmc.ncbi.nlm.nih.gov/articles/PMC6424832/
+- MED-1119 — https://pmc.ncbi.nlm.nih.gov/articles/PMC4691590/
+- MED-1120 — https://pmc.ncbi.nlm.nih.gov/articles/PMC4572036/
+- MED-1232 — https://www.data.go.kr/data/15117426/fileData.do
+- MED-1233 — https://www.data.go.kr/data/3051778/fileData.do
+- MED-1270 — https://pmc.ncbi.nlm.nih.gov/articles/PMC6901690/
+- MED-1279 — https://pmc.ncbi.nlm.nih.gov/articles/PMC8918705/
+- MED-1280 — https://pmc.ncbi.nlm.nih.gov/articles/PMC9879460/
+- MED-1457 — https://www.fss.or.kr/fss/bbs/B0000115/view.do?nttId=21919&menuNo=200504
+- MED-1467 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=229094&menuNo=201193&part=nttId229094
+- MED-1468 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=229093&menuNo=201193&part=nttId229093
+- MED-1469 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=131672&menuNo=201193&part=nttId131672
+- MED-1470 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64814&menuNo=201193&part=nttId64814
+- MED-1471 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64813&menuNo=201193&part=nttId64813
+- MED-1472 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64809&menuNo=201193&part=nttId64809
+- MED-1473 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64791&menuNo=201193&part=nttId64791
+- MED-1474 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64786&menuNo=201193&part=nttId64786
+- MED-1475 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64780&menuNo=201193&part=nttId64780
+- MED-1476 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64768&menuNo=201193&part=nttId64768
+- MED-1477 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64745&menuNo=201193&part=nttId64745
+- MED-1478 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64743&menuNo=201193&part=nttId64743
+- MED-1479 — https://www.fss.or.kr/fss/job/fncCnflPrcdnt/view.do?prcdntSlno=19&menuNo=201194&part=prcdntSlno19
+- MED-1480 — https://www.fss.or.kr/fss/job/fncCnflPrcdnt/view.do?prcdntSlno=17&menuNo=201194&part=prcdntSlno17
+- MED-1481 — https://www.fss.or.kr/fss/job/fncCnflPrcdnt/view.do?prcdntSlno=16&menuNo=201194&part=prcdntSlno16
+- MED-1482 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=232216&menuNo=200218&part=nttId232216
+- MED-1483 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=203005&menuNo=200218&part=nttId203005
+- MED-1484 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=217901&menuNo=200218&part=nttId217901
+- MED-1485 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=219361&menuNo=200218&part=nttId219361
+- MED-1486 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=218809&menuNo=200218&part=nttId218809
+- MED-1487 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=128&menuNo=201195&part=caseSlno128
+- MED-1488 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=125&menuNo=201195&part=caseSlno125
+- MED-1489 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=135&menuNo=201195&part=caseSlno135
+- MED-1490 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=101&menuNo=201195&part=caseSlno101
+- MED-1491 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=99&menuNo=201195&part=caseSlno99
+- MED-1492 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=162&menuNo=201195&part=caseSlno162
+- MED-1493 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=161&menuNo=201195&part=caseSlno161
+- MED-1494 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=160&menuNo=201195&part=caseSlno160
+- MED-1495 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=159&menuNo=201195&part=caseSlno159
+- MED-1496 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=158&menuNo=201195&part=caseSlno158
+- MED-1497 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=157&menuNo=201195&part=caseSlno157
+- MED-1498 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=156&menuNo=201195&part=caseSlno156
+- MED-1499 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=155&menuNo=201195&part=caseSlno155
+- MED-1500 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=163&menuNo=201195&part=caseSlno163
+- MED-1501 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=138&menuNo=201195&part=caseSlno138
+- MED-1502 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=75&menuNo=201195&part=caseSlno75
+- MED-1503 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=137&menuNo=201195&part=caseSlno137
+- MED-1504 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=136&menuNo=201195&part=caseSlno136
+- MED-1505 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=141&menuNo=201195&part=caseSlno141
+- MED-1506 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=140&menuNo=201195&part=caseSlno140
+- MED-1507 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=139&menuNo=201195&part=caseSlno139
+- MED-1508 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=149&menuNo=201195&part=caseSlno149
+- MED-1509 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=148&menuNo=201195&part=caseSlno148
+- MED-1510 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=146&menuNo=201195&part=caseSlno146
+- MED-1511 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=9&menuNo=201195&part=caseSlno9
+- MED-1512 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=4&menuNo=201195&part=caseSlno4
+- MED-1513 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=64&menuNo=201195&part=caseSlno64
+- MED-1514 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=54&menuNo=201195&part=caseSlno54
+- MED-1515 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=7&menuNo=201195&part=caseSlno7
+- MED-1516 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=59&menuNo=201195&part=caseSlno59
+- MED-1530 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=218168&menuNo=200218&part=nttId218168
+- MED-1531 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=225268&menuNo=200218&part=nttId225268
+- MED-1532 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=216706&menuNo=200218&part=nttId216706
+- MED-1533 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=217345&menuNo=200218&part=nttId217345
+- MED-1534 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=231823&menuNo=200218&part=nttId231823
+- MED-1535 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=216775&menuNo=200218&part=nttId216775
+- MED-1536 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=210197&menuNo=200218&part=nttId210197
+- MED-1636 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64681&menuNo=201193&part=nttId64681
+- MED-1637 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=113&menuNo=201195&part=caseSlno113
+- MED-1638 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=154&menuNo=201195&part=caseSlno154
+- MED-1639 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=151&menuNo=201195&part=caseSlno151
+- MED-1640 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=133&menuNo=201195&part=caseSlno133
+- MED-1641 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=132&menuNo=201195&part=caseSlno132
+- MED-1642 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=134&menuNo=201195&part=caseSlno134
+- MED-1643 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=18&menuNo=201195&part=caseSlno18
+- MED-1644 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=86&menuNo=201195&part=caseSlno86
+- MED-1645 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=82&menuNo=201195&part=caseSlno82
+- MED-1646 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=79&menuNo=201195&part=caseSlno79
+- MED-1647 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=61&menuNo=201195&part=caseSlno61
+- MED-1648 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=25&menuNo=201195&part=caseSlno25
+- MED-1649 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=15&menuNo=201195&part=caseSlno15
+- MED-1650 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=143&menuNo=201195&part=caseSlno143
+- MED-1656 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=217477&menuNo=200218&part=nttId217477
+- MED-1657 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=217705&menuNo=200218&part=nttId217705
+- MED-1658 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=207611&menuNo=200218&part=nttId207611
+- MED-1690 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64679&menuNo=201193&part=nttId64679
+- MED-1691 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64683&menuNo=201193&part=nttId64683
+- MED-1692 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64688&menuNo=201193&part=nttId64688
+- MED-1693 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64690&menuNo=201193&part=nttId64690
+- MED-1694 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64762&menuNo=201193&part=nttId64762
+- MED-1695 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64759&menuNo=201193&part=nttId64759
+- MED-1696 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64714&menuNo=201193&part=nttId64714
+- MED-1697 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64723&menuNo=201193&part=nttId64723
+- MED-1698 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64725&menuNo=201193&part=nttId64725
+- MED-1699 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64758&menuNo=201193&part=nttId64758
+- MED-1700 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64764&menuNo=201193&part=nttId64764
+- MED-1701 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64765&menuNo=201193&part=nttId64765
+- MED-1702 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64771&menuNo=201193&part=nttId64771
+- MED-1703 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64812&menuNo=201193&part=nttId64812
+- MED-1722 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=232597&menuNo=200218&part=nttId232597
+- MED-1723 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=192535&menuNo=200218&part=nttId192535
+- MED-1724 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=218960&menuNo=200218&part=nttId218960
+- MED-1725 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=217278&menuNo=200218&part=nttId217278
+- MED-1726 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=208935&menuNo=200218&part=nttId208935
+- MED-1728 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=217290&menuNo=200218&part=nttId217290
+- MED-1754 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64739&menuNo=201193&part=nttId64739
+- MED-1755 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64733&menuNo=201193&part=nttId64733
+- MED-1756 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64734&menuNo=201193&part=nttId64734
+- MED-1757 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64727&menuNo=201193&part=nttId64727
+- MED-1758 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64722&menuNo=201193&part=nttId64722
+- MED-1759 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64718&menuNo=201193&part=nttId64718
+- MED-1760 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64716&menuNo=201193&part=nttId64716
+- MED-1761 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64760&menuNo=201193&part=nttId64760
+- MED-1762 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64761&menuNo=201193&part=nttId64761
+- MED-1763 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64781&menuNo=201193&part=nttId64781
+- MED-1764 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64603&menuNo=201193&part=nttId64603
+- MED-1765 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64526&menuNo=201193&part=nttId64526
+- MED-1769 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=37099&menuNo=200218&part=nttId37099
+- MED-1770 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=188247&menuNo=200218&part=nttId188247
+- MED-1771 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64811&menuNo=201193&part=nttId64811
+- MED-1772 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64741&menuNo=201193&part=nttId64741
+- MED-1773 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64605&menuNo=201193&part=nttId64605
+- MED-1774 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64638&menuNo=201193&part=nttId64638
+- MED-1775 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64541&menuNo=201193&part=nttId64541
+- MED-1776 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64661&menuNo=201193&part=nttId64661
+- MED-1777 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64503&menuNo=201193&part=nttId64503
+- MED-1778 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64776&menuNo=201193&part=nttId64776
+- MED-1783 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=228836&menuNo=200218&part=nttId228836
+- MED-1793 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64654&menuNo=201193&part=nttId64654
+- MED-1794 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64641&menuNo=201193&part=nttId64641
+- MED-1795 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64644&menuNo=201193&part=nttId64644
+- MED-1796 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64574&menuNo=201193&part=nttId64574
+- MED-1797 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64611&menuNo=201193&part=nttId64611
+- MED-1798 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64631&menuNo=201193&part=nttId64631
+- MED-1799 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64624&menuNo=201193&part=nttId64624
+- MED-1800 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64487&menuNo=201193&part=nttId64487
+- MED-1801 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64702&menuNo=201193&part=nttId64702
+- MED-1802 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64551&menuNo=201193&part=nttId64551
+- MED-1803 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64532&menuNo=201193&part=nttId64532
+- MED-1804 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64596&menuNo=201193&part=nttId64596
+- MED-1805 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64537&menuNo=201193&part=nttId64537
+- MED-1806 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64677&menuNo=201193&part=nttId64677
+- MED-1807 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64674&menuNo=201193&part=nttId64674
+- MED-1808 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64663&menuNo=201193&part=nttId64663
+- MED-1809 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64639&menuNo=201193&part=nttId64639
+- MED-1810 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64489&menuNo=201193&part=nttId64489
+- MED-1811 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64543&menuNo=201193&part=nttId64543
+- MED-1812 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64632&menuNo=201193&part=nttId64632
+- MED-1813 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64587&menuNo=201193&part=nttId64587
+- MED-1814 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64568&menuNo=201193&part=nttId64568
+- MED-1815 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64556&menuNo=201193&part=nttId64556
+- MED-1816 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64544&menuNo=201193&part=nttId64544
+- MED-1817 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64542&menuNo=201193&part=nttId64542
+- MED-1818 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64579&menuNo=201193&part=nttId64579
+- MED-1819 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64570&menuNo=201193&part=nttId64570
+- MED-1824 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64588&menuNo=201193&part=nttId64588
+- MED-1825 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64517&menuNo=201193&part=nttId64517
+- MED-1826 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64496&menuNo=201193&part=nttId64496
+- MED-1827 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64480&menuNo=201193&part=nttId64480
+- MED-1828 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64666&menuNo=201193&part=nttId64666
+- MED-1829 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64667&menuNo=201193&part=nttId64667
+- MED-1832 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64509&menuNo=201193&part=nttId64509
+- MED-1833 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64481&menuNo=201193&part=nttId64481
+- MED-1834 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64545&menuNo=201193&part=nttId64545
+- MED-1835 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64516&menuNo=201193&part=nttId64516
+- MED-1836 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64518&menuNo=201193&part=nttId64518
+- MED-1837 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64597&menuNo=201193&part=nttId64597
+- MED-1838 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64521&menuNo=201193&part=nttId64521
+- MED-1839 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64477&menuNo=201193&part=nttId64477
+- MED-1840 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64433&menuNo=201193&part=nttId64433
+- MED-1841 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64429&menuNo=201193&part=nttId64429
+- MED-1842 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64454&menuNo=201193&part=nttId64454
+- MED-1843 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64469&menuNo=201193&part=nttId64469
+- MED-1844 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64701&menuNo=201193&part=nttId64701
+- MED-1845 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64441&menuNo=201193&part=nttId64441
+- MED-1846 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64432&menuNo=201193&part=nttId64432
+- MED-1847 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64461&menuNo=201193&part=nttId64461
+- MED-1848 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64438&menuNo=201193&part=nttId64438
+- MED-1849 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64457&menuNo=201193&part=nttId64457
+- MED-1850 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64434&menuNo=201193&part=nttId64434
+- MED-1858 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64470&menuNo=201193&part=nttId64470
+- MED-1859 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64471&menuNo=201193&part=nttId64471
+- MED-1860 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64467&menuNo=201193&part=nttId64467
+- MED-1861 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64498&menuNo=201193&part=nttId64498
+- MED-1862 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64522&menuNo=201193&part=nttId64522
+- MED-1863 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64466&menuNo=201193&part=nttId64466
+- MED-1864 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64439&menuNo=201193&part=nttId64439
+- MED-1865 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64511&menuNo=201193&part=nttId64511
+- MED-1866 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64497&menuNo=201193&part=nttId64497
+- MED-1867 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64472&menuNo=201193&part=nttId64472
+- MED-1868 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64453&menuNo=201193&part=nttId64453
+- MED-1869 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64377&menuNo=201193&part=nttId64377
+- MED-1870 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64376&menuNo=201193&part=nttId64376
+- MED-1871 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64375&menuNo=201193&part=nttId64375
+- MED-1872 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64374&menuNo=201193&part=nttId64374
+- MED-1873 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64426&menuNo=201193&part=nttId64426
+- MED-1874 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64673&menuNo=201193&part=nttId64673
+- MED-1875 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64668&menuNo=201193&part=nttId64668
+- MED-1876 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64424&menuNo=201193&part=nttId64424
+- MED-1877 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64333&menuNo=201193&part=nttId64333
+- MED-1878 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64289&menuNo=201193&part=nttId64289
+- MED-1879 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64353&menuNo=201193&part=nttId64353
+- MED-1880 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64422&menuNo=201193&part=nttId64422
+- MED-1881 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64724&menuNo=201193&part=nttId64724
+- MED-1882 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64332&menuNo=201193&part=nttId64332
+- MED-1883 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64287&menuNo=201193&part=nttId64287
+- MED-1884 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64318&menuNo=201193&part=nttId64318
+- MED-1885 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64804&menuNo=201193&part=nttId64804
+- MED-1886 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64653&menuNo=201193&part=nttId64653
+- MED-1887 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64345&menuNo=201193&part=nttId64345
+- MED-1888 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64290&menuNo=201193&part=nttId64290
+- MED-1889 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64336&menuNo=201193&part=nttId64336
+- MED-1890 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64261&menuNo=201193&part=nttId64261
+- MED-1891 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64249&menuNo=201193&part=nttId64249
+- MED-1892 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64769&menuNo=201193&part=nttId64769
+- MED-1893 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64540&menuNo=201193&part=nttId64540
+- MED-1894 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64340&menuNo=201193&part=nttId64340
+- MED-1895 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64349&menuNo=201193&part=nttId64349
+- MED-1896 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64423&menuNo=201193&part=nttId64423
+- MED-1897 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64785&menuNo=201193&part=nttId64785
+- MED-1898 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64784&menuNo=201193&part=nttId64784
+- MED-1899 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64680&menuNo=201193&part=nttId64680
+- MED-1900 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64750&menuNo=201193&part=nttId64750
+- MED-1901 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64799&menuNo=201193&part=nttId64799
+- MED-1902 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64732&menuNo=201193&part=nttId64732
+- MED-1903 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64726&menuNo=201193&part=nttId64726
+- MED-1904 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64246&menuNo=201193&part=nttId64246
+- MED-1905 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64251&menuNo=201193&part=nttId64251
+- MED-1906 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64268&menuNo=201193&part=nttId64268
+- MED-1907 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64258&menuNo=201193&part=nttId64258
+- MED-1908 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64324&menuNo=201193&part=nttId64324
+- MED-1909 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64286&menuNo=201193&part=nttId64286
+- MED-1910 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64420&menuNo=201193&part=nttId64420
+- MED-1911 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64363&menuNo=201193&part=nttId64363
+- MED-1912 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64266&menuNo=201193&part=nttId64266
+- MED-1913 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64275&menuNo=201193&part=nttId64275
+- MED-1914 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64279&menuNo=201193&part=nttId64279
+- MED-1915 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64327&menuNo=201193&part=nttId64327
+- MED-1916 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64331&menuNo=201193&part=nttId64331
+- MED-1917 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64337&menuNo=201193&part=nttId64337
+- MED-1918 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64352&menuNo=201193&part=nttId64352
+- MED-1919 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64640&menuNo=201193&part=nttId64640
+- MED-1920 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64678&menuNo=201193&part=nttId64678
+- MED-1921 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64687&menuNo=201193&part=nttId64687
+- MED-1922 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64695&menuNo=201193&part=nttId64695
+- MED-1923 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64328&menuNo=201193&part=nttId64328
+- MED-1924 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64326&menuNo=201193&part=nttId64326
+- MED-1925 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64259&menuNo=201193&part=nttId64259
+- MED-1926 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64335&menuNo=201193&part=nttId64335
+- MED-1927 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64338&menuNo=201193&part=nttId64338
+- MED-1928 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64346&menuNo=201193&part=nttId64346
+- MED-1929 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64348&menuNo=201193&part=nttId64348
+- MED-1930 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64370&menuNo=201193&part=nttId64370
+- MED-1931 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64373&menuNo=201193&part=nttId64373
+- MED-1932 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64565&menuNo=201193&part=nttId64565
+- MED-1933 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64606&menuNo=201193&part=nttId64606
+- MED-1934 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64620&menuNo=201193&part=nttId64620
+- MED-1935 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64625&menuNo=201193&part=nttId64625
+- MED-1936 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64664&menuNo=201193&part=nttId64664
+- MED-1937 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64684&menuNo=201193&part=nttId64684
+- MED-1938 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64691&menuNo=201193&part=nttId64691
+- MED-1939 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64817&menuNo=201193&part=nttId64817
+- MED-1940 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64243&menuNo=201193&part=nttId64243
+- MED-1941 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64262&menuNo=201193&part=nttId64262
+- MED-1942 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64244&menuNo=201193&part=nttId64244
+- MED-1943 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64263&menuNo=201193&part=nttId64263
+- MED-1944 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64264&menuNo=201193&part=nttId64264
+- MED-1945 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64265&menuNo=201193&part=nttId64265
+- MED-1946 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64267&menuNo=201193&part=nttId64267
+- MED-1947 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64271&menuNo=201193&part=nttId64271
+- MED-1948 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64274&menuNo=201193&part=nttId64274
+- MED-1949 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64252&menuNo=201193&part=nttId64252
+- MED-1950 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64253&menuNo=201193&part=nttId64253
+- MED-1951 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64278&menuNo=201193&part=nttId64278
+- MED-1952 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64280&menuNo=201193&part=nttId64280
+- MED-1953 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64282&menuNo=201193&part=nttId64282
+- MED-1954 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64283&menuNo=201193&part=nttId64283
+- MED-1955 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64284&menuNo=201193&part=nttId64284
+- MED-1956 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64319&menuNo=201193&part=nttId64319
+- MED-1957 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64297&menuNo=201193&part=nttId64297
+- MED-1958 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64299&menuNo=201193&part=nttId64299
+- MED-1959 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64350&menuNo=201193&part=nttId64350
+- MED-1960 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64354&menuNo=201193&part=nttId64354
+- MED-1961 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64357&menuNo=201193&part=nttId64357
+- MED-1962 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64356&menuNo=201193&part=nttId64356
+- MED-1963 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64371&menuNo=201193&part=nttId64371
+- MED-1964 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64459&menuNo=201193&part=nttId64459
+- MED-1965 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64445&menuNo=201193&part=nttId64445
+- MED-1966 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64436&menuNo=201193&part=nttId64436
+- MED-1967 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64428&menuNo=201193&part=nttId64428
+- MED-1968 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64536&menuNo=201193&part=nttId64536
+- MED-1969 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64567&menuNo=201193&part=nttId64567
+- MED-1970 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64566&menuNo=201193&part=nttId64566
+- MED-1971 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64578&menuNo=201193&part=nttId64578
+- MED-1972 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64602&menuNo=201193&part=nttId64602
+- MED-1973 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64601&menuNo=201193&part=nttId64601
+- MED-1974 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64610&menuNo=201193&part=nttId64610
+- MED-1975 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64615&menuNo=201193&part=nttId64615
+- MED-1976 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64633&menuNo=201193&part=nttId64633
+- MED-1977 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64648&menuNo=201193&part=nttId64648
+- MED-1978 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64686&menuNo=201193&part=nttId64686
+- MED-1979 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64693&menuNo=201193&part=nttId64693
+- MED-1980 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64694&menuNo=201193&part=nttId64694
+- MED-1981 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64699&menuNo=201193&part=nttId64699
+- MED-1982 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64731&menuNo=201193&part=nttId64731
+- MED-1983 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64744&menuNo=201193&part=nttId64744
+- MED-1984 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64751&menuNo=201193&part=nttId64751
+- MED-1985 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64256&menuNo=201193&part=nttId64256
+- MED-1986 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=237413&menuNo=200218&part=nttId237413
+- MED-1987 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=228833&menuNo=200218&part=nttId228833
+- MED-1988 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=228597&menuNo=200218&part=nttId228597
+- MED-1989 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=226318&menuNo=200218&part=nttId226318
+- MED-1990 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=230051&menuNo=200218&part=nttId230051
+- MED-2009 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=195182&menuNo=200218&part=nttId195182
+- MED-2010 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=129994&menuNo=200218&part=nttId129994
+- MED-2011 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=144&menuNo=201195&part=caseSlno144
+- MED-2012 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=78&menuNo=201195&part=caseSlno78
+- MED-2013 — https://www.fss.or.kr/fss/job/fncCnflMainPrcdnt/view.do?prcdntSlno=18&menuNo=201196&part=prcdntSlno18
+- MED-2018 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=216341&menuNo=200218&part=nttId216341
+- MED-2019 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=192849&menuNo=200218&part=nttId192849
+- MED-2020 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=188473&menuNo=200218&part=nttId188473
+- MED-2021 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=28&menuNo=201195&part=caseSlno28
+- MED-2050 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=13730&menuNo=200218&part=nttId13730
+- MED-2051 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=218925&menuNo=200218&part=nttId218925
+- MED-2052 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=152&menuNo=201195&part=caseSlno152
+- MED-2053 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=12634&menuNo=200218&part=nttId12634
+- MED-2054 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=6703&menuNo=200218&part=nttId6703
+- MED-2055 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=9460&menuNo=200218&part=nttId9460
+- MED-2058 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=58169&menuNo=200218&part=nttId58169
+- MED-2059 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=15732&menuNo=200218&part=nttId15732
+- MED-2060 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=13095&menuNo=200218&part=nttId13095
+- MED-2061 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=10968&menuNo=200218&part=nttId10968
+- MED-2062 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=137954&menuNo=200218&part=nttId137954
+- MED-2063 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=185&menuNo=201195&part=caseSlno185
+- MED-2064 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=182&menuNo=201195&part=caseSlno182
+- MED-2068 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=136165&menuNo=200218&part=nttId136165
+- MED-2069 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=110&menuNo=201195&part=caseSlno110
+- MED-2070 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=10277&menuNo=200218&part=nttId10277
+- MED-2071 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64442&menuNo=201193&part=nttId64442
+- MED-2072 — https://www.fss.or.kr/fss/job/fncCnflPrcdnt/view.do?prcdntSlno=6&menuNo=201194&part=prcdntSlno6
+- MED-2073 — https://www.fss.or.kr/fss/job/fncCnflPrcdnt/view.do?prcdntSlno=1&menuNo=201194&part=prcdntSlno1
+- MED-2074 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=13720&menuNo=200218&part=nttId13720
+- MED-2075 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=8293&menuNo=200218&part=nttId8293
+- MED-2078 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=10697&menuNo=200218&part=nttId10697
+- MED-2080 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=7887&menuNo=200218&part=nttId7887
+- MED-2081 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=138353&menuNo=200218&part=nttId138353
+- MED-2082 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=11412&menuNo=200218&part=nttId11412
+- MED-2083 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=11947&menuNo=200218&part=nttId11947
+- MED-2084 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=12942&menuNo=200218&part=nttId12942
+- MED-2085 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=115&menuNo=201195&part=caseSlno115
+- MED-2086 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=153&menuNo=201195&part=caseSlno153
+- MED-2087 — https://www.fss.or.kr/fss/job/fncCnflCase/view.do?caseSlno=66&menuNo=201195&part=caseSlno66
+- MED-2088 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64380&menuNo=201193&part=nttId64380
+- MED-2089 — https://www.fss.or.kr/fss/bbs/B0000390/view.do?nttId=64675&menuNo=201193&part=nttId64675
+- MED-2095 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=9377&menuNo=200218&part=nttId9377
+- MED-2102 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=11075&menuNo=200218&part=nttId11075
+- MED-2103 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=134985&menuNo=200218&part=nttId134985
+- MED-2104 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=134838&menuNo=200218&part=nttId134838
+- MED-2105 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=191817&menuNo=200218&part=nttId191817
+- MED-2106 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=195776&menuNo=200218&part=nttId195776
+- MED-2107 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=132618&menuNo=200218&part=nttId132618
+- MED-2108 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=55336&menuNo=200218&part=nttId55336
+- MED-2109 — https://www.fss.or.kr/fss/job/fncCnflPrcdnt/view.do?prcdntSlno=20&menuNo=201194&part=prcdntSlno20
+- MED-2112 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=15133&menuNo=200218&part=nttId15133
+- MED-2113 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=14924&menuNo=200218&part=nttId14924
+- MED-2114 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=14161&menuNo=200218&part=nttId14161
+- MED-2115 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=12497&menuNo=200218&part=nttId12497
+- MED-2116 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=10151&menuNo=200218&part=nttId10151
+- MED-2117 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=9308&menuNo=200218&part=nttId9308
+- MED-2118 — https://www.fss.or.kr/fss/job/fncCnflPrcdnt/view.do?prcdntSlno=15&menuNo=201194&part=prcdntSlno15
+- MED-2121 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=12180&menuNo=200218&part=nttId12180
+- MED-2132 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=15110&menuNo=200218&part=nttId15110
+- MED-2133 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=15323&menuNo=200218&part=nttId15323
+- MED-2134 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=15326&menuNo=200218&part=nttId15326
+- MED-2135 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=16016&menuNo=200218&part=nttId16016
+- MED-2136 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=16607&menuNo=200218&part=nttId16607
+- MED-2137 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=129212&menuNo=200218&part=nttId129212
+- MED-2138 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=58174&menuNo=200218&part=nttId58174
+- MED-2139 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=134742&menuNo=200218&part=nttId134742
+- MED-2140 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=188099&menuNo=200218&part=nttId188099
+- MED-2141 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=209033&menuNo=200218&part=nttId209033
+- MED-2142 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=16276&menuNo=200218&part=nttId16276
+- MED-2143 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=16491&menuNo=200218&part=nttId16491
+- MED-2144 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=16365&menuNo=200218&part=nttId16365
+- MED-2145 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=131101&menuNo=200218&part=nttId131101
+- MED-2146 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=136709&menuNo=200218&part=nttId136709
+- MED-2147 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=195920&menuNo=200218&part=nttId195920
+- MED-2193 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=57890&menuNo=200218&part=nttId57890
+- MED-2310 — https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=193553&menuNo=200218
 
-## 접속 3회 이상 연속 실패 (235건)
+## 접속 3회 이상 연속 실패 (240건)
 
-- MED-0016 — 7회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-08, 7일마다 재시도) — https://www.hira.or.kr/bbsDummy.do?brdBltNo=45655&brdScnBltNo=4&pgmid=HIRAA030023010000
+- MED-0010 — 28회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/renewal_popup/poster/20260608_poster_longdesc_1.html
+- MED-0014 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/bbsDummy.do?brdBltNo=45666&brdScnBltNo=4&pgmid=HIRAA030023080000
+- MED-0017 — 28회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/lm/lmxsrv/law/lawFullContent.do?SEQ=477&SEQ_HISTORY=
+- MED-0029 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/bbsDummy.do?brdBltNo=45661&brdScnBltNo=4&pgmid=HIRAA030023010000
+- MED-0030 — 28회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/nhis/minwon/wbhapa01000m01.do?mode=view&articleNo=10946900
 - MED-0081 — 3회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-10, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C219/cancer/view.do?cancer_seq=3749&menu_seq=3754
 - MED-0083 — 3회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-09, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C219/cancer/view.do?cancer_seq=3749&menu_seq=3761
-- MED-0087 — 3회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-08, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C219/cancer/view.do?cancer_seq=3749&menu_seq=3767
 - MED-0092 — 3회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-11, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C220/cancer/view.do?cancer_seq=3773&menu_seq=3791
-- MED-0094 — 8회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-08, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C214/cancer/view.do?cancer_seq=3797&menu_seq=3808
 - MED-0101 — 3회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-11, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C220/cancer/view.do?cancer_seq=3773&menu_seq=3784
-- MED-0102 — 4회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-08, 7일마다 재시도) — https://www.cancer.go.kr/lay1/S1T261C262/contents.do
-- MED-0109 — 7회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-08, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C214/cancer/view.do?cancer_seq=3797&menu_seq=3802
-- MED-0113 — 8회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-08, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C218/cancer/view.do?cancer_seq=4949&menu_seq=4954
-- MED-0115 — 8회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-08, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C221/cancer/view.do?cancer_seq=5117&menu_seq=5122
+- MED-0117 — 15회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.cancer.go.kr/lay1/S1T648C650/contents.do
 - MED-0154 — 3회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-12-12, 7일마다 재시도) — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=17106
-- MED-0167 — 8회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-12-08, 7일마다 재시도) — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=18847&chapter=2
-- MED-0168 — 8회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-12-08, 7일마다 재시도) — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=18847&chapter=3
+- MED-0157 — 28회 — URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.seoulhp.com/seoul/cmmn/file/fileDown.do?atchFileId=79e740a49bff47a1aa20365c7d80153f&fileSn=4&menuNo=100136
 - MED-0169 — 3회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-12-12, 7일마다 재시도) — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=18847&chapter=4-6
 - MED-0172 — 3회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-12-12, 7일마다 재시도) — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=18579
 - MED-0174 — 5회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-10, 7일마다 재시도) — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=10288
 - MED-0175 — 3회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-12-12, 7일마다 재시도) — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=10597
 - MED-0232 — 5회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-12-13, 7일마다 재시도) — https://www.guideline.or.kr/func/download_chronic.php?number=701
-- MED-1072 — 8회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-08, 7일마다 재시도) — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=7&apndBrdTyNo=5&apndBltNo=487&part=lung
-- MED-1256 — 8회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-08, 7일마다 재시도) — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=8&apndBrdTyNo=5&apndBltNo=487&part=gastric
-- MED-1257 — 8회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-08, 7일마다 재시도) — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=8&apndBrdTyNo=5&apndBltNo=487&part=colorectal
+- MED-1028 — 23회 — UnicodeEncodeError: 'ascii' codec can't encode characters in position 16-18: ordinal not in range(12 (마지막 시도 2026-12-14, 7일마다 재시도) — https://ilsan.m.chamc.co.kr/asset/file/유방암_진료권고안(2023).pdf?chapter=1
+- MED-1029 — 23회 — UnicodeEncodeError: 'ascii' codec can't encode characters in position 16-18: ordinal not in range(12 (마지막 시도 2026-12-14, 7일마다 재시도) — https://ilsan.m.chamc.co.kr/asset/file/유방암_진료권고안(2023).pdf?chapter=2
+- MED-1030 — 23회 — UnicodeEncodeError: 'ascii' codec can't encode characters in position 16-18: ordinal not in range(12 (마지막 시도 2026-12-14, 7일마다 재시도) — https://ilsan.m.chamc.co.kr/asset/file/유방암_진료권고안(2023).pdf?chapter=3
+- MED-1031 — 23회 — UnicodeEncodeError: 'ascii' codec can't encode characters in position 16-18: ordinal not in range(12 (마지막 시도 2026-12-14, 7일마다 재시도) — https://ilsan.m.chamc.co.kr/asset/file/유방암_진료권고안(2023).pdf?chapter=4
+- MED-1052 — 23회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/nhis/minwon/wbhapa01000m01.do?mode=view&articleNo=10946880
+- MED-1053 — 23회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=view&articleNo=10849366
+- MED-1054 — 23회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/nhis/minwon/wbhapa01000m01.do?mode=view&articleNo=10946938
+- MED-1058 — 23회 — UnicodeEncodeError: 'ascii' codec can't encode characters in position 37-40: ordinal not in range(12 (마지막 시도 2026-12-14, 7일마다 재시도) — https://common.health.kr/shared/docs/healthkr/boh_result/평가결과_여보이주((유)한국비엠에스제약).pdf
+- MED-1063 — 23회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=10849366&attachNo=369449
+- MED-1068 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=6&apndBrdBltNo=45661&apndBrdTyNo=6&apndBltNo=49
+- MED-1069 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=7&apndBrdTyNo=5&apndBltNo=487
+- MED-1070 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=7&apndBrdTyNo=5&apndBltNo=487&part=gastric-thyroid
+- MED-1071 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=7&apndBrdTyNo=5&apndBltNo=487&part=colorectal
+- MED-1073 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=7&apndBrdTyNo=5&apndBltNo=487&part=liver-biliary-prostate
+- MED-1074 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=7&apndBrdTyNo=5&apndBltNo=487&part=breast
+- MED-1214 — 22회 — HTTPError: HTTP Error 400: Bad Request (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.comwel.or.kr/comwel/info/laws/rule.jsp?mode=view&article_no=2239620&board_no=69
+- MED-1215 — 22회 — HTTPError: HTTP Error 400: Bad Request (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.comwel.or.kr/comwel/info/laws/rule.jsp?mode=view&article_no=995905&board_no=69
+- MED-1216 — 22회 — HTTPError: HTTP Error 400: Bad Request (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.comwel.or.kr/comwel/info/laws/rule.jsp?mode=view&article_no=1117539&board_no=69
+- MED-1217 — 22회 — HTTPError: HTTP Error 400: Bad Request (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.comwel.or.kr/comwel/info/laws/rule.jsp?mode=view&article_no=1191878&board_no=69
+- MED-1218 — 22회 — HTTPError: HTTP Error 400: Bad Request (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.comwel.or.kr/comwel/info/laws/rule.jsp?mode=view&article_no=861793&board_no=69
+- MED-1219 — 22회 — HTTPError: HTTP Error 400: Bad Request (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.comwel.or.kr/comwel/info/laws/rule.jsp?mode=view&article_no=848445&board_no=69
+- MED-1220 — 22회 — HTTPError: HTTP Error 400: Bad Request (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.comwel.or.kr/comwel/info/laws/rule.jsp?mode=view&article_no=1074128&board_no=69
+- MED-1221 — 22회 — HTTPError: HTTP Error 400: Bad Request (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.comwel.or.kr/comwel/info/laws/rule.jsp?mode=view&article_no=1008018&board_no=69
+- MED-1222 — 22회 — HTTPError: HTTP Error 400: Bad Request (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.comwel.or.kr/comwel/info/laws/rule.jsp?mode=view&article_no=2245893&board_no=69
+- MED-1223 — 22회 — HTTPError: HTTP Error 400: Bad Request (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.comwel.or.kr/comwel/info/laws/rule.jsp?mode=view&article_no=1074159&board_no=69
+- MED-1224 — 22회 — HTTPError: HTTP Error 400: Bad Request (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.comwel.or.kr/comwel/info/data/stat/stat.jsp?mode=view&article_no=2239962&board_no=219
+- MED-1226 — 22회 — HTTPError: HTTP Error 400: Bad Request (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.comwel.or.kr/comwel/info/laws/rule.jsp?mode=view&article_no=794538&board_no=69
+- MED-1245 — 22회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA030014050000&brdScnBltNo=4&brdBltNo=1710
+- MED-1246 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20260801&sno=1&mtgMtrRegSno=0001
+- MED-1247 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20240301&sno=1&mtgMtrRegSno=0004&part=pcsk9
+- MED-1248 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20260301&sno=1&mtgMtrRegSno=0001&part=osteoporosis
+- MED-1249 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20240701&sno=4&mtgMtrRegSno=0005&part=cgrp
+- MED-1250 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20240201&sno=4&mtgMtrRegSno=0002&part=finerenone
+- MED-1251 — 11회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20230701&sno=5&mtgMtrRegSno=0004&part=sacubitril
+- MED-1252 — 10회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20260601&sno=1&mtgMtrRegSno=0013&part=diabetes
+- MED-1253 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20260801&sno=1&mtgMtrRegSno=0007&part=sglt2
+- MED-1255 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA030023010000&brdScnBltNo=4&brdBltNo=45654
 - MED-1258 — 4회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-11, 7일마다 재시도) — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=8&apndBrdTyNo=5&apndBltNo=487&part=lung
-- MED-1259 — 8회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-08, 7일마다 재시도) — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=8&apndBrdTyNo=5&apndBltNo=487&part=breast
-- MED-1260 — 8회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-08, 7일마다 재시도) — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=8&apndBrdTyNo=5&apndBltNo=487&part=liver
-- MED-1261 — 8회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-08, 7일마다 재시도) — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=8&apndBrdTyNo=5&apndBltNo=487&part=thyroid
 - MED-1262 — 8회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-09, 7일마다 재시도) — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=8&apndBrdTyNo=5&apndBltNo=487&part=prostate
 - MED-1263 — 8회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-09, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20250201&sno=6&mtgMtrRegSno=0005&part=xgeva
+- MED-1291 — 22회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=10849366&attachNo=369449&part=rare-neuro
+- MED-1292 — 22회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=10849366&attachNo=369449&part=rare-immune
+- MED-1342 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20250501&sno=2&mtgMtrRegSno=0003&part=dementia
+- MED-1343 — 13회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20220801&sno=4&mtgMtrRegSno=0008&part=noac
+- MED-1344 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20241201&sno=3&mtgMtrRegSno=0011&part=antivegf
+- MED-1345 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20260901&sno=2&mtgMtrRegSno=0010&part=biologics
+- MED-1346 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20260701&sno=1&mtgMtrRegSno=0004&part=asthma
+- MED-1347 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20251101&sno=1&mtgMtrRegSno=0001&part=hbv
+- MED-1348 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20200501&sno=3&mtgMtrRegSno=0007&part=hyaluronate
+- MED-1349 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20210101&sno=15&mtgMtrRegSno=0001&part=zoledronic
+- MED-1365 — 22회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/announce/wbhaec11503m01.do
+- MED-1389 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20240730&sno=4&mtgMtrRegSno=0006&part=mri
+- MED-1390 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20230701&sno=1&mtgMtrRegSno=0001&part=ultrasound
 - MED-1391 — 8회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-09, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20260701&sno=4&mtgMtrRegSno=0001&part=manualtherapy
+- MED-1392 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20151029&sno=2&mtgMtrRegSno=0001&part=eswl
+- MED-1393 — 13회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20110124&sno=2&mtgMtrRegSno=0008&part=varicose
 - MED-1397 — 5회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-12-10, 7일마다 재시도) — https://ksn.or.kr/bbs/skin/publication/download.php?code=g_guideline&number=2293
+- MED-1401 — 22회 — UnicodeEncodeError: 'ascii' codec can't encode characters in position 25-30: ordinal not in range(12 (마지막 시도 2026-12-14, 7일마다 재시도) — https://cdn.medsoft.co.kr/309/data/recom/11/11차진료권고안.pdf
+- MED-1417 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/ebooksc/2026/02/BZ202602273023260.pdf?part=nonpay-procedures
+- MED-1418 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/ebooksc/2026/02/BZ202602273023260.pdf?part=cataract-drg
+- MED-1419 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/ebooksc/2026/02/BZ202602273023260.pdf?part=highcost-nonpay
 - MED-1433 — 5회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-10, 7일마다 재시도) — https://www.hira.or.kr/ebooksc/2026/08/BZ202608113877543.pdf
-- MED-1444 — 6회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-08, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20240912&sno=1&mtgMtrRegSno=0009&part=er-qa
+- MED-1434 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/ebooksc/2026/02/BZ202602273023260.pdf?part=ltc-hospital
+- MED-1435 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20210114&sno=3&mtgMtrRegSno=0001&part=chuna
+- MED-1436 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20210701&sno=9&mtgMtrRegSno=0001&part=fdgpet
+- MED-1437 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20231201&sno=7&mtgMtrRegSno=0001&part=ngs
+- MED-1443 — 13회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20210216&sno=1&mtgMtrRegSno=0005&part=ltc-select
 - MED-1446 — 4회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-10, 7일마다 재시도) — https://www.hira.or.kr/ebooksc/2026/02/BZ202602273023260.pdf?part=ward-fee
+- MED-1450 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20180628&sno=1&mtgMtrRegSno=0001&part=ward-history
+- MED-1461 — 22회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec07200m01.do?mode=view&articleNo=11012134
 - MED-1524 — 5회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-13, 7일마다 재시도) — https://kpub.knia.or.kr/etcDisc/inCompSale/longTermLossInsurance.do?part=nonlife-pay-summary
 - MED-1525 — 5회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-13, 7일마다 재시도) — https://kpub.knia.or.kr/etcDisc/inCompSale/longTermLossInsurance.do?part=nonlife-unpaid-reason
 - MED-1526 — 5회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-13, 7일마다 재시도) — https://kpub.knia.or.kr/etcDisc/medical/mdlcCnsut.do
 - MED-1527 — 5회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-13, 7일마다 재시도) — https://kpub.knia.or.kr/etcDisc/suit/insuranceClaimPay.do
 - MED-1528 — 5회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-13, 7일마다 재시도) — https://consumer.knia.or.kr/disclosure/item/01.do
 - MED-1529 — 5회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-13, 7일마다 재시도) — https://consumer.knia.or.kr/disclosure/item/09.do
-- MED-1575 — 7회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-08, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=C18-C19-C20
+- MED-1538 — 22회 — HTTPError: HTTP Error 400: Bad Request (마지막 시도 2026-12-14, 7일마다 재시도) — https://incos.kidi.or.kr:5443/insLife/selStattbleDetail.do?part=stattbl10150
+- MED-1539 — 22회 — HTTPError: HTTP Error 400: Bad Request (마지막 시도 2026-12-14, 7일마다 재시도) — https://incos.kidi.or.kr:5443/insLife/selStattbleDetail.do?part=stattbl10160
+- MED-1540 — 22회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaea01600m01.do?mode=view&articleNo=11008085
+- MED-1541 — 22회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaea01600m01.do?mode=view&articleNo=10848703
+- MED-1542 — 22회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec08200m01.do?mode=view&articleNo=11008082
+- MED-1543 — 22회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426
+- MED-1544 — 22회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=chronic13
+- MED-1545 — 22회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=severe-cancer-reg
+- MED-1546 — 22회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec08200m01.do?mode=view&articleNo=11008082&attachNo=364737&part=pancreas
+- MED-1547 — 22회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec08200m01.do?mode=view&articleNo=11008082&attachNo=364737&part=lung
+- MED-1548 — 22회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec08200m01.do?mode=view&articleNo=11008082&attachNo=364737&part=liver
+- MED-1549 — 22회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec08200m01.do?mode=view&articleNo=11008082&attachNo=364737&part=stomach
+- MED-1550 — 22회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec08200m01.do?mode=view&articleNo=11008082&attachNo=364737&part=colorectal
+- MED-1551 — 22회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec08200m01.do?mode=view&articleNo=11008082&attachNo=364737&part=breast
+- MED-1552 — 22회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec08200m01.do?mode=view&articleNo=11008082&attachNo=364737&part=prostate
+- MED-1553 — 22회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec08200m01.do?mode=view&articleNo=11008082&attachNo=364737&part=hematologic
+- MED-1554 — 22회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec08200m01.do?mode=view&articleNo=11008082&attachNo=364737&part=cerebrovascular
+- MED-1555 — 22회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec08200m01.do?mode=view&articleNo=11008082&attachNo=364737&part=heart
+- MED-1556 — 22회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec08200m01.do?mode=view&articleNo=11008082&attachNo=364737&part=dementia
+- MED-1557 — 22회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec08200m01.do?mode=view&articleNo=11008082&attachNo=364737&part=cancer-all
+- MED-1558 — 22회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=stomach
+- MED-1559 — 22회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=colorectal
+- MED-1560 — 22회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=liver
+- MED-1561 — 22회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=pancreas
+- MED-1562 — 22회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=lung
+- MED-1563 — 22회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=breast
+- MED-1564 — 22회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=thyroid
+- MED-1565 — 22회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=prostate
+- MED-1566 — 22회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=infarction
+- MED-1567 — 22회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=ami
+- MED-1568 — 22회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=dementia
+- MED-1569 — 22회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=diabetes
+- MED-1570 — 22회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=hypertension
+- MED-1571 — 22회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=cataract
+- MED-1572 — 22회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=kneeOA
+- MED-1573 — 22회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=disc
+- MED-1574 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=C16
+- MED-1576 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=C34
+- MED-1577 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=C50
+- MED-1578 — 11회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=C73
+- MED-1579 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=C22
 - MED-1580 — 8회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-09, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=C25
-- MED-1581 — 7회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-08, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=C61
-- MED-1582 — 7회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-08, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=I63
 - MED-1583 — 5회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-10, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=I21
+- MED-1584 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=F00-F01-F03-G30
+- MED-1598 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=ward-ABZ01-02
 - MED-1599 — 3회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-10, 7일마다 재시도) — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=msk-MX122-SZ084-MY142-143
+- MED-1600 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=mri-HE1010-1090-1110-1150-1200-1260
+- MED-1601 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=us-EB414-421-423-441-442-455-EZ987
+- MED-1602 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=robot-QZ966
+- MED-1603 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=iol-BI0208EB-0209EB-0207LN-0208LN
 - MED-1651 — 5회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-13, 7일마다 재시도) — https://kpub.knia.or.kr/etcDisc/inCompSale/carInsurance.do?part=nonlife-car
+- MED-1653 — 21회 — HTTPError: HTTP Error 400: Bad Request (마지막 시도 2026-12-14, 7일마다 재시도) — https://incos.kidi.or.kr:5443/insLife/selStattbleDetail.do?part=stattbl10170
+- MED-1654 — 21회 — HTTPError: HTTP Error 400: Bad Request (마지막 시도 2026-12-14, 7일마다 재시도) — https://incos.kidi.or.kr:5443/insLife/selStattbleDetail.do?part=stattbl10080
+- MED-1655 — 21회 — HTTPError: HTTP Error 400: Bad Request (마지막 시도 2026-12-14, 7일마다 재시도) — https://incos.kidi.or.kr:5443/insLife/selStattbleDetail.do?part=stattbl10140
 - MED-1660 — 5회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-13, 7일마다 재시도) — https://kpub.knia.or.kr/etcDisc/inCompSale/compDiscInsSale.do?part=nonlife-missell
+- MED-1661 — 21회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=hemorrhage
+- MED-1662 — 21회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=angina
+- MED-1663 — 21회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=heartfailure
+- MED-1664 — 21회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=parkinson
+- MED-1665 — 21회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=depression
+- MED-1666 — 21회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=osteoporosis
+- MED-1667 — 21회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=spinalstenosis
+- MED-1668 — 21회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=shoulder
+- MED-1669 — 21회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=bladder
+- MED-1670 — 21회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=kidney
+- MED-1671 — 21회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=cervix
+- MED-1672 — 21회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=ovary
+- MED-1673 — 21회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=hematologic
+- MED-1674 — 21회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=ckd
 - MED-1675 — 4회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-10, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=E11-E14
+- MED-1676 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=I10
+- MED-1677 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=H25-H26
+- MED-1678 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=M17
+- MED-1679 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=M51-M50
+- MED-1680 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=C56
+- MED-1681 — 21회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec08200m01.do?mode=view&articleNo=11008082&attachNo=364737&part=top50-list
+- MED-1729 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020041000100&brdScnBltNo=4&brdBltNo=11421
+- MED-1730 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020041000100&brdScnBltNo=4&brdBltNo=10567
+- MED-1732 — 21회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaea01600m01.do?mode=view&articleNo=11013234
+- MED-1734 — 21회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=severe-copay
+- MED-1735 — 21회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec08200m01.do?mode=view&articleNo=11008082&attachNo=364737&part=age-sex
+- MED-1736 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=I61-I60-I62
+- MED-1737 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=I20
+- MED-1738 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=I50
+- MED-1739 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=G20
+- MED-1740 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=F32-F33
+- MED-1741 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=M81
+- MED-1742 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=C67
+- MED-1743 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=C64
+- MED-1744 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=C53
 - MED-1745 — 4회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-10, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=N18
 - MED-1780 — 5회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-13, 7일마다 재시도) — https://kpub.knia.or.kr/productDisc/lostHealth/lostHealthIncreaseRate.do?part=standard
 - MED-1781 — 5회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-13, 7일마다 재시도) — https://kpub.knia.or.kr/productDisc/lostHealth/lostHealthIncreaseRate.do?part=retire
 - MED-1782 — 5회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-13, 7일마다 재시도) — https://kpub.knia.or.kr/productDisc/lostHealth/lostHealthIncreaseRate.do?part=preexisting
-- MED-1830 — 6회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-08, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olapDiagBhvInfoTab1.do?part=O7020
+- MED-1786 — 21회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=age-cost
+- MED-1831 — 10회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olapDiagBhvInfoTab1.do?part=SZ084-R3505
+- MED-1991 — 21회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=varicose-I83
+- MED-1992 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=varicose-OY201-204-OZ303-305-308-EB489-EZ867
+- MED-1993 — 21회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=zoster-B02
 - MED-1994 — 4회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-10, 7일마다 재시도) — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=zoster-vaccine-3Z52003
+- MED-1995 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20130901&sno=1&mtgMtrRegSno=0433&part=zoster-antiviral
+- MED-1996 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20190901&sno=6&mtgMtrRegSno=0013&part=phn-pregabalin-gabapentin
+- MED-1999 — 21회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=skin-cancer-registration
 - MED-2000 — 8회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-09, 7일마다 재시도) — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=7&apndBrdTyNo=5&apndBltNo=487&part=melanoma
-- MED-2007 — 8회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-08, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20171227&sno=1&mtgMtrRegSno=0001&part=scaling
-- MED-2301 — 8회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-08, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaea01000m01.do?mode=view&articleNo=11008009
+- MED-2001 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20261001&sno=2&mtgMtrRegSno=0001&part=ruxolitinib-gvhd
+- MED-2002 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20261001&sno=2&mtgMtrRegSno=0002&part=cinnamon-gastritis
+- MED-2003 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=dental-crown-UW607-613-UZ001
+- MED-2004 — 11회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=dental-resin-inlay-U0239-0241-UZ004-005
+- MED-2005 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=dental-implant-scaling-UB001-UW3021
+- MED-2006 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20250201&sno=5&mtgMtrRegSno=0003&part=implant-denture-65
+- MED-2008 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020041000100&brdScnBltNo=4&brdBltNo=10925
+- MED-2014 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=kmed-chuna-acupharm-4071-4073-4901-4902
+- MED-2016 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020041000100&brdScnBltNo=4&brdBltNo=11129
+- MED-2017 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020041000100&brdScnBltNo=4&brdBltNo=11711
+- MED-2216 — 19회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaea01600m01.do?mode=view&articleNo=11014123
+- MED-2217 — 19회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaea01600m01.do?mode=view&articleNo=11005254
+- MED-2255 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/dummy.do?pgmid=HIRAA020020000005
 - MED-2303 — 5회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-13, 7일마다 재시도) — https://consumer.knia.or.kr/disclosure/item/01.do?part=2026q3
 - MED-2304 — 5회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-13, 7일마다 재시도) — https://consumer.knia.or.kr/disclosure/item/09.do?part=2026q3
 - MED-2334 — 5회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-13, 7일마다 재시도) — https://kpub.knia.or.kr/etcDisc/cardPayment/cardPaymentIdx.do
-- MED-0010 — 28회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/renewal_popup/poster/20260608_poster_longdesc_1.html
-- MED-0014 — 12회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/bbsDummy.do?brdBltNo=45666&brdScnBltNo=4&pgmid=HIRAA030023080000
-- MED-0017 — 28회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/lm/lmxsrv/law/lawFullContent.do?SEQ=477&SEQ_HISTORY=
-- MED-0029 — 12회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/bbsDummy.do?brdBltNo=45661&brdScnBltNo=4&pgmid=HIRAA030023010000
-- MED-0030 — 28회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/minwon/wbhapa01000m01.do?mode=view&articleNo=10946900
-- MED-0117 — 15회 — TimeoutError: The read operation timed out — https://www.cancer.go.kr/lay1/S1T648C650/contents.do
-- MED-0157 — 28회 — URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl — https://www.seoulhp.com/seoul/cmmn/file/fileDown.do?atchFileId=79e740a49bff47a1aa20365c7d80153f&fileSn=4&menuNo=100136
-- MED-1028 — 23회 — UnicodeEncodeError: 'ascii' codec can't encode characters in position 16-18: ordinal not in range(12 — https://ilsan.m.chamc.co.kr/asset/file/유방암_진료권고안(2023).pdf?chapter=1
-- MED-1029 — 23회 — UnicodeEncodeError: 'ascii' codec can't encode characters in position 16-18: ordinal not in range(12 — https://ilsan.m.chamc.co.kr/asset/file/유방암_진료권고안(2023).pdf?chapter=2
-- MED-1030 — 23회 — UnicodeEncodeError: 'ascii' codec can't encode characters in position 16-18: ordinal not in range(12 — https://ilsan.m.chamc.co.kr/asset/file/유방암_진료권고안(2023).pdf?chapter=3
-- MED-1031 — 23회 — UnicodeEncodeError: 'ascii' codec can't encode characters in position 16-18: ordinal not in range(12 — https://ilsan.m.chamc.co.kr/asset/file/유방암_진료권고안(2023).pdf?chapter=4
-- MED-1052 — 23회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/minwon/wbhapa01000m01.do?mode=view&articleNo=10946880
-- MED-1053 — 23회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=view&articleNo=10849366
-- MED-1054 — 23회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/minwon/wbhapa01000m01.do?mode=view&articleNo=10946938
-- MED-1058 — 23회 — UnicodeEncodeError: 'ascii' codec can't encode characters in position 37-40: ordinal not in range(12 — https://common.health.kr/shared/docs/healthkr/boh_result/평가결과_여보이주((유)한국비엠에스제약).pdf
-- MED-1063 — 23회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=10849366&attachNo=369449
-- MED-1068 — 12회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=6&apndBrdBltNo=45661&apndBrdTyNo=6&apndBltNo=49
-- MED-1069 — 12회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=7&apndBrdTyNo=5&apndBltNo=487
-- MED-1070 — 12회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=7&apndBrdTyNo=5&apndBltNo=487&part=gastric-thyroid
-- MED-1071 — 12회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=7&apndBrdTyNo=5&apndBltNo=487&part=colorectal
-- MED-1073 — 12회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=7&apndBrdTyNo=5&apndBltNo=487&part=liver-biliary-prostate
-- MED-1074 — 12회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=7&apndBrdTyNo=5&apndBltNo=487&part=breast
-- MED-1214 — 22회 — HTTPError: HTTP Error 400: Bad Request — https://www.comwel.or.kr/comwel/info/laws/rule.jsp?mode=view&article_no=2239620&board_no=69
-- MED-1215 — 22회 — HTTPError: HTTP Error 400: Bad Request — https://www.comwel.or.kr/comwel/info/laws/rule.jsp?mode=view&article_no=995905&board_no=69
-- MED-1216 — 22회 — HTTPError: HTTP Error 400: Bad Request — https://www.comwel.or.kr/comwel/info/laws/rule.jsp?mode=view&article_no=1117539&board_no=69
-- MED-1217 — 22회 — HTTPError: HTTP Error 400: Bad Request — https://www.comwel.or.kr/comwel/info/laws/rule.jsp?mode=view&article_no=1191878&board_no=69
-- MED-1218 — 22회 — HTTPError: HTTP Error 400: Bad Request — https://www.comwel.or.kr/comwel/info/laws/rule.jsp?mode=view&article_no=861793&board_no=69
-- MED-1219 — 22회 — HTTPError: HTTP Error 400: Bad Request — https://www.comwel.or.kr/comwel/info/laws/rule.jsp?mode=view&article_no=848445&board_no=69
-- MED-1220 — 22회 — HTTPError: HTTP Error 400: Bad Request — https://www.comwel.or.kr/comwel/info/laws/rule.jsp?mode=view&article_no=1074128&board_no=69
-- MED-1221 — 22회 — HTTPError: HTTP Error 400: Bad Request — https://www.comwel.or.kr/comwel/info/laws/rule.jsp?mode=view&article_no=1008018&board_no=69
-- MED-1222 — 22회 — HTTPError: HTTP Error 400: Bad Request — https://www.comwel.or.kr/comwel/info/laws/rule.jsp?mode=view&article_no=2245893&board_no=69
-- MED-1223 — 22회 — HTTPError: HTTP Error 400: Bad Request — https://www.comwel.or.kr/comwel/info/laws/rule.jsp?mode=view&article_no=1074159&board_no=69
-- MED-1224 — 22회 — HTTPError: HTTP Error 400: Bad Request — https://www.comwel.or.kr/comwel/info/data/stat/stat.jsp?mode=view&article_no=2239962&board_no=219
-- MED-1226 — 22회 — HTTPError: HTTP Error 400: Bad Request — https://www.comwel.or.kr/comwel/info/laws/rule.jsp?mode=view&article_no=794538&board_no=69
-- MED-1245 — 22회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA030014050000&brdScnBltNo=4&brdBltNo=1710
-- MED-1246 — 12회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20260801&sno=1&mtgMtrRegSno=0001
-- MED-1247 — 12회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20240301&sno=1&mtgMtrRegSno=0004&part=pcsk9
-- MED-1248 — 12회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20260301&sno=1&mtgMtrRegSno=0001&part=osteoporosis
-- MED-1249 — 12회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20240701&sno=4&mtgMtrRegSno=0005&part=cgrp
-- MED-1250 — 12회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20240201&sno=4&mtgMtrRegSno=0002&part=finerenone
-- MED-1251 — 11회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20230701&sno=5&mtgMtrRegSno=0004&part=sacubitril
-- MED-1252 — 10회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20260601&sno=1&mtgMtrRegSno=0013&part=diabetes
-- MED-1253 — 12회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20260801&sno=1&mtgMtrRegSno=0007&part=sglt2
-- MED-1255 — 12회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA030023010000&brdScnBltNo=4&brdBltNo=45654
-- MED-1291 — 22회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=10849366&attachNo=369449&part=rare-neuro
-- MED-1292 — 22회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=10849366&attachNo=369449&part=rare-immune
-- MED-1342 — 12회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20250501&sno=2&mtgMtrRegSno=0003&part=dementia
-- MED-1343 — 13회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20220801&sno=4&mtgMtrRegSno=0008&part=noac
-- MED-1344 — 12회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20241201&sno=3&mtgMtrRegSno=0011&part=antivegf
-- MED-1345 — 12회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20260901&sno=2&mtgMtrRegSno=0010&part=biologics
-- MED-1346 — 12회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20260701&sno=1&mtgMtrRegSno=0004&part=asthma
-- MED-1347 — 12회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20251101&sno=1&mtgMtrRegSno=0001&part=hbv
-- MED-1348 — 12회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20200501&sno=3&mtgMtrRegSno=0007&part=hyaluronate
-- MED-1349 — 12회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20210101&sno=15&mtgMtrRegSno=0001&part=zoledronic
-- MED-1365 — 22회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/announce/wbhaec11503m01.do
-- MED-1389 — 12회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20240730&sno=4&mtgMtrRegSno=0006&part=mri
-- MED-1390 — 12회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20230701&sno=1&mtgMtrRegSno=0001&part=ultrasound
-- MED-1392 — 12회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20151029&sno=2&mtgMtrRegSno=0001&part=eswl
-- MED-1393 — 13회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20110124&sno=2&mtgMtrRegSno=0008&part=varicose
-- MED-1401 — 22회 — UnicodeEncodeError: 'ascii' codec can't encode characters in position 25-30: ordinal not in range(12 — https://cdn.medsoft.co.kr/309/data/recom/11/11차진료권고안.pdf
-- MED-1417 — 12회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/ebooksc/2026/02/BZ202602273023260.pdf?part=nonpay-procedures
-- MED-1418 — 12회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/ebooksc/2026/02/BZ202602273023260.pdf?part=cataract-drg
-- MED-1419 — 12회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/ebooksc/2026/02/BZ202602273023260.pdf?part=highcost-nonpay
-- MED-1434 — 12회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/ebooksc/2026/02/BZ202602273023260.pdf?part=ltc-hospital
-- MED-1435 — 12회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20210114&sno=3&mtgMtrRegSno=0001&part=chuna
-- MED-1436 — 12회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20210701&sno=9&mtgMtrRegSno=0001&part=fdgpet
-- MED-1437 — 12회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20231201&sno=7&mtgMtrRegSno=0001&part=ngs
-- MED-1443 — 13회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20210216&sno=1&mtgMtrRegSno=0005&part=ltc-select
-- MED-1450 — 12회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20180628&sno=1&mtgMtrRegSno=0001&part=ward-history
-- MED-1461 — 22회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec07200m01.do?mode=view&articleNo=11012134
-- MED-1538 — 22회 — HTTPError: HTTP Error 400: Bad Request — https://incos.kidi.or.kr:5443/insLife/selStattbleDetail.do?part=stattbl10150
-- MED-1539 — 22회 — HTTPError: HTTP Error 400: Bad Request — https://incos.kidi.or.kr:5443/insLife/selStattbleDetail.do?part=stattbl10160
-- MED-1540 — 22회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaea01600m01.do?mode=view&articleNo=11008085
-- MED-1541 — 22회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaea01600m01.do?mode=view&articleNo=10848703
-- MED-1542 — 22회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec08200m01.do?mode=view&articleNo=11008082
-- MED-1543 — 22회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426
-- MED-1544 — 22회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=chronic13
-- MED-1545 — 22회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=severe-cancer-reg
-- MED-1546 — 22회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec08200m01.do?mode=view&articleNo=11008082&attachNo=364737&part=pancreas
-- MED-1547 — 22회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec08200m01.do?mode=view&articleNo=11008082&attachNo=364737&part=lung
-- MED-1548 — 22회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec08200m01.do?mode=view&articleNo=11008082&attachNo=364737&part=liver
-- MED-1549 — 22회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec08200m01.do?mode=view&articleNo=11008082&attachNo=364737&part=stomach
-- MED-1550 — 22회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec08200m01.do?mode=view&articleNo=11008082&attachNo=364737&part=colorectal
-- MED-1551 — 22회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec08200m01.do?mode=view&articleNo=11008082&attachNo=364737&part=breast
-- MED-1552 — 22회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec08200m01.do?mode=view&articleNo=11008082&attachNo=364737&part=prostate
-- MED-1553 — 22회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec08200m01.do?mode=view&articleNo=11008082&attachNo=364737&part=hematologic
-- MED-1554 — 22회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec08200m01.do?mode=view&articleNo=11008082&attachNo=364737&part=cerebrovascular
-- MED-1555 — 22회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec08200m01.do?mode=view&articleNo=11008082&attachNo=364737&part=heart
-- MED-1556 — 22회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec08200m01.do?mode=view&articleNo=11008082&attachNo=364737&part=dementia
-- MED-1557 — 22회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec08200m01.do?mode=view&articleNo=11008082&attachNo=364737&part=cancer-all
-- MED-1558 — 22회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=stomach
-- MED-1559 — 22회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=colorectal
-- MED-1560 — 22회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=liver
-- MED-1561 — 22회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=pancreas
-- MED-1562 — 22회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=lung
-- MED-1563 — 22회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=breast
-- MED-1564 — 22회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=thyroid
-- MED-1565 — 22회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=prostate
-- MED-1566 — 22회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=infarction
-- MED-1567 — 22회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=ami
-- MED-1568 — 22회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=dementia
-- MED-1569 — 22회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=diabetes
-- MED-1570 — 22회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=hypertension
-- MED-1571 — 22회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=cataract
-- MED-1572 — 22회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=kneeOA
-- MED-1573 — 22회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=disc
-- MED-1574 — 12회 — TimeoutError: The read operation timed out — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=C16
-- MED-1576 — 12회 — TimeoutError: The read operation timed out — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=C34
-- MED-1577 — 12회 — TimeoutError: The read operation timed out — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=C50
-- MED-1578 — 11회 — TimeoutError: The read operation timed out — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=C73
-- MED-1579 — 12회 — TimeoutError: The read operation timed out — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=C22
-- MED-1584 — 9회 — TimeoutError: The read operation timed out — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=F00-F01-F03-G30
-- MED-1598 — 12회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=ward-ABZ01-02
-- MED-1600 — 12회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=mri-HE1010-1090-1110-1150-1200-1260
-- MED-1601 — 12회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=us-EB414-421-423-441-442-455-EZ987
-- MED-1602 — 12회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=robot-QZ966
-- MED-1603 — 12회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=iol-BI0208EB-0209EB-0207LN-0208LN
-- MED-1653 — 21회 — HTTPError: HTTP Error 400: Bad Request — https://incos.kidi.or.kr:5443/insLife/selStattbleDetail.do?part=stattbl10170
-- MED-1654 — 21회 — HTTPError: HTTP Error 400: Bad Request — https://incos.kidi.or.kr:5443/insLife/selStattbleDetail.do?part=stattbl10080
-- MED-1655 — 21회 — HTTPError: HTTP Error 400: Bad Request — https://incos.kidi.or.kr:5443/insLife/selStattbleDetail.do?part=stattbl10140
-- MED-1661 — 21회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=hemorrhage
-- MED-1662 — 21회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=angina
-- MED-1663 — 21회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=heartfailure
-- MED-1664 — 21회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=parkinson
-- MED-1665 — 21회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=depression
-- MED-1666 — 21회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=osteoporosis
-- MED-1667 — 21회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=spinalstenosis
-- MED-1668 — 21회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=shoulder
-- MED-1669 — 21회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=bladder
-- MED-1670 — 21회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=kidney
-- MED-1671 — 21회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=cervix
-- MED-1672 — 21회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=ovary
-- MED-1673 — 21회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=hematologic
-- MED-1674 — 21회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=ckd
-- MED-1676 — 12회 — TimeoutError: The read operation timed out — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=I10
-- MED-1677 — 9회 — TimeoutError: The read operation timed out — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=H25-H26
-- MED-1678 — 12회 — TimeoutError: The read operation timed out — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=M17
-- MED-1679 — 12회 — TimeoutError: The read operation timed out — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=M51-M50
-- MED-1680 — 9회 — TimeoutError: The read operation timed out — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=C56
-- MED-1681 — 21회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec08200m01.do?mode=view&articleNo=11008082&attachNo=364737&part=top50-list
-- MED-1729 — 12회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020041000100&brdScnBltNo=4&brdBltNo=11421
-- MED-1730 — 12회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020041000100&brdScnBltNo=4&brdBltNo=10567
-- MED-1732 — 21회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaea01600m01.do?mode=view&articleNo=11013234
-- MED-1734 — 21회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=severe-copay
-- MED-1735 — 21회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec08200m01.do?mode=view&articleNo=11008082&attachNo=364737&part=age-sex
-- MED-1736 — 12회 — TimeoutError: The read operation timed out — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=I61-I60-I62
-- MED-1737 — 12회 — TimeoutError: The read operation timed out — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=I20
-- MED-1738 — 9회 — TimeoutError: The read operation timed out — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=I50
-- MED-1739 — 9회 — TimeoutError: The read operation timed out — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=G20
-- MED-1740 — 12회 — TimeoutError: The read operation timed out — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=F32-F33
-- MED-1741 — 12회 — TimeoutError: The read operation timed out — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=M81
-- MED-1742 — 12회 — TimeoutError: The read operation timed out — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=C67
-- MED-1743 — 12회 — TimeoutError: The read operation timed out — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=C64
-- MED-1744 — 12회 — TimeoutError: The read operation timed out — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=C53
-- MED-1786 — 21회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=age-cost
-- MED-1831 — 10회 — TimeoutError: The read operation timed out — https://opendata.hira.or.kr/op/opc/olapDiagBhvInfoTab1.do?part=SZ084-R3505
-- MED-1991 — 21회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=varicose-I83
-- MED-1992 — 12회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=varicose-OY201-204-OZ303-305-308-EB489-EZ867
-- MED-1993 — 21회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=zoster-B02
-- MED-1995 — 12회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20130901&sno=1&mtgMtrRegSno=0433&part=zoster-antiviral
-- MED-1996 — 12회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20190901&sno=6&mtgMtrRegSno=0013&part=phn-pregabalin-gabapentin
-- MED-1999 — 21회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=skin-cancer-registration
-- MED-2001 — 12회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20261001&sno=2&mtgMtrRegSno=0001&part=ruxolitinib-gvhd
-- MED-2002 — 12회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20261001&sno=2&mtgMtrRegSno=0002&part=cinnamon-gastritis
-- MED-2003 — 12회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=dental-crown-UW607-613-UZ001
-- MED-2004 — 11회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=dental-resin-inlay-U0239-0241-UZ004-005
-- MED-2005 — 9회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=dental-implant-scaling-UB001-UW3021
-- MED-2006 — 12회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20250201&sno=5&mtgMtrRegSno=0003&part=implant-denture-65
-- MED-2008 — 12회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020041000100&brdScnBltNo=4&brdBltNo=10925
-- MED-2014 — 12회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=kmed-chuna-acupharm-4071-4073-4901-4902
-- MED-2016 — 12회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020041000100&brdScnBltNo=4&brdBltNo=11129
-- MED-2017 — 12회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020041000100&brdScnBltNo=4&brdBltNo=11711
-- MED-2216 — 19회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaea01600m01.do?mode=view&articleNo=11014123
-- MED-2217 — 19회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaea01600m01.do?mode=view&articleNo=11005254
-- MED-2255 — 12회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/dummy.do?pgmid=HIRAA020020000005
+- MED-0016 — 8회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/bbsDummy.do?brdBltNo=45655&brdScnBltNo=4&pgmid=HIRAA030023010000
+- MED-0087 — 4회 — URLError: <urlopen error timed out> — https://www.cancer.go.kr/lay1/program/S1T211C219/cancer/view.do?cancer_seq=3749&menu_seq=3767
+- MED-0094 — 9회 — URLError: <urlopen error timed out> — https://www.cancer.go.kr/lay1/program/S1T211C214/cancer/view.do?cancer_seq=3797&menu_seq=3808
+- MED-0102 — 5회 — URLError: <urlopen error timed out> — https://www.cancer.go.kr/lay1/S1T261C262/contents.do
+- MED-0109 — 8회 — URLError: <urlopen error timed out> — https://www.cancer.go.kr/lay1/program/S1T211C214/cancer/view.do?cancer_seq=3797&menu_seq=3802
+- MED-0113 — 9회 — URLError: <urlopen error timed out> — https://www.cancer.go.kr/lay1/program/S1T211C218/cancer/view.do?cancer_seq=4949&menu_seq=4954
+- MED-0115 — 9회 — URLError: <urlopen error timed out> — https://www.cancer.go.kr/lay1/program/S1T211C221/cancer/view.do?cancer_seq=5117&menu_seq=5122
+- MED-0153 — 3회 — TimeoutError: 총 20초 초과 — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=19618
+- MED-0166 — 3회 — TimeoutError: 총 20초 초과 — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=18847&chapter=1
+- MED-0167 — 9회 — TimeoutError: 총 20초 초과 — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=18847&chapter=2
+- MED-0168 — 9회 — TimeoutError: 총 20초 초과 — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=18847&chapter=3
+- MED-0170 — 3회 — TimeoutError: 총 20초 초과 — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=18847&chapter=7
+- MED-0171 — 3회 — TimeoutError: 총 20초 초과 — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=18847&chapter=8-9
+- MED-1072 — 9회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=7&apndBrdTyNo=5&apndBltNo=487&part=lung
+- MED-1256 — 9회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=8&apndBrdTyNo=5&apndBltNo=487&part=gastric
+- MED-1257 — 9회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=8&apndBrdTyNo=5&apndBltNo=487&part=colorectal
+- MED-1259 — 9회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=8&apndBrdTyNo=5&apndBltNo=487&part=breast
+- MED-1260 — 9회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=8&apndBrdTyNo=5&apndBltNo=487&part=liver
+- MED-1261 — 9회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=8&apndBrdTyNo=5&apndBltNo=487&part=thyroid
+- MED-1358 — 3회 — TimeoutError: 총 20초 초과 — https://ksn.or.kr/bbs/skin/publication/download.php?code=g_guideline&number=2368
+- MED-1444 — 7회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20240912&sno=1&mtgMtrRegSno=0009&part=er-qa
+- MED-1575 — 8회 — TimeoutError: The read operation timed out — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=C18-C19-C20
+- MED-1581 — 8회 — TimeoutError: The read operation timed out — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=C61
+- MED-1582 — 8회 — TimeoutError: The read operation timed out — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=I63
+- MED-1830 — 7회 — TimeoutError: The read operation timed out — https://opendata.hira.or.kr/op/opc/olapDiagBhvInfoTab1.do?part=O7020
+- MED-2007 — 9회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20171227&sno=1&mtgMtrRegSno=0001&part=scaling
+- MED-2301 — 9회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaea01000m01.do?mode=view&articleNo=11008009
 
-## 재확인 기한 도래·30일 이내 (61건)
+## 재확인 기한 도래·30일 이내 (79건)
 
 - 2026-12-01 MED-1254 [verified] 「요양급여의 적용기준 및 방법에 관한 세부사항(약제)」 현행 고시 확인 — 보건복지부고시 제2026-222호(2026-10-29 발령, 2026-11-01 시행, 일부개정): 스프라바토나잘스프레이·보노프라잔 2종·옥스루모주 신설, 고가의약품 급여관리 기준·에독사반(명칭)·크리스비타·아일리아·루센티스(망막정맥폐쇄 황반부종으로 확대)·보톡스·프레비미스 변경, 국가법령정보센터에는 개정문만 있고 통합 전문은 없음  ⚠ 기한 지남
 - 2026-12-01 MED-1256 [verified] 심평원 허가초과 항암요법 목록(기준일 2026-10-15) 위암 항목 — 신청기관에 한해 인정된 허가초과 요법 5개(펨브롤리주맙 3·4차 이상·EBV 양성 2차·MSI-H 1차 ECOG 2-3, 니볼루맙+이필리무맙 MSI-H 수술 전후, 수술 전후 FLOT 계열) 모두 약값 전액 본인부담(100/100), 불승인 요법 36개(PD-L1 양성 1차 펨브롤리주맙 단독·75세 이상 니볼루맙 단독·HIPEC 등)  ⚠ 기한 지남
@@ -342,8 +710,26 @@
 - 2027-01-11 MED-0030 [verified] 본인부담상한제: 대상·진료연도별 상한액·신청방법
 - 2027-01-11 MED-0031 [verified] 입원형 호스피스: 대상·입원절차·비용(국내)
 - 2027-01-11 MED-0102 [verified] 국가암검진 사업: 암종별 대상·주기·검진방법(2026년 기준)
+- 2027-01-14 MED-0263 [superseded] KASL 만성 B형간염 진료지침 2022 — 치료 적응증·중단·특수상황 권고 요약
+- 2027-01-14 MED-0385 [superseded] 약제관련 턱뼈괴사(MRONJ) 2021 입장문 — 정의, 위험요인, 예방, 약물 휴지, 병기별 치료 요약
+- 2027-01-14 MED-0386 [superseded] 2020 대한비만학회 비만 진료지침(제7판) — 진단·영양·운동·행동·약물·수술·소아청소년·노인·대사증후군 45개 권고 요약
+- 2027-01-14 MED-0394 [superseded] 2018 대한고혈압학회 고혈압 진료지침 2022 부분개정(영문 논문) — 혈압 측정·진단, 선별, 목표혈압, 병용 질환별 권고 요약
+- 2027-01-14 MED-0423 [superseded] 축성 척추관절염 환자의 한국 치료 권고안(대한류마티스학회, 2023) — 기본원칙 3개·권고 21개 요약
+- 2027-01-14 MED-0474 [superseded] HPV 백신 진료지침 개정(2021, 대한부인종양학회) — 3회 접종 연령, 기감염자, 원추절제술 후 재발 예방 3개 핵심질문 권고 요약
+- 2027-01-14 MED-0475 [superseded] 9가 HPV 백신 진료지침(2019, 대한부인종양학회) — 효과·접종 연령·중년 여성·2회 접종·안전성·타 백신 후 접종 7개 핵심질문 권고 요약
+- 2027-01-14 MED-0483 [superseded] 성매개감염 진료지침 요약본 2016(제2판) — 증후군별 진료·질환별 진단 검사와 치료 원칙·추적관찰·파트너 관리 요약
+- 2027-01-14 MED-0484 [superseded] 부인암 진료권고안 version 2.0(2010) — 자궁경부암·자궁체부암(자궁내막암·자궁육종)·난소암 진단·치료·추적 권고 요약
+- 2027-01-14 MED-0485 [superseded] 일차 의료용 근거기반 당뇨병 권고 요약본(대한의학회·질병관리청 연구비 지원, 2022-02 발간·2021 개정위원회) — 진단기준·혈당조절 목표·관리·합병증·특수상황 권고 요약(구판)
+- 2027-01-14 MED-0490 [superseded] 2023 당뇨병 진료지침(대한당뇨병학회, 영문 전문 PMC 오픈액세스) — 진단·선별·예방·혈당목표·약물·합병증·특수상황 21개 장 권고 요약(구판)
+- 2027-01-14 MED-0491 [superseded] 비만의 진단 — 2022 대한비만학회 비만 진료지침 개정 중 진단 부분 해설(영문 PMC 오픈액세스) — 체질량지수·비만 단계·복부비만 기준
+- 2027-01-14 MED-0492 [superseded] 비만과 동반질환의 평가 및 치료 — 2022 대한비만학회 비만 진료지침(제8판) 개정 요약(영문 PMC 오픈액세스) — 14개 주제 핵심질문별 권고
+- 2027-01-14 MED-0493 [superseded] Korean Practice Guidelines for Gastric Cancer 2022 (영문 전문, PMC 오픈액세스) — 핵심질문 33개 진술문(statement) 권고 요약(구판)
+- 2027-01-14 MED-1028 [superseded] 2023 제10차 한국유방암 진료권고안 제1장 비침습 유방암(관상피내암·소엽상피내암) — 진단·치료·추적 권고 요약
+- 2027-01-14 MED-1029 [superseded] 2023 제10차 한국유방암 진료권고안 제2장 조기 유방암 — 진단·수술·방사선·수술 전후 전신치료 핵심 권고 요약
+- 2027-01-14 MED-1030 [superseded] 2023 제10차 한국유방암 진료권고안 제3장 재발 및 전이성 유방암 — 진단·전신치료·국소치료·모니터링 권고 요약
+- 2027-01-14 MED-1031 [superseded] 2023 제10차 한국유방암 진료권고안 제4장 유전성 유방암 — 위험도 평가·유전상담·BRCA 보인자 관리 권고 요약
 
-## PubMed 신규 가이드라인·RCT·메타분석 (2026-12-13 이후)
+## PubMed 신규 가이드라인·RCT·메타분석 (2026-12-14 이후)
 
 - 없음
 
