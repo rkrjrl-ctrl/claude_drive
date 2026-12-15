@@ -1,83 +1,6 @@
 {
-"updated": "2026-12-16T07:11+09:00",
+"updated": "2026-12-16T08:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBSaHJRb19YcXpxWWlicWxySmg5azRmZE9pTEt6RUlDa0dGWlBwbVdDZ1htYlhUWjlHQmt0OFdDWmlaZUxiZ2ZKTmloWktlaGtPcHZ0Uw?oc=5",
-"t": "2026-12-08T07:59+09:00",
-"tok": [
-"90달러",
-"국제유가",
-"밑으로",
-"브렌트유",
-"하락"
-],
-"g": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBSaHJRb19YcXpxWWlicWxySmg5azRmZE9pTEt6RUlDa0dGWlBwbVdDZ1htYlhUWjlHQmt0OFdDWmlaZUxiZ2ZKTmloWktlaGtPcHZ0Uw?oc=5"
-},
-{
-"kind": "속보",
-"link": "https://www.newsis.com/view/NISX20261208_0003899451",
-"t": "2026-12-08T07:59+09:00",
-"tok": [
-"49",
-"급락에",
-"나스닥",
-"뉴욕증시",
-"마감",
-"엔비디아",
-"테슬라",
-"하락"
-],
-"m": 1,
-"g": "https://www.newsis.com/view/NISX20261208_0003899451"
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9iTHFIajY0Uy1xemVlaWtpdHQ1eXZ2Vi1MN05wSlJSUjhOQXhsdFVydVVjS2VROU9lMWlpNUswTzRkUFpaRWtEVUhpazBZU25xN2ZzMw?oc=5",
-"t": "2026-12-08T07:59+09:00",
-"tok": [
-"AI",
-"나스닥",
-"뉴욕증시",
-"마감",
-"매도세에",
-"하락"
-],
-"m": 1,
-"g": "https://www.newsis.com/view/NISX20261208_0003899451"
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1TWE84bkRSNjU2SFctT0JwWjViTHM4S3Y0RHBBZ25ueHhJWW1mT1dldHlyaDE1OU5GeXVsUUdHeHcxY0ZqOGgycWRLelh3RGpKeW5PbzVyZE8zU3NCb2c?oc=5",
-"t": "2026-12-08T07:59+09:00",
-"tok": [
-"급락에",
-"뉴욕증시",
-"마감",
-"엔비디아",
-"테슬라",
-"하락"
-],
-"m": 1,
-"g": "https://www.newsis.com/view/NISX20261208_0003899451"
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9naGpmQWM1SlYwZV9tTmtWUU5JSUE1enY0dk5Ub0oycGRkb1NWUGYwMnYwQUlSZnJTN0x1MzdZQXFRN2NVd1pHSVZRM3dWVFlvTE05bGVuN0dpZjVJYnZlRFVMMm5UWXBV?oc=5",
-"t": "2026-12-08T07:59+09:00",
-"tok": [
-"10",
-"36",
-"72",
-"급락",
-"스페이스X와",
-"엔비디아",
-"여파",
-"테슬라",
-"합병무산"
-],
-"g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9naGpmQWM1SlYwZV9tTmtWUU5JSUE1enY0dk5Ub0oycGRkb1NWUGYwMnYwQUlSZnJTN0x1MzdZQXFRN2NVd1pHSVZRM3dWVFlvTE05bGVuN0dpZjVJYnZlRFVMMm5UWXBV?oc=5"
-},
 {
 "kind": "속보",
 "link": "https://www.newsis.com/view/NISX20261208_0003899482",
@@ -12100,6 +12023,94 @@
 "의회",
 "적용",
 "한국"
+]
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBIWFdiRjRtSG9YZkdKR1I5YWItY09HZHlvY190MDFHaWZlaXB4M0hOc0ExUGVmSkZzQ0JDd1NDMWE3UEw1alVrRUJibGFaTjZkNXRvSkx1a0NSWGJLd0VQS2czTkZmeVE?oc=5",
+"t": "2026-12-16T08:06+09:00",
+"tok": [
+"급락",
+"마이크론",
+"반도체",
+"엔비디아",
+"지수",
+"필라델피아",
+"하락"
+],
+"g": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBIWFdiRjRtSG9YZkdKR1I5YWItY09HZHlvY190MDFHaWZlaXB4M0hOc0ExUGVmSkZzQ0JDd1NDMWE3UEw1alVrRUJibGFaTjZkNXRvSkx1a0NSWGJLd0VQS2czTkZmeVE?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9UYXZkalcyYTRnWk4teUozZnA4LWRGN2lZTnBuT3k4aU9KS2FKMGliSjA0Z1Z6R2VUX1VhcVFfY3h2NmVrcFJFbnF3RmVWVXlh?oc=5",
+"t": "2026-12-16T08:06+09:00",
+"tok": [
+"두달만",
+"마감",
+"반토막",
+"엔비디아",
+"증시",
+"하락"
+],
+"g": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9UYXZkalcyYTRnWk4teUozZnA4LWRGN2lZTnBuT3k4aU9KS2FKMGliSjA0Z1Z6R2VUX1VhcVFfY3h2NmVrcFJFbnF3RmVWVXlh?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9VOG91T2RPN1MyVi03UHZxYmw0SHZ2VFQ2T0U0cl9OQWxVSENaV3diVjFoUDdIc0o3WEk3UU02M3laZHlSRVZEb0tpQVFkLWZ2ZlVVbFJKV3ExdEVR?oc=5",
+"t": "2026-12-16T08:06+09:00",
+"tok": [
+"것은",
+"경제에",
+"끼친",
+"논의",
+"분명",
+"사태",
+"악영향",
+"엔비디아",
+"젠슨",
+"주석과",
+"트럼프"
+],
+"g": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9VOG91T2RPN1MyVi03UHZxYmw0SHZ2VFQ2T0U0cl9OQWxVSENaV3diVjFoUDdIc0o3WEk3UU02M3laZHlSRVZEb0tpQVFkLWZ2ZlVVbFJKV3ExdEVR?oc=5"
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBMbU1LYllxTGtodGM1TkZDMGVmd0gxRmZ1Y2stSW5TMmZMV28taEYtQVl5eldEWlV1eW9kWmNRS2lvR0xfUEczamJQLXZBaU1oeUtQSlFnVDl6QUZTYkNlb3NKazBXNm8?oc=5",
+"t": "2026-12-16T08:06+09:00",
+"tok": [
+"막는다",
+"메신저",
+"발의",
+"보이스피싱",
+"본회의",
+"사기",
+"양인모",
+"의원",
+"인천",
+"조례",
+"통과",
+"피해",
+"학생들"
+]
+},
+{
+"kind": "크게",
+"link": "https://www.khan.co.kr/article/202612160737001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+"t": "2026-12-16T08:06+09:00",
+"tok": [
+"20대",
+"2명",
+"6명",
+"병원",
+"빌라",
+"새벽",
+"서대문",
+"서울",
+"심정지",
+"여성",
+"이송",
+"주민",
+"화재"
 ]
 }
 ]
