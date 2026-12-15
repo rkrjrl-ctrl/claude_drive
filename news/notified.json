@@ -1,23 +1,6 @@
 {
-"updated": "2026-12-15T20:06+09:00",
+"updated": "2026-12-15T21:06+09:00",
 "items": [
-{
-"kind": "단독",
-"link": "https://www.insjournal.co.kr/news/articleView.html?idxno=34292",
-"t": "2026-12-07T21:06+09:00",
-"tok": [
-"갑자기",
-"까닭",
-"내년",
-"논의",
-"득보다",
-"들어간",
-"무턱대고",
-"보험료",
-"올렸다간",
-"인상"
-]
-},
 {
 "kind": "속보",
 "link": "https://www.hankyung.com/article/202612075148i",
@@ -11868,6 +11851,39 @@
 "용량",
 "통합",
 "플랫폼"
+]
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BR0VYUGlTbFJoYzViWmZRM3YwT2otZEh6b2U4RkF4cXp3LUg4VGZSRTIwR25aa3R2SzNGUjFqQ3Z3U1hiam9LMmtENWROUjF1TE5RcGw0M2t5UdIBX0FVX3lxTFBaUktzTG9CMmhadS1MbjYtd2EzY0VEUVNCMmw3enVaY3E4S1F4b3BkLTBHMlBlbDNzYWtuMmpKYjlYUkI3RGVCSGViWmxieDl2blNnZ0psZ3dwc00wTmJn?oc=5",
+"t": "2026-12-15T21:06+09:00",
+"tok": [
+"규탄",
+"당해",
+"대법원장",
+"봉변",
+"영남대총학",
+"조희대",
+"집회",
+"찾은",
+"탄핵",
+"한동훈"
+],
+"g": "https://view.asiae.co.kr/article/2026121518130993514"
+},
+{
+"kind": "크게",
+"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008893916&plink=RSSLINK&cooper=RSSREADER",
+"t": "2026-12-15T21:06+09:00",
+"tok": [
+"1명",
+"시내버스",
+"심정지",
+"영등포청과시장",
+"오토바이",
+"운전자",
+"인근",
+"추돌"
 ]
 }
 ]
