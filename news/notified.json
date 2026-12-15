@@ -1,25 +1,6 @@
 {
-"updated": "2026-12-15T23:06+09:00",
+"updated": "2026-12-16T00:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAyNGdaOXBpdmF5aThDMjk2eURaOVozUlcteFhzWmlQRXF1VENPTGdVcXRBamk4OXZkMDYyeUJZUVhLN3VOT1k1akEwZ21ZWnZIOXhNZE9idTRvWWktdDc0bWhBcEh0Z3hx?oc=5",
-"t": "2026-12-08T00:06+09:00",
-"tok": [
-"11",
-"급락",
-"뉴욕증시",
-"메타는",
-"반도체주",
-"애플",
-"엔비디아",
-"역주행",
-"테슬라",
-"흔들"
-],
-"m": 1,
-"g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAyNGdaOXBpdmF5aThDMjk2eURaOVozUlcteFhzWmlQRXF1VENPTGdVcXRBamk4OXZkMDYyeUJZUVhLN3VOT1k1akEwZ21ZWnZIOXhNZE9idTRvWWktdDc0bWhBcEh0Z3hx?oc=5"
-},
 {
 "kind": "크게",
 "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBpNXViSG85OS1kQ2hWSFBtNnNxSUc3eXlhVm9YRHc2YnZCV3Vmcnp0REN2MXUyejlBTmFIV045azd3cnVQWWloaTlsSnNSVXhSbWtiRFJSNEl2aUk?oc=5",
@@ -11935,6 +11916,67 @@
 "휘발유"
 ],
 "g": "https://www.newsis.com/view/NISX20261215_0003910438"
+},
+{
+"kind": "속보",
+"link": "https://www.hankyung.com/article/2026121522257",
+"t": "2026-12-16T00:06+09:00",
+"tok": [
+"11월",
+"생산자물가",
+"시장",
+"예상치",
+"전년대비",
+"하회"
+],
+"g": "https://www.hankyung.com/article/2026121522257"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9KZ0hIcnE2RlBERHlxbVVLa19qdnI5VnNXaHJBdlNLR2tKb1duRURRUktjWXB4OG1ER21pSjdOeWx3eVBVdmtPVnRndlRGU2VCTmptcTU2M1k?oc=5",
+"t": "2026-12-16T00:06+09:00",
+"tok": [
+"4만5000달러대",
+"비트코인",
+"하락"
+],
+"g": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9KZ0hIcnE2RlBERHlxbVVLa19qdnI5VnNXaHJBdlNLR2tKb1duRURRUktjWXB4OG1ER21pSjdOeWx3eVBVdmtPVnRndlRGU2VCTmptcTU2M1k?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://www.newsis.com/view/NISX20261215_0003910451",
+"t": "2026-12-16T00:06+09:00",
+"tok": [
+"AI",
+"나스닥",
+"뉴욕증시",
+"상승",
+"출발",
+"투자심리",
+"회복에"
+],
+"m": 1,
+"g": "https://www.newsis.com/view/NISX20261215_0003910451"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9wcXFURDRBckV3SmNuX2U3VmFtWUtFTmRaOHlrOTRuaXZHX19aSHgtWTJqNjVUS08waXdhaTlQT2s4bkNtTTZZWFZ5YmJMckxQYVgta2pQS01GS0R3Wl91SXNvek9mcUp5?oc=5",
+"t": "2026-12-16T00:06+09:00",
+"tok": [
+"4대",
+"69",
+"7000선",
+"P500",
+"나스닥",
+"뉴욕증시",
+"동반",
+"상승",
+"상회",
+"지수",
+"초반"
+],
+"m": 1,
+"g": "https://www.newsis.com/view/NISX20261215_0003910451"
 }
 ]
 }
