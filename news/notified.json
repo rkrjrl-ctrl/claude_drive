@@ -1,28 +1,6 @@
 {
-"updated": "2026-12-16T00:06+09:00",
+"updated": "2026-12-16T01:06+09:00",
 "items": [
-{
-"kind": "크게",
-"link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBpNXViSG85OS1kQ2hWSFBtNnNxSUc3eXlhVm9YRHc2YnZCV3Vmcnp0REN2MXUyejlBTmFIV045azd3cnVQWWloaTlsSnNSVXhSbWtiRFJSNEl2aUk?oc=5",
-"t": "2026-12-08T01:06+09:00",
-"tok": [
-"경북",
-"대응",
-"대피",
-"비상",
-"상황",
-"신속",
-"영덕군",
-"우려에",
-"위험지역",
-"유실",
-"저수지",
-"주민",
-"준비",
-"총리",
-"토사"
-]
-},
 {
 "kind": "단독",
 "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5fSWtBZEZKcm9VMHV6TWZyZFFZbEkyNjFrdDRKYUExVXBFbmU3NFJZVi12cURjN0NCYkJGNU5EX1BrakV2TEJuaFlpWVNZdkI4X2ozTVhiU1FsVEU?oc=5",
@@ -11977,6 +11955,31 @@
 ],
 "m": 1,
 "g": "https://www.newsis.com/view/NISX20261215_0003910451"
+},
+{
+"kind": "단독",
+"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPb1liejJwMzd4QkRjM0FwMFFNbzdERHhaMGR0ZERCcHlRUmNkTlJMWkpkOTJlVzdJNFBKcEtFcGxtNkc5X3dnS0VQRHZYZVYtOHVGRVdFQnh3YTN1S01DVGZMMExVdndwWmNZNjlKSElONzFPRUVmaGZNVXFaN3djMXlZLXc?oc=5",
+"t": "2026-12-16T01:06+09:00",
+"tok": [
+"국제기구",
+"두려워하는",
+"때문에",
+"법관이",
+"상황",
+"탄핵",
+"판결"
+]
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE45WUN5X24tMmUyeWEyQVRRbFd6MmlNNENOVjdMOUgtNHNySDJ0Q1FGOW8wMGwzNEdhSUZWU0xGbFFDNVlOanRvdTk4b3JLa3V4TjVKUkRKbVQ?oc=5",
+"t": "2026-12-16T01:06+09:00",
+"tok": [
+"4만4000달러대",
+"비트코인",
+"하락"
+],
+"g": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9KZ0hIcnE2RlBERHlxbVVLa19qdnI5VnNXaHJBdlNLR2tKb1duRURRUktjWXB4OG1ER21pSjdOeWx3eVBVdmtPVnRndlRGU2VCTmptcTU2M1k?oc=5"
 }
 ]
 }
