@@ -1,21 +1,6 @@
 {
-"updated": "2026-12-15T19:06+09:00",
+"updated": "2026-12-15T20:06+09:00",
 "items": [
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE40VGlqTkZ4SU04dDg2eEZDeVl0S003R1poUHFpN016UVZvTE9hVGtfUF9MZ0ZTU3Z6SXB6WG4tdTdEUlhTTkVtVFU5aU5VelM3UVpVT1UxenBpcllrTmE2VVBXTTl6djdHNFhPLTdyQndRbEtiWG5fRdIBeEFVX3lxTFBsUXh0a19MRUg2SDRDNFNpdGR6QkpKVVQyTU9sR01kZ2xuQjhDU0FPb01oajRtaUZxelJDNHRRTWNzSmV6OFh4ZjQzVDJsOWNYMzVYTVMzam5aTHV1b1lfOFZRaGtWNkxkRzFCaEl6RElaMU9qMzVRRw?oc=5",
-"t": "2026-12-07T20:06+09:00",
-"tok": [
-"38만",
-"기초연금",
-"복지위",
-"소득별",
-"지급",
-"차등",
-"최대",
-"통과"
-]
-},
 {
 "kind": "단독",
 "link": "https://www.insjournal.co.kr/news/articleView.html?idxno=34292",
@@ -11851,6 +11836,38 @@
 "요건",
 "지급",
 "출산양육지원금"
+]
+},
+{
+"kind": "속보",
+"link": "https://www.yna.co.kr/view/AKR20261215152200004",
+"t": "2026-12-15T20:06+09:00",
+"tok": [
+"깊은",
+"대법원장",
+"서울회생법원",
+"유감",
+"탄핵소추",
+"판사들"
+],
+"g": "https://www.yna.co.kr/view/AKR20261215152200004"
+},
+{
+"kind": "크게",
+"link": "https://www.fnnews.com/news/202612151838392732",
+"t": "2026-12-15T20:06+09:00",
+"tok": [
+"AI",
+"SK하이닉스",
+"가격",
+"경쟁",
+"넘는다",
+"메모리",
+"시대",
+"연다",
+"용량",
+"통합",
+"플랫폼"
 ]
 }
 ]
