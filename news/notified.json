@@ -1,19 +1,6 @@
 {
-"updated": "2026-12-15T21:06+09:00",
+"updated": "2026-12-15T22:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://www.hankyung.com/article/202612075148i",
-"t": "2026-12-07T22:06+09:00",
-"tok": [
-"6조달러",
-"무산",
-"스페이스X",
-"테슬라",
-"합병"
-],
-"g": "https://www.hankyung.com/article/202612075148i"
-},
 {
 "kind": "속보",
 "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAyNGdaOXBpdmF5aThDMjk2eURaOVozUlcteFhzWmlQRXF1VENPTGdVcXRBamk4OXZkMDYyeUJZUVhLN3VOT1k1akEwZ21ZWnZIOXhNZE9idTRvWWktdDc0bWhBcEh0Z3hx?oc=5",
@@ -11884,6 +11871,21 @@
 "운전자",
 "인근",
 "추돌"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAyQUUyeHFBQ0NWX21FS2VHWDc2ZmJ5Q29nTU93Y3FWM2o3YUVBTURmSHJUY3ZhNWtjU0tDRktPdzRZOW1DWUZZenhISk9BUk1JVkJUZTc4TE56Rnl3MjdyVXNRc1FiMUhsUHc?oc=5",
+"t": "2026-12-15T22:06+09:00",
+"tok": [
+"경제교육",
+"관리부터",
+"실생활",
+"예방까지",
+"용돈",
+"인천시교육청",
+"전세사기",
+"확대"
 ]
 }
 ]
