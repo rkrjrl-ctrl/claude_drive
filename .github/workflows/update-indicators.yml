@@ -55,8 +55,11 @@ jobs:
             echo "No data changes, skipping commit."
           else
             git commit -m "data: update indicators for $(date -u +%Y-%m-%d)"
-            git pull --rebase -q   # 뉴스 수집 등과 동시에 올리면 거절돼서(11/3)
-            git push
+            # 12/15: 다른 수집 작업과 동시에 올리면 거절돼(news-collect 05시) 알림 기록이 남지 않아 같은 알림이 다시 갔다 → 다시 받아 5번까지 시도
+            ok=; for n in 1 2 3 4 5; do
+              if git pull --rebase -q && git push; then ok=1; break; fi
+              git rebase --abort 2>/dev/null || true; sleep $((n * 7))
+            done; [ -n "$ok" ]
           fi
 
       - name: Build dashboard

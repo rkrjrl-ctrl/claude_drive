@@ -224,8 +224,19 @@ def is_trade(msg):
     return bool(TRADE.search(m) and TRADE_WHEN.search(m)) and not TRADE_NOT.search(m)
 
 
+# 같은 사람의 발언 속보(12/15 사용자 「중복이 너무 많아」: 李대통령 발언 속보 3건이 「반도체 투자」 한 통 + 「같은 소식 2건」 한 통으로 따로 왔다).
+# 제목이 「말한 사람 "…"」 꼴이면 그 사람 이름으로 본다
+SPEAKER = re.compile(r"^\s*([^\"“”'‘’\s][^\"“”'‘’]{0,11}?)\s*[\"“'‘]")
+
+
+def speaker(msg):
+    m = SPEAKER.match(TAG.sub("", msg))
+    return re.sub(r"\s+", "", m.group(1)) if m else None
+
+
 def merge_groups(groups):
-    """나뉜 묶음을 다시 합친다: 같은 금액이 있거나 둘 다 수출입 발표면. 시황 묶음과, 지역·의회·시장이 다른 묶음은 합치지 않는다."""
+    """나뉜 묶음을 다시 합친다: 같은 금액이 있거나 둘 다 수출입 발표거나 같은 사람의 발언이면.
+    시황 묶음과, 지역·의회·시장이 다른 묶음은 합치지 않는다."""
     groups = [list(g) for g in groups]
     i = 0
     while i < len(groups):
@@ -235,6 +246,7 @@ def merge_groups(groups):
             if (not a[0][0].get("market") and not b[0][0].get("market")
                     and not any(conflict(w, y) for _, w in a for _, y in b)
                     and any(same_amount(x["msg"], z["msg"]) or (is_trade(x["msg"]) and is_trade(z["msg"]))
+                            or (speaker(x["msg"]) and speaker(x["msg"]) == speaker(z["msg"]))
                             for x, _ in a for z, _ in b)):
                 a += groups.pop(j)
                 j = i + 1   # 커진 묶음으로 처음부터 다시 견준다

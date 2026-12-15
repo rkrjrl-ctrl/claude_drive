@@ -44,8 +44,11 @@ jobs:
             echo "No changes."
           else
             git commit -m "news: $(date -u +%Y-%m-%d) 헤드라인 갱신"
-            git pull --rebase -q
-            git push
+            # 12/15: 다른 수집 작업과 동시에 올리면 거절돼(news-collect 05시) 알림 기록이 남지 않아 같은 알림이 다시 갔다 → 다시 받아 5번까지 시도
+            ok=; for n in 1 2 3 4 5; do
+              if git pull --rebase -q && git push; then ok=1; break; fi
+              git rebase --abort 2>/dev/null || true; sleep $((n * 7))
+            done; [ -n "$ok" ]
           fi
 
       - name: 월요일마다 주간 요약 이슈 갱신
