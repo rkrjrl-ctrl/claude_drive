@@ -22,7 +22,15 @@ import urllib.parse
 import urllib.request
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from notify import BIG, MARKET, TAG, is_rule, same, tokens  # noqa: E402  같은 거름 기준을 쓴다
+from notify import (MARKET, TAG, TRIVIA, COIN, big_market, is_fluff, is_rule, same, same_event, tokens,  # noqa: E402  같은 거름 기준을 쓴다
+                    nodigit, word_df)
+# 12/15 사용자 「우리 컨텐츠 뽑는 뉴스 기준도 체크해봐」 점검에서 고친 것:
+# ① 같은 일이 목록에 여러 번(청년 첫 연금보험료 사전신청 10만 명이 보도자료·보험 칸에 4번) → 앞에 올린 것과 같은 일이면 뺀다(보도자료가 먼저라 1차 출처가 남음)
+# ② 범죄 기사(보험금 노린 살해 등)·정치인 발언·잡코인 → 뺀다
+# ③ 매체 1~2곳의 「방법·총정리·확인하세요」 정보성 글(검색 노출용) → 뺀다
+# ④ 시황에 「금리 인상」 말만 섞인 것이 [시황]으로 올라옴 → 알림과 같은 big_market 기준
+CRIME = re.compile(r"살해|살인|숨져|숨진|시신|성폭행|성범죄|성추행|스토킹|흉기|폭행|방화")
+SEO = re.compile(r"방법|총정리|가이드|필요서류|확인하세요|알아보기|하는 법|꿀팁|> 뉴스\s*$|A to Z|한눈에 보기")
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 NEWS = os.path.join(ROOT, "news")
@@ -164,9 +172,24 @@ def prep():
     rows = recent_rows(since)
     done = picked_titles()
     done_tok = [tokens(t) for _, t, _, _ in done]
-    cands, follow = [], []
+    cands, follow, listed = [], [], []
+    df = word_df()
 
-    def add(kind, item, line, link):
+    def dup(item):
+        w = nodigit(tokens(TAG.sub("", item)))
+        for y in listed:
+            if same_event(w, y, df) and any(df.get(t, 0) <= 0.0015 for t in w & y):
+                return True
+        listed.append(w)
+        return False
+
+    def add(kind, item, line, link, media=99):
+        if CRIME.search(item) or is_fluff(item) or TRIVIA.search(item) or COIN.search(item):
+            return False
+        if media <= 2 and SEO.search(item):
+            return False
+        if dup(item):
+            return False
         tk, flat = tokens(item), re.sub(r"\s+", "", item)
         hit = None
         for p, d in zip(done, done_tok):
@@ -181,15 +204,16 @@ def prep():
             cid = f"F{len(follow) + 1}"
             follow.append(f"[{cid}] {line}\n     → {p[0][5:]} {p[3]} {p[1]}")
             cands.append({"id": cid, "title": item, "link": link, "alts": alt_links(item, rows) if "news.google.com" in link else []})
-            return
+            return True
         if hit and hit[1]:
-            return
+            return False
         if hit:   # 만든·뺀 소재와 표현만 다른 같은 소식(빼지 않고 표시)
             line = "≈이미 추천 · " + line
         cid = f"{kind}{sum(1 for c in cands if c['id'][0] == kind) + 1}"
         alts = alt_links(item, rows) if "news.google.com" in link else []
         cands.append({"id": cid, "title": item, "link": link, "alts": alts})
         print(f"[{cid}] {line}")
+        return True
 
     print(f"# {TODAY} {rnd} 후보 (기준 {since.strftime('%m-%d %H:%M')} 이후, {note})")
     print("\n## 기관 보도자료(1차 출처, 생활 관련만)")
@@ -210,15 +234,16 @@ def prep():
                 # 제도 변경(거래 시간·세금·서머타임 등)과 크게 흔들린 날은 그대로, 그 밖의 시황은 많이 다룬 것 2건까지
                 if is_rule(g["title"]):
                     tag = "[제도] " + tag
-                elif BIG.search(g["title"]):
+                elif big_market(g["title"]):
                     tag = "[시황] " + tag
                 elif g.get("media", 0) >= MARKET_MEDIA and mk < MARKET_MAX:
                     tag, mk = "[시황] " + tag, mk + 1
                 else:
                     continue
-            add({"INS": "I", "INV": "V", "LIFE": "L"}[t], g["title"],
-                f"{g['media']}곳 {d.strftime('%m-%d')} {g['source']} | {tag}{TAG.sub('', g['title']).strip()}", g["link"])
-            k += 1
+            ok = add({"INS": "I", "INV": "V", "LIFE": "L"}[t], g["title"],
+                f"{g['media']}곳 {d.strftime('%m-%d')} {g['source']} | {tag}{TAG.sub('', g['title']).strip()}", g["link"], g.get("media", 0))
+            if ok:
+                k += 1
             if k >= n:
                 break
     print("\n## 이미 있는 소재의 새 소식(아직 안 만든 소재와 겹치는 기사, F번호로 fetch)")
