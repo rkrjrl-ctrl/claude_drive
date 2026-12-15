@@ -1,70 +1,6 @@
 {
-"updated": "2026-12-15T13:06+09:00",
+"updated": "2026-12-15T14:06+09:00",
 "items": [
-{
-"kind": "단독",
-"link": "https://www.insjournal.co.kr/news/articleView.html?idxno=34286",
-"t": "2026-12-07T14:06+09:00",
-"tok": [
-"10배",
-"건강보험",
-"금감원",
-"기준",
-"다시",
-"담보",
-"묶는다",
-"상향",
-"심사",
-"질병위험률",
-"쪼갰던"
-]
-},
-{
-"kind": "주목",
-"link": "https://www.doctorsnews.co.kr/news/articleView.html?idxno=200446",
-"t": "2026-12-07T14:06+09:00",
-"tok": [
-"1년",
-"20",
-"91",
-"가입률",
-"배상보험료",
-"상승",
-"지원사업",
-"필수의료"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9qemtBN3R6V2pDTWY0WVZDX296MXU0VU1yaW9GV2x1ZjdQYl9FMjF5Q05IdnVFdHlLX2taYURsYWdVMkhPa29ZOWkzVQ?oc=5",
-"t": "2026-12-07T14:06+09:00",
-"tok": [
-"13월의",
-"극대화",
-"꿀팁",
-"만드는",
-"비법",
-"연말정산",
-"월급",
-"재테크",
-"총정리",
-"환급금"
-]
-},
-{
-"kind": "크게",
-"link": "https://www.hani.co.kr/arti/society/society_general/1290831.html",
-"t": "2026-12-07T14:06+09:00",
-"tok": [
-"논의",
-"단독판사회의",
-"대응",
-"서울중앙지법",
-"시작",
-"조희대",
-"탄핵"
-]
-},
 {
 "kind": "속보",
 "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOT0xRc3I2LUxwMVpzNkZnQ3F1X2VFVXJEdE9lWGRXV25wOHVkYUdKOXJWTFFFS1dPMGZPN0tBOFA1UDhDSkNENDJ1MEtiWERrVkNjOHFPQlFIUWdEcGx0RGI5QmZJVVVnOW5wVDA1QmZFMTlsRloycUVRS01fRWttZg?oc=5",
@@ -11509,6 +11445,85 @@
 "전환",
 "토허",
 "하락"
+]
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE03RDhiSXFtVVVhcks5UUhndVc0NTE0OV9meWtISmh6Z2otdFpVUzdxWE1yWDBvdHNackZmYkN4cWhlZVdieHNHX25QQkZTb1Q5V0cxWUxFM2VoTnBGa2FCQWtR?oc=5",
+"t": "2026-12-15T14:06+09:00",
+"tok": [
+"1천조원",
+"SK하이닉스도",
+"개미",
+"급락",
+"다죽겠네",
+"붕괴",
+"삼성전자",
+"시총",
+"장중"
+],
+"g": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE03RDhiSXFtVVVhcks5UUhndVc0NTE0OV9meWtISmh6Z2otdFpVUzdxWE1yWDBvdHNackZmYkN4cWhlZVdieHNHX25QQkZTb1Q5V0cxWUxFM2VoTnBGa2FCQWtR?oc=5"
+},
+{
+"kind": "단독",
+"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xeHEzRHBqOGZjcHktdFkwcDJHZ0lqeUhCNGVFZEktTUlYcC1xZTB5MUZwVkN1NUc3c2txbHpvSmo2TEk0YTkzWldZREZEWWRSWGQ0U2pKVGhRZw?oc=5",
+"t": "2026-12-15T14:06+09:00",
+"tok": [
+"2배",
+"4년",
+"김에",
+"늘었다",
+"보험금",
+"새는",
+"이상",
+"일상배상책임",
+"줄줄",
+"집수리까지"
+]
+},
+{
+"kind": "단독",
+"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008893809&plink=RSSLINK&cooper=RSSREADER",
+"t": "2026-12-15T14:06+09:00",
+"tok": [
+"50대",
+"거부",
+"라이더",
+"분신",
+"시도",
+"아파트서",
+"청담동",
+"출입",
+"항의"
+]
+},
+{
+"kind": "크게",
+"link": "https://www.yna.co.kr/view/AKR20261215097100002",
+"t": "2026-12-15T14:06+09:00",
+"tok": [
+"가격",
+"고유가에",
+"내년까지",
+"생필품",
+"압력",
+"오른다",
+"인상",
+"자주"
+]
+},
+{
+"kind": "크게",
+"link": "https://www.mt.co.kr/economy/2026/12/15/2026121513322324148",
+"t": "2026-12-15T14:06+09:00",
+"tok": [
+"고유가",
+"물가",
+"반도체",
+"상당기간",
+"웃돌",
+"한은",
+"호황으로"
 ]
 }
 ]
