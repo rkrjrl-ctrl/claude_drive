@@ -44,6 +44,16 @@ RULE = re.compile(r"거래\s*시간|\d+\s*시간\s*(거래|매매|운영|개장)
                   r"증거금|공매도\s*(재개|금지|허용|전면)|가격\s*제한폭|상장\s*요건|제도|시행|도입|개편|의무화|허용|폐지|법\s*개정|개정안")
 
 
+# 12/15 점검: FOMC 주간에 「뉴욕증시, 금리 인상에도 혼조 마감」 같은 시황이 「금리 인상」 한마디로 BIG에 걸려 일주일 15통쯤 「주목」으로 나갔다.
+# 금리 결정 기사 자체는 남기고, 시황 기사(증시·마감·혼조 등)에 금리 말이 섞인 것은 시장이 크게 흔들린 것(사이드카·지수 3% 넘게)만 남긴다.
+SHOCK = re.compile(r"사이드카|서킷\s*브레이커|(코스피|코스닥|나스닥|다우|S&P).{0,25}?([3-9]|\d{2})(\.\d+)?\s*%\s*대?\s*(급락|폭락|급등|폭등)")
+WRAP = re.compile(r"증시|마감|출발|혼조|장중|개장|장초반|반등|강세|약세|국채|금값|비트코인|달러|환율|기술주|반도체주")
+
+
+def big_market(t):
+    return bool(SHOCK.search(t) or (BIG.search(t) and not WRAP.search(t)))
+
+
 def is_rule(t):
     return bool(RULE.search(t))
 TRACK = {"INS": "보험·의료", "INV": "투자·경제", "LIFE": "생활·사회", "ETC": "일반"}
@@ -472,7 +482,7 @@ def candidates():
             d, d0 = ts(g.get("last", "")), ts(g.get("first", ""))
             if not (d and d >= since and d0 and d0 >= NOW - datetime.timedelta(hours=48)):
                 continue   # 며칠 지난 사건은 기사가 하나 더 붙어도 다시 알리지 않는다
-            if t == "INV" and MARKET.search(g["title"]) and not BIG.search(g["title"]) and not is_rule(g["title"]):
+            if t == "INV" and MARKET.search(g["title"]) and not big_market(g["title"]) and not is_rule(g["title"]):
                 continue   # 매일 나오는 시황(뉴욕증시 마감 등)은 시장이 크게 흔들린 것만, 제도 변경은 남김(12/7)
             if is_pr(g["title"]) or is_fluff(g["title"]) or COIN.search(g["title"]):
                 continue   # 홍보·잡코인(12/2)
@@ -503,15 +513,30 @@ def save_state(items):
         json.dump({"updated": NOW.isoformat(timespec="minutes"), "items": items}, f, ensure_ascii=False, indent=0)
 
 
-def seen(c, items):
-    """이미 보낸 것인가. 링크가 같거나, 비슷한 제목을 최근에 보냈으면 같은 사건으로 본다."""
+def seen(c, items, df=None):
+    """이미 보낸 것인가. 링크가 같거나, 비슷한 제목을 최근에 보냈으면 같은 사건으로 본다.
+    12/15 사용자 「중복이 너무 많아」 「전체적으로 점검해봐」: 지난 일주일 517통 중 약 90통이 하루 안에 같은 일을 다시 알렸다
+    (보험약관 190쪽 5통, 기초연금 차등 3통, 퇴직연금 담합 3통, 간병비 4통). 그래서
+    ① 종류가 달라도 하루 안 같은 일은 다시 보내지 않는다(전에는 속보·단독·보도자료로 보낸 일이 「주목」이 되면 한 번 더 보냄)
+    ② 제목 낱말 겹침만 보던 것을 속보 묶기와 같은 기준(드문 낱말 겹침, same_event)으로도 본다. 시황은 날마다 새 소식이라 예전 기준만."""
     tok = tokens(c["key"])
+    w = nodigit(tok)
+    mkt = is_market(c.get("msg") or c["key"])
     for x in items:
         if x["link"] == c["link"]:
             return True
         age = (NOW - (ts(x["t"]) or NOW)).total_seconds() / 3600
-        # 주목은 주목끼리 3일, 단독·속보·보도자료는 종류 상관없이 하루(단독이 뒤에 주목이 되면 한 번 더 알린다)
-        limit = 72 if c["kind"] == "주목" and x["kind"] == "주목" else (24 if c["kind"] != "주목" and x["kind"] != "주목" else -1)
+        # 주목은 주목끼리 3일, 나머지는 종류 상관없이 하루
+        limit = 72 if c["kind"] == "주목" and x["kind"] == "주목" else 24
+        # 앞서 보낸 「주목」(전망·예고 기사 묶음)은 뒤에 나온 속보·단독을 막지 않는다(12/10 연준 「기준금리 인상」 속보가 전날 「인상 가능성」 주목에 막힐 뻔했다)
+        if c["kind"] in ("속보", "단독") and x["kind"] == "주목":
+            continue
+        # 속보는 「발의 → 표결 → 가결」처럼 진행이 이어지므로 새 기준을 쓰지 않는다(후속 기사는 run_news의 FOLLOW_H 묶음이 거른다)
+        if (df is not None and not mkt and c["kind"] != "속보" and 0 <= age < limit
+                and same_event(w, nodigit(set(x["tok"])), df) and not new_step(c["key"], x["tok"])
+                # 「국민연금·보험료」 「고객·유출」처럼 흔한 말만 겹친 다른 일은 막지 않게, 꽤 드문 말(1만 건에 15건 이하)이 하나는 겹쳐야 한다
+                and any(df.get(t, 0) <= 0.0015 for t in w & nodigit(set(x["tok"])))):
+            return True
         if c["kind"] == "크게":   # 같은 사건의 다음 기사(세종 중학교, 법관대표회의)는 하루 안에 다시 알리지 않는다
             if age <= 24 and (same(tok, set(x["tok"])) or (x["kind"] == "크게" and len(stem3(tok) & stem3(x["tok"])) >= 2)):
                 return True
@@ -519,6 +544,14 @@ def seen(c, items):
         if age <= limit and same(tok, set(x["tok"])):
             return True
     return False
+
+
+# 새 진행(가결·선고·발표 등)이 제목에 처음 나오면 같은 일이라도 다시 알린다
+STEP = re.compile(r"가결|부결|통과|의결|선고|확정|타결|합의|결정|발표|시행|인상|인하|동결|체포|구속|기소|사퇴|사망|철회|무산")
+
+
+def new_step(key, old_tok):
+    return bool(set(STEP.findall(key)) - set(STEP.findall(" ".join(old_tok))))
 
 
 def stem3(ts_):
@@ -557,12 +590,12 @@ def run_news():
                     past[hit].append((w, t))
                     items.append(item)
                     continue
-            if seen(c, prev):   # 전부터 하던 하루짜리 중복 검사(제목이 아주 비슷하면)
+            if seen(c, prev, df):   # 하루 안에 같은 일을 보냈으면(종류 상관없이)
                 continue
             if market:
                 item["m"] = 1
             rec[c["link"]] = item
-        elif seen(c, items):
+        elif seen(c, items, df):
             continue
         if c["kind"] == "크게":
             if big_n >= BIG_PER_RUN:
