@@ -1,47 +1,6 @@
 {
-"updated": "2026-12-15T11:06+09:00",
+"updated": "2026-12-15T12:06+09:00",
 "items": [
-{
-"kind": "gov",
-"link": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250359&menuNo=200218&pageIndex=1",
-"t": "2026-12-07T12:06+09:00",
-"tok": [
-"가입한",
-"것만",
-"내가",
-"담아",
-"보험약관",
-"쉬워집니다",
-"얇아지고"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE55UmZLWnVzSmRBNHN5RjloeW5Qb2FmaHRYR0pMbXRLd0JwZFg1RVdONGZYVmloMXg0aXpEV0h5NkZ5M013NmJOMXJyN29hUQ?oc=5",
-"t": "2026-12-07T12:06+09:00",
-"tok": [
-"1611쪽에서",
-"190쪽으로",
-"가입한",
-"받는다",
-"보험약관",
-"특약만"
-]
-},
-{
-"kind": "크게",
-"link": "https://www.yna.co.kr/view/AKR20261207056351003",
-"t": "2026-12-07T12:06+09:00",
-"tok": [
-"LG엔솔",
-"글로벌",
-"랜섬웨어",
-"사이버공격에",
-"생산",
-"중단",
-"추정"
-]
-},
 {
 "kind": "속보",
 "link": "https://www.khan.co.kr/article/202612071018001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
@@ -11473,6 +11432,99 @@
 "산업장관",
 "오해한",
 "풀어야"
+]
+},
+{
+"kind": "gov",
+"link": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250506&menuNo=200218&pageIndex=1",
+"t": "2026-12-15T12:06+09:00",
+"tok": [
+"계획",
+"기간",
+"보험사기",
+"성과",
+"신고",
+"운영",
+"특별",
+"포상",
+"향후"
+]
+},
+{
+"kind": "gov",
+"link": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250505&menuNo=200218&pageIndex=1",
+"t": "2026-12-15T12:06+09:00",
+"tok": [
+"CARE하세요",
+"눈높이에",
+"맞게",
+"바뀐",
+"연금을",
+"이용자",
+"통합연금포털을"
+]
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1pbWRPa0k1NDVpYldvOGc4cG9vUnBwYUg4UkZuSG5MSVY2cjdqRXFRMzVaSTFidTBDUzJYLWwxb3JScWZlU2dCSl9tZi1oZENtRzlpZm14eldRWjhjMkgtNnh3?oc=5",
+"t": "2026-12-15T12:06+09:00",
+"tok": [
+"G20서",
+"관세",
+"다자무역",
+"맞불",
+"자화자찬",
+"정면충돌",
+"트럼프vs시진핑"
+],
+"g": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1pbWRPa0k1NDVpYldvOGc4cG9vUnBwYUg4UkZuSG5MSVY2cjdqRXFRMzVaSTFidTBDUzJYLWwxb3JScWZlU2dCSl9tZi1oZENtRzlpZm14eldRWjhjMkgtNnh3?oc=5"
+},
+{
+"kind": "단독",
+"link": "https://biz.chosun.com/topics/law_firm/2026/12/15/5UNLRAF6DND6RESPWW7AXZJNUU/",
+"t": "2026-12-15T12:06+09:00",
+"tok": [
+"310억",
+"80억",
+"LS증권",
+"PF",
+"곳에",
+"담보도",
+"반환",
+"보니",
+"빠뜨려",
+"쓰고",
+"판결문"
+]
+},
+{
+"kind": "주목",
+"link": "https://www.mt.co.kr/economy/2026/12/15/2026121508383276725",
+"t": "2026-12-15T12:06+09:00",
+"tok": [
+"500조",
+"돌파",
+"빼서",
+"샀다",
+"역대",
+"중도인출",
+"최대",
+"퇴직연금"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBweVhYUUh0Zzl6enlLSjZxYjlDUWxVR3Z0LXJXVVZRTk9KUnJtcnlJeHJzbzR6eU1rLVQ4akY0Z1g0MHFRTm9VZEk1emtuY2g5UkJKMDlMRXA?oc=5",
+"t": "2026-12-15T12:06+09:00",
+"tok": [
+"눈앞",
+"발행",
+"스테이블코인",
+"시작",
+"시행",
+"인가",
+"접수",
+"지니어스법"
 ]
 }
 ]
