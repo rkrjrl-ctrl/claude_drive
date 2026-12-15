@@ -1,74 +1,6 @@
 {
-"updated": "2026-12-15T18:07+09:00",
+"updated": "2026-12-15T19:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://biz.chosun.com/topics/law_firm/2026/12/07/4LQZWVXZDBEUDOHPKIEIFJOXFM/",
-"t": "2026-12-07T19:06+09:00",
-"tok": [
-"대법원장",
-"반대",
-"부장판사들",
-"서울중앙지법",
-"의결",
-"탄핵"
-],
-"g": "https://www.edaily.co.kr/News/Read?newsId=03335766645676224"
-},
-{
-"kind": "단독",
-"link": "https://www.khan.co.kr/article/202612071851001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
-"t": "2026-12-07T19:06+09:00",
-"tok": [
-"대법원장은",
-"법관동일체",
-"부장판사",
-"사법부",
-"서울중앙지법",
-"아냐",
-"움직이는",
-"위반",
-"자체",
-"정치적",
-"중립의무",
-"처럼"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5XbUdHcUpfZFJzSFRrRGJJQUVTcVNQT280WGJkUTBiMGFIeTV3TWZkNHpYeU1GblVoc2szbGdmLUdDUjdIcWRKZkRMVTlGN093YzBzX3ZNY3pMdw?oc=5",
-"t": "2026-12-07T19:06+09:00",
-"tok": [
-"23시간",
-"거래",
-"경쟁",
-"나스닥",
-"노정동의",
-"삼전닉스",
-"시대",
-"어쩌다",
-"엔비디아와",
-"이제",
-"투자자"
-]
-},
-{
-"kind": "크게",
-"link": "https://www.fnnews.com/news/202612071748494363",
-"t": "2026-12-07T19:06+09:00",
-"tok": [
-"경찰",
-"고발",
-"배당",
-"부품",
-"사건",
-"서초서",
-"원산지",
-"의혹",
-"조작",
-"현대차"
-]
-},
 {
 "kind": "주목",
 "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE40VGlqTkZ4SU04dDg2eEZDeVl0S003R1poUHFpN016UVZvTE9hVGtfUF9MZ0ZTU3Z6SXB6WG4tdTdEUlhTTkVtVFU5aU5VelM3UVpVT1UxenBpcllrTmE2VVBXTTl6djdHNFhPLTdyQndRbEtiWG5fRdIBeEFVX3lxTFBsUXh0a19MRUg2SDRDNFNpdGR6QkpKVVQyTU9sR01kZ2xuQjhDU0FPb01oajRtaUZxelJDNHRRTWNzSmV6OFh4ZjQzVDJsOWNYMzVYTVMzam5aTHV1b1lfOFZRaGtWNkxkRzFCaEl6RElaMU9qMzVRRw?oc=5",
@@ -11818,6 +11750,107 @@
 "즉시항고",
 "취소",
 "혐의"
+]
+},
+{
+"kind": "속보",
+"link": "https://view.asiae.co.kr/article/2026121518130993514",
+"t": "2026-12-15T19:06+09:00",
+"tok": [
+"규탄",
+"대법원장",
+"봉변",
+"영남대",
+"집회서",
+"탄핵",
+"한동훈"
+],
+"g": "https://view.asiae.co.kr/article/2026121518130993514"
+},
+{
+"kind": "속보",
+"link": "https://www.edaily.co.kr/News/Read?newsId=04493606645678848",
+"t": "2026-12-15T19:06+09:00",
+"tok": [
+"규탄",
+"대법원장",
+"봉변",
+"영남대총학",
+"집회",
+"찾은",
+"탄핵",
+"한동훈"
+],
+"g": "https://view.asiae.co.kr/article/2026121518130993514"
+},
+{
+"kind": "단독",
+"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnLWFwdEFYd3BhRUhETjB0QUhQMk9PNkRGdGx1NVBqdjFoZkt2ejBTMFRMeWxIb1N4UmtMeVRDVlNzU3RkSVliMnZvcjhYbXlDQjVlbE5ub19UQQ?oc=5",
+"t": "2026-12-15T19:06+09:00",
+"tok": [
+"걸린",
+"보험사들",
+"비상",
+"샌다는데",
+"아랫집에",
+"어쩌죠",
+"이유"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBmY1hlTy1Sc3dLY3p6Wi02VTQwcWVlMHBjb2thUnhzbWJodFhTLThWTnZMeDIyejBoNTZzQ2hmUHBycmJBUkUyZENTZjJjUFZLUzRfcQ?oc=5",
+"t": "2026-12-15T19:06+09:00",
+"tok": [
+"공공기관",
+"국민연금",
+"미래대응기금",
+"제안",
+"진출",
+"퇴직연금",
+"투입"
+]
+},
+{
+"kind": "주목",
+"link": "https://www.yna.co.kr/view/AKR20261215093351530",
+"t": "2026-12-15T19:06+09:00",
+"tok": [
+"공공기관부터",
+"국민연금에",
+"김성주",
+"미래기금",
+"퇴직연금",
+"투입해야"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE91T0VYcG5acTNiaVFuc1BNVHlvQ3BxcFVIWkdXc0xuempQSzE1ektScnQwOThjRnRyc1VocTdfa3pGd1hHbHdFQzhjbS1oWEZmQlJ5Z1RSYXpkbElIeHBpMjFLdFA?oc=5",
+"t": "2026-12-15T19:06+09:00",
+"tok": [
+"2026",
+"기간",
+"방법",
+"신청",
+"연말정산",
+"조회",
+"환급금"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1URUJxZ0RfUGZvbG1HVGdqal8tb0M2UHotb1R1bjFXcGFMM2VFbjdEdFk4LWRaRHNsLTgyZGQ0T2dBaENHdU51NG42SHg0Z0MxZmZKRUhrOUNCWWpFNURIX3gzd3dOQlMzbjZ2SQ?oc=5",
+"t": "2026-12-15T19:06+09:00",
+"tok": [
+"결혼축하금",
+"국민권익위",
+"권고",
+"다문화가족",
+"완화",
+"요건",
+"지급",
+"출산양육지원금"
 ]
 }
 ]
