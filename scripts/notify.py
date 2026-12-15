@@ -526,8 +526,8 @@ def seen(c, items, df=None):
         if x["link"] == c["link"]:
             return True
         age = (NOW - (ts(x["t"]) or NOW)).total_seconds() / 3600
-        # 주목은 주목끼리 3일, 나머지는 종류 상관없이 하루
-        limit = 72 if c["kind"] == "주목" and x["kind"] == "주목" else 24
+        # 주목은 주목끼리 48시간, 나머지는 종류 상관없이 하루
+        limit = 48 if c["kind"] == "주목" and x["kind"] == "주목" else 24   # 12/15 사용자: 3일→48시간(보드 묶음이 사는 기간)
         # 앞서 보낸 「주목」(전망·예고 기사 묶음)은 뒤에 나온 속보·단독을 막지 않는다(12/10 연준 「기준금리 인상」 속보가 전날 「인상 가능성」 주목에 막힐 뻔했다)
         if c["kind"] in ("속보", "단독") and x["kind"] == "주목":
             continue
