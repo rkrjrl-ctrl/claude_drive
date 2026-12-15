@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T04:06+09:00",
+"updated": "2026-12-16T05:06+09:00",
 "items": [
 {
 "kind": "단독",
@@ -11980,6 +11980,32 @@
 "하락"
 ],
 "g": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9KZ0hIcnE2RlBERHlxbVVLa19qdnI5VnNXaHJBdlNLR2tKb1duRURRUktjWXB4OG1ER21pSjdOeWx3eVBVdmtPVnRndlRGU2VCTmptcTU2M1k?oc=5"
+},
+{
+"kind": "단독",
+"link": "https://www.donga.com/news/Society/article/all/20261216/135207435/2",
+"t": "2026-12-16T05:06+09:00",
+"tok": [
+"30",
+"70",
+"감소",
+"건수",
+"도수치료",
+"제한하자",
+"진료비"
+]
+},
+{
+"kind": "단독",
+"link": "https://www.donga.com/news/Economy/article/all/20261216/135207669/2",
+"t": "2026-12-16T05:06+09:00",
+"tok": [
+"15만명",
+"5만달러에도",
+"국민소득",
+"못갚아",
+"채무조정"
+]
 }
 ]
 }
