@@ -29,6 +29,20 @@ from notify import (MARKET, TAG, TRIVIA, COIN, big_market, is_fluff, is_rule, sa
 # ② 범죄 기사(보험금 노린 살해 등)·정치인 발언·잡코인 → 뺀다
 # ③ 매체 1~2곳의 「방법·총정리·확인하세요」 정보성 글(검색 노출용) → 뺀다
 # ④ 시황에 「금리 인상」 말만 섞인 것이 [시황]으로 올라옴 → 알림과 같은 big_market 기준
+# 12/15 사용자 「추천알고리즘을 우리컨텐츠 방향성에 맞게」 「다 넣어서 수정해줘」: 12/7·12/9 축 「검색되는 노후 돈」.
+# 후보마다 어느 축인지 앞에 붙여, 예약 작업이 축에 맞는 것을 먼저 고르게 한다. 축 밖(생활비 등)은 [카드·블로그]로 표시만.
+AXIS = [("받는연금", re.compile(r"연금보험료|생애\s*첫\s*연금|국민연금|유족연금|기초연금|노령연금|장애연금|조기수령|조기노령|연기연금|수령액|임의계속|임의가입|추납|반환일시금|주택연금|공무원연금|사학연금|군인연금")),
+        ("병원비·보험", re.compile(r"실손|보험금|(?<!연금)보험료|병원비|의료비|진료비|수술|시술|입원|간병|요양|본인부담|산정특례|재난적의료비|건강보험|건보|암|치매|약관|비급여")),
+        ("굴리는연금", re.compile(r"연금저축|IRP|퇴직연금|연금계좌|개인연금|연금보험(?!료)|TDF|디폴트옵션|연금소득세|ISA"))]
+SERIES = re.compile(r"수술|시술|척추|디스크|협착|유합|신경성형|인공관절|내시경|백내장|도수치료")
+SERIES_SRC = re.compile(r"통계|공단|심평원|진료비|건수|환자\s*수|증가|급증|판결|분쟁|소송|보험금|부지급|급여화|급여\s*적용|비급여|본인부담")
+
+
+def axis(t):
+    hit = [n for n, r in AXIS if r.search(t)]
+    return "[" + "·".join(hit) + "] " if hit else "[카드·블로그] "
+
+
 CRIME = re.compile(r"살해|살인|숨져|숨진|시신|성폭행|성범죄|성추행|스토킹|흉기|폭행|방화")
 SEO = re.compile(r"방법|총정리|가이드|필요서류|확인하세요|알아보기|하는 법|꿀팁|> 뉴스\s*$|A to Z|한눈에 보기")
 
@@ -212,7 +226,7 @@ def prep():
         cid = f"{kind}{sum(1 for c in cands if c['id'][0] == kind) + 1}"
         alts = alt_links(item, rows) if "news.google.com" in link else []
         cands.append({"id": cid, "title": item, "link": link, "alts": alts})
-        print(f"[{cid}] {line}")
+        print(f"[{cid}] {axis(item)}{line}")
         return True
 
     print(f"# {TODAY} {rnd} 후보 (기준 {since.strftime('%m-%d %H:%M')} 이후, {note})")
@@ -224,7 +238,8 @@ def prep():
     for t, n in (("INS", 15), ("INV", 10), ("LIFE", 12)):
         print(f"\n## {TRACK[t]} 기사(여러 매체가 다룬 순, 홍보성 뺌, 시황은 [제도]·큰 시황만)")
         k, mk = 0, 0
-        for g in board["tracks"].get(t, []):
+        # 12/15: 칸 안에서는 노후 돈 축에 닿는 기사를 먼저(보드 순서는 그다음)
+        for g in sorted(board["tracks"].get(t, []), key=lambda g: axis(g["title"]) == "[카드·블로그] "):
             d, d0 = ts(g["last"]), ts(g["first"])
             if not d or d < since or g.get("pr") or not d0 or d0 < NOW - datetime.timedelta(hours=48):
                 continue   # 며칠 지난 사건은 기사가 하나 더 붙어도 다시 올리지 않는다
@@ -246,6 +261,20 @@ def prep():
                 k += 1
             if k >= n:
                 break
+    # 12/9 고정 시리즈 「공단 통계 + 공개 사례」 수술비(신경성형술 → 양방향 내시경 → 유합술 → 협착증) 재료: 수술·시술 + 통계·판결·분쟁·급여
+    print("\n## 수술비 시리즈 재료(수술·시술 기사 중 통계·판결·분쟁·급여가 있는 것, S번호로 fetch)")
+    ns = 0
+    for r in sorted(rows, key=lambda r: r["date"], reverse=True):
+        t = TAG.sub("", r["title"]).strip()
+        if ns >= 6 or not (SERIES.search(t) and SERIES_SRC.search(t)) or CRIME.search(t) or ts(r["date"]) < since - datetime.timedelta(hours=24):
+            continue
+        if dup(t):
+            continue
+        ns += 1
+        cands.append({"id": f"S{ns}", "title": t, "link": r["link"], "alts": alt_links(t, rows) if "news.google.com" in r["link"] else []})
+        print(f"[S{ns}] {r['date'][5:10]} {r['source']} | {t}")
+    if not ns:
+        print("- 없음")
     print("\n## 이미 있는 소재의 새 소식(아직 안 만든 소재와 겹치는 기사, F번호로 fetch)")
     print("\n".join(follow) if follow else "- 없음")
     print("\n## 이미 추천한 것(최근 14일, 겹치면 빼기)")
