@@ -1,24 +1,6 @@
 {
-"updated": "2026-12-16T05:06+09:00",
+"updated": "2026-12-16T06:07+09:00",
 "items": [
-{
-"kind": "단독",
-"link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5fSWtBZEZKcm9VMHV6TWZyZFFZbEkyNjFrdDRKYUExVXBFbmU3NFJZVi12cURjN0NCYkJGNU5EX1BrakV2TEJuaFlpWVNZdkI4X2ozTVhiU1FsVEU?oc=5",
-"t": "2026-12-08T06:06+09:00",
-"tok": [
-"Club",
-"Global",
-"Money",
-"내부통제",
-"물색",
-"비상",
-"엔비디아",
-"젠슨",
-"창사",
-"최고준법감시인",
-"파문에"
-]
-},
 {
 "kind": "속보",
 "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBSaHJRb19YcXpxWWlicWxySmg5azRmZE9pTEt6RUlDa0dGWlBwbVdDZ1htYlhUWjlHQmt0OFdDWmlaZUxiZ2ZKTmloWktlaGtPcHZ0Uw?oc=5",
@@ -12006,6 +11988,54 @@
 "못갚아",
 "채무조정"
 ]
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE02SzNBWnVXMXF6V0tZVzgwb1hqN0s1QUpzNmJPOURnRFdlQkJfb1huUFI4ejZHVUlFelFOZURsWVkzcjFVTVpKUUxnZ2Jfano0QVB6dGtfVVFENy1BX20xNnhOaHhfUWd3?oc=5",
+"t": "2026-12-16T06:07+09:00",
+"tok": [
+"18",
+"23",
+"급등",
+"뉴욕증시",
+"상승",
+"약세",
+"엔비디아는",
+"오라클",
+"테슬라"
+],
+"m": 1,
+"g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE02SzNBWnVXMXF6V0tZVzgwb1hqN0s1QUpzNmJPOURnRFdlQkJfb1huUFI4ejZHVUlFelFOZURsWVkzcjFVTVpKUUxnZ2Jfano0QVB6dGtfVVFENy1BX20xNnhOaHhfUWd3?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://www.newsis.com/view/NISX20261216_0003910526",
+"t": "2026-12-16T06:07+09:00",
+"tok": [
+"87",
+"AI",
+"나스닥",
+"뉴욕증시",
+"마감",
+"불안에",
+"오라클",
+"하락",
+"호실적에도"
+],
+"m": 1,
+"g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE02SzNBWnVXMXF6V0tZVzgwb1hqN0s1QUpzNmJPOURnRFdlQkJfb1huUFI4ejZHVUlFelFOZURsWVkzcjFVTVpKUUxnZ2Jfano0QVB6dGtfVVFENy1BX20xNnhOaHhfUWd3?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE52YzZRY0RBRFdxbDc1a3kxZ0hsMk9DSGdqQk9FWW95LUlOaVN1SzVMcmt1TW9aZTZmZUJYOFdrV21pd2xvSmEzQ0ZhUFVLV01GeDJtdzlObGtfcFI0MTllbk1sbzd3VnN6dHdVclBR?oc=5",
+"t": "2026-12-16T06:07+09:00",
+"tok": [
+"86",
+"WTI",
+"국제유가",
+"하락"
+],
+"g": "https://news.google.com/rss/articles/CBMibkFVX3lxTE52YzZRY0RBRFdxbDc1a3kxZ0hsMk9DSGdqQk9FWW95LUlOaVN1SzVMcmt1TW9aZTZmZUJYOFdrV21pd2xvSmEzQ0ZhUFVLV01GeDJtdzlObGtfcFI0MTllbk1sbzd3VnN6dHdVclBR?oc=5"
 }
 ]
 }
