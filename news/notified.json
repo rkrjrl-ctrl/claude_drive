@@ -1,70 +1,6 @@
 {
-"updated": "2026-12-15T09:07+09:00",
+"updated": "2026-12-15T10:06+09:00",
 "items": [
-{
-"kind": "gov",
-"link": "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&list_no=1492809&act=view",
-"t": "2026-12-07T10:06+09:00",
-"tok": [
-"거동",
-"건강한",
-"받고",
-"불편",
-"생활하세요",
-"어르신",
-"일상",
-"자립훈련",
-"장기요양",
-"집에서"
-]
-},
-{
-"kind": "속보",
-"link": "https://www.newsis.com/view/NISX20261207_0003898089",
-"t": "2026-12-07T10:06+09:00",
-"tok": [
-"5200선",
-"약보합",
-"장중",
-"전환",
-"코스피",
-"하락"
-],
-"m": 1,
-"g": "https://www.newsis.com/view/NISX20261207_0003898089"
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ldzQxQ2l5TzJRLXQxZkRJNTM3aUowbVJYN01WcTMtRzh6LTdUUzVrWXB4a0NVYUVreFM2N21ZcDZqSVgyUGFVdHMza0YzVHhZazF4WlRHekpGRnhLdm5PaTI1dUNsM2lVU3NCZjlQaXY?oc=5",
-"t": "2026-12-07T10:06+09:00",
-"tok": [
-"30",
-"5종",
-"ETF",
-"삼성자산운용",
-"안전자산",
-"운용",
-"제안",
-"퇴직연금"
-]
-},
-{
-"kind": "주목",
-"link": "https://www.newsis.com/view/NISX20261207_0003897986",
-"t": "2026-12-07T10:06+09:00",
-"tok": [
-"AI",
-"CPI",
-"기준금리",
-"뉴욕증시",
-"분수령",
-"산타랠리",
-"실적",
-"연준",
-"주간",
-"주목"
-]
-},
 {
 "kind": "주목",
 "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5TcFdSYjdpNHJyTm0zTXd5LW9PbWNpRTVLandicEN2M2tCTUZmcTA4a2R3VUxSYU1LWTU0VS1qdzdScE9xbXdmRmlBRQ?oc=5",
@@ -11377,6 +11313,72 @@
 "제이알리츠",
 "한번"
 ]
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Uenl2VHg2ZG9XcXNtUGlsaldFVnM5TjdMNDdGeE1OQ2pRQS1wc3pId0wydm1nZmc0c0laM0FIazZpYl9ZQ3QzOVdmaFRoWk1zY3B4Sy1NSkZDNGhReS1mX3J0Q0NSX0pS?oc=5",
+"t": "2026-12-15T10:06+09:00",
+"tok": [
+"10종목",
+"거래대금",
+"뉴욕증시",
+"마이크론",
+"상승",
+"상위",
+"시간외",
+"앤트로픽",
+"엔비디아",
+"흐름은"
+],
+"g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Uenl2VHg2ZG9XcXNtUGlsaldFVnM5TjdMNDdGeE1OQ2pRQS1wc3pId0wydm1nZmc0c0laM0FIazZpYl9ZQ3QzOVdmaFRoWk1zY3B4Sy1NSkZDNGhReS1mX3J0Q0NSX0pS?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://www.fnnews.com/news/202612150903130103",
+"t": "2026-12-15T10:06+09:00",
+"tok": [
+"03",
+"13",
+"38",
+"5073",
+"735",
+"내린",
+"출발",
+"코스닥은",
+"코스피"
+],
+"m": 1,
+"g": "https://www.fnnews.com/news/202612150903130103"
+},
+{
+"kind": "단독",
+"link": "https://www.fnnews.com/news/202612150911439114",
+"t": "2026-12-15T10:06+09:00",
+"tok": [
+"AI로",
+"ALARM",
+"Fn",
+"fn마켓워치",
+"돌입",
+"베타서비스",
+"시그널",
+"에프앤자산평가",
+"채권시장"
+]
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5tMnR2WEs0VmhSMGxBWjlob3RDa3Z4R0pQcTQwNkNyOUhreTlRNi1ncXBybV9Id01WN2w5MDBhNDhXRzlhd08xZXBGZmJvc2w4bDQ0c2JicnVPU1lHMmppLWhB?oc=5",
+"t": "2026-12-15T10:06+09:00",
+"tok": [
+"4만5000달러선",
+"다시",
+"비명",
+"비트코인",
+"투자자",
+"후퇴"
+],
+"g": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5tMnR2WEs0VmhSMGxBWjlob3RDa3Z4R0pQcTQwNkNyOUhreTlRNi1ncXBybV9Id01WN2w5MDBhNDhXRzlhd08xZXBGZmJvc2w4bDQ0c2JicnVPU1lHMmppLWhB?oc=5"
 }
 ]
 }
