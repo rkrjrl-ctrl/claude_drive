@@ -1,37 +1,6 @@
 {
-"updated": "2026-12-15T17:06+09:00",
+"updated": "2026-12-15T18:07+09:00",
 "items": [
-{
-"kind": "단독",
-"link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5wTGZhNTNVZEFIQ2FVTGZlZ3psVl9lLUtfQkl3WjQ3U1pXNzJuTHFxYXcwQmVBVjFialJIM1BJdl9wM3ZjYm9PZ0tNNXFjVUFqTHhDa2lNUQ?oc=5",
-"t": "2026-12-07T18:06+09:00",
-"tok": [
-"100만원",
-"12월분",
-"삭감",
-"수련수당",
-"없던",
-"일로",
-"정상",
-"지급",
-"필수의료"
-]
-},
-{
-"kind": "주목",
-"link": "https://www.hani.co.kr/arti/society/rights/1290915.html",
-"t": "2026-12-07T18:06+09:00",
-"tok": [
-"개정안",
-"국회",
-"기초연금법",
-"따라",
-"복지위",
-"소득",
-"차등지급",
-"통과"
-]
-},
 {
 "kind": "속보",
 "link": "https://biz.chosun.com/topics/law_firm/2026/12/07/4LQZWVXZDBEUDOHPKIEIFJOXFM/",
@@ -11744,6 +11713,111 @@
 "자유시장주의자",
 "트럼프",
 "허용에"
+]
+},
+{
+"kind": "단독",
+"link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPekR3cG9ockN6QmNxV0trZFlLUFhpZTg1RE9SOEdtUFo0M1M1alBXOWhKc0RmamxwRTJZT3d3NVZfS2lXczdaMjBGQTZJVk94bmJHb0IwU2F3YkZQMzdZU0RzWnhjZWx2SUdabmhoUDd2aHBVbGFrTF9pdmY3OVBYMWdsbzVIaG9OVS1zMlZ5OEt5U3Rlemp1RkRPTTlFMFZHSGRJcFZYTWZ3azVoWHhVRlhsZVdSVGdPVFZjbEhCYWdnWjhjdGwwd0ZFTF9YRXFBV1dNSmZLMnZzOUZyTEdKdWt6UWJrOWNpY0JDMWlPWHJPTXhzd2hWdW1VaUVXbTZxQUhJ?oc=5",
+"t": "2026-12-15T18:07+09:00",
+"tok": [
+"GS엔텍",
+"감액",
+"결국",
+"고용",
+"내세워",
+"신청하더니",
+"유지",
+"휴업수당",
+"희망퇴직"
+]
+},
+{
+"kind": "속보",
+"link": "https://www.newsis.com/view/NISX20261215_0003910300",
+"t": "2026-12-15T18:07+09:00",
+"tok": [
+"강경",
+"보수",
+"쓰러져",
+"영남대서",
+"의원",
+"폭행에",
+"한동훈"
+],
+"g": "https://www.newsis.com/view/NISX20261215_0003910300"
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA3cGE5QjNqcVRYMjdvUEdRQ2wxQjBmUzhtbWhUbU1wVHZkSFRFUjhUNEtNa2VHdjdlY0VxcTZ0eVFBYTlrSTdUd3o0NGRsMFd2ejVodHIyYnZueS1DSG82Q0tTTlJxb1RvWEZ3eHFn?oc=5",
+"t": "2026-12-15T18:07+09:00",
+"tok": [
+"깼다",
+"넘어",
+"사느라",
+"역대",
+"중도인출액",
+"최대",
+"퇴직연금"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNUnNxblpEU0RRc291NEMybXBLaG9nM1cwZm5DQjBvQmtsdkNwdEc5VUk0Wm9fU3RTSHdicjdqSVhFUWNYcC1jTFZxSUF4dEtsbFViQ29jVXhCNXZqczN6Y2RwUWhfb2dJWGVvd2hPOGNzLU12bjI3MXc3TjQybkFGSFlobmNfNTBwVFNvOE1IT0wycVJRS3E3NGdzR1ZwWW44dWxXWE9xS2h4NFk5LUluNWdhYUd3WVhXQ0Q2a0R4TThEeGtrRUlZVHJ0LWV3THBURWR3OGptY2c4a0pjXzZLRnY4dWw2SWJsUFAzcGppTm1WbnRJX2pxejFMMzFoaG0tNGhhSWpWcWkzMXkzOENvenBTWUdMdm03?oc=5",
+"t": "2026-12-15T18:07+09:00",
+"tok": [
+"15억8000만원",
+"내부자",
+"병원",
+"사기",
+"실손보험",
+"절반은",
+"제보",
+"포상금"
+]
+},
+{
+"kind": "크게",
+"link": "https://www.seoulfn.com/news/articleView.html?idxno=645902",
+"t": "2026-12-15T18:07+09:00",
+"tok": [
+"개편",
+"금감원",
+"상품별",
+"수익률부터",
+"연금액까지",
+"예상",
+"통합연금포털",
+"한눈에"
+]
+},
+{
+"kind": "크게",
+"link": "https://www.hani.co.kr/arti/society/society_general/1292125.html",
+"t": "2026-12-15T18:07+09:00",
+"tok": [
+"검사",
+"대북송금",
+"면직",
+"박상용",
+"법무부",
+"의혹",
+"진술",
+"회유"
+]
+},
+{
+"kind": "크게",
+"link": "https://www.newsis.com/view/NISX20261215_0003910227",
+"t": "2026-12-15T18:07+09:00",
+"tok": [
+"검토",
+"국민참여재판",
+"뇌물",
+"문재인",
+"재판부",
+"즉시항고",
+"취소",
+"혐의"
 ]
 }
 ]
