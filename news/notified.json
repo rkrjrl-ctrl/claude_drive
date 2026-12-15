@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T22:06+09:00",
+"updated": "2026-12-15T23:06+09:00",
 "items": [
 {
 "kind": "속보",
@@ -11887,6 +11887,54 @@
 "전세사기",
 "확대"
 ]
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4yUi14dE5ZaWtRYzhSUDA3X1NjNUtwNXhmOE1WbG15YU1HQnZQa0xYbUNOOFBmeFpybzZwczhLMlJydVZnZmRtYjNxQTZITDU3RGlwX1pfMXplUjlDTERoaUNRdXl4dW9U?oc=5",
+"t": "2026-12-15T23:06+09:00",
+"tok": [
+"11월",
+"PPI",
+"근원",
+"금리",
+"물가",
+"미국",
+"성적표는",
+"연준",
+"이후",
+"인상",
+"전년"
+],
+"g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4yUi14dE5ZaWtRYzhSUDA3X1NjNUtwNXhmOE1WbG15YU1HQnZQa0xYbUNOOFBmeFpybzZwczhLMlJydVZnZmRtYjNxQTZITDU3RGlwX1pfMXplUjlDTERoaUNRdXl4dW9U?oc=5"
+},
+{
+"kind": "속보",
+"link": "http://www.edaily.co.kr/news/newspath.asp?newsid=04857686645678848",
+"t": "2026-12-15T23:06+09:00",
+"tok": [
+"11월",
+"부합",
+"생산자물가",
+"예상",
+"전월"
+],
+"g": "http://www.edaily.co.kr/news/newspath.asp?newsid=04857686645678848"
+},
+{
+"kind": "속보",
+"link": "https://www.newsis.com/view/NISX20261215_0003910438",
+"t": "2026-12-15T23:06+09:00",
+"tok": [
+"11월",
+"급락",
+"대비",
+"생산자물가지수",
+"영향",
+"전월",
+"하락",
+"휘발유"
+],
+"g": "https://www.newsis.com/view/NISX20261215_0003910438"
 }
 ]
 }
