@@ -1,119 +1,6 @@
 {
-"updated": "2026-12-16T16:06+09:00",
+"updated": "2026-12-16T17:06+09:00",
 "items": [
-{
-"kind": "단독",
-"link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5oR09mNnlMTVM2MXlRaGFZaVlpOXlxUkg1SmZGRUhST3ZabE92YV9HX21rOVU5ZTN1U0xkWmNsWEZvME9lOUNMaml1T2dsZw?oc=5",
-"t": "2026-12-08T17:06+09:00",
-"tok": [
-"건보법",
-"걸러낸다",
-"과잉진료",
-"동시",
-"발의",
-"보험업법",
-"실손",
-"심평원이",
-"연내"
-]
-},
-{
-"kind": "단독",
-"link": "https://www.fnnews.com/news/202612081526282023",
-"t": "2026-12-08T17:06+09:00",
-"tok": [
-"5년",
-"개정안",
-"기술특례",
-"빠졌다",
-"상폐",
-"시총미달",
-"원안",
-"유예",
-"의결",
-"코스닥"
-]
-},
-{
-"kind": "단독",
-"link": "https://www.mt.co.kr/finance/2026/12/08/2026120812440949273",
-"t": "2026-12-08T17:06+09:00",
-"tok": [
-"10조",
-"18",
-"20",
-"4세대",
-"5년간",
-"내년",
-"실손보험료",
-"오를듯",
-"적자"
-]
-},
-{
-"kind": "단독",
-"link": "https://www.yonhapnewstv.co.kr/news/AKR20261208165256kE3",
-"t": "2026-12-08T17:06+09:00",
-"tok": [
-"18종",
-"가격",
-"간식값도",
-"떡뻥",
-"아이",
-"우리",
-"인상",
-"일동후디스",
-"제품"
-]
-},
-{
-"kind": "주목",
-"link": "https://www.econovill.com/news/articleView.html?idxno=759987",
-"t": "2026-12-08T17:06+09:00",
-"tok": [
-"경기도경제과학진흥원과",
-"외국인투자기업",
-"지원",
-"퇴직연금",
-"하나은행"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5hcUZwR1VDUllwUlpqYzd0QTZaM1YtUTU5NjNsVkpUUG9GZ2gzN3JTZWN2OFd3YWs5d3MyXzNCMmVOWVRJc2R0SG1JTG5YU3IwT2NYc3ZwMDA0UDFoUzZNVQ?oc=5",
-"t": "2026-12-08T17:06+09:00",
-"tok": [
-"검토",
-"경영",
-"근로자",
-"소상공인",
-"업종별",
-"일자리에",
-"적용",
-"정점식",
-"직결",
-"차등",
-"촉구",
-"최저임금"
-]
-},
-{
-"kind": "크게",
-"link": "https://biz.chosun.com/policy/politics/assembly/2026/12/08/XESW3JRB5BHZBAMWSU35J7EZGI/",
-"t": "2026-12-08T17:06+09:00",
-"tok": [
-"건보공단",
-"대통령이",
-"밀어준",
-"법사위",
-"법안",
-"속에",
-"우려",
-"통과",
-"톺아보기",
-"특사경"
-]
-},
 {
 "kind": "속보",
 "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE91VE1yV0RjTDRYRFpoOTRDYVU2UjVMYWhHVmVERl9XQjFwNXRHVEd3RHIzbkJuRlY4UVBWdDdJemdDdWNFblFGWVg5b09qN1hKZGJFUXJHd0VrbldjTE1CSWt3b0tJdzRVVVFNbUFfSF90a0Zh?oc=5",
@@ -12111,6 +11998,80 @@
 "정상회담",
 "최초",
 "트럼프"
+]
+},
+{
+"kind": "gov",
+"link": "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&list_no=1492974&act=view",
+"t": "2026-12-16T17:06+09:00",
+"tok": [
+"100",
+"권고기준",
+"기본급",
+"도입으로",
+"돌봄이음통장",
+"반영하고",
+"사회복지시설",
+"자산형성",
+"종사자",
+"지원"
+]
+},
+{
+"kind": "단독",
+"link": "https://www.mt.co.kr/society/2026/12/16/2026121613230261104",
+"t": "2026-12-16T17:06+09:00",
+"tok": [
+"20대",
+"가담",
+"검거",
+"고액",
+"공고에",
+"보이스피싱",
+"사칭",
+"수거책",
+"알바",
+"저축은행"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5wM2NtX3Z3TzlycXVUY2U3bWZ2U1VMM1BsdmxiVHdiZVgtRDZaNjBxeG04WHd0RHpOV256TkpDUTROWVpQVXJfS0E4NU9MeUhtMVU5LVJnYktLRkh2NnJ5SmZvSUdKaEdVekNJ?oc=5",
+"t": "2026-12-16T17:06+09:00",
+"tok": [
+"19",
+"2055년",
+"건보",
+"장기요양보험료율",
+"전망"
+]
+},
+{
+"kind": "크게",
+"link": "https://www.nocutnews.co.kr/news/6622915",
+"t": "2026-12-16T17:06+09:00",
+"tok": [
+"1년",
+"2배로",
+"40",
+"급증",
+"대기업",
+"부동산업",
+"부실징후기업"
+]
+},
+{
+"kind": "크게",
+"link": "https://view.asiae.co.kr/article/2026121615152179891",
+"t": "2026-12-16T17:06+09:00",
+"tok": [
+"금감원",
+"디지털금융보안국",
+"민생특사경",
+"신설",
+"준비",
+"출범",
+"포용금융실"
 ]
 }
 ]
