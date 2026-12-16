@@ -1,20 +1,6 @@
 {
-"updated": "2026-12-17T05:06+09:00",
+"updated": "2026-12-17T06:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1wTkYzX0FSS0xyeWRpXzU0aC02T3lmZGQ1QXVDZktGNXhjM1l5UHdsbVpNZHNwZDhxVWhzVTJlRmpHUG8tYm9lbW9nYWRwTmJwaXpMbUdubXBvZ2dBdlp3NXlOM3QwVnZyVDdybQ?oc=5",
-"t": "2026-12-09T06:06+09:00",
-"tok": [
-"WTI",
-"공급",
-"국제유가",
-"상승",
-"우려에",
-"중동발"
-],
-"g": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1wTkYzX0FSS0xyeWRpXzU0aC02T3lmZGQ1QXVDZktGNXhjM1l5UHdsbVpNZHNwZDhxVWhzVTJlRmpHUG8tYm9lbW9nYWRwTmJwaXpMbUdubXBvZ2dBdlp3NXlOM3QwVnZyVDdybQ?oc=5"
-},
 {
 "kind": "속보",
 "link": "https://www.hankyung.com/article/2026120978647",
@@ -12025,6 +12011,51 @@
 "인상"
 ],
 "g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5xVEpWbFlhTDl5c0RoVjVMRV9zX1JYRk85bi1NcU4xQ2o3VVNRbkgxRFVJN1dqUnViNE9wRlBqdUJxZGRSRHRadUpmS0hlWmhsM1ZjazZ5dFUtU05TU3NHTEN5NWZOaFFv?oc=5"
+},
+{
+"kind": "단독",
+"link": "https://biz.chosun.com/topics/topics_social/2026/12/17/4JVIB5H7U5CYTD2PIL4RK7EWCY/",
+"t": "2026-12-17T06:06+09:00",
+"tok": [
+"3배",
+"5년",
+"90만건",
+"경로우대",
+"무료",
+"서울",
+"손실액",
+"승차",
+"외국인",
+"지하철"
+]
+},
+{
+"kind": "속보",
+"link": "https://www.newsis.com/view/NISX20261217_0003912299",
+"t": "2026-12-17T06:06+09:00",
+"tok": [
+"강세에",
+"나스닥",
+"뉴욕증시",
+"반도체주",
+"반등"
+],
+"m": 1,
+"g": "https://www.newsis.com/view/NISX20261217_0003912299"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOV3ZTVGJsVVZncHFWTmlBU0MwNWRBcFpUc1Z5MmJ3NFVyTVJqOER6alFqZ19zcWY2OHlCYjZxVFRYeUVjdjBDVS16UVpWOUc4UEMyUk1BcWRHVUNJRXJBd21uTEFsRG81LTFDdnZKT1JvMzlabGphUUhBNGthWm1DNw?oc=5",
+"t": "2026-12-17T06:06+09:00",
+"tok": [
+"마이크론",
+"반도체",
+"반등에",
+"상승",
+"일제히",
+"증시"
+],
+"g": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOV3ZTVGJsVVZncHFWTmlBU0MwNWRBcFpUc1Z5MmJ3NFVyTVJqOER6alFqZ19zcWY2OHlCYjZxVFRYeUVjdjBDVS16UVpWOUc4UEMyUk1BcWRHVUNJRXJBd21uTEFsRG81LTFDdnZKT1JvMzlabGphUUhBNGthWm1DNw?oc=5"
 }
 ]
 }
