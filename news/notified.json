@@ -1,19 +1,6 @@
 {
-"updated": "2026-12-17T00:06+09:00",
+"updated": "2026-12-17T01:07+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9oQS1OLW9VT0xtYkRic1JCMDJCQkRaWENxaGJHTThTV1prZk0tUEE3eXVmVDFJSzBLTlBsakM2UWJpMXpMaVFpaFRVVEw0ellvbC0ycGFCWF9RRDRvWndZbXdtUlJSM3RT?oc=5",
-"t": "2026-12-09T01:06+09:00",
-"tok": [
-"2만4000선",
-"시소",
-"엇갈려",
-"엔비디아",
-"테슬라"
-],
-"g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9oQS1OLW9VT0xtYkRic1JCMDJCQkRaWENxaGJHTThTV1prZk0tUEE3eXVmVDFJSzBLTlBsakM2UWJpMXpMaVFpaFRVVEw0ellvbC0ycGFCWF9RRDRvWndZbXdtUlJSM3RT?oc=5"
-},
 {
 "kind": "주목",
 "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBWSGZWVmVGWmwyWFpId2VqcFZNWU1nOGJ4QXA4WkFlNnRnTDU1UGlNc1doamE0TmFIWlk3eTRGQUFrQzNLNW85QTRR?oc=5",
@@ -12025,6 +12012,24 @@
 ],
 "m": 1,
 "g": "https://www.newsis.com/view/NISX20261216_0003912269"
+},
+{
+"kind": "단독",
+"link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1IcU9ZckMydk90RFptZHZQSmdHbTRCemhxUnN3TzVmaDZtbTJWdklKTXNJc0lQLWdENGxJWmEzSWlHMkpQS1FlNjFyMHJMQkMwMElWamttYndMMzA?oc=5",
+"t": "2026-12-17T01:07+09:00",
+"tok": [
+"Club",
+"Global",
+"Money",
+"관계",
+"승진",
+"엔비디아",
+"임원",
+"젠슨",
+"파문",
+"헬스케어",
+"혼외"
+]
 }
 ]
 }
