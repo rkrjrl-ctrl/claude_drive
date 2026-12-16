@@ -1,21 +1,6 @@
 {
-"updated": "2026-12-16T19:06+09:00",
+"updated": "2026-12-16T20:06+09:00",
 "items": [
-{
-"kind": "크게",
-"link": "https://www.donga.com/news/Economy/article/all/20261208/135162915/1",
-"t": "2026-12-08T20:06+09:00",
-"tok": [
-"76억달러",
-"검토",
-"발전사업",
-"송금",
-"요청으로",
-"정부",
-"추가",
-"텍사스"
-]
-},
 {
 "kind": "속보",
 "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBpdG9nR2R3RHd3Mk9ob2g2UWduYnluV3JmNl9OMW9LZVd3YmE3S09Kd1MtcGd6OGtjWlI3WDZ2U1dfclhDV2k3QXVHNEg1ODM3dktWdW9TdEtwVVl5RENBYVREczJZbW05WkptLTczYw?oc=5",
@@ -12015,6 +12000,20 @@
 "임웅순",
 "재송부",
 "홍익표"
+]
+},
+{
+"kind": "주목",
+"link": "https://www.newsis.com/view/NISX20261216_0003911934",
+"t": "2026-12-16T20:06+09:00",
+"tok": [
+"1위",
+"고용부",
+"부문",
+"신한투자증권",
+"원리금보장",
+"퇴직연금",
+"평가"
 ]
 }
 ]
