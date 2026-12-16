@@ -1,115 +1,6 @@
 {
-"updated": "2026-12-16T18:06+09:00",
+"updated": "2026-12-16T19:06+09:00",
 "items": [
-{
-"kind": "단독",
-"link": "https://www.hankyung.com/article/2026120874531",
-"t": "2026-12-08T19:06+09:00",
-"tok": [
-"띄운다",
-"배당소득",
-"분리과세",
-"승부수",
-"장기투자",
-"확대하나",
-"활성화"
-]
-},
-{
-"kind": "단독",
-"link": "https://www.hankyung.com/article/2026120873981",
-"t": "2026-12-08T19:06+09:00",
-"tok": [
-"가동",
-"구인난",
-"국내",
-"넘을",
-"돌파구로",
-"무인화",
-"물류",
-"부상",
-"비용",
-"상승",
-"수출"
-]
-},
-{
-"kind": "속보",
-"link": "https://view.asiae.co.kr/article/2026120818202291681",
-"t": "2026-12-08T19:06+09:00",
-"tok": [
-"금감원에",
-"보고",
-"유출",
-"정보",
-"해킹",
-"현대카드"
-],
-"g": "https://view.asiae.co.kr/article/2026120818202291681"
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBRZmJxcUZ1X3lUdXotYlBRTEVZT0tOU1diWnRLTnItZkp0X0ZJMk9qdjYtTzZ4WEh1UENBc2w2a2w1dWRpU0o5MkdOWnd3NzNjZXliaE1Va3RVR2N6V0dqS1hoeVkxNVE?oc=5",
-"t": "2026-12-08T19:06+09:00",
-"tok": [
-"13월의",
-"공제",
-"연말정산",
-"예체능",
-"월급",
-"초등",
-"학원비도"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMi2gNBVV95cUxQX1JaTkhpd29HbjdVTlF2eDdhZWNTM1NVbGlJVWl3cnNydTd4N2FxZk9SS2VMTF9NM1RURzBMd2pWcDdLeW1JZlBfdnFmR0JtUFlJMWNkdGJ1NHpjcDlaVHhTR1FNYThod1J1WGdEOC1wTjJTRlcyeFBLYktsQ2kzYnp3d1ZEVzd4TGxQZHE3aHJJWnJ4TzFzZ2dldEN5Mk9kSkVaRkp2M3R4WEtCQU8xYzV3RXhpazZURjlyY2VjOG5RNDc1dWtoeU5rZHJ2VjZTTWVzb2VlVmFsYmFpUHVRaDhhR3NpdTdWS3IyN1BOemdtZXg5MVVBSEtUXzZ6LUFXV1JaeF9iZC1XWmZ3dkJPbFFpRzJjQ0xwYkUtNS0wSTViT1JTNDRWcUdlbUFkWFZrTGRGWWp5U0l0eDV5Wm9ielhrWmIyOTRVdHQ3X0ZKM1pvVjRQT1dIM3huVFl6SjBSWnJGdGRLOTB0bFpjNHZiUVRHRUtnZWtoUE1TOTU3MUlKZlJwNkVjcFl5bnA1Q2pUT2h2ZlRCdHRqR0szUGlyVzFlck1MODM1UXZzZ19tb2tuRHlRR2psdDFuNVlPeG5jNW5OSXlqZUxKblg4WlhfbnFWaUF4V3Exa0E?oc=5",
-"t": "2026-12-08T19:06+09:00",
-"tok": [
-"2026년",
-"강화",
-"교통비",
-"돌봄",
-"복지까지",
-"부담",
-"생활밀착형",
-"완화부터",
-"정책",
-"증평군",
-"지원",
-"확대"
-]
-},
-{
-"kind": "크게",
-"link": "https://www.insweek.co.kr/news/articleView.html?idxno=73297",
-"t": "2026-12-08T19:06+09:00",
-"tok": [
-"가족친화기업",
-"성평등가족부",
-"재인증",
-"한화손해보험",
-"획득"
-]
-},
-{
-"kind": "크게",
-"link": "https://view.asiae.co.kr/article/2026120817043322421",
-"t": "2026-12-08T19:06+09:00",
-"tok": [
-"기우종",
-"대법원장",
-"법관들",
-"법원행정처",
-"아냐",
-"염려",
-"영향",
-"옹호",
-"외부",
-"재판",
-"차장"
-]
-},
 {
 "kind": "크게",
 "link": "https://www.donga.com/news/Economy/article/all/20261208/135162915/1",
@@ -12094,6 +11985,36 @@
 "해외",
 "허용해야",
 "현물"
+]
+},
+{
+"kind": "단독",
+"link": "https://www.hani.co.kr/arti/economy/property/1292346.html",
+"t": "2026-12-16T19:06+09:00",
+"tok": [
+"1명",
+"1억",
+"6명",
+"넘게",
+"보호막",
+"사라지자",
+"서울",
+"전세금",
+"폭등"
+]
+},
+{
+"kind": "크게",
+"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008896103&plink=RSSLINK&cooper=RSSREADER",
+"t": "2026-12-16T19:06+09:00",
+"tok": [
+"강금실",
+"대통령",
+"요청",
+"인사청문보고서",
+"임웅순",
+"재송부",
+"홍익표"
 ]
 }
 ]
