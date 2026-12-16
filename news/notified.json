@@ -1,37 +1,6 @@
 {
-"updated": "2026-12-16T12:06+09:00",
+"updated": "2026-12-16T13:06+09:00",
 "items": [
-{
-"kind": "단독",
-"link": "https://biz.chosun.com/topics/law_firm/2026/12/08/4R6KCTCKHZANJLQ2MRWTO4TCGI/",
-"t": "2026-12-08T13:06+09:00",
-"tok": [
-"26조",
-"구속된",
-"담합",
-"보석으로",
-"유가",
-"팀장",
-"풀려나",
-"현대오일뱅크"
-]
-},
-{
-"kind": "크게",
-"link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448533",
-"t": "2026-12-08T13:06+09:00",
-"tok": [
-"강화",
-"공개",
-"공시",
-"대폭",
-"듀레이션갭",
-"보험사",
-"위험관리",
-"자본증권",
-"현황"
-]
-},
 {
 "kind": "주목",
 "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBoQ0tWc0l1S1RUeW5QeXpJTW1mUXZ4UDNaZ3EtRkhGczZyZGl2UmJMSWIxcjd6N1VMSnBvU1E4MGw1c1hreDVYU3pqMEs4cGdOZHJ5N3Q1UXVOdzl2bS1tVUZReEg?oc=5",
@@ -11980,6 +11949,36 @@
 "전공의",
 "절반",
 "최저임금"
+]
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBTUUY0OUtjWTgtVnQ1MkFGWW9uS0RUWTEtTE1EdHhoX1U4SEw2VW5IVUltY3ppU3Z2RElsWWdPak1ENV83ZGVXUmd5Z2prYkxEU09Qd1NNQTlEakhBT0ZINnZR?oc=5",
+"t": "2026-12-16T13:06+09:00",
+"tok": [
+"279조3500억년",
+"걸릴",
+"나와",
+"보고서",
+"비트코인",
+"해킹"
+],
+"g": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBTUUY0OUtjWTgtVnQ1MkFGWW9uS0RUWTEtTE1EdHhoX1U4SEw2VW5IVUltY3ppU3Z2RElsWWdPak1ENV83ZGVXUmd5Z2prYkxEU09Qd1NNQTlEakhBT0ZINnZR?oc=5"
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1IMjJSbnI3M2stU1pleTlleldKdy0wSzJsOUFOekJQMU5MalhraUpmNWMwcFB0QUluV1FvaDg1YzNnWGtoVDkxTGZwbzlOZzRqT3JjODQ0d3NRazd3SUcxZkN1SVVfeWVzaEE?oc=5",
+"t": "2026-12-16T13:06+09:00",
+"tok": [
+"국세청",
+"맞벌이",
+"부부",
+"연말정산",
+"월세부터",
+"자녀",
+"학원비까지",
+"혜택",
+"확대"
 ]
 }
 ]
