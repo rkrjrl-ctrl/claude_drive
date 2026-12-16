@@ -1,36 +1,6 @@
 {
-"updated": "2026-12-16T20:06+09:00",
+"updated": "2026-12-16T21:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBpdG9nR2R3RHd3Mk9ob2g2UWduYnluV3JmNl9OMW9LZVd3YmE3S09Kd1MtcGd6OGtjWlI3WDZ2U1dfclhDV2k3QXVHNEg1ODM3dktWdW9TdEtwVVl5RENBYVREczJZbW05WkptLTczYw?oc=5",
-"t": "2026-12-08T21:06+09:00",
-"tok": [
-"3거래일",
-"마감",
-"만에",
-"반등",
-"상승",
-"코스피"
-],
-"m": 1,
-"g": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBpdG9nR2R3RHd3Mk9ob2g2UWduYnluV3JmNl9OMW9LZVd3YmE3S09Kd1MtcGd6OGtjWlI3WDZ2U1dfclhDV2k3QXVHNEg1ODM3dktWdW9TdEtwVVl5RENBYVREczJZbW05WkptLTczYw?oc=5"
-},
-{
-"kind": "속보",
-"link": "https://www.yna.co.kr/view/AKR20261208186500001",
-"t": "2026-12-08T21:06+09:00",
-"tok": [
-"결정",
-"금주",
-"대법원장",
-"비공개",
-"처리",
-"최고위서",
-"탄핵소추안"
-],
-"g": "https://www.yna.co.kr/view/AKR20261208186500001"
-},
 {
 "kind": "속보",
 "link": "https://view.asiae.co.kr/article/2026120820503975525",
@@ -12014,6 +11984,22 @@
 "원리금보장",
 "퇴직연금",
 "평가"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE81bHFKOFZYSGNvc1FKUmEtenRGU3F5eTVKX2p6dG5vcFkyY3hwSXdTZGhZOEUzVnpiM1loblk1dE5JMkFQUTZHSWVhSF9EWVBxSXpTRml4VHhodw?oc=5",
+"t": "2026-12-16T21:06+09:00",
+"tok": [
+"10명",
+"8명",
+"간병비",
+"건보",
+"보험료",
+"요양병원",
+"의향은",
+"적용",
+"찬성"
 ]
 }
 ]
