@@ -1,94 +1,6 @@
 {
-"updated": "2026-12-16T10:07+09:00",
+"updated": "2026-12-16T11:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://www.fnnews.com/news/202612081006367796",
-"t": "2026-12-08T11:06+09:00",
-"tok": [
-"내수",
-"대통령",
-"물가",
-"부동산",
-"안정",
-"자본시장",
-"활성화",
-"힘쓰고"
-],
-"g": "https://www.fnnews.com/news/202612081006367796"
-},
-{
-"kind": "단독",
-"link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE90dDZ4RXFGZ3pZd0dMRUs4U0NDM0d3bWtsVGNhcDVSSFZlWW9WQzh1LS1xOUwzNUh3R2F5SGkzcDNfM2pXQVlWeEFJNXEtT1RFTHRWaUhR?oc=5",
-"t": "2026-12-08T11:06+09:00",
-"tok": [
-"공조",
-"스테이블코인",
-"앞둔",
-"양자",
-"위협",
-"은행권",
-"자금세탁방지",
-"제안",
-"크립토360"
-]
-},
-{
-"kind": "단독",
-"link": "https://www.nocutnews.co.kr/news/6618491",
-"t": "2026-12-08T11:06+09:00",
-"tok": [
-"금감원",
-"본격화",
-"삼성증권",
-"제주은행",
-"해킹대응TF",
-"현장점검"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAwOURIY3RkRlk3NGxaRXVpLTMyQ09aSDA4eml1TkdiUE9vMGp3RzJyaUw4cWtsMlRYLUstUkpScjJ6UC05UUdXZUV3dTNENlh5TXk0Y1hnYll1OF8yWFZJVlNrR3g?oc=5",
-"t": "2026-12-08T11:06+09:00",
-"tok": [
-"AI",
-"고객관리까지",
-"도입",
-"보험금",
-"보험설계사",
-"비서",
-"조회부터",
-"한화생명"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5WVGJkTVRqLWU1SzBFQWJTd3JlOVhzRWhjbURtcW55XzRDWFpoY2xRN0pnWElmeDFaWXRtb2k5VlNRVHZja05MZW1DdkFZMEdyQzBxSG9JUWR3R1VRUk5YekY3aWJsTlkxcXZj?oc=5",
-"t": "2026-12-08T11:06+09:00",
-"tok": [
-"1위",
-"교보라이프플래닛생명",
-"보험약관",
-"이해도",
-"평가"
-]
-},
-{
-"kind": "크게",
-"link": "https://www.fnnews.com/news/202612081024470016",
-"t": "2026-12-08T11:06+09:00",
-"tok": [
-"나쁜통계",
-"대통령",
-"보도",
-"부동산",
-"비일비재",
-"비호",
-"인용",
-"조작",
-"투기"
-]
-},
 {
 "kind": "gov",
 "link": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250376&menuNo=200218&pageIndex=1",
@@ -11975,6 +11887,162 @@
 "승소",
 "없이",
 "챗GPT로"
+]
+},
+{
+"kind": "gov",
+"link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793996",
+"t": "2026-12-16T11:06+09:00",
+"tok": [
+"농산물가격안정제",
+"박차",
+"시행을",
+"없는",
+"위한",
+"준비에",
+"차질"
+]
+},
+{
+"kind": "gov",
+"link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793991",
+"t": "2026-12-16T11:06+09:00",
+"tok": [
+"강화",
+"분쟁",
+"예방부터",
+"정부지원",
+"지식재산",
+"피해구제까지"
+]
+},
+{
+"kind": "gov",
+"link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793938",
+"t": "2026-12-16T11:06+09:00",
+"tok": [
+"가이드",
+"미국",
+"배포",
+"보도참고",
+"수출",
+"식약처",
+"식품첨가물",
+"신청",
+"위한",
+"지원을",
+"푸드"
+]
+},
+{
+"kind": "속보",
+"link": "https://www.hankyung.com/article/2026121624697",
+"t": "2026-12-16T11:06+09:00",
+"tok": [
+"그는",
+"반도체",
+"수도",
+"젠슨",
+"중국",
+"천재",
+"트럼프",
+"홀대하면"
+],
+"g": "https://www.hankyung.com/article/2026121624697"
+},
+{
+"kind": "속보",
+"link": "https://www.yna.co.kr/view/AKR20261216060000001",
+"t": "2026-12-16T11:06+09:00",
+"tok": [
+"15",
+"관세",
+"내에서",
+"진행",
+"한미",
+"협상",
+"협의"
+],
+"g": "https://www.yna.co.kr/view/AKR20261216060000001"
+},
+{
+"kind": "단독",
+"link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9wcmU3T3JkbmlUNmM2Ql82N1dUa3NZWkQ0azZSZUY5d19OVjRidTBUV0ZzajBuSGNib0w4VWh4TjNoNExMWWcxTU1tOFZYTEUwc1NGdFNielRTSDhQSlBxb1RSdTdTSGtmdFg3SHdrX2k4cUQzOGQ0?oc=5",
+"t": "2026-12-16T11:06+09:00",
+"tok": [
+"SK하이닉스",
+"SSD",
+"공급망",
+"루빈",
+"베라",
+"블랙웰",
+"솔리다임",
+"엔비디아",
+"이어",
+"자회사",
+"합류"
+]
+},
+{
+"kind": "속보",
+"link": "https://www.newsis.com/view/NISX20261216_0003911114",
+"t": "2026-12-16T11:06+09:00",
+"tok": [
+"대법원장",
+"사의",
+"서울북부지법원장",
+"여파",
+"탄핵소추",
+"표명"
+],
+"g": "https://www.newsis.com/view/NISX20261216_0003911114"
+},
+{
+"kind": "속보",
+"link": "https://www.khan.co.kr/article/202612161105001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+"t": "2026-12-16T11:06+09:00",
+"tok": [
+"국면",
+"대법원장",
+"법원장",
+"사의",
+"서울북부지법원장",
+"탄핵",
+"표명"
+],
+"g": "https://www.newsis.com/view/NISX20261216_0003911114"
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5NdndIS0FCZ3I1UkRqSW1icG9HT0NHWXNRSklrd05yVGhDWV9mdFJua2p6d3lKdUlrVmdUeEpqb0dRdUNiUmVKX1dGZEczU1JmVWtpOU9wY3R6N0NzaXVGMkVjVXRQRzUyT29PTUVxN1XSAXRBVV95cUxPUXlpbi1BY1AxbWFGVGV2WTNpR1NhdkVqUm9qcFZwNTFzNVdVc1Ywa3djSnN6Zy03Z2RSWmNrRklGLTRnMDRhaTFGdERvQ191U1o1VUcxdjFzTkY0SFd0TWNBcjIxeGxScTBSNG1la1QyT3BFOA?oc=5",
+"t": "2026-12-16T11:06+09:00",
+"tok": [
+"100만",
+"내년부터",
+"무관",
+"부부당",
+"소득",
+"연령",
+"전남광주시",
+"지급",
+"최대",
+"혼인지원금"
+]
+},
+{
+"kind": "크게",
+"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBtalpOMzhCaG5Vd3pLYXZOeUV1UVNzdW9OeUtxWVRNT1FodXpaS2I5anYta1g2SVRqbmdka25CZFpSTVVKaXhDdWlEM3BaUXlmcEZNVzdNYThZSUZYQ2dJdnVUQUVNUXZxTV9qeGZhbw?oc=5",
+"t": "2026-12-16T11:06+09:00",
+"tok": [
+"10만",
+"고용",
+"내수",
+"아래로",
+"증가",
+"지난달",
+"청년",
+"취업자",
+"한파"
 ]
 }
 ]
