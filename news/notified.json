@@ -1,26 +1,6 @@
 {
-"updated": "2026-12-17T01:07+09:00",
+"updated": "2026-12-17T02:06+09:00",
 "items": [
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBWSGZWVmVGWmwyWFpId2VqcFZNWU1nOGJ4QXA4WkFlNnRnTDU1UGlNc1doamE0TmFIWlk3eTRGQUFrQzNLNW85QTRR?oc=5",
-"t": "2026-12-09T02:06+09:00",
-"tok": [
-"10조",
-"기막힌",
-"넣어",
-"뉴스",
-"상속",
-"시애틀",
-"신탁",
-"아껴",
-"엔비디아",
-"절세",
-"젠슨황",
-"증여세",
-"핫이슈"
-]
-},
 {
 "kind": "주목",
 "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZFRwNjBCUkt1LXAtUkpiRHZCbEt2cTJkMlcxbmlseW9lbmFSVmwwaktHdXNuTzVWWUlVcW5Mc2l5ZThGYUZFUUUzcldvanRkeDZZTGVLMFhRVVZJTHFleWRyRmlhRWtvbEppT0dtUTZOMjFvVlZKLWNJTHdMeElJc2pR?oc=5",
@@ -12030,6 +12010,28 @@
 "헬스케어",
 "혼외"
 ]
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ObXZ3TXpDRm82ZERrUVFtT1JqTXFtRzY1R21fbnljU1NZTVlxTWhJV1Y5TnFzTVl5eWdRUkdoT2JVQXBWaU83WkJKQldvaHRJck51N0FBbEE?oc=5",
+"t": "2026-12-17T02:06+09:00",
+"tok": [
+"4만3000달러대",
+"비트코인",
+"하락"
+],
+"g": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ObXZ3TXpDRm82ZERrUVFtT1JqTXFtRzY1R21fbnljU1NZTVlxTWhJV1Y5TnFzTVl5eWdRUkdoT2JVQXBWaU83WkJKQldvaHRJck51N0FBbEE?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBsWWhERU9saUZBMEFlSFpVS3lFUl9ucnRMWWlPdDc1TG05MDY1YTJDREstbHdJTGo1X29zVGF2Si1BemlrdDdtajhsSE9ucXdLZXktM3RCMDI?oc=5",
+"t": "2026-12-17T02:06+09:00",
+"tok": [
+"4만2000달러대",
+"비트코인",
+"하락"
+],
+"g": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ObXZ3TXpDRm82ZERrUVFtT1JqTXFtRzY1R21fbnljU1NZTVlxTWhJV1Y5TnFzTVl5eWdRUkdoT2JVQXBWaU83WkJKQldvaHRJck51N0FBbEE?oc=5"
 }
 ]
 }
