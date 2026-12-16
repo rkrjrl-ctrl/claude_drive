@@ -1,70 +1,6 @@
 {
-"updated": "2026-12-16T14:06+09:00",
+"updated": "2026-12-16T15:06+09:00",
 "items": [
-{
-"kind": "gov",
-"link": "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&list_no=1492831&act=view",
-"t": "2026-12-08T15:06+09:00",
-"tok": [
-"72",
-"8개",
-"과목",
-"분야",
-"상승",
-"전공의",
-"전년보다",
-"지원율",
-"필수의료"
-]
-},
-{
-"kind": "단독",
-"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE51MjVpYWl3dFQ2VFZDUVpJTGg5SVNRTjk5WWZsN2tPWFp1Q1FLdkpSMGpDVmRKYUhHdjJOc3M5MUtRdkJNV21BVWotRjFUMl9Eb251VG9YaXE0RjRuY2R2eGJ3R21QZVFBYlFj?oc=5",
-"t": "2026-12-08T15:06+09:00",
-"tok": [
-"D램",
-"SK하이닉스",
-"경영",
-"담합",
-"답변서",
-"독자적",
-"삼성전자",
-"소송",
-"제출",
-"판단"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBqT2oyZ1BXQlp2YkpkMl9nbVNZaGVTdGRGRlNGSGtCOThySUkyRS1oMjlUWW9ubVlnbXVhTzlGYlhoclZqbl9HY2NLSjBoR0txTWU5QnBjSmpaZ2NTd2cxMTFjaXZjTmR1ai02ZA?oc=5",
-"t": "2026-12-08T15:06+09:00",
-"tok": [
-"9개월",
-"가입하는",
-"금융",
-"동양생명",
-"배타적사용권",
-"암환자도",
-"우리WON하는다시온암보험",
-"이모저모",
-"획득"
-]
-},
-{
-"kind": "크게",
-"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008882177&plink=RSSLINK&cooper=RSSREADER",
-"t": "2026-12-08T15:06+09:00",
-"tok": [
-"30대",
-"32세",
-"강도살인",
-"대전",
-"신상공개",
-"여성",
-"지성오",
-"피의자"
-]
-},
 {
 "kind": "gov",
 "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792777",
@@ -12019,6 +11955,163 @@
 "전세사기",
 "청년",
 "파주시"
+]
+},
+{
+"kind": "gov",
+"link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794043",
+"t": "2026-12-16T15:06+09:00",
+"tok": [
+"꼼꼼하게",
+"돌려받으세요",
+"연말정산",
+"챙겨서",
+"혜택으로"
+]
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9lcWM3TW5PY1pBdVVMcndCb1ZTRmluWEZ2eVBlSzgwWU1PbGt4X0RjZ2VFZDJZTXJ3dkFXWXVYYU1EMHM2NkxBZWhMOGFDdno1WVl6LXNsQk1Mak4xaVlvYXFHNW5YNFhY?oc=5",
+"t": "2026-12-16T15:06+09:00",
+"tok": [
+"국제유가",
+"급증",
+"원유",
+"재고"
+],
+"g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9lcWM3TW5PY1pBdVVMcndCb1ZTRmluWEZ2eVBlSzgwWU1PbGt4X0RjZ2VFZDJZTXJ3dkFXWXVYYU1EMHM2NkxBZWhMOGFDdno1WVl6LXNsQk1Mak4xaVlvYXFHNW5YNFhY?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://www.hankyung.com/article/2026121636207",
+"t": "2026-12-16T15:06+09:00",
+"tok": [
+"동의",
+"미중",
+"반도체",
+"분야",
+"실현",
+"윈윈",
+"협력과",
+"호혜"
+],
+"g": "https://www.yna.co.kr/view/AKR20261216101900083"
+},
+{
+"kind": "속보",
+"link": "https://www.fnnews.com/news/202612161400206805",
+"t": "2026-12-16T15:06+09:00",
+"tok": [
+"10명",
+"11명",
+"40명",
+"금감원",
+"법무부",
+"요청",
+"조작기소",
+"중수청",
+"특검",
+"파견"
+],
+"g": "https://www.fnnews.com/news/202612161400206805"
+},
+{
+"kind": "단독",
+"link": "https://biz.chosun.com/topics/law_firm/2026/12/16/ARE4GQPGZBCUTP7SRGYCH3VV44/",
+"t": "2026-12-16T15:06+09:00",
+"tok": [
+"SK하이닉스",
+"고소",
+"김희영",
+"대표",
+"동거인",
+"매체",
+"보도한",
+"부친의",
+"의혹",
+"중개",
+"최태원"
+]
+},
+{
+"kind": "단독",
+"link": "https://www.edaily.co.kr/News/Read?newsId=03562086645679176",
+"t": "2026-12-16T15:06+09:00",
+"tok": [
+"갈등",
+"극한",
+"명시",
+"배달",
+"서울시",
+"아파트",
+"인권",
+"제동",
+"존중",
+"준칙에"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9IYVp6SHU1bXJ6dm5oZHFYWl93ODRIdFh2UnVRY094MG9qcjgtVExUMVNHRHkteXA2UnZOcUhQakNVZ0dUSC02THo4RFR1OTdWdUU5UmVwdnNsbFlkODBsSkNVd1hQZw?oc=5",
+"t": "2026-12-16T15:06+09:00",
+"tok": [
+"2026년",
+"기초연금",
+"보건복지부",
+"사업",
+"선정",
+"우수",
+"울진군",
+"지자체"
+]
+},
+{
+"kind": "크게",
+"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008895722&plink=RSSLINK&cooper=RSSREADER",
+"t": "2026-12-16T15:06+09:00",
+"tok": [
+"논의",
+"문제",
+"미중",
+"반도체",
+"수출",
+"신화통신",
+"정상",
+"타이완",
+"한반도"
+]
+},
+{
+"kind": "크게",
+"link": "https://www.yna.co.kr/view/AKR20261216117400004",
+"t": "2026-12-16T15:06+09:00",
+"tok": [
+"고의인정",
+"대표",
+"리셋",
+"무죄",
+"법원",
+"어려워",
+"전현직",
+"쿠팡CFS",
+"퇴직금"
+]
+},
+{
+"kind": "크게",
+"link": "https://biz.chosun.com/science-chosun/bio/2026/12/16/S6MKDFLMXJAFXPWPI4MMFXTWIM/",
+"t": "2026-12-16T15:06+09:00",
+"tok": [
+"감소",
+"결과",
+"공개",
+"비임상",
+"셀트리온",
+"신약",
+"자가면역질환",
+"항체",
+"확인",
+"효과"
 ]
 }
 ]
