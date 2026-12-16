@@ -1,234 +1,6 @@
 {
-"updated": "2026-12-17T06:50+09:00",
+"updated": "2026-12-17T08:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://www.hankyung.com/article/2026120978647",
-"t": "2026-12-09T07:06+09:00",
-"tok": [
-"84",
-"결정",
-"금리",
-"기술주",
-"나스닥",
-"반등에",
-"상승",
-"앞두고",
-"연준"
-],
-"m": 1,
-"g": "https://www.hankyung.com/article/2026120978647"
-},
-{
-"kind": "속보",
-"link": "https://www.hankyung.com/article/2026120978657",
-"t": "2026-12-09T07:06+09:00",
-"tok": [
-"47",
-"65",
-"93",
-"ADR",
-"SK하닉",
-"마이크론",
-"반도체지수",
-"상승",
-"하락"
-],
-"g": "https://www.hankyung.com/article/2026120978657"
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcUUzSUxpVGlxMkhLX2QySDU0dTFLejJvdHRQLW93azdiZzRDdXA1QXNzSlZuMDFvQkJCQy1qVl9sdDBmc0E2ZkZyWVBaZHBUMzBETHZDY0ppd0NSSE1hRncwQTFOMHZEZjdoSUgxMm4zZ0VEWm1PLXpGN05ITFZGVQ?oc=5",
-"t": "2026-12-09T07:06+09:00",
-"tok": [
-"FOMC",
-"관망",
-"기술주",
-"나스닥",
-"반등에",
-"앞두고"
-],
-"m": 1,
-"g": "https://www.hankyung.com/article/2026120978647"
-},
-{
-"kind": "주목",
-"link": "https://www.chosun.com/economy/int_economy/2026/12/09/MB55HFXEWJD6ZPIPM7PLOIDSWI/",
-"t": "2026-12-09T07:06+09:00",
-"tok": [
-"84",
-"강세에",
-"금리",
-"기술주",
-"나스닥",
-"뉴욕증시",
-"반등",
-"상승",
-"인상",
-"전망에도"
-]
-},
-{
-"kind": "속보",
-"link": "https://www.fnnews.com/news/202612090601429242",
-"t": "2026-12-09T08:06+09:00",
-"tok": [
-"뉴욕증시",
-"반도체는",
-"반등",
-"약세에도",
-"엔비디아",
-"하락"
-],
-"g": "https://www.fnnews.com/news/202612090601429242"
-},
-{
-"kind": "속보",
-"link": "https://www.mt.co.kr/industry/2026/12/09/2026120907584625960",
-"t": "2026-12-09T08:06+09:00",
-"tok": [
-"19조에",
-"냉각기업",
-"데이터센터",
-"모덱서스",
-"미국",
-"삼성전자",
-"인수"
-],
-"g": "https://www.mt.co.kr/industry/2026/12/09/2026120907584625960"
-},
-{
-"kind": "속보",
-"link": "https://www.newsis.com/view/NISX20261209_0003901125",
-"t": "2026-12-09T08:06+09:00",
-"tok": [
-"3분기",
-"GDP",
-"성장률",
-"속보치보다",
-"실질"
-],
-"g": "https://www.newsis.com/view/NISX20261209_0003901125"
-},
-{
-"kind": "속보",
-"link": "https://www.mt.co.kr/economy/2026/12/09/2026120907161070794",
-"t": "2026-12-09T08:06+09:00",
-"tok": [
-"29",
-"3분기",
-"47년",
-"GDP",
-"명목",
-"전년",
-"최대"
-],
-"g": "https://www.mt.co.kr/economy/2026/12/09/2026120907161070794"
-},
-{
-"kind": "속보",
-"link": "https://www.mt.co.kr/economy/2026/12/09/2026120907142554754",
-"t": "2026-12-09T08:06+09:00",
-"tok": [
-"3분기",
-"GDP",
-"국민소득",
-"성장률",
-"실질"
-],
-"g": "https://www.newsis.com/view/NISX20261209_0003901125"
-},
-{
-"kind": "속보",
-"link": "https://www.fnnews.com/news/202612090754597253",
-"t": "2026-12-09T08:06+09:00",
-"tok": [
-"3분기",
-"4만달러",
-"GDP",
-"눈앞",
-"상향",
-"성장률",
-"소득"
-],
-"g": "https://www.newsis.com/view/NISX20261209_0003901125"
-},
-{
-"kind": "속보",
-"link": "https://view.asiae.co.kr/article/2026120907425655788",
-"t": "2026-12-09T08:06+09:00",
-"tok": [
-"1년",
-"29",
-"3분기",
-"47년",
-"GDP",
-"만에",
-"명목",
-"전보다",
-"최고"
-],
-"g": "https://www.mt.co.kr/economy/2026/12/09/2026120907161070794"
-},
-{
-"kind": "속보",
-"link": "https://view.asiae.co.kr/article/2026120907420652935",
-"t": "2026-12-09T08:06+09:00",
-"tok": [
-"3분기",
-"GDP",
-"상향",
-"성장",
-"속보치보다"
-],
-"g": "https://www.newsis.com/view/NISX20261209_0003901125"
-},
-{
-"kind": "속보",
-"link": "https://www.khan.co.kr/article/202612090801001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-"t": "2026-12-09T08:06+09:00",
-"tok": [
-"19조원에",
-"냉각업체",
-"데이터센터",
-"모덱서스",
-"미국",
-"삼성전자",
-"인수"
-],
-"g": "https://www.mt.co.kr/industry/2026/12/09/2026120907584625960"
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9SZ1l1c0h6TnpfSXVCa0dxNmFLaEdOTkhyTVdjS0VJWmVwaWJlNmJjU1p4dWRZLTZhdFN3c3cxc2dzMWtOTzlZVGJ4R1AzWUI3XzBXeTdUVzBldGltc3BvOUVn?oc=5",
-"t": "2026-12-09T08:06+09:00",
-"tok": [
-"경찰행",
-"고발",
-"관용차",
-"금산군체육회장",
-"끝내",
-"보조금법",
-"사무국장",
-"위반",
-"위장취업",
-"정액수당"
-]
-},
-{
-"kind": "크게",
-"link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9RWjgwU1lha19URWVHMmctdjJmb0ZNQ0cxWDhNbl81cm5fRnBWSGdZcm9DOGZMRDBKVTJkWUQwY2FoalpMZEwxMl83QTFHVE9fOHlVeThHMGpuSi0tVHFuS2Z2em1FMk5uV2ZuQjZMQXhwUE9hWDhnONIBeEFVX3lxTE1mS1lPLXlrMmdmLWltVUdWQWE1UXRsUjg2dWY2ZmJOSlhhdnpIRjRYMnhoZFU4dXdUbk8wSWdPbHpTWkk0LUJWZEdWSWk0STVjZVpTWm9iOGVPZTJ4WEtrMjJUbUt5R1dhYjN4aWZ0UWtDSHpra2FOUw?oc=5",
-"t": "2026-12-09T08:06+09:00",
-"tok": [
-"70cm",
-"강원",
-"산지",
-"오늘도",
-"최대",
-"폭설",
-"흐리고"
-]
-},
 {
 "kind": "gov",
 "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792856",
@@ -12150,6 +11922,39 @@
 "알린",
 "유출",
 "징역"
+]
+},
+{
+"kind": "속보",
+"link": "https://www.yna.co.kr/view/AKR20261217022700071",
+"t": "2026-12-17T08:06+09:00",
+"tok": [
+"반도체",
+"아닌",
+"의향",
+"중국과",
+"첨단",
+"트럼프",
+"협력",
+"확대"
+],
+"g": "https://www.yna.co.kr/view/AKR20261217022700071"
+},
+{
+"kind": "크게",
+"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE52V0hZcDZ0YVlaSDVWTWJEMU5oQkNxbzFTbFhYWTd5MGdkZDlpYzBhMTNETHBTMDBwbVZ3YTZpYzlHWVRRdjdmc2hvR1BiR2x4OC1ZaENsRldxQ3VMRGRvUDRrVy1aMWhBUmFkZkZDSlVQMlB1bkHSAXZBVV95cUxOOU8tbXRPeU5ybHZXMU80a1FVYkVldGhnLVNrc242YjNUNl9SSGZqU092cDVZd2pDeldNWkpZWmdUazB5cVRzYzNwaFVpYnFfUFJ3VjMwTlp6YThFaWhOb1VFb1plLW1teng0cmRHVUVkS3hMRmN3?oc=5",
+"t": "2026-12-17T08:06+09:00",
+"tok": [
+"181조",
+"3곳",
+"건설",
+"공장",
+"삼성전자",
+"원으로",
+"추가",
+"텍사스",
+"투자",
+"확대"
 ]
 }
 ]
