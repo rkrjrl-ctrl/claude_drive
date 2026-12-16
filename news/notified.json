@@ -1,100 +1,6 @@
 {
-"updated": "2026-12-16T17:06+09:00",
+"updated": "2026-12-16T18:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE91VE1yV0RjTDRYRFpoOTRDYVU2UjVMYWhHVmVERl9XQjFwNXRHVEd3RHIzbkJuRlY4UVBWdDdJemdDdWNFblFGWVg5b09qN1hKZGJFUXJHd0VrbldjTE1CSWt3b0tJdzRVVVFNbUFfSF90a0Zh?oc=5",
-"t": "2026-12-08T18:06+09:00",
-"tok": [
-"9일",
-"대법원장",
-"민주",
-"발의한다",
-"오전",
-"조희대",
-"탄핵안"
-],
-"g": "https://www.yna.co.kr/view/AKR20261208135000001"
-},
-{
-"kind": "단독",
-"link": "https://www.nocutnews.co.kr/news/6618863",
-"t": "2026-12-08T18:06+09:00",
-"tok": [
-"600만명",
-"규모",
-"금감원",
-"금융권",
-"유출에",
-"즉시",
-"최대",
-"페이코",
-"해킹",
-"현장점검"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5qSFNmYm45emQ2TU1yTUo0VFQ2OXM4ZW5tc1AwU0FjWlU4WnpnYTNab3cyMkJyVjA5akoxQTZ0U0RaNFk1b0NtMl9yN2FqVVpDUXVaZUVlZm1Db1kxdFE?oc=5",
-"t": "2026-12-08T18:06+09:00",
-"tok": [
-"60만원",
-"9만원",
-"국민연금",
-"논란",
-"대학생에",
-"버는",
-"부담",
-"청년층"
-]
-},
-{
-"kind": "크게",
-"link": "https://www.yna.co.kr/view/AKR20261208148351063",
-"t": "2026-12-08T18:06+09:00",
-"tok": [
-"9시까지",
-"9일",
-"노조",
-"본교섭",
-"없으면",
-"오후",
-"중단",
-"진전",
-"철도노사",
-"총파업"
-]
-},
-{
-"kind": "크게",
-"link": "https://www.donga.com/news/Politics/article/all/20261208/135160750/1",
-"t": "2026-12-08T18:06+09:00",
-"tok": [
-"13세로",
-"모든",
-"범죄에",
-"법무부",
-"연령",
-"적용",
-"촉법소년",
-"하향"
-]
-},
-{
-"kind": "크게",
-"link": "https://www.donga.com/news/Society/article/all/20261208/135163566/2",
-"t": "2026-12-08T18:06+09:00",
-"tok": [
-"5년간",
-"세무냥이",
-"세무사",
-"응시자격",
-"정지",
-"처분",
-"취소",
-"합격"
-]
-},
 {
 "kind": "단독",
 "link": "https://www.hankyung.com/article/2026120874531",
@@ -12072,6 +11978,122 @@
 "준비",
 "출범",
 "포용금융실"
+]
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1raTBQS0dyeU1fSXJoYXR3V21aX1UxUHNGZW9VR2hwd09SNDNiX3NBd1FleHZUS21OczBMZ3c0NFAydFpRTTJCeFZmTGRxR0YxOWR2YXo2VXdqZGFQUjF2cHpR?oc=5",
+"t": "2026-12-16T18:06+09:00",
+"tok": [
+"304번",
+"3년간",
+"노렸다",
+"수출",
+"시도",
+"엔비디아칩",
+"연구",
+"중국군",
+"핵무기"
+],
+"g": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1raTBQS0dyeU1fSXJoYXR3V21aX1UxUHNGZW9VR2hwd09SNDNiX3NBd1FleHZUS21OczBMZ3c0NFAydFpRTTJCeFZmTGRxR0YxOWR2YXo2VXdqZGFQUjF2cHpR?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://www.newsis.com/view/NISX20261216_0003912086",
+"t": "2026-12-16T18:06+09:00",
+"tok": [
+"대법원장",
+"법관교수들",
+"부당한",
+"사법연수원",
+"우려",
+"탄핵"
+],
+"g": "https://www.newsis.com/view/NISX20261216_0003912086"
+},
+{
+"kind": "단독",
+"link": "https://news.jtbc.co.kr/article/NB12333355",
+"t": "2026-12-16T18:06+09:00",
+"tok": [
+"국토부",
+"논란에",
+"배달노동자",
+"신설하라",
+"아파트",
+"인권",
+"전국",
+"조항",
+"지자체에",
+"천룡인"
+]
+},
+{
+"kind": "단독",
+"link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1OLXZFSU9mNXR5ZU5MV1d3b0Z5ZE9KTnlieHlKNmNqWklXSlRWZHdSZ2x0RURvTEc0UkFyWGY5UTJ2QXI1SWJJT2ZoYUw2R2FDYnfSAVNBVV95cUxOSU5tdGVlVmwxQ3pCb2VHeWtTaE1qSDl4dW42UGtkajhYVU56NDdMOThRUGY4RWZJVlZ6R3ZiN3RJNk5McC1QTkFSbXQ5NWk4V1Raaw?oc=5",
+"t": "2026-12-16T18:06+09:00",
+"tok": [
+"1200번",
+"VI",
+"개선책",
+"거래소에",
+"경보",
+"금융위",
+"요구",
+"울리는",
+"증시",
+"하루"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBsQkxxTVN1NUw2MVVLZW5tcFl2bjJqMmRPZXZya2twZXVROHRDTVhXYUdEM3RDN0h5c2JtTEZteXhkMUctQTZNQ0Fsc2Q5Nkl5X2Y2Q0ZvNS1JRUotZE1tZERwbWZWMVF4ZndR?oc=5",
+"t": "2026-12-16T18:06+09:00",
+"tok": [
+"2030",
+"203만",
+"26",
+"400만",
+"6배",
+"가입자",
+"국민연금",
+"내고",
+"불신",
+"증폭",
+"초창기",
+"타갔다"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5RdkJ3MV8yMXZrWVpTdFJQS1JkTl9POXo2R3IyM0wyRkdDbTZoOGFxMHV5VXhJaDlEaE1SbWkyQ0I4RlRvT0F6cjVQb0UwaWRKTWJ4SVhqOUNDeS1O?oc=5",
+"t": "2026-12-16T18:06+09:00",
+"tok": [
+"17개",
+"AI가",
+"공개",
+"대상",
+"산정특례",
+"심사기준",
+"심평원",
+"읽는",
+"항목"
+]
+},
+{
+"kind": "주목",
+"link": "https://www.fnnews.com/news/202612161734267650",
+"t": "2026-12-16T18:06+09:00",
+"tok": [
+"ETF",
+"가상자산",
+"거래",
+"대한상의",
+"법인",
+"중개부터",
+"해외",
+"허용해야",
+"현물"
 ]
 }
 ]
