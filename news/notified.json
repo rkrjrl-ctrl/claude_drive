@@ -1,63 +1,6 @@
 {
-"updated": "2026-12-16T09:07+09:00",
+"updated": "2026-12-16T10:07+09:00",
 "items": [
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE80cGpnRXRxbHN0b3NhbjNNbzF1Yzg2UkNMTHZPSDBlSVFfdjN2Z1ZIbGxoYjNvSFhPcUVDQ2lsVWpXdFNsRURkcXVzOThodW5xQ2paa2dkbzR6a1ZrWDFnZDJQZUk?oc=5",
-"t": "2026-12-08T10:06+09:00",
-"tok": [
-"9개월",
-"가입",
-"독점권",
-"동양생명",
-"암보험",
-"암환자"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1iNzVycWV1dHlhV3FxN0pBdUFtNjdld3FlZ0p4Q2xicGl2N2EwVl9PWWlOM21ZZEJ0Z3c5Zm9UcGthUHFQYWdpdnNLNTVHNkUwYkl5S3NlSUdUYjl3ay1CTDBqRWdSa1NZN1HSAW5BVV95cUxPSlA1c2ZQalZwMXRvVTkzODJGbDllQzV1bjdzSjJqUjZqb3ZBZUlxelY4bmlpNkhjaTBCbWpCem13MnRxanV5VldRVEUyUTEtOWhoSUxRUGVnY3dEQjlUTmZWUWtxamxGcmMyM2RBQQ?oc=5",
-"t": "2026-12-08T10:06+09:00",
-"tok": [
-"가능",
-"가입",
-"다시온암보험",
-"동양생명",
-"배타적사용권",
-"치료",
-"획득"
-]
-},
-{
-"kind": "주목",
-"link": "https://www.chosun.com/economy/market_trend/2026/12/08/MY2DCNZQGNQTMMZVHE2TINLBGI/",
-"t": "2026-12-08T10:06+09:00",
-"tok": [
-"14일부터",
-"2000원",
-"가격",
-"인상",
-"최대",
-"파파존스",
-"피자"
-]
-},
-{
-"kind": "크게",
-"link": "https://www.mt.co.kr/world/2026/12/08/2026120807132816441",
-"t": "2026-12-08T10:06+09:00",
-"tok": [
-"10",
-"급락",
-"뉴욕마감",
-"무산",
-"악재",
-"엔비디아도",
-"터졌다",
-"테슬라",
-"합병"
-]
-},
 {
 "kind": "속보",
 "link": "https://www.fnnews.com/news/202612081006367796",
@@ -11943,6 +11886,95 @@
 "총재",
 "추가",
 "필요"
+]
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE43bkRySGxENjcyclhaa0tZYU1rTjhXTG9MSnUzNDF6YUl0QnBfdTBDRGRDUFp3bnEwQWItR0x0ZmhXOEEyRHc1Vi1xRHJjRV9IM3hN0gFYQVVfeXFMTXZlZEJBaTdNdEtUdURmSkFEa0pnUl9IRzhGeVNyemU3NlNzdTgtRGNxbTVTa2NjZjRYQ0czOUl3V3JwYkZjN2JCdG82bDZkeDFlZFpBdm9HNQ?oc=5",
+"t": "2026-12-16T10:07+09:00",
+"tok": [
+"5천피",
+"붕괴",
+"코스닥",
+"코스피",
+"하락",
+"하락에"
+],
+"m": 1,
+"g": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE43bkRySGxENjcyclhaa0tZYU1rTjhXTG9MSnUzNDF6YUl0QnBfdTBDRGRDUFp3bnEwQWItR0x0ZmhXOEEyRHc1Vi1xRHJjRV9IM3hN0gFYQVVfeXFMTXZlZEJBaTdNdEtUdURmSkFEa0pnUl9IRzhGeVNyemU3NlNzdTgtRGNxbTVTa2NjZjRYQ0czOUl3V3JwYkZjN2JCdG82bDZkeDFlZFpBdm9HNQ?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://www.yna.co.kr/view/AKR20261216040000008",
+"t": "2026-12-16T10:07+09:00",
+"tok": [
+"5천피",
+"아래로",
+"출발",
+"코스피",
+"하락"
+],
+"m": 1,
+"g": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE43bkRySGxENjcyclhaa0tZYU1rTjhXTG9MSnUzNDF6YUl0QnBfdTBDRGRDUFp3bnEwQWItR0x0ZmhXOEEyRHc1Vi1xRHJjRV9IM3hN0gFYQVVfeXFMTXZlZEJBaTdNdEtUdURmSkFEa0pnUl9IRzhGeVNyemU3NlNzdTgtRGNxbTVTa2NjZjRYQ0czOUl3V3JwYkZjN2JCdG82bDZkeDFlZFpBdm9HNQ?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE50clZrVDVXRGtoU0JRMHF2YVAyRUlia3JlRjZmNXBQaVdvSy1aR0ZzM3ZEU01TM0N2MGo1Mko0QmtoMmlFZGR1TUhLcWhpb3laV05WRGZIS2lPRXpyZWVraGdmYlFpOGlqTWc?oc=5",
+"t": "2026-12-16T10:07+09:00",
+"tok": [
+"4천800대로",
+"밀려",
+"장초반",
+"코스닥",
+"코스피",
+"하락"
+],
+"m": 1,
+"g": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE43bkRySGxENjcyclhaa0tZYU1rTjhXTG9MSnUzNDF6YUl0QnBfdTBDRGRDUFp3bnEwQWItR0x0ZmhXOEEyRHc1Vi1xRHJjRV9IM3hN0gFYQVVfeXFMTXZlZEJBaTdNdEtUdURmSkFEa0pnUl9IRzhGeVNyemU3NlNzdTgtRGNxbTVTa2NjZjRYQ0czOUl3V3JwYkZjN2JCdG82bDZkeDFlZFpBdm9HNQ?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://www.nocutnews.co.kr/news/6622423",
+"t": "2026-12-16T10:07+09:00",
+"tok": [
+"5천피",
+"다시",
+"아래로",
+"출발",
+"코스피",
+"하락"
+],
+"m": 1,
+"g": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE43bkRySGxENjcyclhaa0tZYU1rTjhXTG9MSnUzNDF6YUl0QnBfdTBDRGRDUFp3bnEwQWItR0x0ZmhXOEEyRHc1Vi1xRHJjRV9IM3hN0gFYQVVfeXFMTXZlZEJBaTdNdEtUdURmSkFEa0pnUl9IRzhGeVNyemU3NlNzdTgtRGNxbTVTa2NjZjRYQ0czOUl3V3JwYkZjN2JCdG82bDZkeDFlZFpBdm9HNQ?oc=5"
+},
+{
+"kind": "주목",
+"link": "http://www.edaily.co.kr/news/newspath.asp?newsid=02374726645679176",
+"t": "2026-12-16T10:07+09:00",
+"tok": [
+"수익률",
+"신한투자증권",
+"원리금보장상품",
+"증권업권",
+"최상위",
+"퇴직연금"
+]
+},
+{
+"kind": "크게",
+"link": "https://www.fnnews.com/news/202612160929462022",
+"t": "2026-12-16T10:07+09:00",
+"tok": [
+"1심서",
+"30대",
+"대형",
+"변호사",
+"보험사",
+"상대",
+"소송",
+"승소",
+"없이",
+"챗GPT로"
 ]
 }
 ]
