@@ -1,73 +1,6 @@
 {
-"updated": "2026-12-16T13:06+09:00",
+"updated": "2026-12-16T14:06+09:00",
 "items": [
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBoQ0tWc0l1S1RUeW5QeXpJTW1mUXZ4UDNaZ3EtRkhGczZyZGl2UmJMSWIxcjd6N1VMSnBvU1E4MGw1c1hreDVYU3pqMEs4cGdOZHJ5N3Q1UXVOdzl2bS1tVUZReEg?oc=5",
-"t": "2026-12-08T14:06+09:00",
-"tok": [
-"강화",
-"경영공시",
-"공개",
-"금감원",
-"금리",
-"대폭",
-"보험사",
-"자본증권까지",
-"주가",
-"충격에"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9BQ2ZOYUdxTHJOaWlDQ0lOTmk2V0QxejMwazlEc2FPejItWXdVWVA0b05wM1FwQXp3NjI0cldxNGJiMllaOGVxdExVeHJ6dFFQdGVwWGYwM3BjbklZM3hZN01RbE9qaW8xVHhZOVE5WFHSAXBBVV95cUxPQUNmTmFHcUxyTmlpQ0NJTk5pNldEMXozMGs5RHNhT3oyLVl3VVlQNG9OcDNRcEF6dzYyNHJXcTRiYjJZWjhlcXRMVXhyenRRUHRlcFhmMDNwY25JWTN4WTdNUWxPamlvMVR4WTlROVhR?oc=5",
-"t": "2026-12-08T14:06+09:00",
-"tok": [
-"12월",
-"금리인상",
-"반등",
-"보합",
-"연준",
-"우리금융",
-"전망",
-"제한적",
-"코스피",
-"환율"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBWNDFEdkpyc0szaDVYMEt3QzlNUzlhbDBRbGttVGx6cDdVdFh2cVd3b1I2ZnRNdTduX0VVUlk3d1p1NXVjbngxNXJCRmh5ZU5Y?oc=5",
-"t": "2026-12-08T14:06+09:00",
-"tok": [
-"2028년",
-"도입",
-"비트코인",
-"서명",
-"아담",
-"암호",
-"양자내성",
-"전망",
-"지속",
-"진화",
-"체계"
-]
-},
-{
-"kind": "크게",
-"link": "https://www.sedaily.com/article/20124091",
-"t": "2026-12-08T14:06+09:00",
-"tok": [
-"570만명",
-"NHN페이코",
-"개인정보",
-"계좌",
-"유출",
-"주민번호",
-"포함",
-"해킹으로"
-]
-},
 {
 "kind": "gov",
 "link": "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&list_no=1492831&act=view",
@@ -11979,6 +11912,113 @@
 "학원비까지",
 "혜택",
 "확대"
+]
+},
+{
+"kind": "속보",
+"link": "https://www.yna.co.kr/view/AKR20261216101500083",
+"t": "2026-12-16T14:06+09:00",
+"tok": [
+"많은",
+"반도체",
+"수출",
+"용의",
+"중국에",
+"트럼프"
+],
+"g": "https://www.yna.co.kr/view/AKR20261216101500083"
+},
+{
+"kind": "속보",
+"link": "https://www.yna.co.kr/view/AKR20261216101900083",
+"t": "2026-12-16T14:06+09:00",
+"tok": [
+"동의",
+"미중",
+"반도체",
+"분야",
+"실현에",
+"윈윈",
+"협력과",
+"호혜"
+],
+"g": "https://www.yna.co.kr/view/AKR20261216101900083"
+},
+{
+"kind": "단독",
+"link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAzMG5aQUluRmxQT25zZWVYcVBsS01WUjlfSWh2TG4wektESTl2TWE1aVF2SExnRzhvRWViai0yZDJfVXRWV1k4eFNSQ2xzSEZnR1d3TUNn?oc=5",
+"t": "2026-12-16T14:06+09:00",
+"tok": [
+"1명",
+"3명",
+"걱정에",
+"대학원생",
+"밑돌아",
+"서울대",
+"실험실",
+"연구",
+"월급은",
+"집중",
+"최저임금"
+]
+},
+{
+"kind": "속보",
+"link": "https://www.mt.co.kr/world/2026/12/16/2026121613180493119",
+"t": "2026-12-16T14:06+09:00",
+"tok": [
+"마이애미",
+"만찬서",
+"반도체",
+"시진핑",
+"트럼프",
+"합의",
+"협력"
+],
+"g": "https://www.mt.co.kr/world/2026/12/16/2026121613180493119"
+},
+{
+"kind": "속보",
+"link": "https://www.newsis.com/view/NISX20261216_0003911380",
+"t": "2026-12-16T14:06+09:00",
+"tok": [
+"많은",
+"매체",
+"수출할",
+"의향",
+"중국",
+"중국에",
+"트럼프"
+],
+"g": "https://www.yna.co.kr/view/AKR20261216101500083"
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5LMGtHZkQ5Q0hIQ01jbVN1M1pOVFlQU0xyZTJrOHFwQi1zRko5ZWV4WHhzWTg1RnFHQUJZLWxuR21aV3BDbFM1eVV2c1FLczNvcUJ0cnBXUFpQU25WU3FOQmJxZkw4bjAxR0JYQ0k1Q0h1MTQ?oc=5",
+"t": "2026-12-16T14:06+09:00",
+"tok": [
+"공제",
+"달라지는",
+"연말정산",
+"월세",
+"주말부부",
+"초등생",
+"학원비도",
+"혜택은"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1TZW9JbGpiRUItRXdDeFVPYUNBUExjUHUtallGXzdMM192OWRlcks0YmRSNW5UM3VsNklWeWx3SUh5UHhWRktXTHVPeHJyQW0yeHNnQm0waUFUbldMT0FtZjBCM1ZUaFJKZnZ4NA?oc=5",
+"t": "2026-12-16T14:06+09:00",
+"tok": [
+"공무원",
+"대상",
+"신규",
+"예방교육",
+"전세사기",
+"청년",
+"파주시"
 ]
 }
 ]
