@@ -1,37 +1,6 @@
 {
-"updated": "2026-12-16T21:06+09:00",
+"updated": "2026-12-16T22:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://view.asiae.co.kr/article/2026120820503975525",
-"t": "2026-12-08T22:06+09:00",
-"tok": [
-"금주",
-"대법원장",
-"민주",
-"조희대",
-"처리",
-"탄핵소추안"
-],
-"g": "https://www.yna.co.kr/view/AKR20261208186500001"
-},
-{
-"kind": "속보",
-"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008883649&plink=RSSLINK&cooper=RSSREADER",
-"t": "2026-12-08T22:06+09:00",
-"tok": [
-"결정",
-"금주",
-"대법원장",
-"민주당",
-"비공개",
-"조희대",
-"처리",
-"최고위서",
-"탄핵소추안"
-],
-"g": "https://www.yna.co.kr/view/AKR20261208186500001"
-},
 {
 "kind": "속보",
 "link": "https://www.newsis.com/view/NISX20261208_0003901047",
@@ -12000,6 +11969,29 @@
 "의향은",
 "적용",
 "찬성"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWFhvRkotR1ZqV0lfV1EyWXVlQmp2SUdoLWFIRmRDdXg0V3hEU284RXpJanRDeFpyQUE2RGtiUW1IMlhUX1U3UEY0cGVBZWtJS1BUbkFxa054c3N1akI2Z2dSWlNTWjkzOC1oVFdtT01jUlZlMUNnQmJzNnNTT0x2UG95NHB4bFdxdUtWV2w0cENiS2FNNGtwZmFFVzRIT1I0VEFFUk1JRE5lanlBZEZRTg?oc=5",
+"t": "2026-12-16T22:06+09:00",
+"tok": [
+"8개월",
+"P500",
+"금리",
+"다우",
+"만에",
+"반납",
+"상승분",
+"생산자물가",
+"연준",
+"연중",
+"예상치",
+"우려",
+"웃돌아",
+"인상",
+"재점화",
+"최저"
 ]
 }
 ]
