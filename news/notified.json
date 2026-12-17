@@ -1,26 +1,6 @@
 {
-"updated": "2026-12-18T01:06+09:00",
+"updated": "2026-12-18T02:06+09:00",
 "items": [
-{
-"kind": "단독",
-"link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUSmtrYkVmMmxRejdaZUxhYm5YVXFtRnhJTzVTZ3hDNkV1Qk9qN18ta2NBYTZmU1Y1VXVnTFFFLUlGYjBOOUpwTEdhVk9Tc2NqS3ZNSzVYREs3cU0?oc=5",
-"t": "2026-12-10T02:06+09:00",
-"tok": [
-"Club",
-"Global",
-"Money",
-"경고",
-"금리",
-"급등",
-"발행",
-"사상",
-"시타델증권",
-"신용위험",
-"오르는데",
-"최대",
-"회사채"
-]
-},
 {
 "kind": "속보",
 "link": "https://www.fnnews.com/news/202612100257528321",
@@ -11934,6 +11914,22 @@
 "청구",
 "최저"
 ]
+},
+{
+"kind": "속보",
+"link": "https://www.newsis.com/view/NISX20261218_0003914126",
+"t": "2026-12-18T02:06+09:00",
+"tok": [
+"6시간30여분",
+"개의",
+"고려대",
+"규탄",
+"대법원장",
+"만에",
+"탄핵",
+"학생총회"
+],
+"g": "https://www.newsis.com/view/NISX20261218_0003914126"
 }
 ]
 }
