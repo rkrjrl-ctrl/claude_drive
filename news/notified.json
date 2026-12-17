@@ -1,24 +1,6 @@
 {
-"updated": "2026-12-17T22:07+09:00",
+"updated": "2026-12-17T23:06+09:00",
 "items": [
-{
-"kind": "단독",
-"link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5kSGlQME9jMjMzNXVRV20ycmg4UEJtd21ta184LWp4ck8yNkFCb091QVMwN09leFkzRnVYRkQ5VjJsQWtDUy1oTVpHWGZNTjBVSGstanJOdU0xcTg?oc=5",
-"t": "2026-12-09T23:06+09:00",
-"tok": [
-"19억",
-"AI",
-"Club",
-"Global",
-"Money",
-"기가에너지",
-"달러",
-"데이터센터로",
-"몸값",
-"비트코인",
-"캐다"
-]
-},
 {
 "kind": "속보",
 "link": "https://www.mt.co.kr/politics/2026/12/10/2026121000002283593",
@@ -11957,6 +11939,45 @@
 "예상"
 ],
 "g": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9xUFZOYkQ4WUNwbGZXRlpMTGhWZzRCb3ZSTGtHMTB0SlN5ZVNCUG90eEdZRWxNNHFoTmJ4SkU5TWVBSmg4VFJMcFFYQjcwRU9sSXhsYXV0TW9iQm1Z?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE80dDdKYlVOdHA2Z2JmZWp1cDdWSk16QWtvSzUxYjNRREJaeWh6N0h5Y25sU2NlLXJKU2RubldtUUF6NXd6akdkbE84WGRRYTVCWEHSAVNBVV95cUxPMVd2X2RKT3FRbTlzVkYxck1yZnpzVmxzMG5FM3JLWl9aSnJzY3ZBS1ZOblpQS21kbG9LS3o2VjJfancyVlBRdENORzh3cE5ibDVOMA?oc=5",
+"t": "2026-12-17T23:06+09:00",
+"tok": [
+"기준금리",
+"동결",
+"영국중앙은행"
+],
+"g": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9xUFZOYkQ4WUNwbGZXRlpMTGhWZzRCb3ZSTGtHMTB0SlN5ZVNCUG90eEdZRWxNNHFoTmJ4SkU5TWVBSmg4VFJMcFFYQjcwRU9sSXhsYXV0TW9iQm1Z?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0zbkhVcURmdkpkdEtfQ2U5YUNzTnN4WnYyOXFMaDJkZm9ZbUlZemZlWUVLNktkRTJlSVZ2MmlxMFowNy1pcmhSenBaSQ?oc=5",
+"t": "2026-12-17T23:06+09:00",
+"tok": [
+"기준금리",
+"깜짝",
+"동결",
+"영국",
+"인상",
+"했다"
+],
+"g": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9xUFZOYkQ4WUNwbGZXRlpMTGhWZzRCb3ZSTGtHMTB0SlN5ZVNCUG90eEdZRWxNNHFoTmJ4SkU5TWVBSmg4VFJMcFFYQjcwRU9sSXhsYXV0TW9iQm1Z?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://www.newsis.com/view/NISX20261217_0003914077",
+"t": "2026-12-17T23:06+09:00",
+"tok": [
+"75",
+"ECB",
+"금리",
+"번째",
+"예금금리",
+"인상"
+],
+"g": "https://www.newsis.com/view/NISX20261217_0003914077"
 }
 ]
 }
