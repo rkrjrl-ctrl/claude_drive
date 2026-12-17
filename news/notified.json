@@ -1,73 +1,6 @@
 {
-"updated": "2026-12-17T11:06+09:00",
+"updated": "2026-12-17T12:10+09:00",
 "items": [
-{
-"kind": "단독",
-"link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1FdXJqczF6bmxNX3BLanAwRWsyMDZuUVJreElsUl91UW9ZMThIQWdfRXlDa1JyZ2J5VlQ5Rkp2eUFwbkVfOEdtWUlXVjhCZWxseVpkUVRmcWpoRGRGdVdRZmVPWmlCRVdYQWFGbmRCRFM0TjgzZVpiVUkxRdIBgAFBVV95cUxObjRNTmlPZjJzTGozNzdWcWpmS3VaTUhZVXVraFFJbkJuem1ZVTRiLTdrbm1JRV9aTnBsODdaaTM4cUZpT0h5TzFkNFpMUGZIOW1hdkR2c3ZDTVNEc3BldGItRGhhbkczUXhLV3QtN2JVdmtZSFhRcU12T3VXalhBRA?oc=5",
-"t": "2026-12-09T12:06+09:00",
-"tok": [
-"거래까지",
-"내세운",
-"대통령",
-"등장",
-"매매가",
-"사이",
-"서울",
-"씨말랐다",
-"전세",
-"전세가",
-"집값",
-"하락"
-]
-},
-{
-"kind": "단독",
-"link": "https://www.hankyung.com/article/202612098693i",
-"t": "2026-12-09T12:06+09:00",
-"tok": [
-"IBK연금보험",
-"KDB생명",
-"국책",
-"보험",
-"자회사",
-"추진",
-"합병",
-"합친다"
-]
-},
-{
-"kind": "속보",
-"link": "https://www.donga.com/news/Politics/article/all/20261209/135167959/2",
-"t": "2026-12-09T12:06+09:00",
-"tok": [
-"5당",
-"대법원장",
-"발의",
-"범여",
-"초유",
-"탄핵심판",
-"헌정사",
-"현실화"
-],
-"g": "https://www.donga.com/news/Politics/article/all/20261209/135167959/2"
-},
-{
-"kind": "크게",
-"link": "https://www.mt.co.kr/world/2026/12/09/2026120911071436384",
-"t": "2026-12-09T12:06+09:00",
-"tok": [
-"겨냥",
-"금리",
-"돼야",
-"미국",
-"세계",
-"앞둔",
-"연준",
-"인상",
-"최저",
-"트럼프"
-]
-},
 {
 "kind": "속보",
 "link": "https://www.mt.co.kr/politics/2026/12/09/2026120910501151708",
@@ -11891,6 +11824,53 @@
 "유럽",
 "최대",
 "케이캡"
+]
+},
+{
+"kind": "속보",
+"link": "https://www.newsis.com/view/NISX20261217_0003913091",
+"t": "2026-12-17T12:10+09:00",
+"tok": [
+"권한",
+"금명간",
+"논의",
+"대법관회의서",
+"대법원장",
+"대행",
+"발표",
+"범위"
+],
+"g": "https://www.newsis.com/view/NISX20261217_0003913091"
+},
+{
+"kind": "속보",
+"link": "https://www.yna.co.kr/view/AKR20261217096200004",
+"t": "2026-12-17T12:10+09:00",
+"tok": [
+"결정",
+"권한",
+"금명간",
+"대법관회의",
+"대법원장",
+"대행",
+"범위",
+"종료"
+],
+"g": "https://www.newsis.com/view/NISX20261217_0003913091"
+},
+{
+"kind": "크게",
+"link": "https://www.medipana.com/news/articleView.html?idxno=424415",
+"t": "2026-12-17T12:10+09:00",
+"tok": [
+"AI",
+"JW중외제약",
+"미세중력",
+"신약개발",
+"우주",
+"추진",
+"환경",
+"활용"
 ]
 }
 ]

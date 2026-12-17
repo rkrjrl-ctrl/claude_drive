@@ -1,6 +1,314 @@
 ﻿date,source,title,link,score,tags,via,track
+2026-12-17T12:06+09:00,한겨레 사회,"경찰, 온라인 암표 매매 377명 검거…매크로 개발자까지 수사 확대",https://www.hani.co.kr/arti/society/society_general/1292424.html,0,,rss:한겨레 사회,LIFE
+2026-12-17T12:06+09:00,한겨레 사회,"“넌 엄마의 전부였어”…지적장애 청년, 6명에 새 삶 주고 떠나",https://www.hani.co.kr/arti/society/society_general/1292423.html,0,,rss:한겨레 사회,LIFE
+2026-12-17T12:06+09:00,한겨레 사회,가방 속 흉기로 등굣길 중학생 쫓아가 위협…30대 남성 검거,https://www.hani.co.kr/arti/society/society_general/1292416.html,0,,rss:한겨레 사회,LIFE
+2026-12-17T12:06+09:00,한겨레 사회,"박상용, ’조작기소 특검법’ 헌법소원…“이 대통령 위해 죽은 수사권도 살려내”",https://www.hani.co.kr/arti/society/society_general/1292408.html,0,,rss:한겨레 사회,LIFE
+2026-12-17T12:06+09:00,한겨레 경제,HUG ‘전월세 안심신탁’ 한 달 만에 1천건 접수…아파트가 91%,https://www.hani.co.kr/arti/economy/economy_general/1292421.html,3,월세,rss:한겨레 경제,LIFE
+2026-12-17T12:06+09:00,한겨레 경제,"CU, 올해 외국인 결제 약 4천만건…매출 50% 증가",https://www.hani.co.kr/arti/economy/consumer/1292412.html,1,외국인,rss:한겨레 경제,INV
+2026-12-17T12:04+09:00,뉴시스 사회,"칠곡가톨릭병원, 간호·간병통합서비스 평가서 'A등급'",https://www.newsis.com/view/NISX20261217_0003913097,2,간병,rss:뉴시스 사회,INS
+2026-12-17T12:04+09:00,국제뉴스,내년 1월 1일 출생아부터 ‘아이맞이지원금’ 최대 2000만 원 현금 지급,https://news.google.com/rss/articles/CBMibkFVX3lxTE1naGl0VEhLbXE1M25Qa2pvLXBOcnBDRlNySDhuUUhCV1lBMlI2UnpRa0UxdEJlU3RsVVRXcGdVTVdOb09DdEgxZTItRnNxRmQ1N2dwa0RpMVZZTGJYQWFjblJtR0dFTXlZRnZNSEJB?oc=5,5,지원금|만 원|부터,google:구글뉴스:부모급여 아동수당,LIFE
+2026-12-17T12:02+09:00,뉴시스 사회,"한화그룹, 10억원 지역화폐로 경남 '골목상권 살리기'",https://www.newsis.com/view/NISX20261217_0003913038,0,,rss:뉴시스 사회,LIFE
+2026-12-17T12:02+09:00,파이낸셜뉴스 전체,"천대엽 대법원장 권한대행 ""권한행사 범위 금명간 정해 알릴 것"" [초유의 대법원장 탄핵]",https://www.fnnews.com/news/202612171158058474,2,대법원,rss:파이낸셜뉴스 전체,INS
+2026-12-17T12:01+09:00,파이낸셜뉴스 전체,"춘천지법, 전체판사회의 개최…탄핵소추 우려 입장 의결[초유의 대법원장 탄핵]",https://www.fnnews.com/news/202612171155196420,2,대법원,rss:파이낸셜뉴스 전체,INS
+2026-12-17T12:01+09:00,SBS 사회,[비디오머그] 부시장까지 춤추고 미국에선 호미가 대박…영주에 무슨 일이?,https://news.sbs.co.kr/news/endPage.do?news_id=N1008893217&plink=RSSLINK&cooper=RSSREADER,0,,rss:SBS 사회,LIFE
+2026-12-17T12:00+09:00,연합뉴스 최신,울산 남구 고용위기선제대응 1년 연장…구직촉진수당 월 5만원↑,https://www.yna.co.kr/view/AKR20261217095600530,3,수당|고용,rss:연합뉴스 최신,LIFE
+2026-12-17T12:00+09:00,연합뉴스 최신,"'조작기소 특검법' 검사들 연이어 헌법소원…""유례없는 위헌법""",https://www.yna.co.kr/view/AKR20261217095200004,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T12:00+09:00,연합뉴스 최신,'반도체 호황'에…작년 기업 세전 순이익 26% 급증,https://www.yna.co.kr/view/AKR20261217094500002,1,반도체,rss:연합뉴스 최신,INV
+2026-12-17T12:00+09:00,연합뉴스 최신,'누리호 4차 발사 성공' 등 국가 연구성과 100선 발표,https://www.yna.co.kr/view/AKR20261217093800017,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T12:00+09:00,연합뉴스 최신,201조원 미래기금 출범…여유자금 129조원 굴린다,https://www.yna.co.kr/view/AKR20261217092700002,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T12:00+09:00,연합뉴스 최신,작년 건설업 매출 49조원 급감…외환위기 이후 최대 감소율,https://www.yna.co.kr/view/AKR20261217087800002,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T12:00+09:00,연합뉴스 최신,두바이 호화 부동산 등 사들여 수백억 세탁…징역 10년 확정,https://www.yna.co.kr/view/AKR20261217087500004,1,부동산,rss:연합뉴스 최신,INV
+2026-12-17T12:00+09:00,연합뉴스 최신,육아휴직자 28만명 역대 최다…아빠 비중 30% 첫 돌파,https://www.yna.co.kr/view/AKR20261217085600002,2,육아,rss:연합뉴스 최신,LIFE
+2026-12-17T12:00+09:00,연합뉴스 최신,"서울교육청, 30일까지 교육급여 바우처 현장접수",https://www.yna.co.kr/view/AKR20261217084900530,3,바우처,rss:연합뉴스 최신,LIFE
+2026-12-17T12:00+09:00,연합뉴스 최신,자율방범대가 여성·학생 '귀가 동행' 내년 전국 확대,https://www.yna.co.kr/view/AKR20261217077300004,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T12:00+09:00,연합뉴스 최신,"폭염, 임시일용직에 더 가혹…연소득 60만원 감소 추산",https://www.yna.co.kr/view/AKR20261217075900002,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T12:00+09:00,연합뉴스 최신,"경찰, 암표 판매자 등 377명 검거…범죄수익 57억원 묶었다",https://www.yna.co.kr/view/AKR20261217075400004,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T12:00+09:00,연합뉴스 최신,"한중일 환경장관 회의, 19∼20일 일본 요코하마 개최",https://www.yna.co.kr/view/AKR20261217068600530,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T12:00+09:00,연합뉴스 최신,"중기부, '2차 모두의 창업' 2라운드 진출자 2천200명 선정",https://www.yna.co.kr/view/AKR20261217067300030,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T12:00+09:00,연합뉴스 최신,21일부터 모바일 장애인등록증으로 고속도로 통행료 감면,https://www.yna.co.kr/view/AKR20261217065800530,1,부터,rss:연합뉴스 최신,LIFE
+2026-12-17T12:00+09:00,연합뉴스 최신,오늘 근로장려금 110만가구에 지급…가구당 평균 49만원,https://www.yna.co.kr/view/AKR20261217063100002,3,근로장려금,rss:연합뉴스 최신,LIFE
+2026-12-17T12:00+09:00,연합뉴스 최신,"도로 보수하며 나온 폐아스팔트, 재활용 의무화",https://www.yna.co.kr/view/AKR20261217053600530,1,보수,rss:연합뉴스 최신,INV
+2026-12-17T12:00+09:00,연합뉴스 최신,창업지원 전담인력 배치 여성경력온센터 40곳→45곳 확대,https://www.yna.co.kr/view/AKR20261217050900530,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T12:00+09:00,연합뉴스 최신,청소년 입법 아이디어가 국회로…'대한민국청소년국회' 첫 개최,https://www.yna.co.kr/view/AKR20261217043000530,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T12:00+09:00,연합뉴스 최신,"행안부, 경남은행에 전입세대정보 제공…지방은행으로 확대",https://www.yna.co.kr/view/AKR20261217042500530,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T12:00+09:00,뉴시스 사회,"송경호 등 전·현직 검사 5명, 조작기소 특검법 헌법소원…효력정지 가처분도",https://www.newsis.com/view/NISX20261217_0003913056,0,,rss:뉴시스 사회,LIFE
+2026-12-17T12:00+09:00,뉴시스 사회,"경찰, 자율방범대 활동수당 지급 추진…귀가동행 내년 전국 확대",https://www.newsis.com/view/NISX20261217_0003913048,2,수당,rss:뉴시스 사회,LIFE
+2026-12-17T12:00+09:00,뉴시스 사회,"'전입세대 정보' 온라인 연계, 경남은행 추가…7곳으로 확대",https://www.newsis.com/view/NISX20261217_0003912959,0,,rss:뉴시스 사회,LIFE
+2026-12-17T12:00+09:00,뉴시스 사회,온라인 암표상·매크로 개발자 등 377명 검거…스포츠 입장권 38%,https://www.newsis.com/view/NISX20261217_0003912904,0,,rss:뉴시스 사회,LIFE
+2026-12-17T12:00+09:00,뉴시스 경제,반도체 호황에 기업 순이익 229조 '역대 최대'…R&D 투자 첫 100조 돌파,https://www.newsis.com/view/NISX20261217_0003912839,1,반도체,rss:뉴시스 경제,INV
+2026-12-17T12:00+09:00,뉴시스 사회,육아휴직자 28만명 육박 '역대 최대'…3명 중 1명은 아빠,https://www.newsis.com/view/NISX20261217_0003912812,2,육아,rss:뉴시스 사회,LIFE
+2026-12-17T12:00+09:00,뉴시스 사회,"한중일 환경장관, 日서 회동…기후위기·대기질·순환경제 협력 점검",https://www.newsis.com/view/NISX20261217_0003912690,0,,rss:뉴시스 사회,LIFE
+2026-12-17T12:00+09:00,뉴시스 경제,상반기분 근로장려금 17일 조기지급…가구당 평균 49만원,https://www.newsis.com/view/NISX20261217_0003912624,3,근로장려금,rss:뉴시스 경제,LIFE
+2026-12-17T12:00+09:00,뉴시스 사회,21일부터 장애인 '하이패스 감면' 편해진다…모바일·카드 신청,https://www.newsis.com/view/NISX20261217_0003912600,2,신청|부터,rss:뉴시스 사회,LIFE
+2026-12-17T12:00+09:00,뉴시스 사회,'최대 86만원' 교육급여 바우처 놓쳤다면…21~30일 현장접수,https://www.newsis.com/view/NISX20261217_0003912599,3,바우처,rss:뉴시스 사회,LIFE
+2026-12-17T12:00+09:00,뉴시스 사회,내년 구직촉진수당 월 65만원 오른다…최대 390만원 지급,https://www.newsis.com/view/NISX20261217_0003912587,2,수당,rss:뉴시스 사회,LIFE
+2026-12-17T12:00+09:00,뉴시스 사회,"기후부, 폐아스콘 재활용 비율 30%로 상향…건설폐기물 재활용 확대",https://www.newsis.com/view/NISX20261217_0003912548,0,,rss:뉴시스 사회,LIFE
+2026-12-17T12:00+09:00,뉴시스 사회,어린이집·유치원 환경안전 지원 확대…내년 예산 58억으로 30% 증액,https://www.newsis.com/view/NISX20261217_0003912510,0,,rss:뉴시스 사회,LIFE
+2026-12-17T12:00+09:00,뉴시스 사회,여성 창업지원 4년새 43% 증가…전담센터 40곳→45곳 확대,https://www.newsis.com/view/NISX20261217_0003912473,0,,rss:뉴시스 사회,LIFE
+2026-12-17T12:00+09:00,뉴시스 사회,"도박자금 1900억, 두바이 빌라·코인 사들여 세탁…징역 10년",https://www.newsis.com/view/NISX20261216_0003911341,0,,rss:뉴시스 사회,LIFE
+2026-12-17T12:00+09:00,머니투데이,반도체 호황에 기업 순이익 26% 급증…R&D도 100조 돌파,https://www.mt.co.kr/economy/2026/12/17/2026121708434110520,1,반도체,rss:머니투데이,INV
+2026-12-17T12:00+09:00,경향 사회,[속보]조작기소 특검 대상 검사들 헌법소원…“살아있는 권력이 죽은 권력 수사”,https://www.khan.co.kr/article/202612171200011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news,0,,rss:경향 사회,LIFE
+2026-12-17T12:00+09:00,경향 사회,온라인 매크로 암표 매매 스포츠가 최다···377명 무더기 적발,https://www.khan.co.kr/article/202612171200001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news,0,,rss:경향 사회,LIFE
+2026-12-17T12:00+09:00,파이낸셜뉴스 전체,'교육급여 최대 86만원 놓치지 마세요',https://www.fnnews.com/news/202612171135219503,1,급여,rss:파이낸셜뉴스 전체,INS
+2026-12-17T12:00+09:00,파이낸셜뉴스 전체,경남은행서 아파트담보대출 받을 때 전입세대확인서 안 내도 된다,https://www.fnnews.com/news/202612171110522921,1,아파트,rss:파이낸셜뉴스 전체,INV
+2026-12-17T12:00+09:00,이데일리,초과세수 39조 '미래기금'으로…국채 상환은 5조뿐,https://www.edaily.co.kr/News/Read?newsId=02797846645679504,2,국채,rss:이데일리,INV
+2026-12-17T12:00+09:00,조선 경제,반도체 호황에 2년 연속 기업 매출·순이익 증가,https://www.chosun.com/economy/economy_general/2026/12/17/OXSZDWWLK5CUVM3WEP6PFLYJLA/,1,반도체,rss:조선 경제,INV
+2026-12-17T12:00+09:00,이데일리,육아휴직 28만명 역대 최대…3명 중 1명은 아빠,https://news.google.com/rss/articles/CBMigAFBVV95cUxOTW1ZZHhHaUxWNTg0UkdVTmFza2h2RDh5eGI5SEVxWWdWU2NFTlF1T0xLSDYxTDFzSTh0Yk10cjlSRWZDNVk1M01ZUElSQ0lhRlF3QUk0aGZ6NjZzU1FFeEtTX2xWNHZ6aGZYLXpBRVBkMXM0TXEtS29PZEdiZ3pwVg?oc=5,2,육아,google:구글뉴스:육아휴직 급여,LIFE
+2026-12-17T12:00+09:00,이투데이,근로장려금 평균 49만원 지급⋯안내액보다 적다면 재산·체납액 확인,https://news.google.com/rss/articles/CBMidEFVX3lxTFBFa0twUnJnZkxacU1VLWVKTzJ3WkhGTmlROWNKcUhCaFNMcFFwR1VpSnluUmhQQmpOOWF2eTFFTG1TMkU4bXZZcnA5bnFxY04zOFpWSGx5cHhlM2E3U3NUNXBEcTRqc2RzVkpBUHYybjRYeGRr?oc=5,3,근로장려금,google:구글뉴스:근로장려금,LIFE
+2026-12-17T12:00+09:00,조세일보,근로장려금 110만 가구에 5382억원 지급... 수급 가능 대상자는?,https://news.google.com/rss/articles/CBMidEFVX3lxTE1QUTk2eEw1ZUhHZGVRcF9lYUtxSmdXNGdmcXRqaHowN2tmWHJXT1ByNFNJanlEaVdrVUp5Vmd4UWk5SWEtZjJ3RkFPd0NZSTV6Vk81cXdBUUY2V3VYNkdYRk1nQm5lZGtVVEpKS2dlVkZlcW50?oc=5,3,근로장려금,google:구글뉴스:근로장려금,LIFE
+2026-12-17T12:00+09:00,한겨레,육아휴직자 역대 최대폭 증가…10명 중 3명은 아빠,https://news.google.com/rss/articles/CBMickFVX3lxTE1KZ25neUExZnlTUFNMVm1FQXJrcE94X05oTGN6Q1hfWUlobG5hNXprQUZXeHBNN21uZzJlbk45NUtNTTdLS3ZUQWN1RnR4UUEwRkdSWncwZU96U296N0Q5N05GMUk4UFBUYVhfNHFKbjhnQQ?oc=5,2,육아,google:구글뉴스:육아휴직 급여,LIFE
+2026-12-17T12:00+09:00,세정일보,"국세청, 상반기 근로장려금 17일 조기 지급…가구당 평균 ‘49만원’",https://news.google.com/rss/articles/CBMibEFVX3lxTE1LejRSS01YMEFWOTVZc05OQmFneVNuZGZlS25KcldQWEthTkI1aV9nMmRwNlV6WkEtcUFJOWlpQnljWlBIZlF2T2U0UnU5Zk0wLXV6dDUwNzF6Ym9tT2tOd0t6NzlnTmU3R2kwLQ?oc=5,3,근로장려금,google:구글뉴스:근로장려금,LIFE
+2026-12-17T12:00+09:00,한국면세뉴스,"국세청, 근로장려금 5382억원 조기 지급…110만 가구 지원",https://news.google.com/rss/articles/CBMiakFVX3lxTE11MVJqYXlIWV9Zdzlzd0FzMmc4T0pWdWNZQWdPckFMWmRpelpqaTBCbGJkRXZPQlV3RENTMjdGeXFlNVhEZVhVUDd0NFZSdU1iMkFQRDNTMFl6bzQ0WkUya2xVZ2l5ME96Ymc?oc=5,3,근로장려금,google:구글뉴스:근로장려금,LIFE
+2026-12-17T12:00+09:00,조세금융신문,"반기분 근로장려금 5382억원, 오늘 110만 가구에 일괄 지급",https://news.google.com/rss/articles/CBMiZkFVX3lxTE0xZ3J1MmZwYTNYVXFSWlNHek90cHlpN3dGNFJFRHZVdDZVcko4ZmEyTWxjaExfTkxnS1RCU25USDZEY1AwNjN0bWZFUjl5Z3JBdklJRy0zTGlKRmN2SWJJNE8ybE5Odw?oc=5,3,근로장려금,google:구글뉴스:근로장려금,LIFE
+2026-12-17T12:00+09:00,택스워치,5400억 풀린 근로장려금…내년엔 가구당 최대 360만원,https://news.google.com/rss/articles/CBMiZEFVX3lxTFA2TW9EQXM1cE9BMkViMC02SU9Edm9tOUx4UG92cVRNVUloWExCenhDQkw3ejhzZ19lNXZPY1lQcmZIbWlYc1hzTmEwSkVTbXlvOFU4SGhOdWxxLWRsZDZpcFRRWmw?oc=5,3,근로장려금,google:구글뉴스:근로장려금,LIFE
+2026-12-17T12:00+09:00,한국세정신문,상반기분 근로장려금 지급 규모 2년 연속 줄어,https://news.google.com/rss/articles/CBMiZEFVX3lxTE4yLTRXZGR5aVByZUNIYk5zRW9icEIwd2NhRjBTbFp5YlhuMlRKVzVUU1Bmend5ZnhZSjRRREt5SU55QTNQcl9NbVZ5MkdfSUFzemRXWGsyd3U3T2ZaOXdOQlQ3bW8?oc=5,3,근로장려금,google:구글뉴스:근로장려금,LIFE
+2026-12-17T12:00+09:00,매일신문,아빠 육아휴직 1년 새 56% 늘었다…휴직자 셋 중 한 명은 `아빠`,https://news.google.com/rss/articles/CBMiYkFVX3lxTE0zcmZOejc2S3Z5by1HX3FrNTdSUXY3Qi1FTWduazMtMndzajVPVGJTVkhRQ0FlalVtbE1nZkpWRjlVTDd4X0xvLUUzMndibVhTTVd3bWpaY1BuUEN1aTJ2Y29B?oc=5,2,육아,google:구글뉴스:육아휴직 급여,LIFE
+2026-12-17T12:00+09:00,뉴스핌,"아파트값·대출 문턱에…서울 실수요자, 재개발 빌라로 눈 돌린다",https://news.google.com/rss/articles/CBMiXEFVX3lxTFA2NGR6TmpqUU5FWkFOeE9KRnBXc083Z3Z1Mmx5bEo2cmdtZGF6QV9fc2NZajJubnVyMld1eHZLYy1Tdm55RTFsN2VrNEIzM0lpZlZaMGszcHg1eVdl?oc=5,1,아파트,google:구글뉴스:아파트 거래,INV
+2026-12-17T12:00+09:00,아주경제,육아휴직자 28만명 육박 역대 최대…아빠 9만명 첫 돌파,https://news.google.com/rss/articles/CBMiWkFVX3lxTE5JVGwtMXkxbjZGbkJ1VE9LVnhWa0NwZXBJSUVqZHotakpNXzl1WEJ3bmhSYUc5TEMtZ0dwRXZxLWQ0alNwbTBLVUNlOEg4MEszQmtBb3VmUVJQQdIBWEFVX3lxTFBhTTBibFJPMlFHUDBFb3JSYVR3aHZEaUtrd25iYlR5SFJOOWVRTzFLTGw2WlZPVHNQUzk1VllwcmgyUmMtZG1vV2Y5cXRKOEdtd21HeGRlZFM?oc=5,2,육아,google:구글뉴스:육아휴직 급여,LIFE
+2026-12-17T12:00+09:00,헤럴드경제,"육아휴직 3명 중 1명은 ‘아빠’…사상 첫 9만명 돌파, 제조업선 엄마 추월",https://news.google.com/rss/articles/CBMiVkFVX3lxTFBIUk8xRG1VMllTZFdBMmh2RmpWRXI5UGJDc2ZtWGhxWHpmT3VfMTIxR3M2bU4xcnZoTHZseEVKbEg1WlhiOUctZ1JwU1ZHQXNqMTRkQWpB?oc=5,2,육아,google:구글뉴스:육아휴직 급여,LIFE
+2026-12-17T12:00+09:00,조선비즈,미래대응기금 여유자금 65% 국내 주식-채권에... 목표 수익률 年 4.2%,https://biz.chosun.com/policy/policy_sub/2026/12/17/56QNLPWUSFHNXLINOEWV7DBCUM/,2,채권,rss:조선비즈,INV
+2026-12-17T11:59+09:00,연합뉴스 최신,올해 패션산업 키워드는 '연금술사'…기존 자산서 성장동력 발굴,https://www.yna.co.kr/view/AKR20261217084600030,2,연금,rss:연합뉴스 최신,INS
+2026-12-17T11:58+09:00,메디파나,"동아제약, 합병 후 성장의 새판…배당 늘리고 미래 먹거리 키운다",https://www.medipana.com/news/articleView.html?idxno=424356,2,배당,rss:메디파나,INV
+2026-12-17T11:57+09:00,연합뉴스 최신,"'尹 체포방해' 국힘의원들 첫재판서 혐의 부인…""특검 무리한 기소""",https://www.yna.co.kr/view/AKR20261217095800004,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T11:57+09:00,연합뉴스 최신,전재수 금품 의혹 증거인멸 전 보좌진 2심서 징역형 구형,https://www.yna.co.kr/view/AKR20261217095100051,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T11:56+09:00,연합뉴스 최신,[영상] 中 도착한 쌍둥이 판다 '루이·후이바오' 현지 적응 시작,https://www.yna.co.kr/view/AKR20261217096100704,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T11:56+09:00,연합뉴스 국제,"美상무부, 트럼프 정부서 엔비디아 수출만 신속처리…특혜 논란",https://www.yna.co.kr/view/AKR20261217094900009,2,엔비디아|수출,rss:연합뉴스 국제,INV
+2026-12-17T11:56+09:00,JTBC 사회,5%? 10%?...주 4.5일제 포기하면 월급 얼마나 더 받아야 할까,https://news.jtbc.co.kr/article/NB12333447,2,월급,rss:JTBC 사회,LIFE
+2026-12-17T11:56+09:00,www.intn.co.kr,"관세청, ‘인공지능(AI) 챔피언’ 최고 등급 ‘블랙’ 2명 배출",https://news.google.com/rss/articles/CBMiakFVX3lxTE1hNVBTQjlTVGpaWUI0SVFma2h4S2lBOVp6QXBmRDZ6T0xtdkVmbUVMRUVQVW04NzlHSDVxS2pOMEZYSUpnemFUUXFaS0JLa29LejVQd2hocDFzLUE4aU5icG1RLU5SdUVqRVE?oc=5,2,관세,google:구글뉴스:근로장려금,INV
+2026-12-17T11:55+09:00,연합뉴스 최신,[속보] 대법관회의 종료…금명간 대법원장 대행 권한 범위 결정,https://www.yna.co.kr/view/AKR20261217096200004,2,대법원,rss:연합뉴스 최신,INS
+2026-12-17T11:55+09:00,연합뉴스 최신,금요일부터 '겨울 추위'…아침 기온 하루새 5∼10도 낮아져,https://www.yna.co.kr/view/AKR20261217096000530,1,부터,rss:연합뉴스 최신,LIFE
+2026-12-17T11:55+09:00,Investing.com 한국어,일본은행 12월 전망: 0.25%포인트 금리 인상 유력…향후 정책에 주목,https://news.google.com/rss/articles/CBMiakFVX3lxTE84MGt1b0JjTlpZS0ZXaFFMZ01Vd0s0V0JWYWMyNlI2MmthNlVRdnNMS3h1VXRhNkFnQmxXUlJ4NDNlS0xxZi1yODIzMkRmMU1hVm1ORllsVVY0dmJIQVFaYTBZdGZEOEtmM1E?oc=5,2,금리,google:구글뉴스:일본 금리 인상,INV
+2026-12-17T11:55+09:00,이데일리 증권,상선 건조에서 함정 유지·보수로 사업 다변화…투자금 운용이 고민이라면?,http://www.edaily.co.kr/news/newspath.asp?newsid=33898806645679504,1,보수,rss:이데일리 증권,INV
+2026-12-17T11:54+09:00,연합뉴스 최신,무기체계 첫 수출 땐 기술료 50% 감면…중소기업 감면율 상향,https://www.yna.co.kr/view/AKR20261217095900504,1,수출,rss:연합뉴스 최신,INV
+2026-12-17T11:54+09:00,뉴시스 사회,"아침 출근길, 당분간 영하권 추위…""주말 비·눈 확대""",https://www.newsis.com/view/NISX20261217_0003913090,0,,rss:뉴시스 사회,LIFE
+2026-12-17T11:53+09:00,뉴시스 사회,"[속보]대법관회의서 대법원장 대행 권한 범위 논의…""금명간 발표""",https://www.newsis.com/view/NISX20261217_0003913091,2,대법원,rss:뉴시스 사회,INS
+2026-12-17T11:53+09:00,뉴시스 사회,'무상사용 종료' 부산자갈치현대화시장 가처분 심문 종결,https://www.newsis.com/view/NISX20261217_0003913086,0,,rss:뉴시스 사회,LIFE
+2026-12-17T11:53+09:00,뉴시스 국제,美 의료비 지출 증가 추세…2025년 기준 1인당 1만6667달러,https://www.newsis.com/view/NISX20261217_0003912975,2,달러,rss:뉴시스 국제,INV
+2026-12-17T11:53+09:00,국제뉴스,비트코인 6133만 원… 해외보다 1% 넘게 비싸다?,https://news.google.com/rss/articles/CBMibkFVX3lxTE44ZG1VYnZLa0tsRGJ2ZHRaWVg1RUpFZU14LUZzOThjNWplTml3UUg0S3hyRUxHeUhwVUREQlR6U195WVVyT3JZQklucVR4MXRDNG41VWtnd0hFdjFUbEZ0OThWQlRLd1JuSUVwckpR?oc=5,1,비트코인,google:구글뉴스:비트코인,INV
+2026-12-17T11:52+09:00,연합뉴스 최신,"국방부, 사관학교 통합 설명책자…""국군사관학교, 70여년 숙원""",https://www.yna.co.kr/view/AKR20261217094400504,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T11:52+09:00,뉴시스 국제,"美 상무부, 엔비디아 특혜 의혹…""타 부처에 수출 검토 기간 하루만 줘""",https://www.newsis.com/view/NISX20261217_0003912923,2,엔비디아|수출,rss:뉴시스 국제,INV
+2026-12-17T11:51+09:00,연합뉴스 최신,"신세계百 강남점, 매출 4조원 돌파…국내 백화점 역사 다시 썼다",https://www.yna.co.kr/view/AKR20261217093600030,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T11:51+09:00,재경일보,KBO FA 1302억 원 시대…최저연봉 인상은 최저임금의 절반,https://news.google.com/rss/articles/CBMiS0FVX3lxTFB3MWNBMFpFNW91MWstd21zMmMydEUtUjNUUndxOWcxclFVMC1XU3labTRvUWFjaDU2bzE5WmNkU25Kd3A0SkJLOGFRdw?oc=5,8,최저임금|임금|인상|억 원,google:구글뉴스:최저임금,LIFE
+2026-12-17T11:51+09:00,재경일보,FA 시장 1302억 원 팽창 속 최저연봉 상승은 최저임금 절반,https://news.google.com/rss/articles/CBMiS0FVX3lxTE43WUd2aGtpWHRGYjh4UmcyRllOMjRCUnI2YWxjbk9NNmNYVkh6WnlXWDFDZEJERzlPdFhjbjhDcUFYYVIxVGlsS1N1aw?oc=5,6,최저임금|임금|억 원,google:구글뉴스:최저임금,LIFE
+2026-12-17T11:50+09:00,연합뉴스 최신,"오픈AI ""내년 韓 보안인재 1천명 양성…AI로 취약점 통보기간↓""(종합)",https://www.yna.co.kr/view/AKR20261217063051017,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T11:50+09:00,연합뉴스 최신,"北, 5개 지역서 지방공장 동시 준공…김정은표 정책 성과 강조(종합)",https://www.yna.co.kr/view/AKR20261217037551504,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T11:50+09:00,뉴시스 사회,"서울시립대 조기취업형 계약학과, '기업문제해결 부트캠프' 성료",https://www.newsis.com/view/NISX20261217_0003912982,0,,rss:뉴시스 사회,LIFE
+2026-12-17T11:50+09:00,보험신보,"UIB코리아·한국해운조합, 돌봄 가정 아동에 ‘크리스마스 행복상자’ 전달",https://www.insnews.co.kr/news/articleView.html?idxno=94490,0,,rss:보험신보,INS
+2026-12-17T11:50+09:00,조선비즈,[속보] 한은 노조 “일방적 지방 이전 추진한 정부·여당이 선 넘은 것”,https://biz.chosun.com/policy/policy_sub/2026/12/17/NOJTL3EZKZAX7EENQB6J7OBX5Y/,0,,rss:조선비즈,ETC
+2026-12-17T11:49+09:00,뉴시스 국제,"美 연준 부의장 ""내년 금리 결정, 에너지 가격·AI 투자가 관건""",https://www.newsis.com/view/NISX20261217_0003912835,5,금리|연준,rss:뉴시스 국제,INV
+2026-12-17T11:49+09:00,보험신보,"AIA생명, 소아암 환아 5000명에 23년간 나눔 실천",https://www.insnews.co.kr/news/articleView.html?idxno=94489,1,암,rss:보험신보,INS
+2026-12-17T11:49+09:00,SBS 사회,"[D리포트] 엘베 '쾅' 지하 3층 '맨몸 추락'..""서로 모르는 사이"" 20대 체포",https://news.sbs.co.kr/news/endPage.do?news_id=N1008897291&plink=RSSLINK&cooper=RSSREADER,0,,rss:SBS 사회,LIFE
+2026-12-17T11:48+09:00,연합뉴스 최신,"한미, 전작권 원론 입장만 확인…정상회담서 톱다운 돌파구 찾나(종합)",https://www.yna.co.kr/view/AKR20261216188251504,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T11:48+09:00,보험신보,"NH농협손해보험, ‘국제표준 부패방지·규범준수 경영시스템 인증’ 획득",https://www.insnews.co.kr/news/articleView.html?idxno=94484,2,보험|손해보험,rss:보험신보,INS
+2026-12-17T11:46+09:00,연합뉴스 최신,"산타가 된 최정·김광현…프로야구 SSG, 지역아동에 선물 전달",https://www.yna.co.kr/view/AKR20261217095000007,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T11:46+09:00,연합뉴스 최신,日자위대원 '사적 훈련'서 채찍·스턴건 폭행 사망…5명 체포,https://www.yna.co.kr/view/AKR20261217094100073,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T11:46+09:00,연합뉴스 국제,"""중국군, 비밀 기지에 엔비디아칩 배치 시도""…군사 목적 가능성",https://www.yna.co.kr/view/AKR20261217092900009,1,엔비디아,rss:연합뉴스 국제,INV
+2026-12-17T11:46+09:00,보험신보,"현대해상, 임직원 나눔 30년… 마음펀드 누적 17억3000만원 달성",https://www.insnews.co.kr/news/articleView.html?idxno=94483,0,,rss:보험신보,INS
+2026-12-17T11:45+09:00,데일리안,중소기업 75곳 상호관세 환급금 8217만 달러 수령…대행 지원 성과,https://news.google.com/rss/articles/CBMi-AFBVV95cUxQRnktdXJtSkk1VTBLZHdpd25IRWJkeWlnMXhfazdYTlhwN05NU2xUbVhkclR0ejU2b25VRXFiRzRHQXM3ZVB2UDhiTmRSRHNVTXA2YUxnOTVEc0M1V3RmbXJYRk4zVllSMlBpSlZ1eHowQXNkamFlVFZNb0JmQ1N0c0VwNlRsck14c21qRDVDVVppa1hueDBJenF0ejVCQ3JrSXpJTndsTVNPOWVYbnpETTJzSmpHZ1E1NGdlTE9mbXh2WGhvX3J4NFdqVy14eXdORzZtUHREMHJPV2tCODAzUzJmalNYR1hTejhVNFNIU2VTMmxfeWZWOA?oc=5,4,달러|관세,google:구글뉴스:무역 관세,INV
+2026-12-17T11:44+09:00,연합뉴스 최신,"2040년 전력수급 청사진, 내년 2월에야 확정될 듯",https://www.yna.co.kr/view/AKR20261217086900530,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T11:44+09:00,JTBC 사회,"""연락 왜 안 받아"" 이중주차 차량 바퀴에 자물쇠 '철컹'…재물손괴? 법원 판결은",https://news.jtbc.co.kr/article/NB12333444,1,판결,rss:JTBC 사회,INS
+2026-12-17T11:44+09:00,인포맥스,국내 소비 둔화와 CU 외국인 매출 역대 최대까지 이시각 주요뉴스,https://news.einfomax.co.kr/news/articleView.html?idxno=4450100,1,외국인,rss:인포맥스,INV
+2026-12-17T11:44+09:00,조선비즈,"법무법인 태평양 “AI 규제, 수출통제부터 결제 책임까지 대비해야”",https://biz.chosun.com/topics/law_firm/2026/12/17/IGJV43N3RJEVNIGJ477TZ7P6T4/,1,수출,rss:조선비즈,INV
+2026-12-17T11:43+09:00,연합뉴스 최신,체육공단 '글로벌 스포츠 리더십 과정' 1기 13명 수료,https://www.yna.co.kr/view/AKR20261217094700007,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T11:43+09:00,연합뉴스 최신,공모시장 문턱 높아진 A급이하·취약업종…사모채·영구채 발길,https://www.yna.co.kr/view/AKR20261217089100008,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T11:43+09:00,연합뉴스 최신,"2029년 '국산 양자컴' 완제품 내놓는다…정부, 866억 지원(종합)",https://www.yna.co.kr/view/AKR20261216174851017,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T11:43+09:00,뉴시스 사회,"'사후 계엄선포문' 강의구 前실장, 실형 불복해 낸 재판소원 각하",https://www.newsis.com/view/NISX20261217_0003913064,0,,rss:뉴시스 사회,LIFE
+2026-12-17T11:42+09:00,연합뉴스 최신,중앙경찰학교서 연습 주행하던 순찰차 나무 들이받아…3명 부상,https://www.yna.co.kr/view/AKR20261217094200064,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T11:42+09:00,연합뉴스 최신,코스맥스그룹 임원 인사…10명 승진·14명 신규 선임,https://www.yna.co.kr/view/AKR20261217090600030,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T11:41+09:00,머니투데이,"조용익 부천시장, 장기요양급여 재정 분담 촉구…""국가 책임 강화해야""",https://www.mt.co.kr/policy/2026/12/17/2026121711244891737,2,급여|요양,rss:머니투데이,INS
+2026-12-17T11:40+09:00,연합뉴스 마켓,국고채 금리 일제히 상승…3년물 장중 연 3.496%,https://www.yna.co.kr/view/AKR20261217093900008,2,금리,rss:연합뉴스 마켓,INV
+2026-12-17T11:40+09:00,연합뉴스 최신,"정도전 문집 '삼봉집' 판목 1점, 50여년만에 미국서 귀환",https://www.yna.co.kr/view/AKR20261217093500005,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T11:40+09:00,연합뉴스 최신,"공소청, '강북구 오피스텔 강도살인' 50대에 무기징역 구형",https://www.yna.co.kr/view/AKR20261217093300004,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T11:40+09:00,연합뉴스 최신,"[영상] ""아듀"" 아시아나항공 역사 속으로…'통합 대한항공' 날갯짓",https://www.yna.co.kr/view/AKR20261217090300704,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T11:40+09:00,인포스탁데일리,"서울평가정보, 배당수익률 5.52%…저평가 구간서 빛나는 고배당 매력-아리스",https://www.infostockdaily.co.kr/news/articleView.html?idxno=219510,2,배당,rss:인포스탁데일리,INV
+2026-12-17T11:40+09:00,아시아경제,반도체 공급망 재편 나선 美 빅테크…애플·스페이스X 잇단 동맹,https://view.asiae.co.kr/article/2026121709040198605,1,반도체,rss:아시아경제,INV
+2026-12-17T11:40+09:00,JTBC 사회,경감에 이어 수사 총괄 총경까지...경남청서 잇단 '선거 수사 기밀 유출' 의혹,https://news.jtbc.co.kr/article/NB12333442,0,,rss:JTBC 사회,LIFE
+2026-12-17T11:39+09:00,연합뉴스 최신,"대전 2호선 트램, 수소 방식 최종 확정…개통은 2031년으로 연기",https://www.yna.co.kr/view/AKR20261217092500063,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T11:39+09:00,연합뉴스 최신,석유화학 고용안정에 노사정 합의…협력사·화물기사까지 지원,https://www.yna.co.kr/view/AKR20261217092400530,1,고용,rss:연합뉴스 최신,LIFE
+2026-12-17T11:39+09:00,뉴시스 사회,"배달·택배기사, 아파트의 '높은 문턱'…되풀이되는 갈등, 해법 없나",https://www.newsis.com/view/NISX20261217_0003913014,2,택배,rss:뉴시스 사회,LIFE
+2026-12-17T11:38+09:00,연합뉴스 최신,남해 동부 먼바다 등 3곳 풍랑주의보 해제,https://www.yna.co.kr/view/AKR20261217081900527,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T11:38+09:00,뉴시스 사회,서산 도로 옆 도랑에 빠진 1t 포터…운전자 숨진채 발견,https://www.newsis.com/view/NISX20261217_0003913051,0,,rss:뉴시스 사회,LIFE
+2026-12-17T11:38+09:00,조선 경제,시장이 올린 집값도 재건축 이익?…재초환에 뿔난 조합장들 청와대 앞에서 삭발,https://www.chosun.com/economy/realty/redevelop/2026/12/17/GQ2TKZLEG5RWMNJWMJQWEOBTMM/,3,집값,rss:조선 경제,LIFE
+2026-12-17T11:38+09:00,디지털투데이,美中 무역 갈등에 ETF 자금 이탈까지…비트코인 투자심리 급랭,https://news.google.com/rss/articles/CBMic0FVX3lxTE1HRnBiUTF0THFCQ0NPOTY3UUJVcnZLeTVpOE9IOXpjaWkwanVnUGFNWnVoWDlyN3pUNVlWSkdmQ1VhbEtYWEdZSDE0VFcyVmRLaTBRUlM4OGduU0dIS0RiaVZoMFZkNDZjeWRYOUxNZXdadEk?oc=5,4,ETF|비트코인,google:구글뉴스:일본 금리 인상,INV
+2026-12-17T11:38+09:00,국제뉴스,2026 상반기 근로장려금 지급일·지급시간,https://news.google.com/rss/articles/CBMibkFVX3lxTE5TXzRFSVNNN0tNVlY3aEZFMUxCcGlaSVFwY2RsSnA0aHY0QzU2QnRYX2hrU2tUTFhrb0FHNWZhMDEwYVZGeUJ1ZEV3bkJDQTNCUTFhSFlUMTI3d3IxdTdpcTg4Mlp6anRra0N4eTVB?oc=5,3,근로장려금,google:구글뉴스:근로장려금,LIFE
+2026-12-17T11:38+09:00,투데이안,"[임실군] 우리미래기술단 이현숙 대표, 고향사랑기부금 200만 원 기탁",https://news.google.com/rss/articles/CBMiaEFVX3lxTE1oSnBmX1REMGtCNmdyTm1lbHBqb1c4d0tPVWJtYjBGdExEMXdRcnRtNEdNM2dJbm9NdzVXcEhNX1BaUXBtM0JGYTJWOTFQNnVCbnNPU3lHcGJiQkRQTVgybVFVbFMxeWxx?oc=5,1,만 원,google:구글뉴스:청년 월세 지원,LIFE
+2026-12-17T11:38+09:00,데일리팝,"보스턴다이나믹스, 2027년 하반기 미국 베호 배송망에 로봇 스팟 투입 계획",https://news.google.com/rss/articles/CBMiaEFVX3lxTE03TC0xNVBMZTBBSzBmWlJ0UkVVbXhmc3B6M3hpUmpWMlRlMjVBWEN6dkxVcjE4LVVtb1lyMl9CdmJlYnJqYmRraEJFVmNfUzVaRm5OQUlHSVZpdFBfZFlSMlN0MVU0OVBs?oc=5,1,배송,google:구글뉴스:택배 배송,LIFE
+2026-12-17T11:37+09:00,연합뉴스 최신,넥슨 '카트라이더' 내년 1월 14일 첫 비공개 베타테스트,https://www.yna.co.kr/view/AKR20261217088500017,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T11:37+09:00,파이낸셜뉴스 전체,11월 자동차 수출 2.8% 감소…전기차는 47.5% 급증,https://www.fnnews.com/news/202612171135251897,1,수출,rss:파이낸셜뉴스 전체,INV
+2026-12-17T11:37+09:00,아시아경제,"美 연준 ""AI 투자 붐, 증시 급락·신용경색 부를 수도""",https://view.asiae.co.kr/article/2026121709475639357,5,증시|급락|연준,rss:아시아경제,INV
+2026-12-17T11:36+09:00,연합뉴스 최신,오산시 주거복지센터 개소…경기 31개 시·군 전역 설치 완료,https://www.yna.co.kr/view/AKR20261217091900061,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T11:36+09:00,연합뉴스 최신,"스텔란티스, 부품사 대금지급 연기…유럽차 공급망 불안 확산",https://www.yna.co.kr/view/AKR20261217091300009,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T11:36+09:00,연합뉴스 최신,"스마일게이트 스토브, 인디게임 '크로노 서울' 퍼블리싱 계약",https://www.yna.co.kr/view/AKR20261217083000017,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T11:36+09:00,연합뉴스 최신,"한준호 ""국민 일상 속 시급한 과제 100일 내 해결""(종합)",https://www.yna.co.kr/view/AKR20261217062251530,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T11:36+09:00,Benzinga,"비트코인·도지코인 소폭 상승, 이더리움·XRP 하락···유명 애널리스트 “고래 투자자들, BTC 재매집 중”",https://news.google.com/rss/articles/CBMiswJBVV95cUxONGtEVzBSdDBROXB0UTJTTG81ZlRpR3d4R3U3WjRkMFBWcEZTN2ZrcWxYekpFYU1OZ2NKb0ttOWxKem5ONjRsMG5RRmdyWVJnaEtXVTBXR19UZkZXTEtLTGVnMUpleDFlZ0lhdlphNWFhVXZ1aFFsdExyMnJDNDNyQ1VCNDFGcUd5VUlvS0VvR2w5UEpFVG1Dc1ZHeDByTnFtc3JXRVc1X0pVNWlBSmttamlpUnIwQ3IzWUZxMXdFVlA0bDJJMU5rSGxiSWdPS29sdkViZTJHdUJTOEZrTWo0UDliVWg0b1c1NFQxdnNubXJWWm5sLWwtZi1PdkdURUFEbEZwRWgtX2Y5a1BVaENidzhRRm9iVVM3amhiSG1LZFA0Ul9fcW9scGVreGd3N0h4cXM4?oc=5,2,비트코인|이더리움,google:구글뉴스:비트코인,INV
+2026-12-17T11:36+09:00,인포맥스,"美 노동소득 비중 '사상 최저'…""주가 급락, 침체 뇌관 될 수도""",https://news.einfomax.co.kr/news/articleView.html?idxno=4450098,2,주가|급락,rss:인포맥스,INV
+2026-12-17T11:35+09:00,연합뉴스 최신,10대 성폭행하고 동영상 촬영해 유포까지…10대 2명 실형,https://www.yna.co.kr/view/AKR20261217092000056,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T11:35+09:00,연합뉴스 최신,"OPEC 사무총장, 내년 원유 공급과잉 전망 정면반박",https://www.yna.co.kr/view/AKR20261217089000009,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T11:35+09:00,뉴시스 정치,"개혁신당, 다음 주 헌재 앞 '릴레이 1인 시위'…""국힘 연대 방식 대답해야""",https://www.newsis.com/view/NISX20261217_0003913028,0,,rss:뉴시스 정치,LIFE
+2026-12-17T11:35+09:00,머니투데이,"""국적 나오느라 늦었는데""…다문화가정 아동수당 길 열어준 권익위",https://news.google.com/rss/articles/CBMiakFVX3lxTE83eFZUcndtS3NxeEIxaGtDLThhX3p2VWF1NjBJTmNIYmNzN0ZSclNhY1cxb253azNpWU0tdnhvS19OeWhPa1dSVXY0RXRGQ0FoUUJZRU93RkdaOXhlMWw2LXBLTHktdVBwTEHSAW9BVV95cUxPWFNHd21nRnNQTmlpVXVZSS1kek9wRWpzcDN3bllodXVIbWVZWWxaNG1ZRDdwYVRrdHREczJGd0NyVnZjcnNqZ1dDLV9Gbmp0dTFZVkU5anJoRkd0OWpkeXM1cl9PRVFlUDBnS0NnWlk?oc=5,2,수당,google:구글뉴스:부모급여 아동수당,LIFE
+2026-12-17T11:35+09:00,조선비즈,"코스피, 상승폭 줄여 5130선 등락… 외국인 ‘팔자’ 전환",https://biz.chosun.com/stock/stock_general/2026/12/17/7DOKJAPAOJDLVP7WOVKIA4OB4A/,3,코스피|외국인,rss:조선비즈,INV
+2026-12-17T11:35+09:00,조선비즈,"생후 3개월에 두개골 절제 수술 받은 8살 도현이, 홀로 곁을 지키는 父 (희망TV)",https://biz.chosun.com/entertainment/tv/2026/12/17/GIZTGN3FMQZWIOJRGA4DGOJYGA/,2,수술,rss:조선비즈,INS
+2026-12-17T11:34+09:00,연합뉴스 최신,농진청 국내 첫 '군고구마 맛 지도' 제작…선호도 1위 '풍원미',https://www.yna.co.kr/view/AKR20261217090700055,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T11:34+09:00,연합뉴스 최신,"GC그룹, '임직원에 폭언' 계열사 대표 해임…""재발방지책 마련""(종합)",https://www.yna.co.kr/view/AKR20261217090500017,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T11:34+09:00,인포맥스,"크레이머 ""앤트로픽 장기 성장성 낙관…매수는 주가 조정 이후에""",https://news.einfomax.co.kr/news/articleView.html?idxno=4450096,1,주가,rss:인포맥스,INV
+2026-12-17T11:33+09:00,연합뉴스 최신,"카카오뱅크, 마스턴캐피탈 인수…내년 캐피탈 자회사 출범",https://www.yna.co.kr/view/AKR20261217092100002,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T11:33+09:00,뉴시스 정치,"민주당 1030 청년정책단 '대학도시' 프로젝트 시동…""대학, 도시 지역 성장판""",https://www.newsis.com/view/NISX20261217_0003913030,0,,rss:뉴시스 정치,LIFE
+2026-12-17T11:33+09:00,JTBC 사회,"등굣길 중학생 흉기로 위협…경찰, 30대 남성 검거",https://news.jtbc.co.kr/article/NB12333441,0,,rss:JTBC 사회,LIFE
+2026-12-17T11:33+09:00,여성종합뉴스,"국민권익위, 국적 취득으로 늦어진 아동수당·부모급여 소급 지급 심의 권고",https://news.google.com/rss/articles/CBMib0FVX3lxTE9pTkk1TEJsT3BScmVoR19fTzM2dnlJTGRjTnFPYVBGUHktdkxJLTU5OHY2elAtQXY4RDNMY2d3aVFXY240TEFqeW50NmRtNmdrc0RFRzVhQTdwNFJYMTV0SjBKUUZWMnU4Mnd3QUdESQ?oc=5,2,수당,google:구글뉴스:부모급여 아동수당,LIFE
+2026-12-17T11:32+09:00,연합뉴스 마켓,"美민주, ""아직 빙산의 일각"" 엔비디아 조사확대 시사",https://www.yna.co.kr/view/AKR20261217088700009,1,엔비디아,rss:연합뉴스 마켓,INV
+2026-12-17T11:32+09:00,연합뉴스 최신,北 미사일 쏜날 김정은 군수공장 방문…'불새-4' 추정 무기도 공개(종합2보),https://www.yna.co.kr/view/AKR20261217011452504,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T11:32+09:00,뉴시스 사회,"'통일교 의혹 증거인멸' 전재수 전 보좌진, 2심 실형 구형",https://www.newsis.com/view/NISX20261217_0003913024,0,,rss:뉴시스 사회,LIFE
+2026-12-17T11:32+09:00,머니투데이,美 반도체 훈풍에 코스피 2%대 강세… 외인은 오늘도 '팔자',https://www.mt.co.kr/stock/2026/12/17/2026121710504656857,3,코스피|반도체,rss:머니투데이,INV
+2026-12-17T11:31+09:00,연합뉴스 최신,"김민솔 등 두산건설 위브 골프단, 김장 김치·후원금 전달",https://www.yna.co.kr/view/AKR20261217091600007,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T11:31+09:00,연합뉴스 최신,[오산소식] 24~25일 오산대역서 '겨울愛 오산마켓',https://www.yna.co.kr/view/AKR20261217091200061,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T11:31+09:00,연합뉴스 최신,"민주당 충북도당 ""조희대 대법원장 이미 자격 없어""",https://www.yna.co.kr/view/AKR20261217090900064,2,대법원,rss:연합뉴스 최신,INS
+2026-12-17T11:31+09:00,연합뉴스 최신,[안산소식] '겨울 빛의 나라' 축제장서 25일 크리스마스 특별공연,https://www.yna.co.kr/view/AKR20261217089700061,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T11:31+09:00,연합뉴스 최신,한국로봇융합연구원 본원 신축 이전…로봇산업 거점 조성,https://www.yna.co.kr/view/AKR20261217089500053,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T11:31+09:00,연합뉴스 국제,"[영상] 트럭째 사라진 '2천억원' 어치 엔비디아칩…美 ""범죄조직 개입""",https://www.yna.co.kr/view/AKR20261217087100704,1,엔비디아,rss:연합뉴스 국제,INV
+2026-12-17T11:31+09:00,연합뉴스 최신,"[현장in] ""OZ 예약했는데 체크인 어디서""…인천공항 일부여객 '갈팡질팡'",https://www.yna.co.kr/view/AKR20261217085200065,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T11:31+09:00,연합뉴스 최신,"'수능 AI커닝' 6명, 10년간 응시자격 박탈…대학별고사도 못본다(종합)",https://www.yna.co.kr/view/AKR20261217045651530,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T11:31+09:00,연합뉴스 최신,"삼성웰스토리, 태국 플라잉구스 소스 2종 국내 단독 공급",https://www.yna.co.kr/view/AKR20261217040800030,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T11:31+09:00,뉴시스 정치,"전북 찾은 조국혁신당 ""與, 무엇 하고 있나…주머니 속 한 표일 뿐인가""",https://www.newsis.com/view/NISX20261217_0003913027,0,,rss:뉴시스 정치,LIFE
+2026-12-17T11:31+09:00,뉴시스 정치,"김정은, CRBM 발사 당일 군수기업소 방문…생산 성과 치하(종합)",https://www.newsis.com/view/NISX20261217_0003912914,0,,rss:뉴시스 정치,LIFE
+2026-12-17T11:31+09:00,SBS 국제,모기지 금리 7.2%…미 주택건설 심리 14년 만의 최저,https://news.sbs.co.kr/news/endPage.do?news_id=N1008897538&plink=RSSLINK&cooper=RSSREADER,2,금리,rss:SBS 국제,INV
+2026-12-17T11:31+09:00,뉴스1,"'비트코인 평단 1억' 스트래티지, 평가손실 35조…시총마저 넘었다",https://news.google.com/rss/articles/CBMiZkFVX3lxTE14UlBYTXYwNEFZWUNvdTNrRWhHLXB2cG5tZHZQeDVtb202MkEzTFhZX2VSOHJhdGpFUDF3MzFGZVBIT2xBT01OZ3NacklVdTRQVTR3QUc3SllLeFZrckNvdkthQ2FEUQ?oc=5,1,비트코인,google:구글뉴스:비트코인,INV
+2026-12-17T11:30+09:00,연합뉴스 최신,"법원, '계엄 연루 의혹' 강동길 前해군총장 정직 1개월 취소",https://www.yna.co.kr/view/AKR20261217091100004,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T11:30+09:00,연합뉴스 최신,수배·개인정보 탐정에 판 전·현직 경찰에 징역 2년 구형,https://www.yna.co.kr/view/AKR20261217086500061,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T11:30+09:00,뉴시스 사회,"""매운 음식만 먹으면 콧물""…알레르기 아닌 '이것'",https://www.newsis.com/view/NISX20261217_0003912805,0,,rss:뉴시스 사회,LIFE
+2026-12-17T11:30+09:00,SBS 정치,[취재파일] 3년 전 노종면이 옳았다,https://news.sbs.co.kr/news/endPage.do?news_id=N1008897026&plink=RSSLINK&cooper=RSSREADER,0,,rss:SBS 정치,LIFE
+2026-12-17T11:29+09:00,연합뉴스 최신,"파주임진각평화곤돌라, 새해맞이 해돋이 축제",https://www.yna.co.kr/view/AKR20261217089300060,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T11:29+09:00,연합뉴스 최신,제조 AI 전문가 모셔온 현대오토에버…현대차 AI 전환 속도내나,https://www.yna.co.kr/view/AKR20261217088600017,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T11:29+09:00,경향 사회,민간임대아파트 조합원 50명 속여 계약금 14억7400만원 가로챈 일당 송치,https://www.khan.co.kr/article/202612171129001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news,2,임대,rss:경향 사회,LIFE
+2026-12-17T11:29+09:00,경향게임스,"고팍스, “비트코인에 위협인 양자컴퓨터 보안 산업에는 기회”",https://news.google.com/rss/articles/CBMibEFVX3lxTE1BeE5vbU5jVGplanZnUEdOT3BqcEI0WDBfbTc4T0Y1WkF4RWM4QzJ1aU81SFVzUTFPa3M2UDRnSy1rdW9FenNuZXhwTnBxb01UR2huVDFuMmJyT21fdEJQdi1RYllGY3BmaVVtaA?oc=5,1,비트코인,google:구글뉴스:비트코인,INV
+2026-12-17T11:29+09:00,이투데이,숙의가 바꾼 민심⋯이념 대신 ‘송전망·요금’ 현실론[원전 공론화],https://news.google.com/rss/articles/CBMiVEFVX3lxTE5IQkhkVkcxVDE4SGJhNUZYX0hScUR3VEtFS0NpNEVaUWY0R1JXUWw4cHFaN1haQXdIRU1TRlJHQzBMNjhsT1VrMlJWeXAtQ2JMQUtwRw?oc=5,3,요금,google:구글뉴스:전기요금,LIFE
+2026-12-17T11:29+09:00,인포맥스,소아암 환아에게 희망을… 한국재정정보원·NH농협은행 따뜻한 나눔 실천,https://news.einfomax.co.kr/news/articleView.html?idxno=4450081,1,암,rss:인포맥스,INS
+2026-12-17T11:28+09:00,연합뉴스 최신,"후라도 동결·디아즈 삭감…프로야구 삼성, 외국인 선수 재계약",https://www.yna.co.kr/view/AKR20261217090400007,1,외국인,rss:연합뉴스 최신,INV
+2026-12-17T11:28+09:00,연합뉴스 최신,"진주시, 생활밀착 아동복지 강화…돌봄 연장·장난감 은행 추가",https://www.yna.co.kr/view/AKR20261217084300052,2,돌봄,rss:연합뉴스 최신,LIFE
+2026-12-17T11:28+09:00,연합뉴스 최신,"트럼프 얼굴 새긴 금화 47개, 경매서 102억원에 팔려",https://www.yna.co.kr/view/AKR20261217082800009,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T11:28+09:00,연합뉴스 최신,'100일의 약속' 내놓은 한준호 행안장관…성과로 신뢰 회복할까,https://www.yna.co.kr/view/AKR20261217078400530,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T11:28+09:00,파이낸셜뉴스 전체,"일선 법관 첫 사의, 광주지법 부장판사[초유의 대법원장 탄핵]",https://www.fnnews.com/news/202612171125268196,2,대법원,rss:파이낸셜뉴스 전체,INS
+2026-12-17T11:27+09:00,연합뉴스 최신,2030 월드컵 6개 개최국 모두 자동 출전…아시아는 8+1장 유지,https://www.yna.co.kr/view/AKR20261217090100007,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T11:27+09:00,연합뉴스 최신,"보은군, 공공임대형 지식산업센터 내년 9월 개관",https://www.yna.co.kr/view/AKR20261217065000064,2,임대,rss:연합뉴스 최신,LIFE
+2026-12-17T11:27+09:00,SBS 사회,"""2040년 전력수요 750TWh 이상이면 원전 비중 최대 50%로"" 권고",https://news.sbs.co.kr/news/endPage.do?news_id=N1008897506&plink=RSSLINK&cooper=RSSREADER,0,,rss:SBS 사회,LIFE
+2026-12-17T11:27+09:00,헤럴드경제,“임대공장 지붕도 태양광…전기요금 10% 절감”,https://news.google.com/rss/articles/CBMiVkFVX3lxTE1MV3pQUEIySnZPWjU3VEFDdzZ1cmtVd2hBVUUtRmdhMjNDdkxUbkY2NmVjUDJ5NnhKUEYxeTM5TTVxZDJneFpzZ1B6NG1IekhrUzhYU1Zn?oc=5,5,요금|임대,google:구글뉴스:전기요금,LIFE
+2026-12-17T11:26+09:00,연합뉴스 최신,중국서 병든 돼지 대량 도축·유통…비판기사 삭제에 불신 확산,https://www.yna.co.kr/view/AKR20261217087000083,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T11:26+09:00,머니투데이,"[오피셜] '더 싸게 붙잡았다' 삼성, 후라도 170만 달러-디아즈 140만 달러에 재계약... 왕조 재건 탄력 받는다",https://www.mt.co.kr/sports/2026/12/17/2026121711064642972,2,달러,rss:머니투데이,INV
+2026-12-17T11:26+09:00,헤럴드경제,12월에만 ‘8678억’ 단기국채에 꽂힌 개미들,https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Fb0lNWkNaTF9oOEZhRS02eVhKMmh4VVV1QmFtblE1cUdNYkZqWm5BVVc3QzA1UzVjd2NhbDNjNWMwaVV4WmxuWkFSZk00bWNyeVVPMGhB?oc=5,2,국채,google:구글뉴스:개인투자자 순매수,INV
+2026-12-17T11:25+09:00,JTBC 사회,사직서엔 '긍지·사기·자부심' 저하…조희대 탄핵안 가결 당일 사표 낸 부장판사,https://news.jtbc.co.kr/article/NB12333439,2,사기,rss:JTBC 사회,LIFE
+2026-12-17T11:25+09:00,PANews,"양자 위기가 없었다면, 이번 비트코인은 하락하지 않았을까?",https://news.google.com/rss/articles/CBMif0FVX3lxTFBmai1fZWszZTV2dmhNOFlYWVJYUDVwVmhIZ1lfSUJRN3BlYXdaY0RXaFlnaXlFNEEyUmpKYzVDSXk1REhDT3U1M2k3a0w2WkZraUxCWnhEeVB6bHl0dlZrdXVCdXJLZkV2UFVfazN1OXlTWmpDay1xTW03NF80ZTQ?oc=5,1,비트코인,google:구글뉴스:비트코인,INV
+2026-12-17T11:24+09:00,연합뉴스 최신,"해수부, 항운노조 채용 절차 전국 전수조사 착수",https://www.yna.co.kr/view/AKR20261217088000051,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T11:24+09:00,뉴시스 금융,법안 지연에 금감원 민생특사경 '선제 정비'…이르면 3월 공식 출범,https://www.newsis.com/view/NISX20261217_0003912998,1,금감원,rss:뉴시스 금융,INS
+2026-12-17T11:23+09:00,연합뉴스 최신,"전남광주 유네스코 지질공원 플랫폼, 7년 만에 시공사 선정",https://www.yna.co.kr/view/AKR20261217088300054,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T11:23+09:00,연합뉴스 최신,'미신고 무인기' 대학원생 선고유예…北에 날린 혐의는 재판 중,https://www.yna.co.kr/view/AKR20261217086600004,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T11:23+09:00,뉴시스 사회,14분 만에 끝난 한준호 취임식…명계남 오고 경찰·소방 불참,https://www.newsis.com/view/NISX20261217_0003912970,0,,rss:뉴시스 사회,LIFE
+2026-12-17T11:23+09:00,뉴시스 금융,해킹에 몸집 키우는 금감원 IT 조직…전문인력 확보는 숙제,https://www.newsis.com/view/NISX20261217_0003912833,1,금감원,rss:뉴시스 금융,INS
+2026-12-17T11:23+09:00,머니투데이,"조희대 대법원장 탄핵심판 대리인 ""파면 외 다른 목적 있나 판단해야""",https://www.mt.co.kr/society/2026/12/17/2026121710390679636,2,대법원,rss:머니투데이,INS
+2026-12-17T11:23+09:00,인포맥스,"日 증시, 美 AI·반도체주 훈풍에 상승 개장",https://news.einfomax.co.kr/news/articleView.html?idxno=4450090,2,증시|반도체,rss:인포맥스,INV
+2026-12-17T11:22+09:00,연합뉴스 최신,"[천안소식] 순천향대천안병원, 크리스마스 오페라 콘서트",https://www.yna.co.kr/view/AKR20261217089200063,1,병원,rss:연합뉴스 최신,LIFE
+2026-12-17T11:22+09:00,연합뉴스 최신,"[가요소식] 김남지, 암 투병 남편 향한 신곡 '당신이 나의 행복'",https://www.yna.co.kr/view/AKR20261217088100005,1,암,rss:연합뉴스 최신,INS
+2026-12-17T11:22+09:00,연합뉴스 최신,"현대백화점 '더현대 하이', 스마트앱어워드 최고 대상 수상",https://www.yna.co.kr/view/AKR20261217037400030,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T11:22+09:00,뉴시스 사회,"'北무인기 침투' 대학원생, '항공법 위반' 추가기소 선고유예",https://www.newsis.com/view/NISX20261217_0003912986,0,,rss:뉴시스 사회,LIFE
+2026-12-17T11:21+09:00,연합뉴스 최신,"韓총리 ""동남권, 서울 버금가는 성장축으로…패키지로 지원""",https://www.yna.co.kr/view/AKR20261217087900001,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T11:21+09:00,연합뉴스 최신,"삼성, 한미정상회담 앞두고 미국 반도체에 130조 추가 투자",https://www.yna.co.kr/view/AKR20261217086000003,1,반도체,rss:연합뉴스 최신,INV
+2026-12-17T11:21+09:00,https://www.standingout.kr/,"[코인 브리핑 12월 17일] 이더리움, 테더에 시총 2위 내줬다",https://news.google.com/rss/articles/CBMia0FVX3lxTFBhYlV3MWdIYlV1QXMwcXpQNXBEcDJhS0lZamU1Sk9YdUtPeFhvTnd0Ni0wbkdRc091VVpET0FjV1hpclkxaWo0SXpPb3pCVmRYWnM3TlFaUlpKYmw4SHE3TWlBdUxzX09FVndr?oc=5,1,이더리움,google:구글뉴스:스테이블코인,INV
+2026-12-17T11:20+09:00,연합뉴스 최신,"신인 가수 코이, 묵직한 딥알앤비 신곡 '블러프'",https://www.yna.co.kr/view/AKR20261217082300005,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T11:20+09:00,연합뉴스 최신,"과기정통부, 해외 인재유치 '브레인 투 코리아' 성과공유회 개최",https://www.yna.co.kr/view/AKR20261217080000017,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T11:20+09:00,뉴스프리존,"전세사기 피해 지원·응급주택 운영… 안양시, 국토부 주거복지 우수 지자체 선정",https://news.google.com/rss/articles/CBMic0FVX3lxTE5DZlJQSTBZWmlySDBDRmJmX2o4MzEybmFCMTJGZmFPd2hrREtFQUFpT2luUWVHN1hMdUpaN3p5OVJlS2dlS0szZ240MEFqbXhoams2bUFnLWlnbVQxWTJkRGlQdklZeEJLdnc3QVZwUG5ockHSAXdBVV95cUxQb2d1NTNqMjNSVWNqNk93bkh6Q0JYWDZJMzNyZm5RZXJPRnRSWWR6SVJJc3ZWMndFNHF3X0hTYVNVS0dneHZjSHVES0VIZTFDcGlwUG1hMDYxQ2I2Qlc4SzhLMEJlY0ZfV1hVdVZEZmo0UDdwbVJCMA?oc=5,7,전세사기|사기|피해|응급,google:구글뉴스:전세사기,LIFE
+2026-12-17T11:20+09:00,KBC광주방송,"'디지털 금'이라더니...올해 반토막 난 비트코인, 3년 만에 최저",https://news.google.com/rss/articles/CBMiYEFVX3lxTE9MTWdMNi0wZW0zUFdCRzlFeF9haUphRVRtcVFCS1V1V1NWd19XVEw1MXFUcHZBUzZWejNfSmJBRk9JellYbEktX2phQU95QmJDdmhON0RKRDhrUHRMcmpUTQ?oc=5,1,비트코인,google:구글뉴스:비트코인,INV
+2026-12-17T11:19+09:00,연합뉴스 최신,"파주시, 인공지능으로 이동 약자 안전한 대피 지원",https://www.yna.co.kr/view/AKR20261217087400060,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T11:19+09:00,연합뉴스 최신,"작년 국내 바이오헬스 수출액, 10%↑ 279억달러…역대 최대",https://www.yna.co.kr/view/AKR20261217087200530,3,달러|수출,rss:연합뉴스 최신,INV
+2026-12-17T11:19+09:00,머니투데이,올해 증시 30일 폐장…새해 첫 거래는 1월4일,https://www.mt.co.kr/stock/2026/12/17/2026121711012786012,1,증시,rss:머니투데이,INV
+2026-12-17T11:19+09:00,의협신문,"민주당 간 부산시의사회 ""건보공단 특사경 저지""",https://www.doctorsnews.co.kr/news/articleView.html?idxno=200619,4,건보|건보공단,rss:의협신문,INS
+2026-12-17T11:19+09:00,조선비즈,"페덱 놓친 삼성, 후라도 170만 달러·디아즈 140만 달러에 잡았다 “또 한 번 우승 위해 노력” [공식발표]",https://biz.chosun.com/sports/baseball/2026/12/17/MQYTANJTMNSDMOJVGJRDOZBUMU/,2,달러,rss:조선비즈,INV
+2026-12-17T11:18+09:00,뉴시스 사회,"""보청기 껴도 말소리 구분 어렵다면…이 훈련을""",https://www.newsis.com/view/NISX20261217_0003912513,0,,rss:뉴시스 사회,LIFE
+2026-12-17T11:18+09:00,머니투데이,경기도 북부·반도체 길 뚫린다…8.8조 규모 23개 도로 국가계획 반영,https://www.mt.co.kr/policy/2026/12/17/2026121710561511533,1,반도체,rss:머니투데이,INV
+2026-12-17T11:18+09:00,머니투데이,"노동장관 ""정년연장, 정부 책임 피하지 않겠다""…임금·복지체계 함께 개편",https://www.mt.co.kr/economy/2026/12/17/2026121709460359284,4,임금|정년,rss:머니투데이,LIFE
+2026-12-17T11:18+09:00,파이낸셜뉴스 전체,"삼성전자, CES 2027서 북미 특화 AI 냉장고·인덕션 공개",https://www.fnnews.com/news/202612171114225115,1,삼성전자,rss:파이낸셜뉴스 전체,INV
+2026-12-17T11:18+09:00,청년의사,"206대 5 뚫은 우주의약 컨소시엄…JW중외제약, AI 신약 맡는다",https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045546,1,신약,rss:청년의사,INS
+2026-12-17T11:18+09:00,SBS 사회,[취재파일] AI로 멸종된다던 '고시촌'에 AI는 대신할 수 없는 것이 있었다,https://news.sbs.co.kr/news/endPage.do?news_id=N1008896455&plink=RSSLINK&cooper=RSSREADER,0,,rss:SBS 사회,LIFE
+2026-12-17T11:18+09:00,블루밍비트,"비트코인, 4만5000달러선 반등…거래소 물량 감소에 매도 압력 완화 기대",https://news.google.com/rss/articles/CBMiUEFVX3lxTE50Zl9nUFZWbnROajB5NDVsb1JoX1NkZ2hYYk03REI3a1ZkeTdrUmstbFUtY3hQWC1FRnVBbElPZ0JiNmQxd3doNHpBOVdLdjAt?oc=5,3,달러|비트코인,google:구글뉴스:비트코인,INV
+2026-12-17T11:18+09:00,네이트 판,"부모님 난방비 최대 70만원, 모르면 12월 31일에 그냥 날아가요",https://news.google.com/rss/articles/CBMiTEFVX3lxTE5ER0xxUE9ncHBlbVpfS0ZiVGNfZDNZY1JaMVpWaTVmeF9lLVpVTjZWaFpEWC12cXEtck1XOGJWb2tmT0htX2djSW14Zm8?oc=5,3,난방비,google:구글뉴스:가스요금 난방비,LIFE
+2026-12-17T11:17+09:00,연합뉴스 마켓,"코스피, 장중 2% 안팎 상승해 5,100대 등락…코스닥 1%대↑",https://www.yna.co.kr/view/AKR20261217086400008,3,코스피|코스닥,rss:연합뉴스 마켓,INV
+2026-12-17T11:17+09:00,뉴시스 정치,"국방부, '대한민국의 미래 국군사관학교' 전자책 발간",https://www.newsis.com/view/NISX20261217_0003912968,0,,rss:뉴시스 정치,LIFE
+2026-12-17T11:17+09:00,제주교통복지신문,근로·자녀장려금 수급 가구 출산휴가 급여 확대,https://news.google.com/rss/articles/CBMiYEFVX3lxTFBqTm1MVndkV01mVkdEVnJHX1h4Q1hCejk4SWZub0VXTjJuSDZLX0NPRDlmSXdSQ1E2clJDUVJOVGRadnM2NGhWMmltdVQ5VTlGdU02SjlVcWx0QUhMaW1sdg?oc=5,2,출산,google:구글뉴스:근로장려금,LIFE
+2026-12-17T11:16+09:00,연합뉴스 최신,"[공연소식] 성남아트센터, 내달 '빈 소년 합창단 신년음악회'",https://www.yna.co.kr/view/AKR20261217081700005,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T11:16+09:00,메디파나,"JW중외제약, 우주 미세중력 환경 활용 AI 신약개발 추진",https://www.medipana.com/news/articleView.html?idxno=424415,1,신약,rss:메디파나,INS
+2026-12-17T11:16+09:00,파이낸셜뉴스 전체,"정부 ""수출·투자 호조에 견조한 성장세... 소비는 다시 주춤""",https://www.fnnews.com/news/202612170932264456,1,수출,rss:파이낸셜뉴스 전체,INV
+2026-12-17T11:15+09:00,연합뉴스 최신,"제천시, 노후 빈집 10채 철거해 주차장·텃밭 등으로 정비",https://www.yna.co.kr/view/AKR20261217086200064,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T11:15+09:00,연합뉴스 최신,국힘 보이콧에 합참의장 후보 인사청문회 차질…오후 재개,https://www.yna.co.kr/view/AKR20261217083800001,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T11:15+09:00,연합뉴스 최신,"서울시 개인회생 지원 청년 96.6%, 절차 유지·변제 완료",https://www.yna.co.kr/view/AKR20261217069400004,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T11:15+09:00,연합뉴스 최신,'서울라이트 DDP 2026 겨울' 개막…새해 카운트다운까지,https://www.yna.co.kr/view/AKR20261217066400004,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T11:15+09:00,연합뉴스 최신,서울 숏폼 공모전 '서울살이 전성시대' 대상…666편 경합,https://www.yna.co.kr/view/AKR20261217064600004,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T11:15+09:00,연합뉴스 최신,서울 골목길 비상소화장치 1천420곳에 주소판…QR로 위치 확인,https://www.yna.co.kr/view/AKR20261217060100004,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T11:15+09:00,연합뉴스 최신,광화문광장이 역사 교실로…'광화문 역사탐험대' 26일 시작,https://www.yna.co.kr/view/AKR20261217052900004,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T11:15+09:00,연합뉴스 최신,"서울시, 청년 50만명에 고성능 AI 1년 무료 지원…예산 266억원",https://www.yna.co.kr/view/AKR20261217051100004,2,무료,rss:연합뉴스 최신,LIFE
+2026-12-17T11:15+09:00,연합뉴스 최신,청록띠 따라가며 편하게 이동…서울지하철 안내표지 성과공유회,https://www.yna.co.kr/view/AKR20261217048100004,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T11:15+09:00,서울파이낸스,"구글, 아동 AI 강제 적용에 10억 달러 벌금···학교·부모 차단권 도입",https://www.seoulfn.com/news/articleView.html?idxno=646068,2,달러,rss:서울파이낸스,INV
+2026-12-17T11:15+09:00,뉴시스 사회,구리서 술 취해 원룸텔 자기 방에 불지른 50대 검거,https://www.newsis.com/view/NISX20261217_0003912992,1,구리,rss:뉴시스 사회,INV
+2026-12-17T11:15+09:00,뉴스1,"中칭화대 연구원, 양자컴 없이 오픈AI로 비트코인 암호 공격법 발견",https://news.google.com/rss/articles/CBMiXkFVX3lxTFBUTlpJaFkxZXM2Mjg2T0N0WVVnZUNTNXJBMG1TYjNJRTVTUXQ1NTdfdzdNbVRxYkNWdWVvRWhUbS11OVd6OEd4dGtRbS14TDFibTVzNDhNMEdDQklMMlE?oc=5,1,비트코인,google:구글뉴스:비트코인,INV
+2026-12-17T11:15+09:00,매일경제,비트코인 급락에 ‘난리 난’ 스트레티지…평가손실이 시총 넘어,https://news.google.com/rss/articles/CBMiVEFVX3lxTE52emhPTFVJQlVNS2g2N0paNTU4M0FmRk96R3hwWUlvLXVvYlcySkRXUDh6cllDSm9CTFVBZm1Gd0F4MnFJRHI0N0JUeUtwVldlWWtrZw?oc=5,2,급락|비트코인,google:구글뉴스:비트코인,INV
+2026-12-17T11:15+09:00,인포맥스,"예측 플랫폼, ""비트코인, 10만달러보다 2만5천달러 먼저 간다""",https://news.einfomax.co.kr/news/articleView.html?idxno=4450088,3,달러|비트코인,rss:인포맥스,INV
+2026-12-17T11:14+09:00,연합뉴스 최신,"킨텍스, 아동·청소년 위한 크리스마스 나눔 실천",https://www.yna.co.kr/view/AKR20261217084700060,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T11:14+09:00,연합뉴스 최신,항공기에 그려진 수많은 별이 하나로…통합 대한항공 새 출발,https://www.yna.co.kr/view/AKR20261217079600003,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T11:14+09:00,연합뉴스 최신,충북도 무형유산된 '옥천 마을 탑제' 24곳서 전래,https://www.yna.co.kr/view/AKR20261216184400064,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T11:14+09:00,뉴시스 국제,[속보] 美 하원 이어 상원도 중국산 자동차 2042년까지 금지 법안 통과,https://www.newsis.com/view/NISX20261217_0003912997,0,,rss:뉴시스 국제,ETC
+2026-12-17T11:14+09:00,뉴시스 정치,[부고]김영호(더불어민주당 국회의원)씨 모친상,https://www.newsis.com/view/NISX20261217_0003912977,0,,rss:뉴시스 정치,LIFE
+2026-12-17T11:14+09:00,뉴시스 사회,"수능 'AI 커닝' 6명, 10년간 국내 대학 못간다…명단 통합 관리(종합)",https://www.newsis.com/view/NISX20261217_0003912938,0,,rss:뉴시스 사회,LIFE
+2026-12-17T11:14+09:00,파이낸셜뉴스 전체,"국힘 도의원·촛불행동, 대법원장 탄핵 놓고 맞불 회견[초유의 대법원장 탄핵]",https://www.fnnews.com/news/202612171105263003,2,대법원,rss:파이낸셜뉴스 전체,INS
+2026-12-17T11:14+09:00,이코노믹리뷰,올해 증시 30일 폐장…내년 1월 4일 오전 10시 개장,https://www.econovill.com/news/articleView.html?idxno=761240,1,증시,rss:이코노믹리뷰,INV
+2026-12-17T11:14+09:00,이코노믹리뷰,고금리 예금에 돈 몰리는 연말…은행권 특판 잇따라 ‘완판’,https://www.econovill.com/news/articleView.html?idxno=761238,2,금리,rss:이코노믹리뷰,INV
+2026-12-17T11:14+09:00,JTBC 사회,"조희대 대리인단 ""탄핵소추 다른 목적 있는지 판단해야""…정청래 ""당 통합 위해 탄핵""",https://news.jtbc.co.kr/article/NB12333435,0,,rss:JTBC 사회,LIFE
+2026-12-17T11:13+09:00,연합뉴스 최신,"GC녹십자그룹, '임직원에 욕설·폭언' 계열사 대표 해임",https://www.yna.co.kr/view/AKR20261217085900017,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T11:13+09:00,연합뉴스 최신,[울산소식] 동구 월봉로 '개구리 주차장' 철거…보도 원상복구,https://www.yna.co.kr/view/AKR20261217085400057,1,구리,rss:연합뉴스 최신,INV
+2026-12-17T11:13+09:00,연합뉴스 최신,"부산시의회, 주유신 영화의전당 대표 후보 '부적격' 의견 채택",https://www.yna.co.kr/view/AKR20261217081800051,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T11:13+09:00,연합뉴스 최신,"한국, 'AI 빌더' 밀집도 세계 12위…아태 AI 창업 부상",https://www.yna.co.kr/view/AKR20261217080400002,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T11:13+09:00,연합뉴스 최신,"국힘 ""정청래 '분위기 일신용 曺탄핵' 고백, 헌정질서 파괴 선언""",https://www.yna.co.kr/view/AKR20261217078300001,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T11:12+09:00,파이낸셜뉴스 국제,美 의원들·트럼프... 그동안 '엔비디아'를 '너비디아'로 잘못 발음,https://www.fnnews.com/news/202612171025082622,1,엔비디아,rss:파이낸셜뉴스 국제,INV
+2026-12-17T11:12+09:00,이데일리,"고려대 구로병원, 우즈베키스탄 사마르칸트 의대병원과 업무협약",https://www.edaily.co.kr/News/Read?newsId=02660086645679504,3,의대|병원,rss:이데일리,LIFE
+2026-12-17T11:12+09:00,조선 경제,수출기업 “내년 美 관세보다 中 경쟁 더 걱정”… 중소기업 40%는 경영 악화 전망,https://www.chosun.com/economy/industry-company/2026/12/17/GVSXGERHZ5BFPIJ6C2MIU5X3NI/,3,수출|관세,rss:조선 경제,INV
+2026-12-17T11:11+09:00,연합뉴스 최신,"동해시, 마을기업 육성 평가 장려상…인센티브 5천만원 확보",https://www.yna.co.kr/view/AKR20261217085500062,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T11:11+09:00,연합뉴스 최신,"홍천 청사초롱마을, 마을공동체 한마당 종합평가 1위",https://www.yna.co.kr/view/AKR20261217085100062,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T11:11+09:00,연합뉴스 최신,"北, 김정일 15주기에 애도 분위기…노동신문 ""김정은 업적 계승""",https://www.yna.co.kr/view/AKR20261217084500504,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T11:11+09:00,연합뉴스 최신,"프랑스 다이닝 '폴', 한국에 재진출…내일 광화문에 개점",https://www.yna.co.kr/view/AKR20261217053300030,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T11:11+09:00,뉴시스 정치,"한 총리 ""동남권, 수도권 버금가는 성장축으로…재정·규제특례·인력 패키지 지원""",https://www.newsis.com/view/NISX20261217_0003912952,0,,rss:뉴시스 정치,LIFE
+2026-12-17T11:11+09:00,뉴시스 사회,"서강대 연구팀, 상장사 지속가능경영보고서 분석해 우수논문상 영예",https://www.newsis.com/view/NISX20261217_0003912913,0,,rss:뉴시스 사회,LIFE
+2026-12-17T11:11+09:00,경향 경제,"[속보] 원전 공론화위, 2040년 원전 비중 30~50% 권고…사실상 원전 확대에 무게",https://www.khan.co.kr/article/202612171111001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news,0,,rss:경향 경제,ETC
+2026-12-17T11:11+09:00,산경투데이,비트코인 올해 반토막…‘디지털 금’에서 고위험 자산으로 추락,https://news.google.com/rss/articles/CBMicEFVX3lxTE5JalNLSHJOVXZ4eHBQQW45R0tyRVJZSjJzajB6a1UwdXNRTWpRbFJ4cVFjTmVhNldVVk93VnJSR2JWYTR6aFZiSmU1VkpUZmJrcm5XNXJWOXB6Z1ZDSk5naHlNalFMdWoxWVBNYzFWNi3SAXRBVV95cUxQSDd3TzRwbWpBTVZsWVBra0pjNTFwUUV6S0V1dlRjNmp0RnRVMXUwTV9JbWJCVVRUR19XMTZVZnpOMGN4LU9iWm9UQlB0NG8yS09wRDB6YVJOVHdCTnhodE9sbkdFR25BUVNtUGNudnhpVlBIcQ?oc=5,1,비트코인,google:구글뉴스:비트코인,INV
+2026-12-17T11:10+09:00,연합뉴스 경제,"[속보] GC녹십자그룹, '임직원에 욕설·폭언' 계열사 대표 해임",https://www.yna.co.kr/view/AKR20261217085300017,0,,rss:연합뉴스 경제,ETC
+2026-12-17T11:10+09:00,연합뉴스 최신,20년 넘게 이웃 도운 울산 '사랑의 군고구마' 올해도 판매,https://www.yna.co.kr/view/AKR20261217082600057,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T11:10+09:00,연합뉴스 사회,"""해저케이블 고의 절단 사고 위장하면 처벌 못해…법 보완 필요""",https://www.yna.co.kr/view/AKR20261217081500051,0,,rss:연합뉴스 사회,LIFE
+2026-12-17T11:10+09:00,연합뉴스 사회,"[경제스냅] NH농협금융, 서울지방보훈청과 '보훈가정 쌀 꾸러미 나눔'",https://www.yna.co.kr/view/AKR20261217079500002,0,,rss:연합뉴스 사회,LIFE
+2026-12-17T11:10+09:00,연합뉴스 최신,광주 공군 탄약고에 막힌 두 도로…완전 개통 차질,https://www.yna.co.kr/view/AKR20261217078800054,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T11:10+09:00,연합뉴스 문화,"인천시·천주교 인천교구, 내년 세계청년대회 성공 개최 '맞손'",https://www.yna.co.kr/view/AKR20261217069100065,0,,rss:연합뉴스 문화,LIFE
+2026-12-17T11:10+09:00,뉴시스 경제,"국토부, '청담동 아파트 배달 갈등' 플랫폼 업계 의견 듣는다",https://www.newsis.com/view/NISX20261217_0003912969,1,아파트,rss:뉴시스 경제,INV
+2026-12-17T11:10+09:00,경향 사회,"조희대 탄핵 후 첫 대법관 정기회의 열려…천대엽 권한대행, 권한행사 어디까지",https://www.khan.co.kr/article/202612171110011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news,0,,rss:경향 사회,LIFE
+2026-12-17T11:10+09:00,JTBC 사회,"박상용, 면직 첫날 조작기소 특검법 '헌법소원'...""공정 재판 받을 권리·평등권 위반""",https://news.jtbc.co.kr/article/NB12333434,0,,rss:JTBC 사회,LIFE
+2026-12-17T11:10+09:00,맘스커리어,"서울청년센터 영등포, 청년 위한 ‘연말정산 완전정복’ 특강 진행",https://news.google.com/rss/articles/CBMibkFVX3lxTE1sZ19vOHJrMTVPb1RrdkxKR2dpbndQaEk0WXBtQmV6di1vb3lSNUo0RzhHOWJldllLeVozN1Y2X3J3Zmo0Z3QwT3Ixc0pXaHA4M2N4dmpBTlRxWVNRYmhiODZPNVJtbUR1V2QwYnZ3?oc=5,3,연말정산,google:구글뉴스:연말정산,LIFE
+2026-12-17T11:09+09:00,연합뉴스 문화,"낡은 상수시설의 변신…동해시, 30억원 투입해 문화공간 조성",https://www.yna.co.kr/view/AKR20261217084800062,0,,rss:연합뉴스 문화,LIFE
+2026-12-17T11:09+09:00,연합뉴스 사회,제주 응급환자 이송에 헬기 4종 공조…협약 2년 연장,https://www.yna.co.kr/view/AKR20261217084200056,1,응급,rss:연합뉴스 사회,LIFE
+2026-12-17T11:09+09:00,연합뉴스 사회,"'총선 앞 정당 홍보신문 배포' 전광훈 집유…""통상적 방식 벗어나""",https://www.yna.co.kr/view/AKR20261217082900004,0,,rss:연합뉴스 사회,LIFE
+2026-12-17T11:09+09:00,이데일리,"“AI 활용한 불완전판매 막아야”…금감원, 은행권 내부통제 강화 주문",https://www.edaily.co.kr/News/Read?newsId=02656806645679504,1,금감원,rss:이데일리,INS
+2026-12-17T11:09+09:00,덴탈투데이,보건산업진흥원의 빗나간 수출 전망,https://news.google.com/rss/articles/CBMiZ0FVX3lxTE94amRSQ09QVENScng0dExMdy0tTTUyRXRHUEJqT2Zrd2RhcTJjQVBRQVhMdm1LaS1iVm54dHBXWWhQX1lKSUdxd1p0a1RtbXJzR3k0QWZRSzZac1VhbnhuU0FUcTVBZ3M?oc=5,1,수출,google:구글뉴스:수출 증가율,INV
+2026-12-17T11:09+09:00,인포맥스,10년 국채선물 반빅 하락…증시 강세·美 금리 참고,https://news.einfomax.co.kr/news/articleView.html?idxno=4450084,5,증시|국채|금리,rss:인포맥스,INV
+2026-12-17T11:08+09:00,연합뉴스 사회,"삼척시, 청년 일 경험 우수 지자체 선정…특교세 6천만원 확보",https://www.yna.co.kr/view/AKR20261217083700062,0,,rss:연합뉴스 사회,LIFE
+2026-12-17T11:08+09:00,연합뉴스 사회,"제주올레, 6년간 폐플라스틱 재활용 '모작벤치' 65개 설치",https://www.yna.co.kr/view/AKR20261217082400056,0,,rss:연합뉴스 사회,LIFE
+2026-12-17T11:08+09:00,아시아경제,대규모 해고 없어도 일자리 줄어…은밀한 AI發 고용충격,https://view.asiae.co.kr/article/2026121709273218052,3,일자리|고용,rss:아시아경제,LIFE
+2026-12-17T11:08+09:00,이데일리 증권,"제이엘케이, 일주일 새 주가 33% 급락…김동민 대표, 1억 장내매수",http://www.edaily.co.kr/news/newspath.asp?newsid=02650246645679504,2,주가|급락,rss:이데일리 증권,INV
+2026-12-17T11:07+09:00,연합뉴스 문화,유네스코 세계유산 '매사냥' 19일 전북 진안서 시연회,https://www.yna.co.kr/view/AKR20261217083600055,0,,rss:연합뉴스 문화,LIFE
+2026-12-17T11:07+09:00,연합뉴스 사회,"삼척시, 내년 농정시책 75개 사업 추진…농가 경영 부담 완화",https://www.yna.co.kr/view/AKR20261217082700062,0,,rss:연합뉴스 사회,LIFE
+2026-12-17T11:07+09:00,연합뉴스 문화,"이하늘·정재용, 듀오 'DOC'로 새 출발…싱글 '보일러' 발표",https://www.yna.co.kr/view/AKR20261217079000005,0,,rss:연합뉴스 문화,LIFE
+2026-12-17T11:07+09:00,보험매일,올해도 잇따른 보험 관련 입법…규율·보험사기 대응 방점,http://www.fins.co.kr/news/articleView.html?idxno=111014,4,보험사기|보험|보험사,rss:보험매일,INS
+2026-12-17T11:06+09:00,연합뉴스 사회,노원구 기원서 지인 살해한 60대 1심서 징역 17년,https://www.yna.co.kr/view/AKR20261217080900004,0,,rss:연합뉴스 사회,LIFE
+2026-12-17T11:06+09:00,연합뉴스 정치,"[율곡로] ""약자 수난사는 그만""…폴란드의 각성",https://www.yna.co.kr/view/AKR20261217080700546,0,,rss:연합뉴스 정치,LIFE
+2026-12-17T11:06+09:00,연합뉴스 국제,"""외국인 관광객 줄어드는데""…태국, 입국세 1만8천원 부과 방침",https://www.yna.co.kr/view/AKR20261217080300104,1,외국인,rss:연합뉴스 국제,INV
+2026-12-17T11:06+09:00,아시아경제,"손경식 회장 ""정년 한번 정하면 되돌리기 어려워…청년 고용 상황 엄중""",https://view.asiae.co.kr/article/2026121708264240057,3,고용|정년,rss:아시아경제,LIFE
+2026-12-17T11:06+09:00,한국NGO신문,인천공항 ‘부품지원단지’ 자유무역지역 운영 개시…엔진·부품 관세 부담 없어져,https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Zb25ENDE0akdQTVB3MEV4U3hBYldSTFl5TlJIZzE4ZWxuQThPQ1hUQ1JOdWxpRS03LTRlME0ySjZxX3kzTUc2S1ktZk9VNTFOZVN1Y3lWZWZlbm1xMnNucmQ0a3lfckxu?oc=5,2,관세,google:구글뉴스:무역 관세,INV
+2026-12-17T11:06+09:00,이투데이,"일본은행, 37년 만에 연간 최다 금리 인상 눈앞⋯내년도 긴축 지속 전망",https://news.google.com/rss/articles/CBMiVEFVX3lxTFBiYmo5Z2JDSDV2WGNnNmY5SnduMlpSb0V4SUxfTlFmNFQ4Uk4tN2RCa3NsNFpudkJINWkwVHNXRDFNOE5ZenFKZTgwU01hX2NwYjRpQg?oc=5,2,금리,google:구글뉴스:일본 금리 인상,INV
+2026-12-17T11:05+09:00,연합뉴스 사회,"""수사 피의자와 골프 의혹 경찰관…철저히 수사하라""",https://www.yna.co.kr/view/AKR20261217081300055,0,,rss:연합뉴스 사회,LIFE
+2026-12-17T11:05+09:00,연합뉴스 정치,"개혁신당, 내주 헌재 앞 '릴레이 1인 시위…국힘에 ""연대 의사""",https://www.yna.co.kr/view/AKR20261217076400001,0,,rss:연합뉴스 정치,LIFE
 2026-12-17T11:05+09:00,서울경제 경제,"경총 손경식 회장, “정년연장 앞서 고령자·청년 함께 고용할 여건 갖춰야”",https://www.sedaily.com/article/20127858,3,고용|정년,rss:서울경제 경제,LIFE
 2026-12-17T11:05+09:00,노컷뉴스 경제,美 반도체 강세에 코스피 1~2%대 상승중…삼전닉스도 강세,https://www.nocutnews.co.kr/news/6623240,3,코스피|반도체,rss:노컷뉴스 경제,INV
+2026-12-17T11:05+09:00,보험저널,"DB생명, 생명보험사 최초 금융소비자보호 실태평가 2회 연속 종합등급 ‘ 양호 ’ 달성",https://www.insjournal.co.kr/news/articleView.html?idxno=34522,3,보험|생명보험|보험사,rss:보험저널,INS
 2026-12-17T11:05+09:00,한겨레 사회,"박상용, ’조작기소 특검법’ 헌법소원 청구…“이 대통령 위해 죽은 수사권도 살려내”",https://www.hani.co.kr/arti/society/society_general/1292408.html,0,,rss:한겨레 사회,LIFE
 2026-12-17T11:05+09:00,한겨레 사회,"‘조희대 대리인’ 이종석 “탄핵, 파면 아닌 다른 목적 있었나 중점 검토”",https://www.hani.co.kr/arti/society/society_general/1292404.html,0,,rss:한겨레 사회,LIFE
 2026-12-17T11:05+09:00,한겨레 사회,"수능서 스마트기기로 커닝한 6명, 10년간 응시 제한",https://www.hani.co.kr/arti/society/schooling/1292397.html,0,,rss:한겨레 사회,LIFE
@@ -11,6 +319,8 @@
 2026-12-17T11:05+09:00,한겨레 정치,"박지원, 3600만뷰 ‘이삭 알바’ 깎아내린 김어준에 “옳지 않아”",https://www.hani.co.kr/arti/politics/politics_general/1292388.html,0,,rss:한겨레 정치,LIFE
 2026-12-17T11:05+09:00,한겨레 정치,"권익위 “한준호, 경찰·중수청 보고 안 받으면 직무회피 의무 없어”",https://www.hani.co.kr/arti/politics/assembly/1292409.html,0,,rss:한겨레 정치,LIFE
 2026-12-17T11:05+09:00,한겨레 경제,"CU, 올해 외국인 결제 약 4000만건…매출 50.3% 증가",https://www.hani.co.kr/arti/economy/consumer/1292412.html,1,외국인,rss:한겨레 경제,INV
+2026-12-17T11:05+09:00,이코노믹리뷰,"배당 족쇄 풀리나?…보험주, 해약환급금준비금 완화에 재평가 기대",https://www.econovill.com/news/articleView.html?idxno=761243,3,환급,rss:이코노믹리뷰,LIFE
+2026-12-17T11:04+09:00,연합뉴스 사회,"""선 넘었다고 생각 안해""…한은 부서장들도 지방 이전 반발(종합)",https://www.yna.co.kr/view/AKR20261217068951002,0,,rss:연합뉴스 사회,LIFE
 2026-12-17T11:04+09:00,뉴시스 정치,"임웅순 신임 외교장관, 임명 직후 한미정상회담 참석차 오후 방미(종합)",https://www.newsis.com/view/NISX20261217_0003912953,0,,rss:뉴시스 정치,LIFE
 2026-12-17T11:04+09:00,머니투데이,"구리시, 올해 특별교부세 55억 확보…역대 최대 규모",https://www.mt.co.kr/policy/2026/12/17/2026121710401983134,1,구리,rss:머니투데이,INV
 2026-12-17T11:03+09:00,연합뉴스 전국,"화천군, 비상임 정책특보 5명 위촉…행정 전문성 강화",https://www.yna.co.kr/view/AKR20261217081600062,0,,rss:연합뉴스 전국,LIFE
@@ -20,6 +330,7 @@
 2026-12-17T11:02+09:00,연합뉴스 마켓,모기지 금리 7.2%…美주택건설 심리 14년만의 최저,https://www.yna.co.kr/view/AKR20261217079100009,2,금리,rss:연합뉴스 마켓,INV
 2026-12-17T11:02+09:00,연합뉴스 최신,"방글라, 하시나 귀국 앞두고 비상…""최고 수준 경계태세""",https://www.yna.co.kr/view/AKR20261217078700009,0,,rss:연합뉴스 최신,LIFE
 2026-12-17T11:02+09:00,뉴시스 사회,"공소청, '필로폰 투약 후 강도살인' 50대 무기징역 구형",https://www.newsis.com/view/NISX20261217_0003912946,0,,rss:뉴시스 사회,LIFE
+2026-12-17T11:02+09:00,한국공공정책신문,"정부 ""소비 다소 주춤""… 수출은 두 배로 늘었는데 지갑은 닫혔다",https://news.google.com/rss/articles/CBMiQ0FVX3lxTE8wcEY0dGFHRUxEN1U3OTZ1ejRDd3g0VHhCVUxUOVFuaEwzSkJSV091aF9DMUhET19PZWpiRkViNk1mblk?oc=5,1,수출,google:구글뉴스:물가 장바구니,INV
 2026-12-17T11:01+09:00,연합뉴스 최신,'제천 시티패스' 지역관광 경진대회서 대상…특별교부세 10억원,https://www.yna.co.kr/view/AKR20261217080500064,0,,rss:연합뉴스 최신,LIFE
 2026-12-17T11:01+09:00,연합뉴스 최신,여자배구 보수 총액 30억→27억원…프로·아마 슈퍼리그 신설,https://www.yna.co.kr/view/AKR20261217080100007,1,보수,rss:연합뉴스 최신,INV
 2026-12-17T11:01+09:00,연합뉴스 최신,"전남광주시·시군구, 부단체장 인사교류 협약…자체 임용권 보장",https://www.yna.co.kr/view/AKR20261217077100054,0,,rss:연합뉴스 최신,LIFE
@@ -30,6 +341,8 @@
 2026-12-17T11:01+09:00,파이낸셜뉴스 증권,주주환원 족쇄 풀리나…현대해상 등 보험주 '들썩'[종목NOW],https://www.fnnews.com/news/202612171057053303,1,보험,rss:파이낸셜뉴스 증권,INS
 2026-12-17T11:01+09:00,JTBC 사회,술 취해 다투다 엘베로 밀어 7개층 밑으로 추락시켰다…30대 의식불명,https://news.jtbc.co.kr/article/NB12333430,0,,rss:JTBC 사회,LIFE
 2026-12-17T11:01+09:00,한국경제,똑같은 S&P500 담았는데…수익률 12%P 차이,https://news.google.com/rss/articles/CBMiWkFVX3lxTE9CYUJfOTdDQklDOTFtdWtrVVpYLVlMNkhMNXdXS1FZQlRFQWVhbTlsRm8yY0tfMEpvdEZIbFdCa2cyLVNRUWRDN1FSN2o0aWxvemhkODVmWUhjdw?oc=5,2,S&P,google:구글뉴스:S&P500,INV
+2026-12-17T11:01+09:00,중앙일보,"美, 한국 관세 25% 가능성 열어두자…산업장관 “기존 15% 합의 지켜야”",https://news.google.com/rss/articles/CBMiVkFVX3lxTE1PZEF0cjB3cHBvY2hMUWxBLVV3dXJIVE5zbTdkN0ZJRTgxTmhhZW9aclVwSDFndTV0Z0tnTFhNZEJWcjRycFplVGVLVGQ4TVR3UmtKenlR?oc=5,2,관세,google:구글뉴스:무역 관세,INV
+2026-12-17T11:01+09:00,경제타임스,"[분석]""삼성전자 53만원 간다""…상승여력 204% 근거",https://news.google.com/rss/articles/CBMiU0FVX3lxTE8tVkpOMnY4VzNSUjR5VV9MTGlFeGdZa2pOZHBCaHBGWnAzZjhCU19TemJRY0NFbW5KcC1uQ2JMTDJkTW5wRU1ENl9SMkRMcEI2X0tR?oc=5,1,삼성전자,google:구글뉴스:목표주가 증권사,INV
 2026-12-17T11:00+09:00,연합뉴스 최신,"한세모빌리티, 미국 자회사 주식 330억원에 추가취득",https://www.yna.co.kr/view/AKR20261217080600008,0,,rss:연합뉴스 최신,LIFE
 2026-12-17T11:00+09:00,연합뉴스 최신,"""광주 전투기 서산 배치 결사반대""…트랙터 100여대 거리 행진",https://www.yna.co.kr/view/AKR20261217078500063,0,,rss:연합뉴스 최신,LIFE
 2026-12-17T11:00+09:00,연합뉴스 최신,"강화군 초지대교 병목현상 개선…""교통신호체계 개선""",https://www.yna.co.kr/view/AKR20261217077700065,0,,rss:연합뉴스 최신,LIFE
@@ -60,8 +373,11 @@
 2026-12-17T11:00+09:00,파이낸셜뉴스 전체,수도권 집 맡기고 지방 이주하면…'안심신탁' 수익·주택연금 함께 받는다,https://www.fnnews.com/news/202612170852042250,5,연금|주택연금,rss:파이낸셜뉴스 전체,INS
 2026-12-17T11:00+09:00,파이낸셜뉴스 전체,"수출기업 43% ""내년 경영환경 올해와 비슷""…리스크 1순위는 美 관세 아닌 中 경쟁",https://www.fnnews.com/news/202612170850545376,3,수출|관세,rss:파이낸셜뉴스 전체,INV
 2026-12-17T11:00+09:00,이데일리,"여자 프배구, 선수 정원 1명 늘리고 보수 한도 3억원 줄인다",https://www.edaily.co.kr/News/Read?newsId=02627286645679504,1,보수,rss:이데일리,INV
+2026-12-17T11:00+09:00,이데일리,"여자 프로배구, 선수 정원 1명 늘리고 보수 한도 3억원 줄인다",https://www.edaily.co.kr/News/Read?newsId=02627286645679504,1,보수,rss:이데일리,INV
 2026-12-17T11:00+09:00,이데일리,수도권 집 세놓고 지방 가면…주택연금에 임대수익까지 받는다,https://www.edaily.co.kr/News/Read?newsId=02614166645679504,5,연금|주택연금,rss:이데일리,INS
 2026-12-17T11:00+09:00,이데일리,수출기업 43% “내년 경영환경 올해와 비슷”…中 경쟁·환율 변수,https://www.edaily.co.kr/News/Read?newsId=02607606645679504,3,환율|수출,rss:이데일리,INV
+2026-12-17T11:00+09:00,조선 경제,"서울 전세금 정부에 맡기고 지방 가면, 주택연금에 월세까지...안심신탁 본격화",https://www.chosun.com/economy/real_estate/2026/12/17/XGHZA7TVKJHYFPDQCAYB2F42OI/,5,연금|주택연금,rss:조선 경제,INS
+2026-12-17T11:00+09:00,조선 경제,자동차 수출액 2.8% 감소했지만…전기차 수출은 47.5% 급증,https://www.chosun.com/economy/industry-company/2026/12/17/4OGA4LYDFNFWBOFFYJXZROH5GQ/,1,수출,rss:조선 경제,INV
 2026-12-17T11:00+09:00,아시아경제,"경기도, 용인 반도체·북부 접경지 도로 23곳 뚫린다…8.8조 국가계획 반영",https://view.asiae.co.kr/article/2026121711005853224,1,반도체,rss:아시아경제,INV
 2026-12-17T11:00+09:00,아시아경제,"[사설]중국엔 수출 확대, 한국엔 규제 강화…美의 이중잣대",https://view.asiae.co.kr/article/2026121710164574864,1,수출,rss:아시아경제,INV
 2026-12-17T11:00+09:00,아시아경제,"[사설]금융위는 세종, 금감원은 서울…한은 이전은 또 뭔가",https://view.asiae.co.kr/article/2026121709505963780,1,금감원,rss:아시아경제,INS
@@ -70,7 +386,9 @@
 2026-12-17T11:00+09:00,이투데이,수도권 집 임대해도 주택연금 받는다⋯지방 이주 유도,https://news.google.com/rss/articles/CBMidEFVX3lxTE1fanRFTzB5eDUxeTY2cVRzZmFudXQ5azdFekphb1l4UFAzZzgxZkw0Z25BbmctQnU5YnAzZFdjTmhaT1NlNWpwblFDdHRUVWZXeXZhZGlERG05MUZkUlFUOWNVaXd1YjlTMjRCTFdDQU9XMklJ?oc=5,5,연금|주택연금,google:구글뉴스:주택연금,INS
 2026-12-17T11:00+09:00,인사이드비나,"베트남, ‘무역장벽’ 뚫고 수산물 수출 125억 달러 전망 전년比 11%↑…역대 최대",https://news.google.com/rss/articles/CBMibEFVX3lxTE9nakcwUnA1OU5tbU53S0pNZUMyb01sS3d2SF9MTkxSanVTSnJJQTMwSUFtNDZfUGZEd1NXSjhzbGdNdzRGXzkzc1NIYW1vVjZHTDRhV1Fyd2FfNFJTNjRwdjYxb3JvM2gtSWlONQ?oc=5,3,달러|수출,google:구글뉴스:무역 관세,INV
 2026-12-17T11:00+09:00,매일일보,"수출기업 ""내년 경영 올해와 비슷…中 경쟁 심화, 美 관세보다 우려""",https://news.google.com/rss/articles/CBMiZEFVX3lxTE94S0JOYkNJZ0VuNl9qeWlSQlJJdW1qTFRmNGgzZXVrTVA2QmtvcGxTcXQtejdYUFduVU9qa3B1SldPczE1Ty1sbkxUVEREbzUzSEh0MTdCRUZKMVBubFNiWklEUkk?oc=5,3,수출|관세,google:구글뉴스:무역 관세,INV
+2026-12-17T11:00+09:00,뉴시스,"수출기업 내년 키워드 '호시우보'…""美 관세보다 中 경쟁 더 걱정""",https://news.google.com/rss/articles/CBMiYEFVX3lxTE9UVjVmN1lGazBDajN4dHU2ZmQ4WmhYeWMwbmFXUHo3bUVTOVhWQzdSNnBKWTV5WDhFcklLSTBBNmw5WHAxUkFWQmdSQWp6MFg2NUNzeFUzMHl1S0hvS2JnZ9IBeEFVX3lxTFAxVm9PeEd2QmdLNG44Um1UbTJHdGRrYWlGXzJ6aXJUWnpNRm9ScmgwSkxrSmV1M3dhU1JicDdOaWhMbmlBRkxkNVZobHhNb2JqM2xEY2k3b3pyREJFYnkyS1BVREV5T2xwZ09LQm9QUFRsV2g4a3ozTA?oc=5,3,수출|관세,google:구글뉴스:무역 관세,INV
 2026-12-17T11:00+09:00,뉴스핌,주택연금-전월세 안심신탁 연계사업 착수…수도권 월 평균 460만원 수령 예상,https://news.google.com/rss/articles/CBMiXEFVX3lxTFB0UUhYOXYtNTRFQ010LUVBWUpMTUFQYUpqb3VaZ284MVFieEwwb3FOWlB5Ry1Fbzg2VFlWSm5PVGo3NnBsdDMyYXFVcEpWb2xxRVFFT0F3Smg2YXNU?oc=5,5,연금|주택연금,google:구글뉴스:주택연금,INS
+2026-12-17T11:00+09:00,뉴스핌,"수출은 '껑충' 소비는 '주춤'…정부 ""견조한 성장세에도 민생 부담""",https://news.google.com/rss/articles/CBMiXEFVX3lxTE5fRXNqT21KNTZLZ2V0R1ppMURSbkR6Z2ZXdHpWbkhCeEJYVG1XWjNsQlpiWmhXZW5tLXZENTZvMTYyckw1MkFNU1hDeXQ4cFVhd19LMkNYbVBSdk91?oc=5,1,수출,google:구글뉴스:수출 증가율,INV
 2026-12-17T11:00+09:00,뉴스핌,"수출기업 ""美 관세보다 中 기술 추격 더 위협""",https://news.google.com/rss/articles/CBMiXEFVX3lxTE5SeXlzQURnYmg2Z0xTQUVrY1hQUVN3TEJVek1LVmxpZDA4MllIU3BlRGd6dXdvc0NtbXAzeW9XTE1lTXlPdkNBS0hzVmRpc0t1ZGlPZDZMNC1DSzFm?oc=5,3,수출|관세,google:구글뉴스:무역 관세,INV
 2026-12-17T11:00+09:00,한국경제,주택연금·안심신탁 동시가입 허용…월 463만원 '따박따박',https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXSVBGOHJ0R1lIUV94cV95TElRMHVxQVR3c0lNcWNlaks2emRUT0VoMUtzdVpBa0ZYNm1fRGE5el95SmdSb3czY2JOMm5vZlB1UXV0YVJIa2lKdw?oc=5,5,연금|주택연금,google:구글뉴스:주택연금,INS
 2026-12-17T11:00+09:00,아주경제,"美 관세 환급 사각지대 없앤다…코트라·국회, 中企 지원 강화",https://news.google.com/rss/articles/CBMiWkFVX3lxTE5kUENxdFhoc1N5Y2hUZDdMREUzdUpoaVVrbzdiaVpjeDBfMWpkLTcxX1ZBOXM2bENHVjlRbi02RkVpdUN0eTJiWmdaRzJGVHQ5V012TXh4VnFxQdIBWEFVX3lxTE1uWm5BUFBPbU9tYzVFdE93ZDlJN2xxYU5hbnR3czBUQjhDbHEtMXNCY0VoS2lDNGJfdlNWV25yeUs0LS1WYmpKaUFUQjBwQmJVMEZaVXZCRm0?oc=5,3,환급,google:구글뉴스:무역 관세,LIFE
@@ -78,6 +396,7 @@
 2026-12-17T11:00+09:00,이투데이,"수출기업, 내년 경영 기조는 ‘호시우보’…美 관세보다 中 경쟁 우려",https://news.google.com/rss/articles/CBMiVEFVX3lxTFBDV3hDVDBDclItVHhnWmZxUXpiYkR5TUg4Yk1BX25ibHgtRHZuY0hSeHZuV09tUHhWVWpDMXpzY256OTVUVGswcFEybjV1RnhteDVZbw?oc=5,3,수출|관세,google:구글뉴스:무역 관세,INV
 2026-12-17T11:00+09:00,데일리안,美 관세보다 中 경쟁이 더 걱정…수출 중소기업 40% “내년 더 어렵다”,https://news.google.com/rss/articles/CBMiU0FVX3lxTE9MQ01IRUhpanVmZ2tqdkw4bGVzMmNWSXFoTnU1X3VRdjFrelNFRzlXU2k1TmZzd01rYWtBMVpyZ1JRei1IbGNaY0ZHWWRMNE9kNnhn?oc=5,3,수출|관세,google:구글뉴스:무역 관세,INV
 2026-12-17T11:00+09:00,SBS Biz,8억 아파트 맡기고 지방가면 매달 463만원 통장에 꽂힌다,https://news.google.com/rss/articles/CBMiU0FVX3lxTE8wT1BQYmhGUHZkRUlBb1FNU1IxU1k0MkZrSDluSjFIUXFjS3ZYbWpPekFRcGlzYVJ0UjR2Smh1YVJzSEpJczNVRFE4eHhWeWRJNV9J0gFYQVVfeXFMTlhEeHZJSzduT1hnN1h3REdaMFJrNXFDcUdzZ3M5alU3UVlQNVNUeUEyMkU1dzB1R29lWVdRNUJMUFJ2MWUyYjRtaHA5VWdGZDA4aUFCYXNrZg?oc=5,1,아파트,google:구글뉴스:주택연금,INV
+2026-12-17T11:00+09:00,재경일보,대전 보이스피싱 피해액 47% 줄고 발생 건수는 절반 감소,https://news.google.com/rss/articles/CBMiS0FVX3lxTE52WGx1ZXlQd2NuVXFZRG5BLUhRZTdWcU0zdFVGTTBoSkZma0ZQdFRnTFhPWjRiZmdDdlRFOTJlbUlLTS0zSmdNYzduWQ?oc=5,4,보이스피싱|피해,google:구글뉴스:보이스피싱 피해,LIFE
 2026-12-17T11:00+09:00,인포맥스,11월 자동차 수출 2.8% 감소…물류 차질 등 영향,https://news.einfomax.co.kr/news/articleView.html?idxno=4450078,1,수출,rss:인포맥스,INV
 2026-12-17T11:00+09:00,조선비즈,연금 유지하며 월세 수익까지… ‘안심신탁-주택연금’ 연계 시행,https://biz.chosun.com/real_estate/real_estate_general/2026/12/17/575L5BYJTRH6HC766L3D5GUNAA/,5,연금|주택연금,rss:조선비즈,INS
 2026-12-17T10:59+09:00,서울경제 부동산,입주 물량 감소에…10명 중 7명 “내년에도 월세 오를 것”,https://www.sedaily.com/article/20127848,3,월세,rss:서울경제 부동산,LIFE
@@ -125,6 +444,7 @@
 2026-12-17T10:51+09:00,SBS 정치,"한준호 취임식…""국민 일상 속 시급한 과제 100일 내 해결""",https://news.sbs.co.kr/news/endPage.do?news_id=N1008897275&plink=RSSLINK&cooper=RSSREADER,0,,rss:SBS 정치,LIFE
 2026-12-17T10:51+09:00,SBS 사회,"조희대 탄핵심판 논의 본격화…헌재, 첫 전원재판부 평의 돌입",https://news.sbs.co.kr/news/endPage.do?news_id=N1008897242&plink=RSSLINK&cooper=RSSREADER,0,,rss:SBS 사회,LIFE
 2026-12-17T10:51+09:00,SBS 사회,4층에서 지하 3층까지 추락…술집서 시비 붙어 몸싸움하다,https://news.sbs.co.kr/news/endPage.do?news_id=N1008897223&plink=RSSLINK&cooper=RSSREADER,0,,rss:SBS 사회,LIFE
+2026-12-17T10:51+09:00,센머니,서울 아파트 월세 상승률 9.61%…매매가격 추월에 주거비 부담 가중,https://news.google.com/rss/articles/CBMibEFVX3lxTE03TjM1RTBvWW1ESDlqNVBPczVwR0tBanlqWFZJZGMwTENKV2I2c3lxWUhzd2t3cUwtYmNQd2RrN0VDU2ZRalp0V3RadVJjQ3NxQnVVNW5CVXpIbExpRTY2blpuUUtHT0cxaVdadg?oc=5,5,월세|가격,google:구글뉴스:아파트 거래,LIFE
 2026-12-17T10:50+09:00,연합뉴스 최신,속초시립박물관 캐릭터 이모티콘 무료 배포…'모리·노리·어리',https://www.yna.co.kr/view/AKR20261217076100062,2,무료,rss:연합뉴스 최신,LIFE
 2026-12-17T10:50+09:00,연합뉴스 최신,"'선거법 위반' 영종구청장 첫 재판…""허위사실 공표 의사 없어""",https://www.yna.co.kr/view/AKR20261217075500065,0,,rss:연합뉴스 최신,LIFE
 2026-12-17T10:50+09:00,연합뉴스 최신,"中왕이 ""미중, 새로운 협력 공감대…투키디데스 함정 극복 가능""",https://www.yna.co.kr/view/AKR20261217074300089,0,,rss:연합뉴스 최신,LIFE
@@ -153,6 +473,7 @@
 2026-12-17T10:46+09:00,MBC 뉴스,"한은 지방 이전 갈등 격화‥노조, 파업 찬반 투표 추진 - MBC 뉴스",https://news.google.com/rss/articles/CBMidkFVX3lxTE80aVFYMFZkQldNMm5zZGlhckxVNWZrc2oxSzRhX3JoSVhSV1lOaWQya08tVnF2V1BsQkl2NmQxRk5oaU1SNnhPZmtVM0RmaUdDNzhGV1FHT3Q4dXA1OGxQYktxWk14ZW1taTlwSklrSnZvMDQ4N1HSAXZBVV95cUxQb0x1ZllpY19OTkZYbVhiMkw3Zy1oY1ZEZWZkTGRrcjB3dXF1OHd6OTQ0UHh6WGNPdHdtc2ZaM1FHQjFXbW5CNnBnMl9JeTl3Z19lWTU3bkFyeE83UUJlUDBnLXdocTV6Vm5fVmItTWNrNDRCV2xB?oc=5,0,,rss:구글뉴스 주요,LIFE
 2026-12-17T10:46+09:00,AI 매터스,"칭화대 연구자, GPT-6.3으로 비트코인 암호 새 공격법 도출",https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ka0VNeHVPUHJIR19JRWRPNXVSQXFON01oY1NydGxiWUd4LTAyWHFMNWZnd2p0WHVralJkajRxZGNDUzhKeVdobVByZ0loVG5ONWJyMA?oc=5,1,비트코인,google:구글뉴스:비트코인,INV
 2026-12-17T10:45+09:00,SBS 사회,"공소청, '정유미 검사장 강등' 정성호 전 장관 고발 사건 각하",https://news.sbs.co.kr/news/endPage.do?news_id=N1008897383&plink=RSSLINK&cooper=RSSREADER,0,,rss:SBS 사회,LIFE
+2026-12-17T10:45+09:00,충북일보,진천군 인구정책 지원금 신청기한 안내,https://news.google.com/rss/articles/CBMiYkFVX3lxTE9HeHV0OTlPVU5ZRGtaVHZJTnR3cVpZOE1ySVVPUDJOc21MZERFT3ROV29KTnNNcWhIRVU0U2pPamVDS2FOa0pJcWNKNEZUQ2ZsV0JweFZ5TmsyOG50S1A3aW93?oc=5,4,지원금|신청,google:구글뉴스:정부 지원금 신청,LIFE
 2026-12-17T10:45+09:00,NSP통신,"NH농협손해보험, 부패방지·규범준수 국제표준 인증 획득",https://news.google.com/rss/articles/CBMiYEFVX3lxTFBWQTVhaUNZS3R4ejRPQzJzS0oxUlktanR3Zkt6NHljeDdxdk1ldkVSTnNLME0wRFh4QUpwT3lfYmIyVjlMZEotOFM0SUw0c0RHNk5UUkxLb29TcFR6M2xSRQ?oc=5,2,보험|손해보험,google:구글뉴스:화재보험,INS
 2026-12-17T10:44+09:00,연합뉴스 최신,유학생 표준입학허가서 30명분 일괄등록…대학 행정부담 경감,https://www.yna.co.kr/view/AKR20261217075000371,0,,rss:연합뉴스 최신,LIFE
 2026-12-17T10:44+09:00,연합뉴스 최신,"[가요소식] 아이들 미연, 내년 1월 생일 기념 첫 팬콘서트",https://www.yna.co.kr/view/AKR20261217074700005,0,,rss:연합뉴스 최신,LIFE
@@ -278,6 +599,7 @@
 2026-12-17T10:26+09:00,동아 사회,"“산타 없다, 초등3 되면 다 안다…그래도 성탄 선물은 초등6까지 유효”",https://www.donga.com/news/Society/article/all/20261217/135216794/1,0,,rss:동아 사회,LIFE
 2026-12-17T10:26+09:00,동아 사회,취객 밀쳤는데 엘베 문 부서져…지하 3층 추락해 의식불명,https://www.donga.com/news/Society/article/all/20261217/135216787/2,0,,rss:동아 사회,LIFE
 2026-12-17T10:26+09:00,데일리안,배당 확대 기대감에…보험주 '불기둥' [특징주],https://news.google.com/rss/articles/CBMiowJBVV95cUxNRGJXYVBXNW9xbURfb2RFamdIS3hUMUtQVGpwSmIzVkIyQi1KelhmN2prWThXLU9nR2xwTnVKd3F3QV9idW05NjJiNHFKaWpzdVQ2TFdXMlNpWjh5RF9NS2kwOEEyUi1sNDdzMmRjZmdDSm1rWGZlX18yeGE1VGYxQThUSXVlQ3BfNFl0dmdDdEVTUTRoLVh4dzFiYkc3ZHJKYUM5SVdRTi02TmNiTUNkRnFnMWtPLUJaSThqQlhhal9oRjZsd08wUnZBUlVYNVdXMkVILWNLVV9xTFJuYUhUNHNkenZqZktPTWRXUE11czJKSXV6bGdKclpxS1hYaHBES1oweFV4WVZEc180dFpXVnRQRlJiN1dQQUUySlJxMnhaZlE?oc=5,2,배당,google:구글뉴스:보험 해지 환급금,INV
+2026-12-17T10:26+09:00,PANews,"분석: 비트코인, 산타랠리·새해 반등 기대…지난 10년 중 9년은 1월 1일 전후 이틀간 상승",https://news.google.com/rss/articles/CBMif0FVX3lxTE1UZXNTVXNMVXRGMDhBc1RRRlJMdzhBcWtqdWp0eWhFY2l1aVo1TFdDOHNGRlNILUxHZHI0MXJCd21BakZNM3ZZcmlMMFpqbkQ3MGF6QnRib01HOHNFM2hob20xZERZd3FZWUJ4d21YMWE0Yi1WM1JrZG12bUk4cTA?oc=5,1,비트코인,google:구글뉴스:비트코인,INV
 2026-12-17T10:26+09:00,경제타임스,美반도체 훈풍에 코스피 5100 회복…外人 매도 지속,https://news.google.com/rss/articles/CBMiU0FVX3lxTFAtZk5aUnZzVTFwRFBXYWd3LXBEQnIxWGlfclBOVXhGbXFMY0lwTVdJcGtZU01nQ3Fxd1pNcGNnNmFSZ3h1MlVBQ2ttQkM1czlKd0Q0?oc=5,3,코스피|반도체,google:구글뉴스:보험사 실적,INV
 2026-12-17T10:25+09:00,연합뉴스 최신,[인사] 현대차그룹,https://www.yna.co.kr/view/AKR20261217069000003,0,,rss:연합뉴스 최신,LIFE
 2026-12-17T10:25+09:00,연합뉴스 최신,"한은 부서장들도 지방 이전 반발…""논의 즉각 중단해야""",https://www.yna.co.kr/view/AKR20261217068900002,0,,rss:연합뉴스 최신,LIFE
@@ -303,6 +625,7 @@
 2026-12-17T10:22+09:00,데일리팝,"치매로 '돈 관리' 어려워지면, 내 생활비와 간병비는 누가 챙길까 [1인가구 노후]",https://news.google.com/rss/articles/CBMiaEFVX3lxTFBRX0htZVdsc0VIMG5rQUR3c3JfM2dvalU1dzhqakkySmF3YzZlR2J0eGlqMGxTYXNFUXRwbGJMaUl0YjBRUU52bl9zMjZXeThzOXpWVXRDbzltRm5HWWx1N1ZMZTQ3NUEt?oc=5,3,치매|간병,google:구글뉴스:치매보험,INS
 2026-12-17T10:22+09:00,디지털데일리,"“애플·마이크론 85억달러 계약에 반도체 들썩”…코스피 1.8% 상승, 5100선 탈환",https://news.google.com/rss/articles/CBMiZEFVX3lxTFBtZWVjcEZ2TGdfLW9xTWdIVkNIZVZYY0ROYzB1ekZWdXZzMjlQbXFjTFA0OEVydm91dW9BUkRTOXdLV1Z0UTQ5RmdNMk5xSlkwTjlHS3lYcE5WWFk5eHVrS0V0blQ?oc=5,5,코스피|반도체|달러,google:구글뉴스:코스닥,INV
 2026-12-17T10:22+09:00,뉴스;트리,‘2700억원 엔비디아칩’ 트럭째 훔쳤다가…고속도로서 ‘쇠고랑’,https://news.google.com/rss/articles/CBMiYkFVX3lxTFBuRE5lNVF3XzY2Z0pCeEYwZ3pVNW1XME1tWEJDaXVHcktSajM3YUtQYUVxRmpRN2NldEc1aUlFOHpDOXRSOWpxMjF4UzNsb3B1N1lwckJBMng1YWNTNEZNMDh3?oc=5,1,엔비디아,google:구글뉴스:엔비디아,INV
+2026-12-17T10:22+09:00,뉴스핌,"[리포트 브리핑]미래에셋증권, '투자성과와 배당 매력의 괴리' 목표가 30,000원 - 상상인증권",https://news.google.com/rss/articles/CBMiXEFVX3lxTE4wTVlwa1c2LXNuaWE1WVNkUVM2aGRsUDRvZTM2VElXcy11MFRaaTUzSEdpWHF6YW1ZdXZjSGRtUUFqb3JaenI4VjN3bWtQeUF2OTA4djZCcUJpN2xM?oc=5,2,배당,google:구글뉴스:목표주가 증권사,INV
 2026-12-17T10:21+09:00,연합뉴스 경제,"[속보] 한국은행 부서장들 ""지방 이전 논의 즉각 중단해야""",https://www.yna.co.kr/view/AKR20261217067500002,0,,rss:연합뉴스 경제,ETC
 2026-12-17T10:21+09:00,연합뉴스 최신,"에코프로, R&D 보고·토론회 종료…내년 5대 중점기술 선정",https://www.yna.co.kr/view/AKR20261217066700003,0,,rss:연합뉴스 최신,LIFE
 2026-12-17T10:21+09:00,연합뉴스 최신,"강동구, 하반기 특별교부세 56억원 확보…올해 총 91억원",https://www.yna.co.kr/view/AKR20261217066500004,0,,rss:연합뉴스 최신,LIFE
@@ -325,8 +648,9 @@
 2026-12-17T10:19+09:00,연합뉴스 최신,"창원시, 행안부 주관 자율적 내부통제 우수기관 선정…장관 표창",https://www.yna.co.kr/view/AKR20261217063900052,0,,rss:연합뉴스 최신,LIFE
 2026-12-17T10:19+09:00,서울파이낸스,"삼성전자, 텍사스 오스틴·테일러 투자 확대···최대 180조원 규모",https://www.seoulfn.com/news/articleView.html?idxno=646062,1,삼성전자,rss:서울파이낸스,INV
 2026-12-17T10:19+09:00,경향 사회,"한준호 행안장관 “국민 일상과 밀접한 과제, 100일 이내 해결”",https://www.khan.co.kr/article/202612171019021/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news,0,,rss:경향 사회,LIFE
-2026-12-17T10:19+09:00,경향 사회,"[속보] ‘기독자유당 지지 호소’ 전광훈 목사 1심, 징역 6개월·집행유예 1년",https://www.khan.co.kr/article/202612171019011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news,0,,rss:경향 사회,LIFE
-2026-12-17T10:19+09:00,경향 사회,"[속보] ‘윤석열 체포방해’ 첫 공판, 출석한 나경원 “내란몰이 지긋지긋”",https://www.khan.co.kr/article/202612171019001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news,0,,rss:경향 사회,LIFE
+2026-12-17T10:19+09:00,경향 사회,"한준호 행안장관 “국민 일상과 밀접한 과제, 100일 내 해결”",https://www.khan.co.kr/article/202612171019021/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news,0,,rss:경향 사회,LIFE
+2026-12-17T10:19+09:00,경향 사회,"[속보] ‘기독자유당 지지 호소’ 전광훈 목사 1심, 징역 6개월·집행유예 1년",https://www.khan.co.kr/article/202612171019011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news,0,,rss:경향 사회,ETC
+2026-12-17T10:19+09:00,경향 사회,"[속보] ‘윤석열 체포방해’ 첫 공판, 출석한 나경원 “내란몰이 지긋지긋”",https://www.khan.co.kr/article/202612171019001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news,0,,rss:경향 사회,ETC
 2026-12-17T10:19+09:00,파이낸셜뉴스 전체,출근해서 퇴근까지 쓴 돈이 고작 2100원…삼성전자 직원의 하루,https://www.fnnews.com/news/202612170952125177,1,삼성전자,rss:파이낸셜뉴스 전체,INV
 2026-12-17T10:19+09:00,KB Think,"日 지방은행, 회사채 발행 7배 급증…대출 수요 확대에 자금 확보 경쟁",https://news.google.com/rss/articles/CBMickFVX3lxTE5WaG1KQW9VMGJSZnpxYUlDTzVpMmhYMU0tR085Nll5V19aMmpidGhsWG0yNjBhT1ZfZ2p6YTBCMmxIQktQbjNHV01qQ3ZSYVlXaUlLYUVlc0MzLWRjeGJIaXJiaURNbXRxZjZPdDU5ZkIxUQ?oc=5,1,회사채,google:구글뉴스:회사채 금리,INV
 2026-12-17T10:19+09:00,한양경제,[뉴욕 증시] 美 반도체주 강세에 3대 지수 상승 마감…필리 6% ↑,https://news.google.com/rss/articles/CBMickFVX3lxTE5PaUx5aWNTcWpUaEZQeUxFWC1MeDAxY0FxS09Vb2JaTU5ma2o4UmtpWGtQQmljdHVuU0llWGVPd1pLbm9lclZQY2gwZXliWWJoczZNQ3lEWUtWek9ZRExEa2dRSWJzQzE3cFV3NXI0c3Budw?oc=5,2,증시|반도체,google:구글뉴스:나스닥 마감,INV
@@ -379,6 +703,7 @@
 2026-12-17T10:12+09:00,뉴시스 사회,"수원가정법원 판사들 ""사법 독립 위협 행위 결코 용인될 수 없어""",https://www.newsis.com/view/NISX20261217_0003912759,0,,rss:뉴시스 사회,LIFE
 2026-12-17T10:12+09:00,한국경제 금융,한국 증시 30일 폐장…내년 1월4일 오전 10시 개장,https://www.hankyung.com/article/2026121757076,1,증시,rss:한국경제 금융,INV
 2026-12-17T10:12+09:00,SBS 사회,[자막뉴스] 연락 안 된 이중주차 차 바퀴에 '자물쇠'…관리인에 '선고유예',https://news.sbs.co.kr/news/endPage.do?news_id=N1008897104&plink=RSSLINK&cooper=RSSREADER,0,,rss:SBS 사회,LIFE
+2026-12-17T10:12+09:00,핀포인트뉴스,안전자산이라더니 위험자산보다 더 무너졌다…비트코인의 굴욕,https://news.google.com/rss/articles/CBMic0FVX3lxTE1vWVVoeno2VUNEMHdxcFp2VkdJaHFWRXV5QU5HeXllcHZ2NkhNWG5LSzhJOEkwQWxodXVMbTR6eXMzc0EtR3JNaldlX3BDdUpGQUo3U2RGZzFzd2t2R2Z4ZC0wWGdNb3BxZ3JMVDYzTUR4dnPSAXdBVV95cUxPOFF4WERXZV9uR0hVOGFRQmRuOWlJNDRfdWlKNlJESDFIU0k0QnlQUTRUMG5EcXI5djF5VlpHa2tTa3ZvblY2bDlWMGxvZURpLURNSW9MYU43dGpqNFV0U2kwX0FyREc3RW5GekxnWnFacmF2MGc2dw?oc=5,1,비트코인,google:구글뉴스:비트코인,INV
 2026-12-17T10:11+09:00,연합뉴스 전국,"고양시, 벤처기업육성촉진지구 추가 지정 추진",https://www.yna.co.kr/view/AKR20261217062600060,0,,rss:연합뉴스 전국,LIFE
 2026-12-17T10:11+09:00,연합뉴스 사회,"대구시, 햇빛소득마을 추진 '우수' 지자체…2억5천만원 확보",https://www.yna.co.kr/view/AKR20261217062100053,0,,rss:연합뉴스 사회,LIFE
 2026-12-17T10:11+09:00,연합뉴스 사회,"국힘, 헌재 앞 최고위·1인 시위하며 '曺탄핵 신속기각' 압박",https://www.yna.co.kr/view/AKR20261217058300001,0,,rss:연합뉴스 사회,LIFE
@@ -386,10 +711,10 @@
 2026-12-17T10:11+09:00,뉴시스 사회,"'반간첩법 위반 혐의' 구금 한국인, 中법원서 징역 8년 선고",https://www.newsis.com/view/NISX20261217_0003912701,0,,rss:뉴시스 사회,LIFE
 2026-12-17T10:11+09:00,메디파나,[초점] 함께 개발한 신약인데…왜 한 회사만 '신약'인가,https://www.medipana.com/news/articleView.html?idxno=424389,1,신약,rss:메디파나,INS
 2026-12-17T10:10+09:00,연합뉴스 전국,"BNK금융, MSCI 2026년 ESG 평가서 최고등급 'AAA' 획득",https://www.yna.co.kr/view/AKR20261217061800051,0,,rss:연합뉴스 전국,LIFE
-2026-12-17T10:10+09:00,연합뉴스 사회,"[속보] 한준호 ""국민께 필요한 일 제때 하는 실용행정 펼 것""",https://www.yna.co.kr/view/AKR20261217055900530,0,,rss:연합뉴스 사회,LIFE
-2026-12-17T10:10+09:00,연합뉴스 사회,"[속보] 한준호 ""국민 신뢰·안심할 수 있는 형사사법체계 확립""",https://www.yna.co.kr/view/AKR20261217055100530,0,,rss:연합뉴스 사회,LIFE
-2026-12-17T10:10+09:00,연합뉴스 사회,"[속보] 한준호 ""국정운영 중추부처 장관, 무거운 책임감""",https://www.yna.co.kr/view/AKR20261217054300530,0,,rss:연합뉴스 사회,LIFE
-2026-12-17T10:10+09:00,뉴시스 사회,"[속보]한준호 ""성과 쌓으면 국민 신뢰할 것…책임은 장관인 제가""",https://www.newsis.com/view/NISX20261217_0003912723,0,,rss:뉴시스 사회,LIFE
+2026-12-17T10:10+09:00,연합뉴스 사회,"[속보] 한준호 ""국민께 필요한 일 제때 하는 실용행정 펼 것""",https://www.yna.co.kr/view/AKR20261217055900530,0,,rss:연합뉴스 사회,ETC
+2026-12-17T10:10+09:00,연합뉴스 사회,"[속보] 한준호 ""국민 신뢰·안심할 수 있는 형사사법체계 확립""",https://www.yna.co.kr/view/AKR20261217055100530,0,,rss:연합뉴스 사회,ETC
+2026-12-17T10:10+09:00,연합뉴스 사회,"[속보] 한준호 ""국정운영 중추부처 장관, 무거운 책임감""",https://www.yna.co.kr/view/AKR20261217054300530,0,,rss:연합뉴스 사회,ETC
+2026-12-17T10:10+09:00,뉴시스 사회,"[속보]한준호 ""성과 쌓으면 국민 신뢰할 것…책임은 장관인 제가""",https://www.newsis.com/view/NISX20261217_0003912723,0,,rss:뉴시스 사회,ETC
 2026-12-17T10:10+09:00,뉴시스 사회,"[속보]한준호 ""국민 생명·안전, 최우선 책무…수사기관 중립성 보장""",https://www.newsis.com/view/NISX20261217_0003912707,2,사기,rss:뉴시스 사회,LIFE
 2026-12-17T10:10+09:00,뉴시스 사회,"한준호 ""국민일상 시급과제 100일 내 해결…수사기관 중립성""",https://www.newsis.com/view/NISX20261217_0003912704,2,사기,rss:뉴시스 사회,LIFE
 2026-12-17T10:10+09:00,뉴시스 금융,'황제 ETF' 속출에 불붙은 분할·병합…국회 문턱 넘나,https://www.newsis.com/view/NISX20261217_0003912487,3,ETF,rss:뉴시스 금융,INV
@@ -483,7 +808,8 @@
 2026-12-17T10:00+09:00,뉴시스 사회,"""제발 좀 씻고 와라"" 영화관서 헛구역질까지…극장가 덮친 '냄새 관크'",https://www.newsis.com/view/NISX20261217_0003912460,0,,rss:뉴시스 사회,LIFE
 2026-12-17T10:00+09:00,뉴시스 경제,"노동장관 ""정년연장 안 하면 미래세대 부담…임금체계 바꿔야""",https://www.newsis.com/view/NISX20261217_0003912408,4,임금|정년,rss:뉴시스 경제,LIFE
 2026-12-17T10:00+09:00,경향 사회,[속보]수능서 스마트기기 활용한 6명 ‘10년간 응시 제한’ 확정…휴대전화 소지 등 88명은 1년,https://www.khan.co.kr/article/202612171000001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news,0,,rss:경향 사회,ETC
-2026-12-17T10:00+09:00,경향 사회,[속보]수능서 스마트기기 활용한 6명 ‘10년간 응시 제한’…휴대전화 소지 등 88명은 1년,https://www.khan.co.kr/article/202612171000001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news,0,,rss:경향 사회,LIFE
+2026-12-17T10:00+09:00,경향 사회,[속보]수능서 스마트기기 활용한 6명 ‘10년간 응시 제한’…휴대전화 소지 등 88명은 1년,https://www.khan.co.kr/article/202612171000001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news,0,,rss:경향 사회,ETC
+2026-12-17T10:00+09:00,경향 사회,수능 스마트기기 활용 6명 ‘10년간 대입 금지’…단순 소지 88명은 내년 수능 응시 제한,https://www.khan.co.kr/article/202612171000001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news,0,,rss:경향 사회,LIFE
 2026-12-17T10:00+09:00,파이낸셜뉴스 전체,"""청년 일자리, 경제의 미래와 직결""… 손경식 경총 회장, 정년연장 앞서 세대 상생 강조",https://www.fnnews.com/news/202612170853161162,4,일자리|정년,rss:파이낸셜뉴스 전체,LIFE
 2026-12-17T10:00+09:00,동아 사회,“숟가락 하나 남지 않았어요” 산불로 집 다 탔는데도 기부 계속한 이유 [따만사],https://www.donga.com/news/Society/article/all/20261214/135185949/2,0,,rss:동아 사회,LIFE
 2026-12-17T10:00+09:00,JTBC 사회,"서울중앙지법, '조희대 탄핵 대응' 첫 전체판사회의…다음주 개최 유력",https://news.jtbc.co.kr/article/NB12333421,0,,rss:JTBC 사회,LIFE
@@ -513,6 +839,7 @@
 2026-12-17T09:57+09:00,뉴시스 국제,"美법원, '北 구금' 웜비어 유족에 동결 북한 자금 327만달러 지급 판결",https://www.newsis.com/view/NISX20261217_0003912521,2,달러,rss:뉴시스 국제,INV
 2026-12-17T09:57+09:00,메디파나,"HK이노엔, '케이캡' 7631억 규모 유럽 기술수출",https://www.medipana.com/news/articleView.html?idxno=424387,1,수출,rss:메디파나,INV
 2026-12-17T09:57+09:00,아시아경제,"최태원 ""韓, 남은 시간 5년…제조업 국가서 벗어나 지능 수출로 진화하자""",https://view.asiae.co.kr/article/2026121614182889494,1,수출,rss:아시아경제,INV
+2026-12-17T09:57+09:00,kmjournal,"서울 아파트 월세 170만원 첫 돌파, 전세의 월세화 가속",https://news.google.com/rss/articles/CBMia0FVX3lxTFAyb25pcWxlZ1l0dkZBM2R4Q1I3cnFHNXF4MndzMjRNTFowUk5yUXJRYnVURW1qdUYya0FwQVBrdEhyUm00aFBnOU92MFhYa01iTXdIMjVnY0N6MzVKeG5wV1BiUGItZDNScDFJ?oc=5,3,월세,google:구글뉴스:아파트 거래,LIFE
 2026-12-17T09:57+09:00,블록미디어,비트코인·엔비디아 동반 ‘200주 이평선’ 붕괴…2022년 이후 처음,https://news.google.com/rss/articles/CBMiWEFVX3lxTE1iRDlxajdkM3hEU3VSUEFZZTlqcV9nbUFqNkZhYTM1eEw4cW1CSUNpZzVZbTdQbjVRTG5zckxORzh4SjVGUElZeWQ1c3M2dHgxVDMtbnlzWnI?oc=5,2,엔비디아|비트코인,google:구글뉴스:비트코인,INV
 2026-12-17T09:56+09:00,연합뉴스 최신,강원교사노조 제6대 위원장에 이선아 우산초 교사 당선,https://www.yna.co.kr/view/AKR20261217056900062,0,,rss:연합뉴스 최신,LIFE
 2026-12-17T09:56+09:00,연합뉴스 최신,"""장마철 같아요"" 제주도 12월 강수량 보름여만에 역대 2위 수준",https://www.yna.co.kr/view/AKR20261217056100056,0,,rss:연합뉴스 최신,LIFE
@@ -716,6 +1043,7 @@
 2026-12-17T09:30+09:00,더팩트,전세사기 피해 1649건…전남광주 통합 지원 체계 마련,https://news.google.com/rss/articles/CBMiW0FVX3lxTE5mX0lNeHExdHNBeEhmQm00N1ZSWmFEX1I4RkROejVyc1FqcVpVWFd3MHpFaHVVN1NzMGZTRUFVTGZQbXB4QWI5cFd6b2Y0RUVWZFFFVDA3Umo4eTDSAVZBVV95cUxPY3JRckRYZ2JyV0RfRFdKOHBISV8wREtoSkpXcVVua25KdmVTaWJyWVlEbHpYWXA2X1o5b0lDem9hVlEweFYtWnhsZkc0clVVaTZ2cEc2UQ?oc=5,6,전세사기|사기|피해,google:구글뉴스:전세사기,LIFE
 2026-12-17T09:30+09:00,인포맥스,"금감원 ""은행권 사업자대출 유용 현장점검 대상 확대""",https://news.einfomax.co.kr/news/articleView.html?idxno=4450034,1,금감원,rss:인포맥스,INS
 2026-12-17T09:29+09:00,서울파이낸스,"코스피, 미국발 반도체주 훈풍에 장 초반 5100선 회복···삼전·닉스 2~3% 강세",https://www.seoulfn.com/news/articleView.html?idxno=646045,3,코스피|반도체,rss:서울파이낸스,INV
+2026-12-17T09:29+09:00,서울파이낸스,"코스피, 미국발 반도체 훈풍에 장 초반 5100선 회복···삼전·닉스 2~3% 강세",https://www.seoulfn.com/news/articleView.html?idxno=646045,3,코스피|반도체,rss:서울파이낸스,INV
 2026-12-17T09:29+09:00,경향 사회,"[속보]선관위 특검, 허철훈 전 선관위 사무총장 피의자 소환···‘공추비 의혹’ 윗선 수사",https://www.khan.co.kr/article/202612170929001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news,0,,rss:경향 사회,ETC
 2026-12-17T09:29+09:00,파이낸셜뉴스 전체,"조희대 탄핵 첫 평의…헌재는 심리 방향, 대법원은 권한대행 체제 주목[초유의 대법원장 탄핵]",https://www.fnnews.com/news/202612170916129895,2,대법원,rss:파이낸셜뉴스 전체,INS
 2026-12-17T09:29+09:00,한국사회복지저널,장애인 뉴스…지원 제도와 신청 경로 한눈에 보기,https://news.google.com/rss/articles/CBMibEFVX3lxTE1fLUh5bjFlNl9QY2tGSzAwLW56VlFPdkZZMDAzc0NtQ2FLT3U5cHZyNE82ZUVDWjQ1anJBcHpQLVEzbDF5RHJpYzNzWmVqSlpSdDFTYTVtNzRBSDVWMWNWblRRZWcyMDg0N0E2NA?oc=5,1,신청,google:구글뉴스:정부 지원금 신청,LIFE
@@ -790,6 +1118,7 @@
 2026-12-17T09:17+09:00,연합뉴스 최신,"예탁원, '자본시장 인프라의 이해' 발간…""8년만 전면개정판""",https://www.yna.co.kr/view/AKR20261217039900008,0,,rss:연합뉴스 최신,LIFE
 2026-12-17T09:17+09:00,연합뉴스 최신,토스 얼굴인식 결제 '페이스페이' 가입자 1천만명 돌파,https://www.yna.co.kr/view/AKR20261217037000017,0,,rss:연합뉴스 최신,LIFE
 2026-12-17T09:17+09:00,보험저널,"국회 교통안전포럼·손해보험협회, '교통안전 시민감시단' 출범…130명 내년 10개월간 활동",https://www.insjournal.co.kr/news/articleView.html?idxno=34510,2,보험|손해보험,rss:보험저널,INS
+2026-12-17T09:17+09:00,보험저널,신호위반·중앙선 침범 신고하면 건당 5000원…교통안전 시민감시단 출범,https://www.insjournal.co.kr/news/articleView.html?idxno=34510,0,,rss:보험저널,INS
 2026-12-17T09:17+09:00,센트럴경제,삼성전자·SK하이닉스 동반 급등…코스피 5130선 돌파,https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0tYkFzRXVGcnhjTjJpMVFaOGNiYVBTTHNOREhWbmsteXFibnppenBYbjM0eXJURU9rTjNDZlZmS3NXLTJzT0xqdzl4N0l3VHl5bFkzYlhtUTFmd1R4aGszVG5kOHdUTUnSAWpBVV95cUxOUEpvN0NiV0YzS0FTSC1aenNFV0V4Q2RNalJVbXdMSDllRDMwRi1RXzl1bzk3ZHdWV3F1MnowT2pNeGdHOFFSeVJwQUh4Y1RIYnF3bnpBX3RkSlFVcjJSV1FVc3lMVGdzalNn?oc=5,5,코스피|삼성전자|하이닉스|급등,google:구글뉴스:삼성전자 SK하이닉스,INV
 2026-12-17T09:17+09:00,보험매일,"한화생명, 고객패널 의견 반영…상품설명서 개선",http://www.fins.co.kr/news/articleView.html?idxno=111005,0,,rss:보험매일,INS
 2026-12-17T09:16+09:00,연합뉴스 최신,"임웅순 신임 외교장관, 한미정상회담 위해 임명 당일 출국",https://www.yna.co.kr/view/AKR20261217040400504,0,,rss:연합뉴스 최신,LIFE
@@ -986,8 +1315,10 @@
 2026-12-17T09:00+09:00,헬스이슈앤뉴스,키너렛주 급여기준 개정… CINCA 환자에 건강보험 적용 - 헬스이슈앤뉴스,https://news.google.com/rss/articles/CBMiaEFVX3lxTE9LTm94SjJGWWp4M3JUMm5udndiWWw5U2Qzdjd0SlBEemlmMVkxSDE4STlwX3ozVmh6dmJiVFExNV9wMC05X203ZU5SazdZYk1qNUxoZDQ1aTh6RmpGTjEtMHdoU2hldUo5?oc=5,4,건강보험|급여|보험,rss:구글뉴스 건강,INS
 2026-12-17T09:00+09:00,헬스이슈앤뉴스,키너렛주 급여기준 개정… CINCA 환자에 건강보험 적용,https://news.google.com/rss/articles/CBMiaEFVX3lxTE9LTm94SjJGWWp4M3JUMm5udndiWWw5U2Qzdjd0SlBEemlmMVkxSDE4STlwX3ozVmh6dmJiVFExNV9wMC05X203ZU5SazdZYk1qNUxoZDQ1aTh6RmpGTjEtMHdoU2hldUo5?oc=5,4,건강보험|급여|보험,google:구글뉴스:건강보험 급여,INS
 2026-12-17T09:00+09:00,뉴시스,"안양 아파트 2개 단지, 석 달 전력 4만kWh 절감 비결은?",https://news.google.com/rss/articles/CBMiYEFVX3lxTE81eE41bThLeTFHWWJLLWUyX3RnVkRSc0hpaXZIZUw3TmxSM2VJSHRjd3hTY3hMV3FtcDdQYXY3Sm9EVlNCQlY2RDNKdWRDWjdGdmtsRFJlR1RLZ0FzUE5fQ9IBeEFVX3lxTE9kMm94eVZFekZ0dXJXWXQyWDdvdzRmLURWOVpxOTNBbmZOQjdsOXVZaUpXNjZXWmZnYlhHckJhM0d6Rm1lNHBwX0dnZTRXeXRyRlNnS3ctTjIxRERzWTB5Q3pJaUtKSXJQdHNiVmtzU3RqcGtmMkl0eQ?oc=5,1,아파트,google:구글뉴스:전기요금,INV
+2026-12-17T09:00+09:00,더구루,"美제조업 생산, 8월 이후 첫 감소…관세·공급망 부담 여전",https://news.google.com/rss/articles/CBMiY0FVX3lxTE5SUDlpRXBRLS1QSkVMaEtaZGZJazYzVGMxdTlCRnB5WW9HUUpNeVVQYnhlZTd2SXAzS211cFRPMGVjZnduREZjd09VOXc4WkduX055Nndmb3BWLUR0b3JLbFM2UQ?oc=5,2,관세,google:구글뉴스:미국 고용지표,INV
 2026-12-17T09:00+09:00,뉴스투데이,"""9일째 짐 싼 外人…코스피 반등 열쇠는 美 반도체주 안정""",https://news.google.com/rss/articles/CBMiXkFVX3lxTFBkNVpyUHJEd0pENTJ6eWtIeGdfdGdoOEVxcjFGWnlrUUlHNkZoWXE5aFlSU2tLZGFyUWgtZUwxOGVlTnZ5aVpVem9RWkJINy1BV2pLUkpFQXdQNDhRRnc?oc=5,3,코스피|반도체,google:구글뉴스:외국인 순매도,INV
 2026-12-17T09:00+09:00,뉴스핌,"[미국 특징주] ""내년 S&P500 '10월 고점' 회복 요원""- 블룸버그 설문",https://news.google.com/rss/articles/CBMiXEFVX3lxTFBrY3pWaS1neVg5NmtYbTZmY0o3NWxJbTZ0LUFwRDFDTW5uTDlmWUdyQVp4VHh6bmlKQ05KRkZ3d3V0ckZBX0xGOVJTa3QyYjB3T1ltYVlablB2eHNv?oc=5,2,S&P,google:구글뉴스:S&P500,INV
+2026-12-17T08:59+09:00,세종충청뉴스,"국민권익위, “다문화가족의 아동수당‧부모급여 소급 지급 여부 심의 거치도록 ‘시정권고",https://news.google.com/rss/articles/CBMia0FVX3lxTE8xZU5QaFVVRnQtcE1TdGwwNlVTN2hZS3RfdUg3UXNyYmhkNXpTSkxWTmttQjBETlRxTE9zcGd0aTdBT19zWVpNcVRkZmRiTGFqZ2Vjc1FNakdhek54aUJ2dU5uLVY4Tm1Tb3Jv0gFvQVVfeXFMT2E0SzJGVzVvR1hwYmp4dzJjUV9Xc2E1Wl8tWV8wYmJWZERuS2NaX1YwczlZcW9BampLakl2akxxNWkzdlFFQTh0NlFnWEJhTmRaMndrUFBnV3RMbWhHZXNzM3c0YlQ5NEZnUGNVY3hr?oc=5,2,수당,google:구글뉴스:부모급여 아동수당,LIFE
 2026-12-17T08:59+09:00,ISSUE ON (이슈온),"SK하이닉스 20조 자사주 매입 16일 마무리…'방파제' 사라진 증시, 1차 종료 때는 하이닉스 -5.49%·코스피 -3.52%",https://news.google.com/rss/articles/CBMia0FVX3lxTE8weWlVT0dqd0ZkQWlieGJEMDYxbElNVWx0VkY1QjZLQXhnNFRIRnVJaUlPS25rY2Ruek1meFRGY2JaLW1sQ2tSLW45UE44ZEZxLU90WnFzNHA2M1dnZmJ0b212MFo4dXA0Unpv?oc=5,4,코스피|증시|하이닉스,google:구글뉴스:삼성전자 SK하이닉스,INV
 2026-12-17T08:59+09:00,ISSUE ON (이슈온),"코스피, 장중 4,800대 급락 딛고 5,039.69 마감…외국인 9거래일째 '팔자'에도 기타법인·기관이 '오천피' 방어",https://news.google.com/rss/articles/CBMia0FVX3lxTE1vbjdxMmd2MGNxbVRHLWlVUE94UHlhREliS0NBOE0xV2JmNWZrOExuU1hSXzhacWJyc0VpMHFselg3TUUxek51blE4Mnp2Ukh2TldlNGIwTFNWTlc0OWtnRFVhVTRiV0pkNDA4?oc=5,4,코스피|외국인|급락,google:구글뉴스:외국인 순매도,INV
 2026-12-17T08:58+09:00,ISSUE ON (이슈온),애플 85억달러·앤트로픽 170억달러…돈이 다시 반도체로 몰렸다,https://news.google.com/rss/articles/CBMia0FVX3lxTE5XeFhBU19IX2NxSDQ4aUZ3WnBFbGhmZWlmZnl1My1Ja1hrUWFraWdHb3d0VDlYOGRyQW9sSk9IT2xhemppVEJGY3MzY18zdUxoQUhHTFhMb0puNXdfU3Nha2RkUk9hWDFIZXpB?oc=5,3,반도체|달러,google:구글뉴스:반도체 주가,INV
@@ -999,6 +1330,7 @@
 2026-12-17T08:57+09:00,매일경제,금천구 럭키남서울아파트 49.75㎡ 5억 8천만원 거래… 최근 3년 신고가 [MAI부동산],https://news.google.com/rss/articles/CBMiRkFVX3lxTFBLdUtZS0h0bEZiRk1xT091VmFNTUc2bThMLTlRdlFlelZoaXV4ZTJLOVR4TTZ6VDhCVjRzeDlLODVUbGxwLWc?oc=5,2,부동산|아파트,google:구글뉴스:아파트 거래,INV
 2026-12-17T08:57+09:00,매일경제,도봉구 서원아파트 49.77㎡ 4억 6천만원… 최근 3년 신고가 [MAI부동산],https://news.google.com/rss/articles/CBMiRkFVX3lxTE9BSUNWYnRLNlhXVXlWX29BRVYwLUZJQTNMbWtIbHlRRlVvbldjVTFJc2pEYk5qSS00Z3NjTVBYLURGSkhVaXc?oc=5,2,부동산|아파트,google:구글뉴스:아파트 거래,INV
 2026-12-17T08:57+09:00,매일경제,노원구 중앙하이츠(5지역) 59.99㎡ 4억 8500만원… 최근 3년 신고가 [MAI부동산],https://news.google.com/rss/articles/CBMiRkFVX3lxTE8wazVNWXB4QVhJMHdzR1pQaXJrNGFSZnpWMDVJRm9qVGFPVl9HSWRkc0NtMzJXeUNucUMwM0EyQlQ0cEJ4Z2c?oc=5,1,부동산,google:구글뉴스:아파트 거래,INV
+2026-12-17T08:57+09:00,매일경제,노원구 상계주공16단지 58.01㎡ 6억 5천만원 거래… 최근 3년 신고가 [MAI부동산],https://news.google.com/rss/articles/CBMiRkFVX3lxTE5sTmwySEl6Q3VwMjBZM191RmJ4VzFGQ3M4SlhfcFk0UHFLUG40SHJnV3d5bHFSQkRrU0Q5SFZoR3VSNkYyNFE?oc=5,1,부동산,google:구글뉴스:아파트 거래,INV
 2026-12-17T08:57+09:00,매일경제,성동구 왕십리삼성아파트 59.76㎡ 14억 7천만원… 최근 3년 신고가 [MAI부동산],https://news.google.com/rss/articles/CBMiRkFVX3lxTE4zaHNJUVF1bEFqNFBHRVJpamhyUzZOZ01VYVkwTUFjclNnMTAtcDhFMzZGLS02NUp4b0JTU2ZGUkFrRXlra3c?oc=5,2,부동산|아파트,google:구글뉴스:아파트 거래,INV
 2026-12-17T08:56+09:00,보험저널,"현대해상, 임직원 나눔 ‘마음펀드’ 30년째… 누적 기금 17억 3천만원",https://www.insjournal.co.kr/news/articleView.html?idxno=34514,0,,rss:보험저널,INS
 2026-12-17T08:56+09:00,파이낸셜뉴스 증권,"삼성전자, 올해 주주환원 100조원 넘을 듯…""주가 하단 지지""",https://www.fnnews.com/news/202612170852023803,2,주가|삼성전자,rss:파이낸셜뉴스 증권,INV
@@ -1252,6 +1584,7 @@
 2026-12-17T08:05+09:00,디지털투데이,반도체 급반등에도 못 웃은 비트코인…4만2491달러 찍고 숨 고르기,https://news.google.com/rss/articles/CBMic0FVX3lxTE5hNHBJUGZKRi1IclpXM2s0dndhVW5KOHNzWENrMjNsZkd1ZGd6Qi1LNjA4ZERxV0VSQ1pFMF9wRkJJX2NXQndHQjdicHhXdnV3ZUVmZUxxWU5vRC1fN1k1SnN3akZfdUpyUGFlLWJDS0lsN2M?oc=5,4,반도체|달러|비트코인,google:구글뉴스:비트코인,INV
 2026-12-17T08:05+09:00,YTN,제1순환고속도로 강일IC 인근 차량 4대 추돌...1명 중상·2명 경상 - YTN,https://news.google.com/rss/articles/CBMib0FVX3lxTFB1RnpUUU15M1JCeWhkRGJ4TU1BZ004YWthdTZRZV9xVTQ0ZGprVkNwekJUYUQxdTlhQWRjSzFGemdZX2NoSzZxN3daWDNyVTZnVlJEYktJWVcweTFXZnRZcTFlZU1RTlE0T3Vpa2lyTQ?oc=5,0,,rss:구글뉴스 대한민국,LIFE
 2026-12-17T08:05+09:00,KBC광주방송,"애플, 마이크론과 11조 원대 '반도체 동맹'…삼성·SK하이닉스 긴장",https://news.google.com/rss/articles/CBMiYEFVX3lxTE01aVVZUE9tZThaN2FMVDRtRjZSYkxjSlREVGJKSWdTYkdsR2poOWJZaWlLSTB3YkF1LXJsMFg2dF94U2hyUGVvSDFIbDJrZl96T3pBVVRGV3pxaXJGS3F0TA?oc=5,2,반도체|하이닉스,google:구글뉴스:삼성전자 SK하이닉스,INV
+2026-12-17T08:05+09:00,ABC뉴스,"정부, 새벽배송 규제 나선다…야간근무 최대 3일·월 12회 제한 추진",https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ndzljc2ptM0dZakE4SFhVLWNnR0Q4dnBmS3g0elJ1YUJ3NTVKc2N4U1hCYmFCV2ozRmZSVHBTbmt4UXIzQTNiVmdUYVNVT19PdlFkNy1wYkRnOXU2ZWhESjdTONIBZ0FVX3lxTE9JWFdyS3B2Z3hVWmFraTRlbzNCWUJoenFJWWNUb092SGJib2hGQWhGYnFFa3VjRE1aZjU5TUJBNTc2SWJyVVpWOWV2M25KM2h4MWU4Y3F2SDdPdHNVZFNRQXY0ellOcms?oc=5,1,배송,google:구글뉴스:택배 배송,LIFE
 2026-12-17T08:05+09:00,서울경제,"육아휴직한다던 김대리, 알고 보니 다른 회사 출근 중…부정수급액 무려 ‘76억’",https://news.google.com/rss/articles/CBMiUkFVX3lxTE9zNEdhWTVud2hUWFJqejlYUXhTeXA1aEZyRjIyQ2lzOXBTWTRjdWhOVmNYUzBYcHVSN19Rd3I4dVRjTU42b04zTU9uX05Nc1JWNkHSAVNBVV95cUxPZGhmS196R1Y4X1FZR0toV0lsMjQ5cnhUMENFZ2xuY2cyT214N0hRSk9NYUpVY2NGcVhvZElNY3Y0WjZZOEc2dGhmcmtpMWtiLWE1RQ?oc=5,2,육아,google:구글뉴스:육아휴직 급여,LIFE
 2026-12-17T08:05+09:00,코인리더스,[금리·물가 예측] 영국 금리 인상 확률 77%…고용·물가에 하루 9%p 꺾였다,https://news.google.com/rss/articles/CBMiSkFVX3lxTE1XOHpYU0VjZDBmMVNvU1FWQ0FFNW9nWklYblJtblJsQXFncGJqTHNmbTRMUmRVbFppMTZwaklSSGVrWGpUcjI1aTdn?oc=5,5,고용|물가|인상,google:구글뉴스:기준금리,LIFE
 2026-12-17T08:04+09:00,메디파나,美·中에 가려진 유럽 바이오…항암 신약 경쟁력은,https://www.medipana.com/news/articleView.html?idxno=424370,4,암|항암|신약,rss:메디파나,INS
@@ -1543,6 +1876,7 @@
 2026-12-17T06:48+09:00,연합뉴스 최신,"멕시코 대통령 ""브라질·캐나다와 협력해도 美 대체 못 해""",https://www.yna.co.kr/view/AKR20261217013300087,0,,rss:연합뉴스 최신,LIFE
 2026-12-17T06:48+09:00,한겨레 정치,민주 “문재인 탈당 요구 집회 자제 요청”…무슨 일 있었길래 [정치BAR],https://www.hani.co.kr/arti/politics/politics_general/1292370.html,0,,rss:한겨레 정치,LIFE
 2026-12-17T06:48+09:00,뉴시안,반도체 반등에 뉴욕증시 모처럼 웃었다…나스닥 1.48%↑,https://news.google.com/rss/articles/CBMibEFVX3lxTE1XNXJkYXpxeURnMk1vUF9HY0ttTjZ4dGMtZ09XR3U1TWJvcHB4dmdrbGdVaVp6VkNhaGM2bzZNTkpMdkNKMnYxbzFZUm5fRzBLT1BTcF9GaW94djBBd2lFNXdyZ2RZLXIzd2FVMQ?oc=5,6,증시|나스닥|뉴욕증시|반도체,google:구글뉴스:반도체 주가,INV
+2026-12-17T06:48+09:00,TradingView,제이알글로벌리츠 '회생신청' 소식에 국내 리츠주 동반 약세,https://news.google.com/rss/articles/CBMiaEFVX3lxTE90al9UeTFoN0EtVDJ4LUZ2bHBZVVNuQXhWTkVvejcyeVY0WE9PRGs1V185djVtYlA0cmd1UXR2Z1p5Ni1yQkd4bXMtNkdGNnJETFJ1MVNqemZUb1ZVUjJNWjNWM3FQTzA1?oc=5,2,리츠,google:구글뉴스:리츠,INV
 2026-12-17T06:48+09:00,매일경제,"이승기, 사우나서 발가벗고 ‘日 건물주’ 장근석에 물어본 게 부동산 - 매일경제",https://news.google.com/rss/articles/CBMiV0FVX3lxTE1xWkJvRWNhN05FTTFHTlM0YjVxSlpkdTZOa2tRZ0I0d1hzbFlibWFBVzNxbzJpVnk2TU9aVkhZU2Qta1B2aVZuYWdKdUdBR3Z4SE9JUHNsbw?oc=5,1,부동산,rss:구글뉴스 주요,INV
 2026-12-17T06:48+09:00,재경일보,"인텔, 반도체 업종 반등 흐름 동참하며 주가 상승세",https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ITmxKQWZEbmNhY1hRcFZfX3RTQVBTWm1UVFpGTVljOG5NRUs1MHAtQlFVQmt4LXF1RUdqQm51enhycEN6UnMwdm85cw?oc=5,2,주가|반도체,google:구글뉴스:반도체 주가,INV
 2026-12-17T06:47+09:00,VOA 한국어 홈페이지,시리아 남부서 이스라엘군 포격으로 유엔 평화유지군 4명 사망 - VOA 한국어 홈페이지,https://news.google.com/rss/articles/CBMiUEFVX3lxTE5BU205R2tkY1FIb0kwZTIxZWc1ZlNNRG9heTlLbTU4dFY2Mkx0ZVZ1T1dZcHZjNUY4UFpaS0hzajJtb1FsRG1xYVhaeXE2MHp60gFTQVVfeXFMTXFyMl92UWI3U05rSjhaRHlFbWp0b2FmbEtLQnZKSnFWRXRYUVp1OEFxbnZJTUF0ZTNCRzdEUnJySkoyNHRlOVNUYmhLT0NNYjkwTlk?oc=5,0,,rss:구글뉴스 주요,LIFE
@@ -1838,6 +2172,7 @@
 2026-12-17T05:21+09:00,연합뉴스 최신,김포서 음주 역주행 사고로 4명 부상…40대 운전자 수사,https://www.yna.co.kr/view/AKR20261217007700065,0,,rss:연합뉴스 최신,LIFE
 2026-12-17T05:21+09:00,조선비즈,[RM] [Why] 정부가 항암 특허 낸 검정콩… 대상은 건기식 접고 풀무원은 나또 만든 이유,https://biz.chosun.com/rm/rm_groceries/2026/12/17/4KVAQB4DNZHYPM64E5QL2ZBRT4/,3,암|항암,rss:조선비즈,INS
 2026-12-17T05:20+09:00,연합뉴스 최신,"지부티 인근 아덴만서 유조선 피격후 침몰…""선원 4명 실종""(종합)",https://www.yna.co.kr/view/AKR20261217003751079,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T05:20+09:00,창원특례신문,초등학생 학원비 연말정산…‘최대 45만 원’ 공제 대상은?,https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBRdEVEU1hpSFBtYXdBem5NZUdYUXFJZnBOb3M1MVY1akdpWUdzWFlUb29VcFNocFhpUnEwUklGbTU0bDQwa2trZVE1dDhmTHk0OXZINUU5QW5feGY4VS05UHdwdFhwUzDSAWtBVV95cUxNcjZWR3NzNjVEUVdkTGhad1FmcHY2MjVzUkFaMEhNZjBrV2RqclY2cTcyZ0EyanEwMEF2T0VmZjdDU2dtcHhLYmZaQ29Pc0Q2YzZvaEV4T0E3ckVieXIwVEhLeEJGOHFSZWtfdw?oc=5,7,연말정산|학원비|만 원,google:구글뉴스:연말정산,LIFE
 2026-12-17T05:19+09:00,뉴스1,국제유가 4% 안팎 급등…중동 유조선 잇단 피격·美 원유재고 감소,https://news.google.com/rss/articles/CBMiWEFVX3lxTE9QdUFpbnhiSXdtSlNvbm5MTHduamM4MVZGeW5sQVVCNmlaWDh1NkZkVzBSS0g5cWJVemdualY2LVh2MHgxRkpuMVFyZ0JCZGxqTkhXYTRRSGM?oc=5,3,급등|유가,google:구글뉴스:국제 유가,INV
 2026-12-17T05:17+09:00,뉴시스 국제,"美 뉴욕주, 엔비디아·백악관 소통 기록도 요구…젠슨 황 조사 확대",https://www.newsis.com/view/NISX20261217_0003912289,1,엔비디아,rss:뉴시스 국제,INV
 2026-12-17T05:17+09:00,비건뉴스,"코나아이, 16일 코스닥 3만4300원 마감…전일보다 400원 하락",https://news.google.com/rss/articles/CBMiZkFVX3lxTFBkcnRrM3pDYy1uSnNqNFlfem1mVXQxNWdBR3ItYWo0Z3ZFakdrRjZ4Qk9ZZnRtWkQza1gyVlp0WTQzNTIxU1pKVVNrZlczQTFJeXpHdnF5bENFSG5kZ0w5bm9ReDFnQQ?oc=5,1,코스닥,google:구글뉴스:코스닥,INV
@@ -1846,6 +2181,7 @@
 2026-12-17T05:16+09:00,뉴스투데이,"비트코인 뒤흔든 '양자 공포'…업비트·빗썸, 투자자 자산 지키기 총력",https://news.google.com/rss/articles/CBMiXkFVX3lxTE5nZHpZeWhoaW1PWHlZaFVwWjhBcEJITzMzb1djTXNUamw3d3BiSC1qVTFXa1BGNnFiWE5RQ1JEbVhVdFl1YW1yZFRtU3VBd0ZKbmxLUDVRdDVlRkhvMlE?oc=5,1,비트코인,google:구글뉴스:비트코인,INV
 2026-12-17T05:15+09:00,CoinMarketCap,Strategy의 41개월 배당금 충당액에 비트코인 매입에 쓸 수 있는 현금 포함,https://news.google.com/rss/articles/CBMingFBVV95cUxObXVzMkZsRE9sajZ4Z05PUWpkV0d6YWxFV2pKX3dnTXpCVXdzNU5QZjgwN2ZaelBUcFpUcW53UVZhT1RmQTU4YmZTTkpaaHJwVzR5aFczeVp4dVVISE90UDNwbU1sbWhKdWFzcHd4RDFQaGlXWnhyZmdHdU1sXzktYi1DT2UtWk8tOHJXbjZucnNKeHk5dUVSbU04ZmhYUQ?oc=5,3,배당|비트코인,google:구글뉴스:비트코인,INV
 2026-12-17T05:10+09:00,연합뉴스 국제,"애플, 마이크론과 11.5조원 美반도체 동맹…5G 모뎀 메모리 공급",https://www.yna.co.kr/view/AKR20261217006500091,1,반도체,rss:연합뉴스 국제,INV
+2026-12-17T05:08+09:00,BeInCrypto,"AI 연구, 비트코인 암호화 도전…위협 없다는 관측",https://news.google.com/rss/articles/CBMiekFVX3lxTFBaTFNBNVlHdG94a3V6UnVyWmhTUzdyeS1WR3dfLXVOTWRtUjEzbXBfTHRZZEdPdmxSa1V6RnRYSlRqT3cyeV80MFVLbVZfeVJkczhfeHJRX3RTam9haVhSZlgwc3laNWhRelN1bTA2QzdkQTFURXh6Y1RR?oc=5,1,비트코인,google:구글뉴스:비트코인,INV
 2026-12-17T05:06+09:00,시애틀코리안데일리,"공짜 세금보고 찾다 돈 냈다면…H&R블록, 워싱턴주 1만 4,700명에 일부 환급",https://news.google.com/rss/articles/CBMib0FVX3lxTE04bkxnOEJTS3NKaVA4aHlRaFotV1lhZ2pERmlYNGgxU2pldmU3cnpLYkRSdGp1bE43N0pRaW5mSGVoTXZVYmszRkRLRVpwYkw2ZTBQSml1ZmZ2SnNNb0dxOU9KeHdaUHF1YmNJbWRRTdIBc0FVX3lxTE9ldHV1NVFJVlpqOXlDX0Z4MWZQX19nVXRRaVY1LWYzYjJwRlNMR09HNF9aeWhkZjJqVk1QR3ppcW9meUZYSXA4dE1qUl8zcGNISWw4RFk3MkNpYmVYeFQtcUs2a2hvWF9CdEJnNGNXSGtESVE?oc=5,5,세금|환급,google:구글뉴스:세금 환급,LIFE
 2026-12-17T05:05+09:00,머니투데이,"[속보]李대통령, 페루 도착…내일 한-페루 정상회담",https://www.mt.co.kr/politics/2026/12/17/2026121615231610026,0,,rss:머니투데이,ETC
 2026-12-17T05:05+09:00,한겨레 정치,민주 “문재인 탈당 요구 집회 자제 요청”…무슨 일 있었길래,https://www.hani.co.kr/arti/politics/politics_general/1292370.html,0,,rss:한겨레 정치,LIFE
@@ -2076,6 +2412,7 @@
 2026-12-17T01:11+09:00,뉴시스 국제,"삼성전자, 美 텍사스 투자 최대 180조원…공장 3곳 추가-CNBC",https://www.newsis.com/view/NISX20261217_0003912283,1,삼성전자,rss:뉴시스 국제,INV
 2026-12-17T01:09+09:00,TradingView,"블룸버그 뉴스에 따르면, 엔비디아는 킴벌리 파월이 휴직 중인 동안 일부 부사장 업무를 재배정했다",https://news.google.com/rss/articles/CBMieEFVX3lxTE5XWkVEeFhYTkxtYkt4TEx6UFFNUmh4ZWFMU1ppajJMUzBfYnpELVpadTB0MllLWndpYl8tQzNDTF9BcU1GYVc3cUpROFZJMGU2SjRoTXB6UDFpWXlVZGFZZWFpeE13Ylc5ZDdKeEhlUnJMYjF4Q3dWbg?oc=5,3,엔비디아|파월,google:구글뉴스:엔비디아,INV
 2026-12-17T01:08+09:00,연합뉴스 최신,이스라엘군 오발로 시리아 유엔시설 피격…네팔 대원 2명 사망(종합),https://www.yna.co.kr/view/AKR20261217000751079,0,,rss:연합뉴스 최신,LIFE
+2026-12-17T01:06+09:00,TradingView,"엘리스그룹, 청약증거금 10조 뭉칫돈",https://news.google.com/rss/articles/CBMiaEFVX3lxTFBRakVNZngzMjlKM1JtVDBlYzdyUkR0WF93YWRKb0JvdmFtLXRDbl9ZUTExRFNvSlBNSjVtQUNSY1k1YjJaLTJNOUVYR3dLQjBvajgzczRKR0tkRnlKTFdPeTl0b3M1YVpq?oc=5,2,증거금,google:구글뉴스:공모주 IPO,INV
 2026-12-17T01:05+09:00,한겨레 정치,정청래 “조희대 탄핵 돼야…안돼도 당 분위기 일신에 좋겠다 생각”,https://www.hani.co.kr/arti/politics/politics_general/1292363.html,0,,rss:한겨레 정치,LIFE
 2026-12-17T01:05+09:00,한겨레 정치,한미 국방장관 “내년 초 전작권 전환 목표연도 발표 기대”,https://www.hani.co.kr/arti/politics/defense/1292367.html,0,,rss:한겨레 정치,LIFE
 2026-12-17T01:05+09:00,CNBC,"No boom, no bust: GM, Ford lose U.S. share as Cox forecasts slow sales growth in 2027",https://www.cnbc.com/2026/12/16/gm-ford-lose-us-share-as-cox-forecasts-slow-sales-growth-in-2027.html,0,,intl,INV
@@ -2391,6 +2728,7 @@
 2026-12-16T21:30+09:00,이데일리 증권,"캐터필러, 본업 회복에 투자의견 '상향'…""최근 주가 하락 커""-바클레이즈",http://www.edaily.co.kr/news/newspath.asp?newsid=04929846645679176,1,주가,rss:이데일리 증권,INV
 2026-12-16T21:27+09:00,연합뉴스 최신,[프로배구 중간순위] 16일,https://www.yna.co.kr/view/AKR20261203196261007,0,,rss:연합뉴스 최신,LIFE
 2026-12-16T21:27+09:00,KBS 뉴스,[단독] 미숙아도 ‘입양 상품’…‘돈’과 바꾼 30시간 위험한 비행 - KBS 뉴스,https://news.google.com/rss/articles/CBMiZkFVX3lxTE53OEdURURFankwRHJLeUpjLUI4bTBRSFdHOGtBT1p2Zm90TXY4VjY1ZVRVcHM3M1F0Yy03LXh6cDJGMnBGYXlNZFU3RVNPX2hueWlZdUlwanM0TGYtWXNJRUtkelFBZw?oc=5,0,,rss:구글뉴스 대한민국,LIFE
+2026-12-16T21:27+09:00,창원특례신문,"국민연금 세금 환급…2021년 이후 수급자, 내년 1월 자동 지급",https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5aQ0pYUzA3QzAtcWU3dE9LRkZMQ0FfY0xmLTFhamxGU1dKMkdNS1dYRkdFUFdtRFdfdmNic1MxWEZsS3FOWTJ4b3JEbGx6eTJNZTE3dUx6Q0F1Z2ExNlJQTnVwbXozQk3SAWtBVV95cUxPeWxNXzFybVNtWGg3WXNrVkRiSm9GQnpVUUtQNnpPUU1mS2VMQnhEVlJmaWtoRkswZjdZY2xWZ3duUEU1UThXN3FZU3ZJZ0toSjBVei1lUVprWHBwdk9nODNaam9oOGNBWklJbw?oc=5,5,연금|국민연금,google:구글뉴스:세금 환급,INS
 2026-12-16T21:26+09:00,CoinDesk,"이더리움(ETH) 급락…스테이블코인 USDT, 암호화폐 시총 2위 등극: 크립토 데일리",https://news.google.com/rss/articles/CBMiuAFBVV95cUxPa2FOa3hzakhBRjNJNkRhYVNVYnVIZ3NKY21nN1dlcFZUWjZ6VlptdG5fcHNIOG9manJWQmdrclNtaWVES3lxNHpnVDI5WlhGbTV1Mld4NGJKbG9WV1pjQkNUUFd5Nmxpb2N2SUxEME92SEkweWw2WVlSVVJRcGkzMkVidktZTGN6UEREaGdvb0hWN2FSdWRxb2VPVkFaWHlocl9KMDRwbWl4RFRLOWhGYWRQWF9MQVlK?oc=5,3,급락|스테이블코인|이더리움,google:구글뉴스:스테이블코인,INV
 2026-12-16T21:26+09:00,라디오코리아,뉴욕주도 엔비디아 조사...이사회·경영진 정조준,https://news.google.com/rss/articles/CBMiZEFVX3lxTFB3aVJmSkt2aTYwUTB0Y2VKWDNBaWluN3Nsb083ZVlKMGQ1VzRHV011a2x3cm5OckppU2VURjhQOUNONTJOQWJjbFhnNU9vNURIXzQ0YjFRLW1hdHdDdmdKU29nT1o?oc=5,1,엔비디아,google:구글뉴스:엔비디아,INV
 2026-12-16T21:24+09:00,조선비즈,"장영란, 마약 쉼터 찾아 '충격'…""성형 시술받다 프로포폴 중독, 병원이 먼저 현금 결제 권유"" ('A급')",https://biz.chosun.com/entertainment/enter_general/2026/12/16/GIYWGMTBHFRDGMLFMI2WMNJTMQ/,2,시술,rss:조선비즈,INS
@@ -2806,6 +3144,7 @@
 2026-12-16T18:32+09:00,서울경제 금융,"금감원, 여성 부서장 역대 최다 6명 승진",https://www.sedaily.com/article/20127627,1,금감원,rss:서울경제 금융,INS
 2026-12-16T18:32+09:00,파이낸셜뉴스 전체,망막질환 신약 개발 경쟁… '시력 개선'에 성패 달려,https://www.fnnews.com/news/202612161832314391,1,신약,rss:파이낸셜뉴스 전체,INS
 2026-12-16T18:32+09:00,뉴스피릿,"[분석]""GPU 100만대 돌려도 279조년""…'AI발 비트코인 쇼크' 아직은 기우",https://news.google.com/rss/articles/CBMia0FVX3lxTFBzTzZIbTFNdHFhemlTRFFkNlZ6WDczSl8wQm9vQVlTOVBYdlZTRndkcDY5b0EyT081YW5rbnplVkhRRHMxUjQ4bnp1Z0JJSm1Ja0U4dnlFNjZLRlFpdkZoZTA1UENRU1hnSzJ3?oc=5,1,비트코인,google:구글뉴스:비트코인,INV
+2026-12-16T18:32+09:00,헤럴드경제 미주판,"美·EU·英·日, 동시에 금리 올린다",https://news.google.com/rss/articles/CBMiYEFVX3lxTFB3YmJyYkhJeDJyWWYzSElsVDFGaW5qYkgzTHFvWlpXZXZfWFhsbFVnQnZHVk1mOGUwUW51SWhFY28wUi1Kb1ZWaDlMWUp4NXFhSmpvUm9mZVh0RzlVZHEzbQ?oc=5,2,금리,google:구글뉴스:일본 금리 인상,INV
 2026-12-16T18:32+09:00,www.dt.co.kr,‘킹달러’에 외인 엑소더스까지…원·달러 환율 1350원 뚫었다,https://news.google.com/rss/articles/CBMiTkFVX3lxTFBBa0pCZ1VpOE4yRUplWlA4UmlpYTNBeG42aFR3LUFBTGNiTFIxY0RhZ0p0ekQtQW5BeE5NMnEtcElYbFBnb2JRZkFlSy1kdw?oc=5,4,환율|달러,google:구글뉴스:원달러 환율,INV
 2026-12-16T18:32+09:00,www.dt.co.kr,원·달러 환율 1350원 돌파… '킹달러' 귀환,https://news.google.com/rss/articles/CBMiTkFVX3lxTFBBa0pCZ1VpOE4yRUplWlA4UmlpYTNBeG42aFR3LUFBTGNiTFIxY0RhZ0p0ekQtQW5BeE5NMnEtcElYbFBnb2JRZkFlSy1kdw?oc=5,4,환율|달러,google:구글뉴스:원달러 환율,INV
 2026-12-16T18:31+09:00,서울경제 금융,집값 2년 만에 꺾였다면서 대출총량제 고집하는 정부 [S마켓 인사이드],https://www.sedaily.com/article/20127625,3,집값,rss:서울경제 금융,LIFE
@@ -4946,6 +5285,7 @@
 2026-12-16T13:41+09:00,연합뉴스 최신,"[동정] 오세훈 서울시장, '제9회 첫겨울나눌래옷' 행사 참여",https://www.yna.co.kr/view/AKR20261216109400004,0,,rss:연합뉴스 최신,LIFE
 2026-12-16T13:41+09:00,연합뉴스 최신,우크라 군인이 된 평화주의자가 전장서 마주한 모순의 기록들,https://www.yna.co.kr/view/AKR20261216103200005,0,,rss:연합뉴스 최신,LIFE
 2026-12-16T13:41+09:00,이데일리,"'외국인 몰리는 홍대'…마포구, 내년 3월까지 숙박시설 전수조사[동네방네]",https://www.edaily.co.kr/News/Read?newsId=03250486645679176,1,외국인,rss:이데일리,INV
+2026-12-16T13:41+09:00,대한민국 정책브리핑,"리츠 정보, 검색부터 공시·자산 위치까지 한눈에 - 전체 | 카드/한컷 | 멀티미디어",https://news.google.com/rss/articles/CBMibkFVX3lxTE5yMTI4bHlXMk8yak5ZdXJhTDFNUjV6X1ZoeEdlM0FkZXpZQXR2VDRGaHFuQUY0SEY5RHBIMUlSMHNHOUZiRHBxSTNaZjcxckdob1o3dV84MHBNZnM5TlBYODVhVnV1X1ZQRXV4NXpB?oc=5,2,리츠,google:구글뉴스:리츠,INV
 2026-12-16T13:41+09:00,뉴스1,AI비서 '피클' 일간 이용자 수 150만 돌파…'뮤즈' 57만·'듀엣' 13만 - 뉴스1,https://news.google.com/rss/articles/CBMiaEFVX3lxTE1CWFlMWGd3U015RlNWTlRFM1FmbFVDX25kMkJMNE04MFJ1RVZRVk5aVGQ3QVg3eFh5ZEJZTW9uUW9QWU9YNTNYYUFzeTA2dXZxSzhrdTkxeElsU3lXQjhoRTlqX0kxZUJJ?oc=5,0,,rss:구글뉴스 주요,LIFE
 2026-12-16T13:41+09:00,한국경제,'외국인 탓인 줄 알았는데'…100조 넘게 산 개미들 무슨 일이 [분석+],https://news.google.com/rss/articles/CBMiWkFVX3lxTE5sVDFCRGdsbndfOEhPQmp0NGZvTXRMRS1YLWdkOVdNTTdKWElfdW9jaTloT3pEY3ROdUpheXJoU3ppNm5TblBCVVJhdEVfS20wWDBxajhLVmZBZw?oc=5,1,외국인,google:구글뉴스:외국인 순매도,INV
 2026-12-16T13:41+09:00,조선비즈,"5·18단체들, 조희대 대법원장 탄핵 지지… “헌재, 신속히 파면 결정해야”",https://biz.chosun.com/topics/topics_social/2026/12/16/GP7STY245BHFLA3TVRXOO4CXLA/,2,대법원,rss:조선비즈,INS
@@ -7675,6 +8015,7 @@
 2026-12-16T07:38+09:00,SBS 경제,서울 월세 170만 원 돌파…세입자들 커지는 한숨,https://news.sbs.co.kr/news/endPage.do?news_id=N1008894706&plink=RSSLINK&cooper=RSSREADER,4,월세|만 원,rss:SBS 경제,LIFE
 2026-12-16T07:38+09:00,핀포인트뉴스,업용 부동산 새 대세는 'AI 데이터센터'…삼성SDS·SK텔레콤 실적 날개 달까,https://news.google.com/rss/articles/CBMic0FVX3lxTE9CQk9OOHA1cm9WTnhXYVhwZkJ4VXJrcHdMRFJ0QkdpcGU2bkJsNjhGODU3RlZtMnMwQV84V1lybGVaWVY3Znd1NEJjWXdkZ0hqUlFKbjhvdTY0ZVZpR2VpS05kYWpZa1V3MHk3eWk3ME9CX3fSAXdBVV95cUxPTXpHaDAxZ0lUdXY2V0I3enhTVk1Cb0Z5X1o1OHJEMDNIOXJHWnAwOUpKdE9LNmNvb0dDc3pHVFpJaDZRQTgxX3RZbEw3SGlsRUdkX2lLSF9tWkxNX2dnTHI3NlNLTUZNT0NNSXhQcDJQTnp6ejdtbw?oc=5,1,부동산,google:구글뉴스:리츠,INV
 2026-12-16T07:38+09:00,글로벌경제신문,"국제유가, 수요 둔화 전망에 2%가량 하락…4개월 만에 최저",https://news.google.com/rss/articles/CBMibEFVX3lxTE9oSWlqTzRuWXBhUDJoVFlsQURZaVpRSnVYRHpta01walcxWE5MRFFjbnkxOWJGVUpQcW53OGVkd1NlTGhoMGwybVRjZllQM2ZrWjZDZzBWM1pkelE3WlVrci1QNElfd2x2VnYyWNIBcEFVX3lxTE1JcTlvVm5yVGN0Nk8zdkVubW5ndEN6eFBwcjhuS3hrd1dRNjlVOHB4LTlxX1VVRVE1ZGdIMFk2c0MxcENYejNqeVJ2aFZ6S1NSanBtTVVaVENuUS0xZ1ZmUDZtNmpTZmduWE9EUUx0MUY?oc=5,2,유가,google:구글뉴스:중국 경제 둔화,INV
+2026-12-16T07:38+09:00,핀테크투데이,"[디지털자산] 이더리움·리플·솔라나, 사상 최고가 대비 72~81% 아래…'극단적 공포' 속 지지선 시험",https://news.google.com/rss/articles/CBMib0FVX3lxTE5RSGkxNkl2SUdSR3FDWm15REU4VXg4UmV1SHl0b19qOG9RRDhnSG8xcEEtcmtSb05Rclo0dXVUdjRPMXptMEZVM2VhbmlTWUhYWi00VUZmc2RQTl9UMHlzTEFRME5NNW41WWxuRDAtZ9IBdEFVX3lxTE1salRVaUttc0o2anBrRjJtbUo0NmlyUnE4U29UZGFlS0lZSlRsTG9BVUZfcWljdE1PV1VOdFlEcmZ0Tm9Nb1dOM0ZGWUxPbURWY1NpeUkyTzNBbk9XQU50RGRhZzJteGRUc2RYZ1Q5MlRucnhD?oc=5,1,이더리움,google:구글뉴스:스테이블코인,INV
 2026-12-16T07:38+09:00,빅터뉴스,[한컷세상] 소비 회복에 물가 벌떡…서민은 기절 직전,https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1TYUpyd3YwemJOaF92dEJKaUpRelR2bFFKNkFpWjE4YjVKRENkR2IzLTdhekhwakltUlEwSTdNb2dvX3k3NE5lQlJVNmE1ekxKWWRJYmRqeFA2Nm5BalUyYWstOGJfVjQ?oc=5,2,물가,google:구글뉴스:물가 장바구니,INV
 2026-12-16T07:38+09:00,블록미디어,"日 메타플래닛, 보유 비트코인 절반 코인베이스로 옮겼다…매각 예고 물량의 3배",https://news.google.com/rss/articles/CBMiWEFVX3lxTE81VUUtVDNMRFlfZmExVFdIZWdtQkhuNnpLQTF4ZHJ3MzRTb1JvSWE3VlhQUUlkYXZGM0hZUXhra2dQMzhRSDlaR1huYUh4ZF80Q2s0T0VHWEU?oc=5,1,비트코인,google:구글뉴스:비트코인,INV
 2026-12-16T07:37+09:00,경향 사회,"새벽 서울 서대문 빌라 화재, 20대 여성 2명 심정지···주민 6명 병원 이송",https://www.khan.co.kr/article/202612160737001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news,1,병원,rss:경향 사회,LIFE
@@ -8646,6 +8987,7 @@
 2026-12-16T00:16+09:00,블록미디어,[속보] 비트코인 4만4000달러대 하락,https://news.google.com/rss/articles/CBMiWEFVX3lxTE45WUN5X24tMmUyeWEyQVRRbFd6MmlNNENOVjdMOUgtNHNySDJ0Q1FGOW8wMGwzNEdhSUZWU0xGbFFDNVlOanRvdTk4b3JLa3V4TjVKUkRKbVQ?oc=5,3,달러|비트코인,google:구글뉴스:비트코인,INV
 2026-12-16T00:14+09:00,중앙일보,"SK, 미야기현에 반도체 공장 추진…K반도체, 일본 향하는 이유 - 중앙일보",https://news.google.com/rss/articles/CBMiVkFVX3lxTE5rTWNHdjVxM0g1NDBtN2tPY2FsUGlDb3JxSUNESGxDTzZ1X2g4UG5JQjJlTzNpbEJlZ05hbWZqLTFyMUR6ZEc5NklIcTh6RV9BSE5RNGdR?oc=5,1,반도체,rss:구글뉴스 비즈니스,INV
 2026-12-16T00:14+09:00,중앙일보,"“반도체 잭팟, 왜 현 세대만 나눠 쓰려 하나” - 중앙일보",https://news.google.com/rss/articles/CBMiVkFVX3lxTE5WcURYNnN2aDQzSHE4R05Qd3VyQmpfVEhxX1R5NlVtZFkyMV85UlZyQ2ZaZkVvRnBHcjMxNWswZnFUOGhTYXFWdEdtS0wwdmlPaWNRdVhn?oc=5,1,반도체,rss:구글뉴스 비즈니스,INV
+2026-12-16T00:14+09:00,중앙일보,"“반도체 잭팟, 왜 현 세대만 나눠 쓰려 하나”",https://news.google.com/rss/articles/CBMiVkFVX3lxTE5WcURYNnN2aDQzSHE4R05Qd3VyQmpfVEhxX1R5NlVtZFkyMV85UlZyQ2ZaZkVvRnBHcjMxNWswZnFUOGhTYXFWdEdtS0wwdmlPaWNRdVhn?oc=5,1,반도체,google:구글뉴스:경상수지,INV
 2026-12-16T00:12+09:00,제민일보,"엔비디아, 중국 매출 272% 폭증에도 AI 반도체 출하 제동…350억 달러 주문 향방은",https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB1Q3pXcXcyMWxnbDNWYmg3djBLakVuWENtS1Iyd1Bab3ZjWjVWRDRVZ1BEMzAwanBsNllZM0xZZ2dZOEVRc1MtN1A4UXdRTmtneEo2a0E2QU9JcU8tTnpIdHc2YnAwd1k?oc=5,4,반도체|엔비디아|달러,google:구글뉴스:엔비디아,INV
 2026-12-16T00:12+09:00,재경일보,오라클 AI 계약에 뉴욕증시 웃었다…3대 지수 혼조,https://news.google.com/rss/articles/CBMiS0FVX3lxTFBaTm5JYUZpV1lEUGFsQWFFaWhnVWRMaktvTWotMkRmbUxKRVRqYTNKcDJzSWFMNlJUTlFCc28tT3l5S2Z6ZFZMWW1fTQ?oc=5,3,증시|뉴욕증시,google:구글뉴스:치매보험,INV
 2026-12-16T00:11+09:00,조선일보,"'100억 홍창기' KIA 보호선수 명단 나왔다...LG, 또 투수를 지명 할까, 깜짝 선택 나올까 - 조선일보",https://news.google.com/rss/articles/CBMigwFBVV95cUxQM0VGeV9iRmVxQnltaWJzRXlOUjVCRllsZ3BjaHhNeFNkcFQ5WmpkLUNHSWs3UDdfa092QkNpbXFJZUV1SkhlUFpKS3VjWGZWZFhsb0F2YWVmWEZleVlmZEpjXzY5dndWMkxqaGJDa1JKWkx6TFZJelBIbWttQ1dGRlY3aw?oc=5,0,,rss:구글뉴스 주요,LIFE
@@ -8746,6 +9088,7 @@
 2026-12-15T23:25+09:00,MBC 뉴스,"미, G20서 잇따라 무역협정‥베트남 관세 0%·튀르키예 F-35 승인 - MBC 뉴스",https://news.google.com/rss/articles/CBMidkFVX3lxTFBMeTZSZkxhRVczRmZzVHkzRmlxNHVWSDFpYjFrejVZbjdJT093eF84WXZtOW9nWjl3dWZKNkxEc05zcTdPR0NWc3hVVWE4OVVfaExWaGVKYnFSeXcyRm52QUZXSXJYMkwxQmVJQlFEUEdJeVcwTWfSAXZBVV95cUxQcVozTS1neFUyRzhWV25GSXpWSkVyNllyR1BnS0hnUWxTeE51SnpFZ184VUdwcUVmTTFMNkl0U1dvN0JwTm15aDNtbVM1T3J4dUNGTmpXQWh5b21Kd1RWNTZCNk1pMEw3bWdVcVg4ekhYRzlzMGtR?oc=5,2,관세,rss:구글뉴스 비즈니스,INV
 2026-12-15T23:24+09:00,블록미디어,[속보] 비트코인 4만5000달러대 하락,https://news.google.com/rss/articles/CBMiWEFVX3lxTE9KZ0hIcnE2RlBERHlxbVVLa19qdnI5VnNXaHJBdlNLR2tKb1duRURRUktjWXB4OG1ER21pSjdOeWx3eVBVdmtPVnRndlRGU2VCTmptcTU2M1k?oc=5,3,달러|비트코인,google:구글뉴스:비트코인,INV
 2026-12-15T23:23+09:00,SBS 국제,미국 11월 생산자물가 0.1% 하락…휘발유 15.6% 급락,https://news.sbs.co.kr/news/endPage.do?news_id=N1008894646&plink=RSSLINK&cooper=RSSREADER,3,급락|물가,rss:SBS 국제,INV
+2026-12-15T23:22+09:00,Dosya Haber,“비아파트 공급 정상화 위해 세제 특례 상시화·가액 상향 필요”,https://news.google.com/rss/articles/CBMiZEFVX3lxTE5Zck1CaE8zdExEWm81S0NKMGhtc0dBZHp6cDhyVG53elEtWXZ1ai1FeS1yc0liNFB3d3R1N2IyMTI0NkhzdnFHZjNRdTRLSjBIM3NsTTdxa3RWdlFmOGVid3JEb2I?oc=5,1,아파트,google:구글뉴스:전세사기,INV
 2026-12-15T23:21+09:00,한국경제 경제,"""유가 내려도 인플레 안 잡히네""…11월 美근원생산자물가 4.9%↑",https://www.hankyung.com/article/202612152230i,4,유가|물가,rss:한국경제 경제,INV
 2026-12-15T23:21+09:00,동네정치,"화성특례시, 장기요양급여 국비 분담 법제화 공동대응",https://news.google.com/rss/articles/CBMiUEFVX3lxTE5EZXd4Wlc1ZVA5TWJRWW1yTkZJUlY4d092TGVoN2U5SFN4SmthblFZX0o3aHg5SDA3QV9xVWZoczQ0blFlTm50UHIxanUwSkZU?oc=5,2,급여|요양,google:구글뉴스:장기요양보험,INS
 2026-12-15T23:20+09:00,뉴시스 국제,美 11월 생산자물가지수 전월비 0.1% ↓…에너지 가격 하락 영향,https://www.newsis.com/view/NISX20261215_0003910439,4,물가|가격,rss:뉴시스 국제,LIFE
@@ -9118,6 +9461,7 @@
 2026-12-15T19:19+09:00,뉴시스 사회,조희대 대리인단 오늘 첫 회의…가처분·기피신청 등 논의,https://www.newsis.com/view/NISX20261215_0003910331,1,신청,rss:뉴시스 사회,LIFE
 2026-12-15T19:19+09:00,한겨레,조희대 탄핵에 청년들 헌재 앞 ‘맞불 회견’…대학가선 “과잉 대표 경계해야” - 한겨레,https://news.google.com/rss/articles/CBMickFVX3lxTE1aSkZLTG1HTnJqZkRQNWctbms0d3FnT05DTjk5VTBKalJ4VzZtVTZBZTcyWW01UHdVVkUwOUNVenFmVE9ISkRYQWVmMXJoSmpRcHV2MjVzcEVEOVRiZE96SEhlb0ZlbHhSWVVCZ0VOYjdfUQ?oc=5,0,,rss:구글뉴스 주요,LIFE
 2026-12-15T19:19+09:00,인포맥스,[亞증시-종합] 오라클 실적 발표에도 AI 과잉투자 우려 지속…臺 2%대 ↓,https://news.einfomax.co.kr/news/articleView.html?idxno=4449737,1,증시,rss:인포맥스,INV
+2026-12-15T19:18+09:00,시사파일,"성남 중원경찰서, 보이스피싱 피해 예방 은행원에 감사장",https://news.google.com/rss/articles/CBMibkFVX3lxTE5DR0tvdGxhR2ZLX2lTb2pBX0x6QVh3Z2lNOHRFSWF5NXJPU01qUjJhdVBfVUJkLTdIZkk3cFlNY0I2QnRDUEY5WGlpbzBGQ09BTjdBQmVEdS1nSU9vcFZiU2k4RHo0c1ZWdExqc0Jn0gFyQVVfeXFMT1doZmVwRER6NkxhM0pETUR6bTZrVjBiaEthaWtOR0FQZnZPREN4LUF1ZzhJVjJEZE1sODVOb3VsemJiNC0tRkpzLXdoWWQ2Vm5oX1RGLUNIdThBeV9IdUxUOFBuTWdxUmwyY2lIQTQ0SlhB?oc=5,4,보이스피싱|피해,google:구글뉴스:보이스피싱 피해,LIFE
 2026-12-15T19:18+09:00,서울동부신문,"선량한 의료와 국민 재정을 지키는 길, 건강보험공단 특사경 도입",https://news.google.com/rss/articles/CBMibkFVX3lxTE1veExEVDZfSnRtLWVRcW9ONVN1dHprMV9sMXduQmhRTHJFV0pBd0xGTjJjcjV6d3VXQTVRVEdpQnNOTy1ReEk3M2pnbzdhRnNoS1llZjlDbTJud3FmSDRoRnk0ZEJJcS1IRFNHUlF3?oc=5,3,건강보험|보험,google:구글뉴스:건강보험 재정,INS
 2026-12-15T19:17+09:00,파이낸셜뉴스 전체,"커피·과일·반도체… 부산진해경자청, 콜드체인 산업 키운다",https://www.fnnews.com/news/202612151917444352,1,반도체,rss:파이낸셜뉴스 전체,INV
 2026-12-15T19:17+09:00,연합뉴스TV,"젤렌스키, 성탄·새해 휴전 합의 확인…""완전 휴전 기대"" - 연합뉴스TV",https://news.google.com/rss/articles/CBMiZ0FVX3lxTE52cWpORXdGeHJKWHJPVHNkUXF2OEF6RE5iMVBzZ3FoWmRQajdIX3NFNkZTbzBzc0xLQTNwWmV6c1pISnltcHJxX2Zxa25hODBHY2JGYVRXU1JjTWNNY3VCaUlTbU1YUEU?oc=5,0,,rss:구글뉴스 주요,LIFE
@@ -9304,6 +9648,7 @@
 2026-12-15T18:23+09:00,토큰포스트,"파키스탄 중앙은행, 2026회계연도 성장률 3.7% 기록",https://news.google.com/rss/articles/CBMiV0FVX3lxTFBhRXJIWG92eERkY3FQX1h6Nm02a1psenVmOG9LeVk4Y3FwamRWOC04Z01iRkZTSjkzbXZTanRPcjhaak12M3pYaFJOQVB6b2ViUm11X2lQRdIBXEFVX3lxTFB0UldSSlBSRGVfb2kydk9WUjhmU09VRWczeGtGMWE4eGRNQVRibFRZWWE5M1dObTdoeVpSNHROa2JqeEdFbFRqVXVkZ0pGR3hrQ0szRk8xVGp2M04z?oc=5,2,성장률,google:구글뉴스:경상수지,INV
 2026-12-15T18:23+09:00,더코리아,"시민이 선택한, 올해 순천을 빛낸 순간 1위는 ‘의대·대학병원 신설 확정’ > 뉴스",https://news.google.com/rss/articles/CBMiS0FVX3lxTE4xaDN1V2lobE9xMDk0OE5SNmVQY1ZqeTRPUHI2SW9oZFNaeGV0dUROX2phamVHemhfNk9jQm9hQ3RYb1NxaGhBX1F5NA?oc=5,3,의대|병원,google:구글뉴스:의대 정원,LIFE
 2026-12-15T18:22+09:00,bnt뉴스,2026 연말정산 환급금 조회 기간·신청 방법,https://news.google.com/rss/articles/CBMiZEFVX3lxTE91T0VYcG5acTNiaVFuc1BNVHlvQ3BxcFVIWkdXc0xuempQSzE1ektScnQwOThjRnRyc1VocTdfa3pGd1hHbHdFQzhjbS1oWEZmQlJ5Z1RSYXpkbElIeHBpMjFLdFA?oc=5,7,환급|연말정산|신청,google:구글뉴스:연말정산,LIFE
+2026-12-15T18:22+09:00,Dosya Haber,10월 전국 부동산 거래 7개월 만에 반등…아파트가 시장 이끌어,https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0wWmU3aTUwU0ZUSFNEOHpqSG03eDBtbGVWN0EyQlZyeFZxWElYb0w1NnJ4Tk1lejlNRnVoYXVYVkFqdmFTXzVxOERsMTZYZGE2ZEdlQnZDU1ZrdTNsSzh5c1JFandOTEU?oc=5,2,부동산|아파트,google:구글뉴스:아파트 거래,INV
 2026-12-15T18:22+09:00,경향신문,"[속보]‘조희대 탄핵 규탄’ 영남대총학 집회 찾은 한동훈, 시민이 던진 물건에 봉변 당해 - 경향신문",https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BR0VYUGlTbFJoYzViWmZRM3YwT2otZEh6b2U4RkF4cXp3LUg4VGZSRTIwR25aa3R2SzNGUjFqQ3Z3U1hiam9LMmtENWROUjF1TE5RcGw0M2t5UdIBX0FVX3lxTFBaUktzTG9CMmhadS1MbjYtd2EzY0VEUVNCMmw3enVaY3E4S1F4b3BkLTBHMlBlbDNzYWtuMmpKYjlYUkI3RGVCSGViWmxieDl2blNnZ0psZ3dwc00wTmJn?oc=5,0,,rss:구글뉴스 주요,ETC
 2026-12-15T18:22+09:00,경향신문,[속보]조희대 대법원장 탄핵 규탄 영남대총학 집회 찾은 한동훈 봉변 당해 - 경향신문,https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BR0VYUGlTbFJoYzViWmZRM3YwT2otZEh6b2U4RkF4cXp3LUg4VGZSRTIwR25aa3R2SzNGUjFqQ3Z3U1hiam9LMmtENWROUjF1TE5RcGw0M2t5UdIBX0FVX3lxTFBaUktzTG9CMmhadS1MbjYtd2EzY0VEUVNCMmw3enVaY3E4S1F4b3BkLTBHMlBlbDNzYWtuMmpKYjlYUkI3RGVCSGViWmxieDl2blNnZ0psZ3dwc00wTmJn?oc=5,2,대법원,rss:구글뉴스 대한민국,INS
 2026-12-15T18:21+09:00,연합뉴스 최신,"'대행체제' 대법, 17일 대법관회의…'曺직무정지' 후속논의 가능성",https://www.yna.co.kr/view/AKR20261215175600004,0,,rss:연합뉴스 최신,LIFE
