@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T21:06+09:00",
+"updated": "2026-12-17T22:07+09:00",
 "items": [
 {
 "kind": "단독",
@@ -11916,6 +11916,47 @@
 "평의서",
 "헌재"
 ]
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LakY1QlNma1lQekllZ2FTX25Hd014OFkzdnZ2eGZ3bUdvcVZXaHZtR1JjOE9kVXRnbW95cmtaMkdNai1lMnNReXdtY1Zkd0pjS2c3TXMtVW4wQQ?oc=5",
+"t": "2026-12-17T22:07+09:00",
+"tok": [
+"기준금리",
+"동결",
+"영국"
+],
+"g": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9xUFZOYkQ4WUNwbGZXRlpMTGhWZzRCb3ZSTGtHMTB0SlN5ZVNCUG90eEdZRWxNNHFoTmJ4SkU5TWVBSmg4VFJMcFFYQjcwRU9sSXhsYXV0TW9iQm1Z?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBiaU4zN3FBbm1lZTNNbVJlbFZVLU4yRHk1aVkxekt4X0dwczhJUVJ3cjVEMEgzaEVoMm9tLUZtOFgzbTJycS02YkpWQ2hwNmpqbEoyM2Nn?oc=5",
+"t": "2026-12-17T22:07+09:00",
+"tok": [
+"00",
+"기준금리",
+"동결",
+"뒤집었다",
+"시장",
+"인상",
+"전망",
+"중앙은행"
+],
+"g": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9xUFZOYkQ4WUNwbGZXRlpMTGhWZzRCb3ZSTGtHMTB0SlN5ZVNCUG90eEdZRWxNNHFoTmJ4SkU5TWVBSmg4VFJMcFFYQjcwRU9sSXhsYXV0TW9iQm1Z?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5SN2VWWkptZlhUQUhSQ2VRUzlISG81Qzg3Z1RTUjdKSjJhRmVISFk3czBuOVZoWVI3bTZvYW5MQU1MTVBVUHhBN3U3dEI1WXY5ZnRr?oc=5",
+"t": "2026-12-17T22:07+09:00",
+"tok": [
+"기준금리",
+"깨고",
+"동결",
+"시장",
+"영란은행",
+"예상"
+],
+"g": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9xUFZOYkQ4WUNwbGZXRlpMTGhWZzRCb3ZSTGtHMTB0SlN5ZVNCUG90eEdZRWxNNHFoTmJ4SkU5TWVBSmg4VFJMcFFYQjcwRU9sSXhsYXV0TW9iQm1Z?oc=5"
 }
 ]
 }
