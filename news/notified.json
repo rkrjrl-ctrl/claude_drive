@@ -1,69 +1,6 @@
 {
-"updated": "2026-12-17T09:06+09:00",
+"updated": "2026-12-17T10:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://www.hankyung.com/article/2026120979927",
-"t": "2026-12-09T10:06+09:00",
-"tok": [
-"19조원에",
-"냉각업체",
-"모덱서스",
-"삼성전자",
-"인수"
-],
-"g": "https://www.mt.co.kr/industry/2026/12/09/2026120907584625960"
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBjTUxIVXI1d0hDZTdaRE5HSERBRUpXblJsektjWll5YmctVEVLTlNVRDJiZnJUSnRNNHpJUG9sV3hlMlNRREdNSHZDV3VPSlUzMGp5NURLSWx0RXM4U0lSbE1iNDVjTm16SXNObC1MWQ?oc=5",
-"t": "2026-12-09T10:06+09:00",
-"tok": [
-"3분기",
-"GDP",
-"기존",
-"상향",
-"성장",
-"속보치보다",
-"실질"
-],
-"g": "https://www.newsis.com/view/NISX20261209_0003901125"
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Ub2FwTlV0NE9zdXAyMG5PU2JXazd6enRPbktaaGdUM1ZEdUg2azVKdkFqRWpla2VYVGJ1VDJuUkZvZzhMcGVmYXVibkJ3UndnZ1NEdzFraHptTWxZbnVfbERsbnpjQWM?oc=5",
-"t": "2026-12-09T10:06+09:00",
-"tok": [
-"가까이",
-"결정",
-"금리",
-"닉스",
-"미국",
-"삼전",
-"앞두고",
-"약세",
-"코스피",
-"하락"
-],
-"m": 1,
-"g": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Ub2FwTlV0NE9zdXAyMG5PU2JXazd6enRPbktaaGdUM1ZEdUg2azVKdkFqRWpla2VYVGJ1VDJuUkZvZzhMcGVmYXVibkJ3UndnZ1NEdzFraHptTWxZbnVfbERsbnpjQWM?oc=5"
-},
-{
-"kind": "크게",
-"link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5XVHdPZndkeE9McWtMazhDRk9pbUVIZGhPZ1BJUVFDdDdmZXVVdVdoQm5NcTFnY2dxb3YxTzM1VEFYZzJ5VzVUYXFKVDVYY05qQlpYVVdoeV9uTGtUbGRJWUhBeEExa05iM1VONm5UVlJmcjJ50gF0QVVfeXFMUFJLOFh0LURKeWtUN2hOZjgtVzdHMjRfZjd6XzlMc1ZkTFZWRmp6Z3ZiWFIwTVhTemdzQ2VOdC1YZkZQMUtKZHB1S253b1NDWVF3N3BvaktyV0RMT3Q0dXFCUkFoWVplRUdKWEFFT1hmU2xkRWc?oc=5",
-"t": "2026-12-09T10:06+09:00",
-"tok": [
-"19조",
-"AI",
-"기술",
-"냉각",
-"모덱서스",
-"삼성전자",
-"원에",
-"인수",
-"확보"
-]
-},
 {
 "kind": "gov",
 "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792891",
@@ -11902,6 +11839,101 @@
 "샀다",
 "외국인",
 "팔고"
+]
+},
+{
+"kind": "gov",
+"link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794190",
+"t": "2026-12-17T10:06+09:00",
+"tok": [
+"건설",
+"도입",
+"물가변동",
+"서비스",
+"예보",
+"적정공사비",
+"중소건설사",
+"지원"
+]
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB0VjRxSnBwbTdZaHhLcVNKWW9MU0VMRnlnVFQtdXhkZmswa0wtRjhENmYxLXdrZmVOZVgzNGM2WUJvTklxbjlPdXlhdTkyY0FfR0J6ZVpqRWh2UWkxb28ySElVdy1wZHRO?oc=5",
+"t": "2026-12-17T10:06+09:00",
+"tok": [
+"10",
+"강세에도",
+"급락",
+"동반",
+"역주행",
+"주가",
+"코스닥",
+"코스피",
+"펄어비스"
+],
+"g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB0VjRxSnBwbTdZaHhLcVNKWW9MU0VMRnlnVFQtdXhkZmswa0wtRjhENmYxLXdrZmVOZVgzNGM2WUJvTklxbjlPdXlhdTkyY0FfR0J6ZVpqRWh2UWkxb28ySElVdy1wZHRO?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://www.edaily.co.kr/News/Read?newsId=02187766645679504",
+"t": "2026-12-17T10:06+09:00",
+"tok": [
+"논의",
+"대법원장",
+"서울중앙지법",
+"소집",
+"소추",
+"요건",
+"전체판사회의",
+"충족",
+"탄핵"
+],
+"g": "https://www.edaily.co.kr/News/Read?newsId=02187766645679504"
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9DMzV2bHBQTVV0MF9YT1RQdXhOS19BMHF1VnBqODNXd2hiQ0tiQkhCMDB2emFkNmdsYUItNURFZmx1dWVvRnhmU3dMSzdSUmV1d0poNHdXUHpZdkJsRVhPaFowRGswbDlEMzU4?oc=5",
+"t": "2026-12-17T10:06+09:00",
+"tok": [
+"국민연금",
+"생애",
+"연금보험료",
+"정보",
+"제도",
+"지원",
+"청년"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ud2VUb2stWGR4VDVEZFo4WmR1ekhHM0ZISHJnSlRHMHFRaFdJRkpOT291UnlJRHk0cmkxMm1ENUFtTUFST29XNE9CUVpwcUg0Tm1wVGsyZGNjemZUOVJZRVB0eTVtVnFsX3dR?oc=5",
+"t": "2026-12-17T10:06+09:00",
+"tok": [
+"1이",
+"2055년",
+"5분의",
+"건보",
+"빨간불",
+"소득",
+"요양보험료",
+"의료",
+"재정"
+]
+},
+{
+"kind": "크게",
+"link": "https://biz.chosun.com/policy/policy_sub/2026/12/17/O24BRCQEDBCS5FS52ZQYBVKY7M/",
+"t": "2026-12-17T10:06+09:00",
+"tok": [
+"관세",
+"김정관",
+"러트닉에",
+"산업부",
+"수준",
+"장관",
+"지켜야",
+"한미",
+"합의"
 ]
 }
 ]
