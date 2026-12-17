@@ -1,126 +1,6 @@
 {
-"updated": "2026-12-17T17:06+09:00",
+"updated": "2026-12-17T18:06+09:00",
 "items": [
-{
-"kind": "단독",
-"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1lZ3ZZdUp4ZGg3TWtSTE1Ocl9OOV9oQmhGUmFfZG1xZC12R3lURmQtZUtiX1hnVGxGYzNGVkpubGJMZnlFbHlMdU1wXzVNNDZWUWREeWlFZ091QQ?oc=5",
-"t": "2026-12-09T18:06+09:00",
-"tok": [
-"10위",
-"대신",
-"매각",
-"생보사",
-"자산",
-"탄생하나",
-"합병"
-]
-},
-{
-"kind": "단독",
-"link": "https://www.sedaily.com/article/20124803",
-"t": "2026-12-09T18:06+09:00",
-"tok": [
-"결제",
-"달러코인",
-"동대문",
-"뚫은",
-"상품권",
-"테더"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5fOVBWcXJZaHozZ3VyS0xFZlU5cV9MVzFfZVZmQm8ybUlRT3BlYkxoYW04a2N4d2YyMDBYeFBiNVB1cFJKdUpyRnF6Y1dpcEViSzdBQ0tJaDRhanlMQ25rVFhjOW5Sb0lfN3lfZVJ2RdIBc0FVX3lxTE1UOFpQS19pWWRReXJsRnNIQmZ2TU5tVmp3cGt4Rmp1Q1NqQmFRUEVGd3VvSzdlS2RaZmd1TUhuMWFmN0t0LTdXRWQ5VzJrSHBkanJaOEZQR0xvM2V1OEdzSGxJSG9fM3NhMUk5QmN6dzl4c3c?oc=5",
-"t": "2026-12-09T18:06+09:00",
-"tok": [
-"고발",
-"기존",
-"대표",
-"돌려",
-"상장폐지",
-"유상증자",
-"자금",
-"코스닥",
-"허위",
-"회피한"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE53Q3I2LURBLTN1bGI5aXpjVzFfOFNLbUlES1IxQ1FDWlJIakJJMnFnVVVUVjJybnFVYzFjZW1PXzljQzdVcU9oV0ZKSQ?oc=5",
-"t": "2026-12-09T18:06+09:00",
-"tok": [
-"37건",
-"472건",
-"구제",
-"새로",
-"이의신청으로",
-"인정",
-"전세사기",
-"피해"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5jd1dROTY3YWM1T3M1MTVOM01HXzB1bGhDeEpWb2xfbmZUOU5kX2JfT2M2YXdmakdzZGlZYVo3Z3JvMzk5REhaNVhab2xXaUVwcXJqeHpzLXUwVzRkYzVIWVBUbjEyc2tWWWc?oc=5",
-"t": "2026-12-09T18:06+09:00",
-"tok": [
-"난방비",
-"농가",
-"시설하우스",
-"전기요금",
-"지원",
-"최명수",
-"특별시의원",
-"확대해야"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE83S3FzdW9FTDlmRC1paHhOazQ4T0JOVnF5c2wyQzZRdXVhaTVLXzdnVUp2dU0wUzhEUFpsZDd1Wi1ScFFiLVplVnhkWUZKU0EtSkEtTWFvMFFoNkVMWGNGaWM1ZktvdUE?oc=5",
-"t": "2026-12-09T18:06+09:00",
-"tok": [
-"관리단",
-"김건",
-"부천시의원",
-"안전전세",
-"예방",
-"위한",
-"전세사기",
-"제도화"
-]
-},
-{
-"kind": "크게",
-"link": "https://news.jtbc.co.kr/article/NB12332188",
-"t": "2026-12-09T18:06+09:00",
-"tok": [
-"4호선",
-"가동",
-"배차",
-"버스",
-"비상수송대책",
-"서울시",
-"증차",
-"지하철",
-"집중",
-"철도",
-"출퇴근",
-"파업"
-]
-},
-{
-"kind": "크게",
-"link": "https://www.hani.co.kr/arti/politics/defense/1291234.html",
-"t": "2026-12-09T18:06+09:00",
-"tok": [
-"단거리",
-"동해상으로",
-"발사",
-"탄도미사일",
-"합참"
-]
-},
 {
 "kind": "단독",
 "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885620&plink=RSSLINK&cooper=RSSREADER",
@@ -11872,6 +11752,101 @@
 "중단",
 "퇴직연금",
 "한국투자증권"
+]
+},
+{
+"kind": "단독",
+"link": "https://www.hankyung.com/article/202612176870i",
+"t": "2026-12-17T18:06+09:00",
+"tok": [
+"D램",
+"SK하이닉스",
+"계약가격",
+"곽노정",
+"낮아진",
+"낸드",
+"사장",
+"아냐"
+]
+},
+{
+"kind": "단독",
+"link": "https://www.insjournal.co.kr/news/articleView.html?idxno=34539",
+"t": "2026-12-17T18:06+09:00",
+"tok": [
+"10가지",
+"3차",
+"FAQ",
+"공개",
+"말아야",
+"알아두어야",
+"앞두고",
+"원칙",
+"자의적",
+"최종본",
+"해석"
+]
+},
+{
+"kind": "단독",
+"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ZUWgtbjJfd0RvTFZGdUg5NlV1eHh4ckkxYTZSYWlreXR1a1pSWFNGVU5IWWlSQ3VheFJlQ1gwalppUFUzMXJ2MVRaYWEtbEZ6bE1SMjVhazRQUQ?oc=5",
+"t": "2026-12-17T18:06+09:00",
+"tok": [
+"규제",
+"배당",
+"보험사",
+"완화",
+"족쇄",
+"해약준비금"
+]
+},
+{
+"kind": "주목",
+"link": "https://www.econovill.com/news/articleView.html?idxno=761296",
+"t": "2026-12-17T18:06+09:00",
+"tok": [
+"DB자산운용",
+"강화",
+"개소",
+"국민연금과",
+"소통",
+"전주사무소",
+"현장"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9DamgzMFRFODRUUnJwQ1NlWGlQRjh6V3huMGliUUJfTTl5NEhCTE1WczBoaFczY2V4Y0dfZFZob0RvRzVwS1pkdGQ4SXFIdHJUWlVNQ0JzaWzSAVhBVV95cUxPQ2poMzBURTg0VFJycENTZVhpUEY4eld4bjBpYlFCX005eTRIQkxNVnMwaGhXM2NleGNHX2RWaG9Eb0c1cEtaZHRkOElxSHRyVFpVTUNCc2ls?oc=5",
+"t": "2026-12-17T18:06+09:00",
+"tok": [
+"12월",
+"25bp",
+"기준금리",
+"긴축",
+"노하우",
+"연준",
+"예고",
+"인상",
+"추가",
+"투자"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBkRHU1LVNkNjUyR0ktbFJyNEEtTzR2NlRTLVptZDBaVjVwNWRWZkRrdTdFcG9KNHV2ZFMtOHRCQnk5NWJpMjl1bzBJSkx3bGExcHV1OTZKZUtfVFJSc3V4aA?oc=5",
+"t": "2026-12-17T18:06+09:00",
+"tok": [
+"962건",
+"구제",
+"뚜렷",
+"만에",
+"사각지대",
+"시행",
+"신청",
+"전세사기",
+"최소보장제",
+"피해",
+"효과"
 ]
 }
 ]
