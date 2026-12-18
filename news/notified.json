@@ -1,117 +1,6 @@
 {
-"updated": "2026-12-18T14:06+09:00",
+"updated": "2026-12-18T15:06+09:00",
 "items": [
-{
-"kind": "단독",
-"link": "https://www.hankyung.com/article/202612101856i",
-"t": "2026-12-10T15:06+09:00",
-"tok": [
-"2조",
-"내주",
-"방산협약",
-"수출",
-"잠수함",
-"최대",
-"페루"
-]
-},
-{
-"kind": "속보",
-"link": "https://www.mt.co.kr/politics/2026/12/10/2026121013465283556",
-"t": "2026-12-10T15:06+09:00",
-"tok": [
-"1조달러",
-"기반",
-"넓히겠다",
-"대통령",
-"사상",
-"성장",
-"수출",
-"시대",
-"전국으로"
-],
-"g": "https://www.mt.co.kr/politics/2026/12/10/2026121013465283556"
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5JQWhJbGdiSW1BY2l4Um9RTDdHQ1J1ZjZWQlhEdDdYa2ktV3pVeDJENWdsRS1CMkIwTzhjbGVWSnBUMHdxNk8zYm5BaHh4ZUNnNUhJLXA1eEtLQQ?oc=5",
-"t": "2026-12-10T15:06+09:00",
-"tok": [
-"기준금리",
-"압박",
-"에도",
-"연준",
-"영향은",
-"올렸다",
-"이메일",
-"코스피",
-"트럼프"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB3TnlkWHB2dFlEY3NjVmI4RUNLMUN2eENqdjFHLWdtNEZXQXVxaUxCeVdrN1JBWUtWZ2M4X0o5ckFWTFRXM2xMcThaZi1TaTJURzZDSmhvRzlxcGsydkpCUUdhbDRlU3FWU2gzb1JEeVVQbTZV0gF0QVVfeXFMTk1abmVnazhiMHhjTG9IOEtkN3VvQmhtekFuTlh5NGotWGtoMVVGT3VPR3hwSTBaM2l2NWtMUzJFOV9nSWVLSVRydXVJWnJZM0RuYUJQeExmVjUzQTY1RDBiVElHdXp2Z3BTQ0xfU2FZbmE2Q3c?oc=5",
-"t": "2026-12-10T15:06+09:00",
-"tok": [
-"23시간",
-"MBC",
-"거래시간",
-"논의",
-"뉴스",
-"도쿄증권거래소도",
-"미국은",
-"연장"
-]
-},
-{
-"kind": "크게",
-"link": "https://www.mt.co.kr/economy/2026/12/10/2026121010394668223",
-"t": "2026-12-10T15:06+09:00",
-"tok": [
-"금리",
-"매파적",
-"신호",
-"이형일",
-"인상",
-"준비",
-"증안펀드",
-"차질없이",
-"추가"
-]
-},
-{
-"kind": "크게",
-"link": "https://www.hani.co.kr/arti/society/society_general/1291387.html",
-"t": "2026-12-10T15:06+09:00",
-"tok": [
-"국회",
-"분신",
-"정문",
-"차량",
-"추정",
-"태극기",
-"트렁크엔",
-"화재"
-]
-},
-{
-"kind": "크게",
-"link": "https://www.donga.com/news/Society/article/all/20261210/135175319/1",
-"t": "2026-12-10T15:06+09:00",
-"tok": [
-"고개",
-"구속",
-"기로",
-"락스",
-"방사선사",
-"섞은",
-"세제",
-"숙이고",
-"죄송",
-"주사액에",
-"환자"
-]
-},
 {
 "kind": "단독",
 "link": "https://www.hankyung.com/article/202612101997i",
@@ -11052,6 +10941,66 @@
 "작년",
 "정부",
 "최고"
+]
+},
+{
+"kind": "gov",
+"link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794498",
+"t": "2026-12-18T15:06+09:00",
+"tok": [
+"계량제도",
+"보호까지",
+"새롭게",
+"소비자",
+"정비",
+"지원부터",
+"첨단산업"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB3REFRQmw2Ml91T1llNkt5M2x1UEs2QlhMZlZfckNPNms5cmRPWjNCemZxc3haQ2hYam53a01Td0RQWWMzdVo2cEdPay15ZWZuMWlKM0FiaVljS2pCRUZkYmM0UmFPNjFxV2tv?oc=5",
+"t": "2026-12-18T15:06+09:00",
+"tok": [
+"내년부터",
+"받는다",
+"부동산",
+"아유경제",
+"안심신탁",
+"연계",
+"월세에",
+"주택연금까지"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAxSGdjNVRfZ3pqeXlDcHBkSFBXcmtNVXZ4cEREUTcyN0hHTzlOcTZqV3ZFSWJaaVFObmZXX1NfU1VGdGtublhqRm9DYjBlYVBnQTJuT1NIaU0zMTBpekRybm41eDRtRVk?oc=5",
+"t": "2026-12-18T15:06+09:00",
+"tok": [
+"강세",
+"금리",
+"기대",
+"긴축",
+"달러",
+"대비",
+"엔화",
+"인상에",
+"일본은행",
+"추가"
+]
+},
+{
+"kind": "크게",
+"link": "https://www.fnnews.com/news/202612181411197437",
+"t": "2026-12-18T15:06+09:00",
+"tok": [
+"12곳",
+"6개월",
+"경기",
+"서울",
+"연장",
+"전역",
+"토허제"
 ]
 }
 ]
