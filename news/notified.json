@@ -1,71 +1,6 @@
 {
-"updated": "2026-12-19T04:00+09:00",
+"updated": "2026-12-19T06:06+09:00",
 "items": [
-{
-"kind": "단독",
-"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeWE5a2NHRVloSlhEWjZiZkFTU3laT1JQcHZCYURIQ0ZWX2ZwdnhXVHJDd01Bbm5vOXFsR1ZIcVctVjJtREZaYThaVVQ5MEYxZ3hOUWdVWlpxd3VPb1FsLXo0WHU0dENQdXNuNEJzWHhyTGZOUmZYTmlieUhIN1FMSDhMd1c?oc=5",
-"t": "2026-12-11T04:06+09:00",
-"tok": [
-"국제법",
-"독립",
-"보장한",
-"사법부",
-"위반",
-"유엔",
-"이유로",
-"탄핵",
-"특별보고관",
-"판결"
-]
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE84cnVtVEE3LTZMMzBLTkRYTnl2U190dVV3dUd6R0pXZTJUWGJsT3I2elRCZmp6YjQzRWllVWFXeUtCZTFHZExIMjBTYUZTZUhSM1hqSThvbU95dEpISjl5WE1ablB4dGhGcm0zQ2tHOE95ZHpP?oc=5",
-"t": "2026-12-11T06:06+09:00",
-"tok": [
-"12",
-"WTI",
-"국제유가",
-"혼조"
-],
-"g": "https://news.google.com/rss/articles/CBMidEFVX3lxTE84cnVtVEE3LTZMMzBLTkRYTnl2U190dVV3dUd6R0pXZTJUWGJsT3I2elRCZmp6YjQzRWllVWFXeUtCZTFHZExIMjBTYUZTZUhSM1hqSThvbU95dEpISjl5WE1ablB4dGhGcm0zQ2tHOE95ZHpP?oc=5"
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5GdlNOMHRYSm55SEYyS3RsMmE2d3dLa2FJd21HdUtGbnhXWG1vZkxWTTFNT2VPNDhRT093RGhuSUFrN1pKRVZPVjNpUnZ0TS1p?oc=5",
-"t": "2026-12-11T06:06+09:00",
-"tok": [
-"2조3000억달러",
-"금리",
-"손실",
-"연준",
-"인하",
-"증시",
-"촉구",
-"탓에",
-"트럼프"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBwS0cyUXlsUWtyeUdNVWd1Qk5sR2llWGRYZnp5VVpXOUtwSFo1OU4zdmVKcWJYdDg5NDFLdzdxd3k5RUdUTmRIbGZ6UlU1a2M1c3RRREJVVmdHVzgyaGtkdTdrZFY4Ullyd1RkYW0zYmtaZlF6?oc=5",
-"t": "2026-12-11T06:06+09:00",
-"tok": [
-"14억원",
-"1주택자",
-"2027",
-"공제",
-"다주택자",
-"달라지는",
-"부동산",
-"세제",
-"실거주",
-"양도세",
-"완화",
-"종부세",
-"중과"
-]
-},
 {
 "kind": "속보",
 "link": "https://www.yna.co.kr/view/AKR20261211009200072",
@@ -10090,6 +10025,37 @@
 "조희대",
 "캠퍼스마다",
 "탄핵"
+]
+},
+{
+"kind": "속보",
+"link": "https://www.newsis.com/view/NISX20261218_0003915748",
+"t": "2026-12-19T06:06+09:00",
+"tok": [
+"AI",
+"나스닥",
+"뉴욕증시",
+"반도체주",
+"약세",
+"출발",
+"혼조"
+],
+"m": 1,
+"g": "https://www.newsis.com/view/NISX20261218_0003915748"
+},
+{
+"kind": "크게",
+"link": "https://www.fnnews.com/news/202612190534537920",
+"t": "2026-12-19T06:06+09:00",
+"tok": [
+"박정성",
+"방미",
+"비관세",
+"장벽",
+"집중",
+"통상본부장",
+"한미",
+"협의"
 ]
 }
 ]
