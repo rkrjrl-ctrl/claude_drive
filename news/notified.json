@@ -1,72 +1,6 @@
 {
-"updated": "2026-12-18T11:06+09:00",
+"updated": "2026-12-18T12:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5CTHRyYXIyemRoVERVUFhCcF95c1pTNUt3SjhBUXh1Y25BeVlFekRfb0g0QWUtbkVCdEk4T0xLSzh2MXFsdGFscW5nbU9FZlMxSV9KV0c5V1RWUQ?oc=5",
-"t": "2026-12-10T12:06+09:00",
-"tok": [
-"11시",
-"14일",
-"내란사건",
-"대법원",
-"선고",
-"이상민"
-],
-"g": "https://www.newsis.com/view/NISX20261210_0003903347"
-},
-{
-"kind": "속보",
-"link": "https://www.fnnews.com/news/202612101117432493",
-"t": "2026-12-10T12:06+09:00",
-"tok": [
-"과장",
-"근무",
-"니즈",
-"맞추다보니",
-"시절",
-"인터뷰",
-"있어",
-"취재",
-"코스닥",
-"한준호"
-],
-"g": "https://www.newsis.com/view/NISX20261210_0003903221"
-},
-{
-"kind": "속보",
-"link": "https://www.yna.co.kr/view/AKR20261210103600530",
-"t": "2026-12-10T12:06+09:00",
-"tok": [
-"못해",
-"반납",
-"송구",
-"수당",
-"육아휴직",
-"이용",
-"제대로",
-"필요시",
-"한준호"
-],
-"g": "https://www.yna.co.kr/view/AKR20261210103600530"
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE00X282YWxxcThwU0xWcFdLUzFtNnRCX3V0TkpoS2hjX1h4Sk1pN2cyZ1F3dXV6UnlOYndNaU8ybFNwdE5yZ0dNUU8xZWhyTzVwekpqanRwS2E5cW1wYlRLZmxJUlJHQQ?oc=5",
-"t": "2026-12-10T12:06+09:00",
-"tok": [
-"400선",
-"SK하이닉스",
-"강세",
-"급등",
-"미국",
-"반도체",
-"삼성전자",
-"코스피",
-"탈환",
-"훈풍에"
-]
-},
 {
 "kind": "gov",
 "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793148",
@@ -10874,6 +10808,213 @@
 "최초",
 "피클",
 "협력"
+]
+},
+{
+"kind": "gov",
+"link": "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&list_no=1493000&act=view",
+"t": "2026-12-18T12:06+09:00",
+"tok": [
+"2027년",
+"가족",
+"공유",
+"돌봄까지",
+"사업",
+"성과",
+"장애아동",
+"조기발견부터",
+"지원"
+]
+},
+{
+"kind": "속보",
+"link": "https://www.yna.co.kr/view/AKR20261218072000002",
+"t": "2026-12-18T12:06+09:00",
+"tok": [
+"1호",
+"76억달러",
+"결정",
+"대미투자",
+"정부",
+"추가송금",
+"프로젝트에"
+],
+"g": "https://view.asiae.co.kr/article/2026121811050739995"
+},
+{
+"kind": "속보",
+"link": "https://www.fnnews.com/news/202612181105256160",
+"t": "2026-12-18T12:06+09:00",
+"tok": [
+"2차",
+"76억달러",
+"가스복합발전",
+"의결",
+"정부",
+"집행",
+"텍사스",
+"투자금"
+],
+"g": "https://view.asiae.co.kr/article/2026121811050739995"
+},
+{
+"kind": "속보",
+"link": "https://www.khan.co.kr/article/202612181128001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+"t": "2026-12-18T12:06+09:00",
+"tok": [
+"100억달러",
+"76억달러",
+"가스발전소에",
+"누적액",
+"송금키로",
+"정부",
+"추가",
+"텍사스"
+],
+"g": "https://www.khan.co.kr/article/202612181128001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news"
+},
+{
+"kind": "속보",
+"link": "https://www.newsis.com/view/NISX20261218_0003914866",
+"t": "2026-12-18T12:06+09:00",
+"tok": [
+"31년",
+"기준금리",
+"수준",
+"인상",
+"일본은행",
+"최고"
+],
+"g": "https://www.newsis.com/view/NISX20261218_0003914866"
+},
+{
+"kind": "속보",
+"link": "https://www.mt.co.kr/world/2026/12/18/2026121811225160427",
+"t": "2026-12-18T12:06+09:00",
+"tok": [
+"25",
+"금리",
+"인상",
+"일본은행"
+],
+"g": "https://www.mt.co.kr/world/2026/12/18/2026121811225160427"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9RdGpwa05Xcm9XWDF5Ny1QX2hVVjVtRnFuc0xFY0RWMXpBR2tGUHl0NFlrNHU3aHR4SklrSkxKTWFWSmdORDdGYVdUbkNvRk1LYUdBTkdMMmE2SnZnQkdRRkdvUFliYVE?oc=5",
+"t": "2026-12-18T12:06+09:00",
+"tok": [
+"31년",
+"50",
+"금리",
+"만에",
+"번째",
+"인상",
+"일본은행",
+"최고"
+],
+"g": "https://www.newsis.com/view/NISX20261218_0003914866"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5FNEFNMTdMbkVOaWZRV2lORTlhVDd4X3h1cHpmdHlLNFFSX20zX01QWFg1YXhJN1hIenMyOXpFZ0JxN09wanloRVJlNE0zWXNPeHVISjNLYk1TQdIBWEFVX3lxTE42bkdCaVIwWFlfTklIZllkcEtVRUVMd243VXpZZGNwMDhaQmFxYWdmQlBUSkVaaTFoNVpsdXhlRnNTNGM5UFo1VTlxdVR5T0hWMnJzbFlSQXg?oc=5",
+"t": "2026-12-18T12:06+09:00",
+"tok": [
+"31년",
+"기준금리",
+"만에",
+"인상",
+"일본",
+"최고"
+],
+"g": "https://www.newsis.com/view/NISX20261218_0003914866"
+},
+{
+"kind": "속보",
+"link": "https://www.yna.co.kr/view/AKR20261218084700073",
+"t": "2026-12-18T12:06+09:00",
+"tok": [
+"31년",
+"기준금리",
+"만에",
+"인상",
+"일본은행",
+"최고"
+],
+"g": "https://www.newsis.com/view/NISX20261218_0003914866"
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBwN0lWUDVIVlFKeFc4dEJBVmNwbS0zUGNpeHNBMGpVblhvQktudWZ3N0R0R2JUSHg2UU80bnZKYkpjM21aYzVUZS1JZVM3cGItRlUyajRBNDdrQXM3VkZpUl9JQzZEMFVSQTZaVnNZYk_SAXRBVV95cUxPQTVpeDdTU3FHVlZzV3lNU3J1S0lEUnlncUVyS05PUFhxVEJQeWk4WXk5VEpDT0dFNFAwZU5jV21zMDBBcjhpcDR6dTRXckpySjMteTBrR0xORi16cGhYV1AtclNjUjBaT215Sm4yNGx1ZmxsSA?oc=5",
+"t": "2026-12-18T12:06+09:00",
+"tok": [
+"국민연금에",
+"김성주",
+"미래대응기금",
+"일부",
+"투입하자"
+]
+},
+{
+"kind": "주목",
+"link": "https://view.asiae.co.kr/article/2026121808563630014",
+"t": "2026-12-18T12:06+09:00",
+"tok": [
+"간병비까지",
+"보조기기",
+"비급여",
+"산불",
+"영남권",
+"의료비",
+"작년",
+"지원",
+"초대형",
+"피해자",
+"확대"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORkFEcWY2c2N5aVBvXzlWMkJNYmdRV2w5T3RSeUFfaWplLUVMQWVna2NRMDZOanZlWkg0aHdPc3JtNUFualdXbmRkTTdzaEhrOG9KSXlIZ09HLVIyUmJTWHNjbWw3dURkaW5nRm9zMFcxQk95bThiOU5nUEU5blQzdlFUMnc?oc=5",
+"t": "2026-12-18T12:06+09:00",
+"tok": [
+"고용노동부",
+"교보생명",
+"우수사업자",
+"장관상",
+"퇴직연금"
+]
+},
+{
+"kind": "크게",
+"link": "https://www.sedaily.com/article/20128367",
+"t": "2026-12-18T12:06+09:00",
+"tok": [
+"43",
+"감소",
+"경영",
+"고용",
+"매출",
+"모두",
+"부동산업체",
+"사업체",
+"악화"
+]
+},
+{
+"kind": "크게",
+"link": "https://www.hani.co.kr/arti/society/society_general/1292604.html",
+"t": "2026-12-18T12:06+09:00",
+"tok": [
+"35년",
+"4개월",
+"대법서",
+"살해",
+"징역",
+"친모",
+"학대",
+"해든이",
+"확정"
 ]
 }
 ]
