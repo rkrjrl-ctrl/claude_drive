@@ -1,69 +1,75 @@
 # 자동 감시 결과 (자동 생성 — 직접 수정 금지)
 
-- 실행일: 2026-12-17  /  감시 url 2334개  /  자료 2334건  /  이번에 확인 2105개(연속 실패로 쉼 229개, 시간 초과로 넘김 0개)
+- 실행일: 2026-12-18  /  감시 url 2334개  /  자료 2334건  /  이번에 확인 2098개(연속 실패로 쉼 236개, 시간 초과로 넘김 0개)
 - 이 파일은 **감지만** 한다. 원문 내용 확인·자료 갱신은 Claude Code가 한다.
 
-## 원문 변경 확정 (59건)
+## 원문 변경 확정 (65건)
 
-- MED-0255 — https://www.gastrokorea.org/bbs2/index.php?code=guide2&number=2018&mode=view
-- MED-0258 — https://www.gastrokorea.org/bbs2/index.php?code=guide2&number=2005&mode=view
-- MED-0272 — https://pmc.ncbi.nlm.nih.gov/articles/PMC12270580/
-- MED-0273 — https://pmc.ncbi.nlm.nih.gov/articles/PMC13197191/
-- MED-0274 — https://pmc.ncbi.nlm.nih.gov/articles/PMC13646841/
-- MED-0275 — https://pmc.ncbi.nlm.nih.gov/articles/PMC12438153/
-- MED-0276 — https://pmc.ncbi.nlm.nih.gov/articles/PMC12583794/
-- MED-0277 — https://pmc.ncbi.nlm.nih.gov/articles/PMC13555224/
-- MED-0278 — https://pmc.ncbi.nlm.nih.gov/articles/PMC13277415/
-- MED-0279 — https://pmc.ncbi.nlm.nih.gov/articles/PMC13277413/
-- MED-0280 — https://pmc.ncbi.nlm.nih.gov/articles/PMC13285305/
-- MED-0571 — https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance
-- MED-0603 — https://www.who.int/news-room/fact-sheets/detail/influenza-(seasonal)
-- MED-0623 — https://www.who.int/news-room/fact-sheets/detail/post-covid-19-condition-(long-covid)
-- MED-0747 — https://www.nice.org.uk/guidance/ng19
-- MED-0806 — https://medlineplus.gov/acutemyeloidleukemia.html
-- MED-0825 — https://medlineplus.gov/attentiondeficithyperactivitydisorder.html
-- MED-0829 — https://medlineplus.gov/bloodglucose.html
-- MED-0842 — https://medlineplus.gov/celiacdisease.html
-- MED-0851 — https://medlineplus.gov/chronicbronchitis.html
-- MED-0853 — https://medlineplus.gov/chronicmyeloidleukemia.html
-- MED-0872 — https://medlineplus.gov/diabetescomplications.html
-- MED-0879 — https://medlineplus.gov/diabeticheartdisease.html
-- MED-0880 — https://medlineplus.gov/diagnosticimaging.html
-- MED-0884 — https://medlineplus.gov/dualdiagnosis.html
-- MED-0885 — https://medlineplus.gov/eatingdisorders.html
-- MED-0925 — https://medlineplus.gov/howtopreventhighbloodpressure.html
-- MED-0927 — https://medlineplus.gov/hyperthyroidism.html
-- MED-0956 — https://medlineplus.gov/myalgicencephalomyelitischronicfatiguesyndrome.html
-- MED-0959 — https://medlineplus.gov/neuroblastoma.html
-- MED-0961 — https://medlineplus.gov/obesity.html
-- MED-1006 — https://medlineplus.gov/steatoticliverdisease.html
-- MED-1015 — https://medlineplus.gov/thyroidcancer.html
-- MED-1059 — https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201501485
-- MED-1114 — https://pmc.ncbi.nlm.nih.gov/articles/PMC9925153/
-- MED-1115 — https://pmc.ncbi.nlm.nih.gov/articles/PMC9515735/
-- MED-1116 — https://pmc.ncbi.nlm.nih.gov/articles/PMC10323161/
-- MED-1117 — https://pmc.ncbi.nlm.nih.gov/articles/PMC6424832/
-- MED-1118 — https://pmc.ncbi.nlm.nih.gov/articles/PMC13427683/
-- MED-1119 — https://pmc.ncbi.nlm.nih.gov/articles/PMC4691590/
-- MED-1120 — https://pmc.ncbi.nlm.nih.gov/articles/PMC4572036/
-- MED-1121 — https://pmc.ncbi.nlm.nih.gov/articles/PMC5762735/
-- MED-1122 — https://pmc.ncbi.nlm.nih.gov/articles/PMC11106610/
-- MED-1123 — https://pmc.ncbi.nlm.nih.gov/articles/PMC5853198/
-- MED-1124 — https://pmc.ncbi.nlm.nih.gov/articles/PMC8748844/
-- MED-1125 — https://pmc.ncbi.nlm.nih.gov/articles/PMC13655289/
-- MED-1126 — https://pmc.ncbi.nlm.nih.gov/articles/PMC13655467/
-- MED-1331 — https://www.nice.org.uk/guidance/ng258
-- MED-1369 — https://www.who.int/news-room/fact-sheets/detail/asbestos
-- MED-1381 — https://www.who.int/news-room/fact-sheets/detail/hepatitis-d
-- MED-1399 — https://pmc.ncbi.nlm.nih.gov/articles/PMC6609748/
-- MED-1731 — https://pmc.ncbi.nlm.nih.gov/articles/PMC10846995/
-- MED-2125 — https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=2201&bbsId=1028&nttSn=1292244&part=nttSn1292244
-- MED-2126 — https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=2201&bbsId=1028&nttSn=1348212&part=nttSn1348212
-- MED-2127 — https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=2201&bbsId=1028&nttSn=1351098&part=nttSn1351098
-- MED-2128 — https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=2201&bbsId=1028&nttSn=1347979&part=nttSn1347979
-- MED-2129 — https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=2201&bbsId=1028&nttSn=93959&part=nttSn93959
-- MED-2130 — https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=2201&bbsId=1028&nttSn=1339801&part=nttSn1339801
-- MED-2131 — https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=2201&bbsId=1028&nttSn=1347332&part=nttSn1347332
+- MED-0281 — https://pmc.ncbi.nlm.nih.gov/articles/PMC13277410/
+- MED-0282 — https://pmc.ncbi.nlm.nih.gov/articles/PMC12230268/
+- MED-0283 — https://pmc.ncbi.nlm.nih.gov/articles/PMC12146613/
+- MED-0284 — https://pmc.ncbi.nlm.nih.gov/articles/PMC12766015/
+- MED-0285 — https://pmc.ncbi.nlm.nih.gov/articles/PMC11794900/
+- MED-0286 — https://pmc.ncbi.nlm.nih.gov/articles/PMC11790997/
+- MED-0287 — https://pmc.ncbi.nlm.nih.gov/articles/PMC11790984/
+- MED-0288 — https://pmc.ncbi.nlm.nih.gov/articles/PMC13009686/
+- MED-0576 — https://www.who.int/news-room/fact-sheets/detail/blindness-and-visual-impairment
+- MED-0582 — https://www.who.int/news-room/fact-sheets/detail/chronic-obstructive-pulmonary-disease-(copd)
+- MED-0585 — https://www.who.int/news-room/fact-sheets/detail/dementia
+- MED-0586 — https://www.who.int/news-room/fact-sheets/detail/depression
+- MED-0589 — https://www.who.int/news-room/fact-sheets/detail/dyslipidaemia
+- MED-0591 — https://www.who.int/news-room/fact-sheets/detail/epilepsy
+- MED-0593 — https://www.who.int/news-room/fact-sheets/detail/fragility-fractures
+- MED-0616 — https://www.who.int/news-room/fact-sheets/detail/osteoarthritis
+- MED-0621 — https://www.who.int/news-room/fact-sheets/detail/pneumonia
+- MED-0624 — https://www.who.int/news-room/fact-sheets/detail/post-traumatic-stress-disorder
+- MED-0625 — https://www.who.int/news-room/fact-sheets/detail/pre-eclampsia
+- MED-0626 — https://www.who.int/news-room/fact-sheets/detail/rheumatic-heart-disease
+- MED-0629 — https://www.who.int/news-room/fact-sheets/detail/schizophrenia
+- MED-0635 — https://www.who.int/news-room/fact-sheets/detail/spinal-cord-injury
+- MED-0637 — https://www.who.int/news-room/fact-sheets/detail/sugars-and-dental-caries
+- MED-0756 — https://www.nice.org.uk/guidance/ng69
+- MED-0828 — https://medlineplus.gov/bloodclots.html
+- MED-0834 — https://medlineplus.gov/breastcancer.html
+- MED-0836 — https://medlineplus.gov/calcium.html
+- MED-0843 — https://medlineplus.gov/cerebralpalsy.html
+- MED-0852 — https://medlineplus.gov/chroniclymphocyticleukemia.html
+- MED-0883 — https://medlineplus.gov/diverticulosisanddiverticulitis.html
+- MED-0886 — https://medlineplus.gov/emphysema.html
+- MED-0899 — https://medlineplus.gov/hdlthegoodcholesterol.html
+- MED-0912 — https://medlineplus.gov/hepatitis.html
+- MED-0923 — https://medlineplus.gov/howtopreventdiabetes.html
+- MED-0929 — https://medlineplus.gov/hypothyroidism.html
+- MED-0941 — https://medlineplus.gov/leukemia.html
+- MED-0949 — https://medlineplus.gov/metabolicsyndrome.html
+- MED-0988 — https://medlineplus.gov/pulmonaryrehabilitation.html
+- MED-1005 — https://medlineplus.gov/spinalmuscularatrophy.html
+- MED-1023 — https://medlineplus.gov/vasculardiseases.html
+- MED-1108 — https://pmc.ncbi.nlm.nih.gov/articles/PMC11794292/
+- MED-1109 — https://pmc.ncbi.nlm.nih.gov/articles/PMC8419613/
+- MED-1110 — https://pmc.ncbi.nlm.nih.gov/articles/PMC11739644/
+- MED-1111 — https://pmc.ncbi.nlm.nih.gov/articles/PMC12230267/
+- MED-1112 — https://pmc.ncbi.nlm.nih.gov/articles/PMC11511309/
+- MED-1113 — https://pmc.ncbi.nlm.nih.gov/articles/PMC11621661/
+- MED-1225 — https://www.data.go.kr/data/15101151/fileData.do
+- MED-1227 — https://www.data.go.kr/data/15159616/fileData.do
+- MED-1228 — https://www.data.go.kr/data/15104692/fileData.do
+- MED-1229 — https://www.data.go.kr/data/15074889/fileData.do
+- MED-1231 — https://www.data.go.kr/data/15117753/fileData.do
+- MED-1232 — https://www.data.go.kr/data/15117426/fileData.do
+- MED-1233 — https://www.data.go.kr/data/3051778/fileData.do
+- MED-1281 — https://pmc.ncbi.nlm.nih.gov/articles/PMC7987480/
+- MED-1282 — https://pmc.ncbi.nlm.nih.gov/articles/PMC10792381/
+- MED-1367 — https://www.who.int/news-room/fact-sheets/detail/the-top-10-causes-of-death
+- MED-1370 — https://www.who.int/news-room/fact-sheets/detail/radon-and-health
+- MED-1371 — https://www.who.int/news-room/fact-sheets/detail/ultraviolet-radiation
+- MED-1372 — https://www.who.int/news-room/fact-sheets/detail/ambient-(outdoor)-air-quality-and-health
+- MED-1375 — https://www.who.int/news-room/fact-sheets/detail/mental-health-of-older-adults
+- MED-1378 — https://www.who.int/news-room/fact-sheets/detail/rehabilitation
+- MED-1689 — https://www.data.go.kr/data/15067467/fileData.do
+- MED-2093 — https://www.law.go.kr/precInfoP.do?precSeq=606493&part=prec606493
+- MED-2094 — https://www.law.go.kr/precInfoP.do?precSeq=204231&part=prec204231
+- MED-2201 — https://www.kihasa.re.kr/news/event/view?seq=76736
 
 ## 접속 3회 이상 연속 실패 (239건)
 
@@ -73,10 +79,9 @@
 - MED-0017 — 28회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/lm/lmxsrv/law/lawFullContent.do?SEQ=477&SEQ_HISTORY=
 - MED-0029 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/bbsDummy.do?brdBltNo=45661&brdScnBltNo=4&pgmid=HIRAA030023010000
 - MED-0030 — 28회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/nhis/minwon/wbhapa01000m01.do?mode=view&articleNo=10946900
+- MED-0081 — 4회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-17, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C219/cancer/view.do?cancer_seq=3749&menu_seq=3754
 - MED-0087 — 4회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-15, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C219/cancer/view.do?cancer_seq=3749&menu_seq=3767
-- MED-0092 — 3회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-11, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C220/cancer/view.do?cancer_seq=3773&menu_seq=3791
 - MED-0094 — 9회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-15, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C214/cancer/view.do?cancer_seq=3797&menu_seq=3808
-- MED-0101 — 3회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-11, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C220/cancer/view.do?cancer_seq=3773&menu_seq=3784
 - MED-0102 — 5회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-15, 7일마다 재시도) — https://www.cancer.go.kr/lay1/S1T261C262/contents.do
 - MED-0109 — 8회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-15, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C214/cancer/view.do?cancer_seq=3797&menu_seq=3802
 - MED-0113 — 9회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-15, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C218/cancer/view.do?cancer_seq=4949&menu_seq=4954
@@ -92,6 +97,7 @@
 - MED-0170 — 3회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-12-15, 7일마다 재시도) — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=18847&chapter=7
 - MED-0171 — 3회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-12-15, 7일마다 재시도) — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=18847&chapter=8-9
 - MED-0172 — 3회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-12-12, 7일마다 재시도) — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=18579
+- MED-0174 — 6회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-12-17, 7일마다 재시도) — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=10288
 - MED-0175 — 3회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-12-12, 7일마다 재시도) — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=10597
 - MED-0232 — 5회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-12-13, 7일마다 재시도) — https://www.guideline.or.kr/func/download_chronic.php?number=701
 - MED-1028 — 23회 — UnicodeEncodeError: 'ascii' codec can't encode characters in position 16-18: ordinal not in range(12 (마지막 시도 2026-12-14, 7일마다 재시도) — https://ilsan.m.chamc.co.kr/asset/file/유방암_진료권고안(2023).pdf?chapter=1
@@ -134,7 +140,6 @@
 - MED-1255 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA030023010000&brdScnBltNo=4&brdBltNo=45654
 - MED-1256 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-15, 7일마다 재시도) — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=8&apndBrdTyNo=5&apndBltNo=487&part=gastric
 - MED-1257 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-15, 7일마다 재시도) — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=8&apndBrdTyNo=5&apndBltNo=487&part=colorectal
-- MED-1258 — 4회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-11, 7일마다 재시도) — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=8&apndBrdTyNo=5&apndBltNo=487&part=lung
 - MED-1259 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-15, 7일마다 재시도) — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=8&apndBrdTyNo=5&apndBltNo=487&part=breast
 - MED-1260 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-15, 7일마다 재시도) — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=8&apndBrdTyNo=5&apndBltNo=487&part=liver
 - MED-1261 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-15, 7일마다 재시도) — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=8&apndBrdTyNo=5&apndBltNo=487&part=thyroid
@@ -157,16 +162,19 @@
 - MED-1391 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-16, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20260701&sno=4&mtgMtrRegSno=0001&part=manualtherapy
 - MED-1392 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20151029&sno=2&mtgMtrRegSno=0001&part=eswl
 - MED-1393 — 13회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20110124&sno=2&mtgMtrRegSno=0008&part=varicose
+- MED-1397 — 6회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-12-17, 7일마다 재시도) — https://ksn.or.kr/bbs/skin/publication/download.php?code=g_guideline&number=2293
 - MED-1401 — 22회 — UnicodeEncodeError: 'ascii' codec can't encode characters in position 25-30: ordinal not in range(12 (마지막 시도 2026-12-14, 7일마다 재시도) — https://cdn.medsoft.co.kr/309/data/recom/11/11차진료권고안.pdf
 - MED-1417 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/ebooksc/2026/02/BZ202602273023260.pdf?part=nonpay-procedures
 - MED-1418 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/ebooksc/2026/02/BZ202602273023260.pdf?part=cataract-drg
 - MED-1419 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/ebooksc/2026/02/BZ202602273023260.pdf?part=highcost-nonpay
+- MED-1433 — 6회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-17, 7일마다 재시도) — https://www.hira.or.kr/ebooksc/2026/08/BZ202608113877543.pdf
 - MED-1434 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/ebooksc/2026/02/BZ202602273023260.pdf?part=ltc-hospital
 - MED-1435 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20210114&sno=3&mtgMtrRegSno=0001&part=chuna
 - MED-1436 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20210701&sno=9&mtgMtrRegSno=0001&part=fdgpet
 - MED-1437 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20231201&sno=7&mtgMtrRegSno=0001&part=ngs
 - MED-1443 — 13회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20210216&sno=1&mtgMtrRegSno=0005&part=ltc-select
 - MED-1444 — 7회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-15, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20240912&sno=1&mtgMtrRegSno=0009&part=er-qa
+- MED-1446 — 5회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-17, 7일마다 재시도) — https://www.hira.or.kr/ebooksc/2026/02/BZ202602273023260.pdf?part=ward-fee
 - MED-1450 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20180628&sno=1&mtgMtrRegSno=0001&part=ward-history
 - MED-1461 — 22회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec07200m01.do?mode=view&articleNo=11012134
 - MED-1524 — 5회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-13, 7일마다 재시도) — https://kpub.knia.or.kr/etcDisc/inCompSale/longTermLossInsurance.do?part=nonlife-pay-summary
@@ -220,8 +228,10 @@
 - MED-1580 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-16, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=C25
 - MED-1581 — 8회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-15, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=C61
 - MED-1582 — 8회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-15, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=I63
+- MED-1583 — 6회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-17, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=I21
 - MED-1584 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=F00-F01-F03-G30
 - MED-1598 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=ward-ABZ01-02
+- MED-1599 — 4회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-17, 7일마다 재시도) — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=msk-MX122-SZ084-MY142-143
 - MED-1600 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=mri-HE1010-1090-1110-1150-1200-1260
 - MED-1601 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=us-EB414-421-423-441-442-455-EZ987
 - MED-1602 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=robot-QZ966
@@ -245,6 +255,7 @@
 - MED-1672 — 21회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=ovary
 - MED-1673 — 21회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=hematologic
 - MED-1674 — 21회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=ckd
+- MED-1675 — 5회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-17, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=E11-E14
 - MED-1676 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=I10
 - MED-1677 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=H25-H26
 - MED-1678 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=M17
@@ -265,6 +276,7 @@
 - MED-1742 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=C67
 - MED-1743 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=C64
 - MED-1744 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=C53
+- MED-1745 — 5회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-17, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=N18
 - MED-1780 — 5회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-13, 7일마다 재시도) — https://kpub.knia.or.kr/productDisc/lostHealth/lostHealthIncreaseRate.do?part=standard
 - MED-1781 — 5회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-13, 7일마다 재시도) — https://kpub.knia.or.kr/productDisc/lostHealth/lostHealthIncreaseRate.do?part=retire
 - MED-1782 — 5회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-13, 7일마다 재시도) — https://kpub.knia.or.kr/productDisc/lostHealth/lostHealthIncreaseRate.do?part=preexisting
@@ -274,6 +286,7 @@
 - MED-1991 — 21회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=varicose-I83
 - MED-1992 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=varicose-OY201-204-OZ303-305-308-EB489-EZ867
 - MED-1993 — 21회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=zoster-B02
+- MED-1994 — 5회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-17, 7일마다 재시도) — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=zoster-vaccine-3Z52003
 - MED-1995 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20130901&sno=1&mtgMtrRegSno=0433&part=zoster-antiviral
 - MED-1996 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20190901&sno=6&mtgMtrRegSno=0013&part=phn-pregabalin-gabapentin
 - MED-1999 — 21회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=skin-cancer-registration
@@ -296,18 +309,11 @@
 - MED-2303 — 5회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-13, 7일마다 재시도) — https://consumer.knia.or.kr/disclosure/item/01.do?part=2026q3
 - MED-2304 — 5회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-13, 7일마다 재시도) — https://consumer.knia.or.kr/disclosure/item/09.do?part=2026q3
 - MED-2334 — 5회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-13, 7일마다 재시도) — https://kpub.knia.or.kr/etcDisc/cardPayment/cardPaymentIdx.do
-- MED-0081 — 4회 — URLError: <urlopen error timed out> — https://www.cancer.go.kr/lay1/program/S1T211C219/cancer/view.do?cancer_seq=3749&menu_seq=3754
-- MED-0174 — 6회 — TimeoutError: 총 20초 초과 — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=10288
-- MED-1397 — 6회 — TimeoutError: 총 20초 초과 — https://ksn.or.kr/bbs/skin/publication/download.php?code=g_guideline&number=2293
-- MED-1433 — 6회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/ebooksc/2026/08/BZ202608113877543.pdf
-- MED-1446 — 5회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/ebooksc/2026/02/BZ202602273023260.pdf?part=ward-fee
-- MED-1583 — 6회 — TimeoutError: The read operation timed out — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=I21
-- MED-1599 — 4회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=msk-MX122-SZ084-MY142-143
-- MED-1675 — 5회 — TimeoutError: The read operation timed out — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=E11-E14
-- MED-1745 — 5회 — TimeoutError: The read operation timed out — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=N18
-- MED-1994 — 5회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=zoster-vaccine-3Z52003
+- MED-0092 — 4회 — URLError: <urlopen error timed out> — https://www.cancer.go.kr/lay1/program/S1T211C220/cancer/view.do?cancer_seq=3773&menu_seq=3791
+- MED-0101 — 4회 — URLError: <urlopen error timed out> — https://www.cancer.go.kr/lay1/program/S1T211C220/cancer/view.do?cancer_seq=3773&menu_seq=3784
+- MED-1258 — 5회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=8&apndBrdTyNo=5&apndBltNo=487&part=lung
 
-## 재확인 기한 도래·30일 이내 (79건)
+## 재확인 기한 도래·30일 이내 (328건)
 
 - 2026-12-01 MED-1254 [verified] 「요양급여의 적용기준 및 방법에 관한 세부사항(약제)」 현행 고시 확인 — 보건복지부고시 제2026-222호(2026-10-29 발령, 2026-11-01 시행, 일부개정): 스프라바토나잘스프레이·보노프라잔 2종·옥스루모주 신설, 고가의약품 급여관리 기준·에독사반(명칭)·크리스비타·아일리아·루센티스(망막정맥폐쇄 황반부종으로 확대)·보톡스·프레비미스 변경, 국가법령정보센터에는 개정문만 있고 통합 전문은 없음  ⚠ 기한 지남
 - 2026-12-01 MED-1256 [verified] 심평원 허가초과 항암요법 목록(기준일 2026-10-15) 위암 항목 — 신청기관에 한해 인정된 허가초과 요법 5개(펨브롤리주맙 3·4차 이상·EBV 양성 2차·MSI-H 1차 ECOG 2-3, 니볼루맙+이필리무맙 MSI-H 수술 전후, 수술 전후 FLOT 계열) 모두 약값 전액 본인부담(100/100), 불승인 요법 36개(PD-L1 양성 1차 펨브롤리주맙 단독·75세 이상 니볼루맙 단독·HIPEC 등)  ⚠ 기한 지남
@@ -350,14 +356,14 @@
 - 2026-12-16 MED-0555 [superseded] 2018 대한고혈압학회 고혈압 진료지침 Part II 진단·치료 — 혈압 측정, 평가·위험도 분류, 치료 시작 시점, 목표혈압, 생활요법, 약물치료 원칙(구판)  ⚠ 기한 지남
 - 2026-12-16 MED-0556 [superseded] 2018 대한고혈압학회 고혈압 진료지침 Part III 특수 상황 고혈압 — 백의·가면고혈압, 대사증후군, 당뇨병, 고령, 심장·혈관·콩팥·뇌혈관 질환, 임신 등 상황별 권고(구판)  ⚠ 기한 지남
 - 2026-12-16 MED-0562 [superseded] 소아청소년 비만 진단·치료 임상진료지침 2019(대한소아소화기영양학회) — 진단 기준, 치료 원칙, 식이·운동·생활·정신건강, 약물, 비만수술 권고 요약  ⚠ 기한 지남
-- 2026-12-17 MED-0257 [superseded] 제2차 한국 크론병 치료 가이드라인 개정판 — 관해 유도·유지·협착·누공·수술·수술 후 재발 예방 권고 58개 요약(2017, 구판)
-- 2026-12-17 MED-0258 [superseded] 제2차 한국 궤양성 대장염 치료 가이드라인 개정판 — 활동기 치료·관해 유지·수술 적응증 권고 46개 요약(2017, 구판)
-- 2026-12-17 MED-0473 [superseded] 제2형 당뇨병 환자의 비알코올성 지방간질환(NAFLD) 입장문(대한당뇨병학회 지방간연구회) — 진단·섬유화 평가·체중감량·약물·비만수술 핵심 정리
-- 2026-12-17 MED-1289 [verified] 호스피스 건강보험 수가(행위 급여 상대가치점수 고시 제4편) — 입원형 일당정액Ⅰ·Ⅱ·입원료 별표·별도산정(2025-09-01), 가정형 방문료·통합환자관리료(2026-03-01)
-- 2026-12-17 MED-1365 [verified] 장기요양 등급 판정 현황(건보공단 경영공시) — 2025년 인정자 1,235,045명(판정인원 대비 90.1%), 등급 분포(4등급 42.1% 최다), 2026년 2분기 1,275,370명
-- 2026-12-17 MED-1407 [verified] 건강보험 차상위 본인부담 경감(시행령 별표 2 제3호라목) — 희귀난치성·중증질환자는 입원 식대 20%만, 6개월 이상 치료 필요자·18세 미만은 병원급 14%·의원 외래 1,000원 등, 소득인정액 기준 중위소득 50% 이하·부양의무자 요건
-- 2026-12-17 MED-1454 [verified] 질병·상해보험 표준약관(손해보험 회사용) <부표 9> 장해분류표와 후유장해 지급 조문 — 13개 신체부위, 영구장해 원칙·한시장해(5년 이상이면 지급률의 20%), 180일 판정, 지급률 예(두 눈 실명 100%, 장기이식·평생 투석 75%, 뇌졸중 12개월 후 평가, 만성간질환 비대상)
-- 2026-12-17 MED-1594 [verified] 도수치료 관리급여 시행(보건복지부 보도자료, 2026-07-01) — 1회 43,850원 동일 가격·본인부담률 95%, 기존 1회 평균 약 11만 원, 주 2회·연 15회(관절 구축·강직은 최대 24회), 기준 초과분은 건강보험·환자 모두 청구 불가, 피로회복·체형교정 목적은 건강보험·실손 미적용, 3년 주기 평가 / Q&A: 가산 미적용·1일 1회·연간=1~12월
+- 2026-12-17 MED-0257 [superseded] 제2차 한국 크론병 치료 가이드라인 개정판 — 관해 유도·유지·협착·누공·수술·수술 후 재발 예방 권고 58개 요약(2017, 구판)  ⚠ 기한 지남
+- 2026-12-17 MED-0258 [superseded] 제2차 한국 궤양성 대장염 치료 가이드라인 개정판 — 활동기 치료·관해 유지·수술 적응증 권고 46개 요약(2017, 구판)  ⚠ 기한 지남
+- 2026-12-17 MED-0473 [superseded] 제2형 당뇨병 환자의 비알코올성 지방간질환(NAFLD) 입장문(대한당뇨병학회 지방간연구회) — 진단·섬유화 평가·체중감량·약물·비만수술 핵심 정리  ⚠ 기한 지남
+- 2026-12-17 MED-1289 [verified] 호스피스 건강보험 수가(행위 급여 상대가치점수 고시 제4편) — 입원형 일당정액Ⅰ·Ⅱ·입원료 별표·별도산정(2025-09-01), 가정형 방문료·통합환자관리료(2026-03-01)  ⚠ 기한 지남
+- 2026-12-17 MED-1365 [verified] 장기요양 등급 판정 현황(건보공단 경영공시) — 2025년 인정자 1,235,045명(판정인원 대비 90.1%), 등급 분포(4등급 42.1% 최다), 2026년 2분기 1,275,370명  ⚠ 기한 지남
+- 2026-12-17 MED-1407 [verified] 건강보험 차상위 본인부담 경감(시행령 별표 2 제3호라목) — 희귀난치성·중증질환자는 입원 식대 20%만, 6개월 이상 치료 필요자·18세 미만은 병원급 14%·의원 외래 1,000원 등, 소득인정액 기준 중위소득 50% 이하·부양의무자 요건  ⚠ 기한 지남
+- 2026-12-17 MED-1454 [verified] 질병·상해보험 표준약관(손해보험 회사용) <부표 9> 장해분류표와 후유장해 지급 조문 — 13개 신체부위, 영구장해 원칙·한시장해(5년 이상이면 지급률의 20%), 180일 판정, 지급률 예(두 눈 실명 100%, 장기이식·평생 투석 75%, 뇌졸중 12개월 후 평가, 만성간질환 비대상)  ⚠ 기한 지남
+- 2026-12-17 MED-1594 [verified] 도수치료 관리급여 시행(보건복지부 보도자료, 2026-07-01) — 1회 43,850원 동일 가격·본인부담률 95%, 기존 1회 평균 약 11만 원, 주 2회·연 15회(관절 구축·강직은 최대 24회), 기준 초과분은 건강보험·환자 모두 청구 불가, 피로회복·체형교정 목적은 건강보험·실손 미적용, 3년 주기 평가 / Q&A: 가산 미적용·1일 1회·연간=1~12월  ⚠ 기한 지남
 - 2026-12-18 MED-1609 [partial] KCD 9차 개정에 따른 상병마스터·질병코드 모니터링 지표 목록 반영 안내(대한병원협회 공지 보험 2025-458, 2025-12-23, 심평원 분류체계개발부-443 공문 2025-12-16 인용) — 2026-01-01 시행 KCD-9를 건강보험 청구용 상병마스터에 반영, 심평원 누리집 보험인정기준 자료실·요양기관업무포털 마스터파일에서 조회
 - 2026-12-18 MED-1688 [verified] 초기(1·2세대) 실손 가입자 '선택형 할인 특약'·'계약전환 할인(재매입)' 2026년 11월 시행 예정(금융위원회 보도자료, 2026-05-06, 5세대 실손 출시) — 선택형 할인: 기존 계약 유지하며 ①비급여 물리치료(도수치료 등)·체외충격파·비급여 주사제 ②비급여 MRI·MRA 보장 제외 ③자기부담률 20% 선택 시 전체 기준 약 30~40% 할인 / 계약전환 할인: 5세대 전환 시 일정 기간 할인(예: 3년간 50%), 6개월 시행 후 연장 검토, 6개월 내 철회 허용(3개월 내 무조건)
 - 2026-12-18 MED-1689 [verified] 건강보험심사평가원 상병마스터(공공데이터포털 15067467, '상병마스터_20250930', 등록 2025-11-04, 47,798행) — 청구용 상병기호·한글명·영문명·완전코드구분·주상병사용구분·법정감염병구분·성별·상하한 연령·양한방구분 / 직접 확인 결과 9차 신설 코드(D37.60·I20.81·I50.10·J82.10·F32.21·K29.60·B34.20·U86.0) 없음, 8차 코드(I50.04·U22.2·U18.0) 있음 → 9차 반영 전 파일, 다음 등록 예정 2026-11-30
@@ -388,10 +394,260 @@
 - 2027-01-14 MED-1029 [superseded] 2023 제10차 한국유방암 진료권고안 제2장 조기 유방암 — 진단·수술·방사선·수술 전후 전신치료 핵심 권고 요약
 - 2027-01-14 MED-1030 [superseded] 2023 제10차 한국유방암 진료권고안 제3장 재발 및 전이성 유방암 — 진단·전신치료·국소치료·모니터링 권고 요약
 - 2027-01-14 MED-1031 [superseded] 2023 제10차 한국유방암 진료권고안 제4장 유전성 유방암 — 위험도 평가·유전상담·BRCA 보인자 관리 권고 요약
+- 2027-01-17 MED-0014 [verified] 신장암 면역관문억제제 급여인정기관·급여인정기간 FAQ
+- 2027-01-17 MED-0016 [verified] 심평원 제2026-117호 신장암 Bevacizumab+Erlotinib 병용요법 신설
+- 2027-01-17 MED-0018 [verified] 재난적의료비 지원대상·지원범위
+- 2027-01-17 MED-0024 [verified] 성인 암생존자 통합지지서비스 이용
+- 2027-01-17 MED-0029 [verified] 심평원 제2026-210호 암환자 처방·투여 약제 공고 개정 안내(2026-10-01 시행)
+- 2027-01-17 MED-0060 [verified] 간암 치료방법(간절제·간이식·국소치료·색전술·방사선·전신치료)
+- 2027-01-17 MED-0066 [verified] 전립선암 치료방법(적극적 관찰·수술·방사선·호르몬·전신치료)
+- 2027-01-17 MED-0067 [verified] 전립선암 치료의 부작용(수술·방사선·호르몬·항암·표적·방사성리간드·면역)
+- 2027-01-17 MED-0077 [verified] 췌장암 치료방법
+- 2027-01-17 MED-0090 [verified] 담도암 치료방법
+- 2027-01-17 MED-0125 [verified] 신장암 진료지침 2026 제6장 전이성 신세포암의 전신치료(대한비뇨종양학회)
+- 2027-01-17 MED-1041 [verified] 만성콩팥병 — 정의·병기(사구체여과율·알부민뇨)·원인·증상·치료·투석/이식 산정특례·신장장애 등록 안내
+- 2027-01-17 MED-1045 [verified] 파킨슨병 — 파킨슨증과의 구분·증상·진단·약물/뇌심부자극술·산정특례·장기요양·장애 등록 안내
+- 2027-01-17 MED-1046 [verified] 산정특례 뇌혈관질환(보건복지부고시 별표 3 구분 2·별첨 1) — 대상 상병·수술·중증 뇌출혈/뇌경색 요건·최대 30일
+- 2027-01-17 MED-1047 [verified] 산정특례 심장질환(보건복지부고시 별표 3 구분 3·별첨 2) — 대상 상병·수술·혈전용해제·최대 30일(일부 60일)
+- 2027-01-17 MED-1051 [verified] 당뇨병 — 종류·진단 기준·유병/관리 현황·약물치료·혈당 목표·합병증 정기검사·소모성 재료 지원 환자용 안내
+- 2027-01-17 MED-1052 [verified] 본인일부부담금 산정특례 제도 안내(건보공단) — 질환별 본인부담률·적용기간, 등록 절차, 적용 범위와 제외 항목
+- 2027-01-17 MED-1053 [verified] 암 산정특례(V193) 등록기준 및 필수검사항목(건보공단, 2026-07-01 기준) — 주요 암종별 확진 검사 조합
+- 2027-01-17 MED-1054 [verified] 재난적의료비 지원사업 안내(건보공단) — 지원 대상 의료비, 소득별 기준·비율, 지원금 계산식(실손 차감), 2026-07-01 변경사항
+- 2027-01-17 MED-1057 [verified] 2023 심뇌혈관질환 발생통계(질병관리청 국가승인통계) — 심근경색증·뇌졸중 발생 건수·발생률·재발 분율·30일/1년 치명률
+- 2027-01-17 MED-1059 [verified] 신장암(신세포암) 치료 약제의 국내 허가 효능·효과(식약처 의약품안전나라, 13개 제품) — 면역항암제·표적치료제별 허가 범위
+- 2027-01-17 MED-1061 [verified] 호스피스 완화의료 — 정의·대상 질환(연명의료결정법)·4가지 유형·비용·마약성 진통제 오해 환자용 안내
+- 2027-01-17 MED-1063 [verified] 중증치매·결핵·잠복결핵 산정특례 등록기준과 필수검사(공단 질환별 등록기준 2026) — CDR·GDS·MMSE 점수 기준, 결핵 확진 검사
+- 2027-01-17 MED-1068 [verified] 심평원 공고 제2026-210호 공고전문(2026-10-01 시행) — 위암 졸베툭시맙(CLDN18.2)·티슬렐리주맙, 폐암 셀퍼카티닙·아미반타맙, 갑상선 수질암 셀퍼카티닙, 요로상피암 엔포투맙+펨브롤리주맙 급여 신설 상세
+- 2027-01-17 MED-1069 [verified] 심평원 항암요법 공고책자(2026-10-01 통합본) 신장암 급여 요법 전체와 일반원칙, 허가초과 사전신청·불승인 요법 목록(2026-10-15)의 신장암 항목
+- 2027-01-17 MED-1070 [verified] 심평원 항암요법 공고책자(2026-10-01 통합본) 위암·갑상선암 급여 요법 — 면역항암 PD-L1 기준, 졸베툭시맙, 트라스투주맙 데룩스테칸 3차, 갑상선 표적치료제와 NTRK 표적치료
+- 2027-01-17 MED-1071 [verified] 심평원 항암요법 공고책자(2026-10-01 통합본) 직결장암 급여 요법 — 보조요법·TNT, 베바시주맙·세툭시맙·아플리버셉트, 펨브롤리주맙(dMMR/MSI-H), 엔코라페닙+세툭시맙
+- 2027-01-17 MED-1072 [verified] 심평원 항암요법 공고책자(2026-10-01 통합본) 소세포·비소세포폐암 급여 요법 — EGFR·ALK·ROS1·BRAF·MET·RET 표적치료제와 면역항암제의 PD-L1 기준
+- 2027-01-17 MED-1073 [verified] 심평원 항암요법 공고책자(2026-10-01 통합본) 간암·담도암·전립선암 급여 요법 — 간암 면역항암 1차, 담도암 더발루맙, 전립선암 호르몬제(엔잘루타마이드 30/100 등)
+- 2027-01-17 MED-1074 [verified] 심평원 항암요법 공고책자(2026-10-01 통합본) 유방암 급여 요법 — 퍼투주맙 30/100·100/100, CDK4/6 억제제, 아베마시클립 보조요법 100/100, 엔허투·트로델비·키트루다 기준
+- 2027-01-17 MED-1245 [verified] 약제 급여 목록 및 급여 상한금액표(2026-10-01 현재, 22,062품목) — 주요 약제 등재 확인: TNK 25mg 977,978원, PCSK9(에볼로쿠맙·알리로쿠맙)·피네레논·CGRP 항체·로모소주맙·데노수맙·오젬픽 등재, 레켐비·렉비오·마운자로·위고비·바레니클린 미등재
+- 2027-01-17 MED-1246 [verified] 혈전용해제 세부 급여기준 — 테넥테플라제(메탈라제주25mg)는 성인 급성 허혈성 뇌졸중 증상 발현 4.5시간 안 허가 범위에서 급여(고시 2026-159호, 2026-08-01 시행), 알테플라제는 뇌경색 4.5시간·0.9mg/kg, 폐색전증·관상동맥폐색·허가 초과 7개 상황 급여(고시 2025-102호), 정맥내 혈전용해술 관리료는 뇌경색(I63)에 두 약 모두 1회 산정(고시 2026-195호, 2026-10-01 시행)
+- 2027-01-17 MED-1247 [verified] PCSK9 억제제(에볼로쿠맙 레파타·알리로쿠맙 프랄런트) 세부 급여기준(고시 제2024-37호, 2024-03-01 시행) — 최대내약용량 스타틴+에제티미브에도 LDL-C가 충분히 안 내려간 초고위험 죽상경화성 심혈관질환·이형접합 가족성 고콜레스테롤혈증·스타틴 불내성(근염·횡문근융해)에 추가 투여할 때만 급여, 동형접합 가족성은 에볼로쿠맙만
+- 2027-01-17 MED-1248 [verified] 골다공증 치료제 세부 급여기준(고시 제2026-42호, 2026-03-01 시행) — 일반원칙(골흡수억제제 T-score −2.5 이하·QCT 80mg/㎤ 이하·골다공증성 골절, 투여 1~3년, 스테로이드 유발 골다공증), 데노수맙(1년 2회·골절 시 3년 6회), 로모소주맙(65세 이상 폐경 여성·골절 2개 이상·비스포스포네이트 실패, 일생 12회), 테리파라타이드(65세 이상·골절 2개 이상, 포스테오 최대 24개월·테리본 72주)
+- 2027-01-17 MED-1249 [verified] CGRP 항체(프레마네주맙 아조비·갈카네주맙 앰겔러티) 세부 급여기준(고시 제2024-130호, 2024-07-01 시행) — 만 18세 이상 만성 편두통(월 두통 15일 이상·편두통 8일 이상 6개월 이상, MIDAS 21점 또는 HIT-6 60점 이상), 예방약 3종 이상 실패 시 최대 12개월, 3개월마다 50% 감소 못 하면 중단, CGRP 항체 간 교체 불인정
+- 2027-01-17 MED-1250 [verified] 피네레논(케렌디아) 세부 급여기준(고시 제2024-20호, 2024-02-01 시행, 신설) — 제2형 당뇨병이 있는 만성 신장병 성인, ACE 억제제·ARB 최대용량 4주 이상에도 uACR 300mg/g 초과(또는 시험지봉 1+ 이상)이고 eGFR 25 이상 75 미만이면 표준요법과 병용 급여, 증상 있는 만성 심부전 제외, eGFR 15 미만이면 중단
+- 2027-01-17 MED-1251 [verified] 사쿠비트릴·발사르탄(엔트레스토) 세부 급여기준(고시 제2023-120호, 2023-07-01 시행) — 좌심실 박출률 40% 이하의 만성 심부전(NYHA II~IV)에 베타차단제·알도스테론 길항제 등 표준치료와 병용할 때 급여, ACE 억제제·ARB와 병용은 불인정
+- 2027-01-17 MED-1252 [verified] 당뇨병용제 급여기준 — [일반원칙] 당뇨병용제(고시 제2026-117호, 2026-06-01 시행: 메트포르민 단독→2제→3제·인슐린 단계, GLP-1 수용체작용제는 메트포르민+설포닐우레아로 조절 안 되고 BMI 25 이상 또는 인슐린 불가일 때, 대상 GLP-1 단일제는 둘라글루타이드·엑세나타이드·세마글루타이드)과 세마글루타이드(오젬픽) 개별 기준(고시 제2026-24호, 2026-02-01 시행: 2~4개월 이상 병용에도 HbA1c 7% 이상)
+- 2027-01-17 MED-1253 [verified] SGLT2 억제제 다파글리플로진·엠파글리플로진의 비당뇨 급여기준 — 만성 심부전(LVEF 40% 이하 표준치료 중, 또는 40% 초과 + NT-proBNP·BNP 상승 구조 이상이나 12개월 안 악화 입원·응급실) 공통, 만성 신장병은 ACE·ARB 최대용량 4주 이상 + 다파는 eGFR 25–75·uACR 200 이상(고시 2025-102호), 엠파는 eGFR 20–45면 단백뇨 무관·45–90은 uACR 200 또는 uPCR 300 이상(고시 2026-159호, 2026-08-01 시행)
+- 2027-01-17 MED-1255 [verified] 심평원 공고 제2026-88호(2026-04-02 시행) 공고전문 — 면역관문억제제(니볼루맙·펨브롤리주맙 등) 급여인정기관 변경: '지역응급센터 이상·암센터·원자력의학원 + 혈액종양내과·감염 또는 내분비내과·병리과 전문의'에서 '상급종합·종합병원 + 병리과 전문의 1인 이상(또는 면역병리 결과지) + 혈액종양·순환기·호흡기·소화기·내분비내과·신경과 중 4과 이상 상근 전문의'로, 신장암·폐암·위암 등 17개 암종 공통
+- 2027-01-17 MED-1263 [verified] 데노수맙 120mg(엑스지바주 등) 골전이 급여기준 — 심평원 항암제 공고 제2025-11호(2025-02-01 시행): 만 19세 이상 유방암·전립선암의 영상으로 입증된 골전이에 인정, 전립선암은 거세저항성일 때, 기준 밖은 허가 범위라도 약값 전액 본인부담
+- 2027-01-17 MED-1287 [verified] 영유아 RSV 예방 장기지속형 단클론항체(니르세비맙) 사용 권고(Korean Pediatric Society 감염위원회, 2025) — RSV 유행기(10~3월) 출생 신생아와 유행기 시작 시 6개월 미만 영아 전원 1회, 출생 1주 안 또는 9월 말~10월 투여, 고위험 2세 미만은 두 번째 유행기 고려, 국내 2024-04-30 허가·2025-02 출시
+- 2027-01-17 MED-1288 [verified] 국민건강보험법 시행령 제19조·[별표 3] 본인부담상한액의 산정방법 — 2024년 7구간 상한액, 2025년 이후 물가연동 계산식, 구간 기준
+- 2027-01-17 MED-1290 [verified] 건강보험요양급여비용의 내역(2026-01-01 시행) — 요양기관 유형별 점수당 단가(환산지수): 병원·종합병원 83.8원, 의원 95.6원 등
+- 2027-01-17 MED-1291 [verified] 희귀·중증난치 산정특례 등록기준(건보공단, 2026-09-15 기준) — 신경계: 파킨슨병(중증난치 V124), 루게릭병 등 운동신경세포병(희귀 V123), 다발경화증(희귀 V022)
+- 2027-01-17 MED-1292 [verified] 희귀·중증난치 산정특례 등록기준(건보공단, 2026-09-15 기준) — 장·면역: 크론병(희귀 V130), 궤양성대장염(중증난치 V131), 혈청양성 류마티스관절염(중증난치 V223), 장기 침범 전신홍반루푸스(희귀 V136)
+- 2027-01-17 MED-1342 [verified] 치매 치료제 세부 급여기준 — 도네페질(고시 2025-73호)·리바스티그민·갈란타민·메만틴(2019-21호)·도네페질+메만틴 복합제(2025-34호): 알츠하이머형(뇌혈관 질환 동반 포함) 치매에 MMSE 점수와 CDR(또는 GDS) 단계를 동시에 충족해야 급여, 6~12개월마다 재평가(중증은 6~36개월, 장기요양 1등급은 유효기간까지 재평가 생략 가능)
+- 2027-01-17 MED-1343 [verified] 경구 항응고제(NOAC) 아픽사반·리바록사반·다비가트란·에독사반 세부 급여기준(고시 제2022-184호, 2022-08-01 시행) — 비판막성 심방세동은 뇌졸중·TIA·혈전색전증 과거력 또는 75세 이상, 또는 6가지 위험인자 중 2개 이상, 또는 심율동전환술·도자절제술 전후, 정맥혈전색전증 치료는 6개월 이내(특발성·위험인자 지속 시 연장), 고관절·슬관절 치환술 예방(아픽사반·리바록사반), 리바록사반 2.5mg+아스피린 관상동맥·말초동맥질환
+- 2027-01-17 MED-1344 [verified] 항VEGF 안구 주사(애플리버셉트·라니비주맙 고시 2024-235호, 브롤루시주맙 2024-186호, 파리시맙 2026-69호) 세부 급여기준 — 습성 황반변성은 횟수 상한 없이 초기 3회 효과 판정·무효 시 1품목 교체(교체 후 3회도 무효면 급여 종료)·5회째부터 교정시력 0.1 이하 제외, 당뇨병성 황반부종은 HbA1c 10% 이하·중심망막두께 300μm 이상·환자당 총 14회, 망막분지정맥폐쇄·병적근시는 단안당 총 5회(애플리버셉트·라니비주맙)
+- 2027-01-17 MED-1345 [verified] 류마티스관절염·강직척추염·건선(관절염) 생물학적제제·JAK 억제제 세부 급여기준 — 아달리무맙 고시 제2026-176호(2026-09-01) 기준: 류마티스관절염은 MTX 포함 DMARDs 2종 6개월 이상 실패 + DAS28 5.1 초과(또는 3.2~5.1에 관절 손상 진행), 강직척추염은 NSAIDs·DMARDs 2종 3개월 이상 실패 + BASDAI 4 이상, 판상건선은 BSA 10% 이상·PASI 10 이상 + MTX·사이클로스포린 또는 광선치료 3개월 실패, 평가 후 6개월마다 유지 확인, JAK 억제제는 65세 이상·심혈관 고위험·악성종양 위험이면 TNF 억제제 등 실패 후에만
+- 2027-01-17 MED-1346 [verified] 중증 천식 생물학적제제 세부 급여기준 — 오말리주맙(고시 2025-224호, 알레르기성: IgE 76 이상·통년성 알레르겐 양성·FEV1 80% 미만·급성악화 연 2회 이상), 메폴리주맙(2026-133호)·벤랄리주맙(2026-92호, 호산구 300 이상+악화 4회 또는 경구 스테로이드 지속, 또는 호산구 400 이상+악화 3회), 레슬리주맙(호산구 400 이상+악화 3회), 두필루맙(2026-159호, 호산구 150 이상 또는 FeNO 25ppb 이상+악화 4회, 또는 경구 스테로이드 지속), 모두 고용량 ICS-LABA+LAMA로 조절 안 될 때, 병용 불인정·교체 제한
+- 2027-01-17 MED-1347 [verified] [일반원칙] 경구용 만성 B형간염 치료제 세부 급여기준(고시 제2025-177호, 2025-11-01 시행) — 초치료는 HBeAg 양성 HBV DNA 20,000 IU/mL 이상 또는 음성 2,000 이상이면서 AST·ALT 80 이상(또는 40~80에 조직·탄성도 검사 A2·F2 이상), 간경변·간암 동반은 DNA 양성이면 급여, 테노포비르(TDF·TAF)·엔테카비르 등 1종, 항암·면역억제 예방요법, 임신 HBV DNA 200,000 이상 수직감염 예방 — 2026 대한간학회 지침(ALT와 무관하게 DNA 2,000 이상 치료 권고)보다 좁다
+- 2027-01-17 MED-1348 [verified] 골관절염 히알루론산(히알루론산나트륨) 관절강 주사 세부 급여기준 — 다회 투여형(20mg 3주·25mg 5주 1주기)은 켈그렌-로런스 1~3등급 슬관절 골관절염에 1주기 후 효과가 있으면 최소 6개월 뒤 재투여(고시 2020-79호), 견관절주위염은 1주기만, 1회 투여형(BDDE 가교 60mg 2025-143호, 레시노원 2022-56호, 하이알플렉스 2026-24호)은 KL 1~3등급 슬관절에 급여(횟수 문구 없음), 콘드로타이드 등 치료재료와 동시 투여 불가, 스테로이드 관절강 주사는 같은 관절 연 3~4회(마9, 2023-56호)
+- 2027-01-17 MED-1349 [verified] 졸레드론산 4mg(조메타레디주 등) 항암 관련 급여기준 — 심평원 항암제 공고 제2020-344호(2021-01-01 시행): 악성종양 고칼슘혈증(보정 칼슘 13mg/dL 이상 1차, 12~13은 파미드로네이트 뒤), 다발골수종 골병변·유방암·전립선암 골전이(영상으로 입증, 최근 4주 안 항암제·호르몬제 치료와 연계), 전립선암은 호르몬 치료 1회 이상 후 진행 — 2021년 개정으로 '용해성 병변만' 조건 삭제
+- 2027-01-17 MED-1352 [verified] 영아 6가 혼합백신(DTaP-IPV-Hib-HepB) 사용 권고(Korean Pediatric Society 감염위원회, 2021) — 출생 시 B형간염 단독 접종 후 생후 2·4·6개월 3회 기초접종에 사용, 추가접종(4·5차)에는 쓰지 않음, 3차는 24주 이상, B형간염 산모 아기는 기존 일정, 2021년 당시 국가예방접종 미포함
+- 2027-01-17 MED-1361 [verified] 노인장기요양보험법·시행령 — 대상(65세 이상·65세 미만 노인성 질병), 등급판정기준(인정점수 1~5등급·인지지원등급), 유효기간(2년, 갱신 시 1등급 5년 등), 급여 종류, 본인부담(재가 15%·시설 20%)
+- 2027-01-17 MED-1362 [verified] 노인장기요양보험법 시행령 [별표 1] 노인성 질병의 종류 — 치매(F00~F03·G30), 뇌혈관질환(I60~I69), 파킨슨병·파킨슨증(G20~G23), 중풍후유증(U23.4), 진전(R25.1), 척수성 근위축(G12)·G13, 다발경화증(G35)
+- 2027-01-17 MED-1363 [verified] 장기요양급여 제공기준 및 급여비용 산정방법 등에 관한 고시(2026) — 재가급여 월 한도액(1등급 2,512,900원~인지지원 676,320원), 노인요양시설·공동생활가정 1일당 급여비용
+- 2027-01-17 MED-1364 [verified] 장기요양 본인부담금 감경에 관한 고시 — 60% 감경(의료급여 2~9호, 건강보험 본인부담 경감자, 생계곤란자, 보험료 순위 0~25%), 40% 감경(보험료 순위 25% 초과~50%), 직장가입자 재산 기준, 적용 시기
+- 2027-01-17 MED-1389 [verified] MRI(자기공명영상) 부위별 건강보험 급여기준 — 뇌·뇌혈관(고시 2024-159호, 2023-10-01 두통·어지럼 기준 축소 반영), 척추(2023-293호, 퇴행성은 명백한 신경학적 이상 소견 기록 시만), 근골격·일반(2022-51호, 무릎 급성 손상만), 흉복부(2019-229호), 경도인지장애(60세 이상·인지저하 1.5SD 이하) — 급여횟수 초과는 선별급여 본인부담 80%, 기준 밖은 비급여(설명·동의)
+- 2027-01-17 MED-1390 [verified] 초음파 검사 건강보험 급여기준 — 공통(고시 2023-105호, 2023-07-01: 산정특례 질환·신생아중환자실·임산부 산전 횟수 등만 기본 급여, 그 밖은 비급여가 원칙), 상복부(2023-293호: 의심 시 진단 1회, 간경변·40세 이상 B·C형간염 간암감시 연 2회, 담낭용종 연 1회), 하복부·비뇨기(2024-22호), 유방·액와부(2021-183호), 갑상선(2022-32호) — 횟수 초과·비교 목적 제한초음파·단순초음파는 선별급여 본인부담 80%, 의학적 필요 불명확은 비급여(설명·동의)
+- 2027-01-17 MED-1392 [verified] 체외충격파의 급여·비급여 경계 — 요로결석·담석 체외충격파쇄석술(ESWL, 자350)은 급여(고시 2015-185호: 4mm 미만 하부요관 결석은 1주 대기 원칙, 방광결석은 마취 불가 시만, 재시술은 5일 이상 대기 후 잔석 시 2020-19호), 근골격 체외충격파치료(SZ0840000: 상과염·족저근막염·석회화건염 등)와 증식치료(MY142~144)는 비급여 보고 항목, 자가혈·PRP 혼합 증식치료는 불인정·환불 대상(2012 심의)
+- 2027-01-17 MED-1393 [verified] 하지정맥류 수술의 급여·비급여 경계 — 광범위정맥류발거술(스트리핑, 자206)·국소치료(자205)는 급여 수가(2009-96호: 발거술과 14일 내 국소치료는 발거술만, 14일 초과 국소치료 1회 추가), 냉동제거술은 발거술 점수(2011-59호), 수술 적정성은 혈역학 초음파·증상·신체검사·4방향 사진으로 심사(심사지침, 2011-03-01), 고주파 정맥내막폐쇄술·레이저·시아노아크릴레이트(베나실류)·광투시흡입·초음파유도 경화·기계화학 폐색술은 비급여 보고 항목(2026-38호)
+- 2027-01-17 MED-1394 [verified] 「비급여 진료비용 등의 보고 및 공개에 관한 기준」(보건복지부 고시 제2026-38호, 2026-02-23 시행) — 의원 연 1회·병원급 반기 1회 보고, [별표 1] 보고항목(1.가 행위·치료재료·약제 연번 1~709: 상급병실료, 도수치료, 증식치료, 근골격 체외충격파치료, 하지정맥류 고주파·레이저·접착제 폐색술, 다초점 등 조절성 인공수정체 등), 백내장 다초점 렌즈는 '조절성 인공수정체' 치료재료 항목
+- 2027-01-17 MED-1402 [verified] 장기요양 재가급여 종류별 수가(2026) — 방문요양 30분 17,450원~240분 70,080원, 방문목욕 50,100~88,990원, 주야간보호 등급·시간별 1일 32,490~82,370원, 단기보호 1일 60,000~74,060원
+- 2027-01-17 MED-1403 [verified] 노인장기요양보험법 시행규칙 제14조 — 장기요양 비급여대상(식사재료비, 1·2인실 상급침실 추가비용, 이·미용비, 고시 일상생활 비용)
+- 2027-01-17 MED-1404 [verified] 장기요양등급판정기준에 관한 고시 — 장기요양인정점수 산정 방법(52개 항목 → 영역별 100점 환산 → 8개 서비스군 수형분석 합산, 치매 보정), 갱신조사 생략 기준
+- 2027-01-17 MED-1405 [verified] 의료급여법·시행령 — 수급권자(법 제3조), 1종·2종 구분(시행령 제3조), 기관별 본인부담(별표 1: 1종 외래 1,000~2,000원·입원 무료, 2종 의원 1,000원·병원급 외래 15%·입원 10%, 약국 500원), 본인부담 보상·상한(제13조)
+- 2027-01-17 MED-1406 [verified] 국민건강보험법 시행령 [별표 2] 본인일부부담금 — 입원 20%+식대 50%, 외래 기관별(상급종합 진찰료 전액+60%, 종합 50/45%, 병원 40/35%, 의원 30%), 약국 30%, 65세 이상 정액(의원 1만5천 원 이하 1,500원, 약국 1만 원 이하 1,000원), 중증질환 5% 등
+- 2027-01-17 MED-1417 [verified] 『건강보험요양급여비용』 2026년 1월판(심평원) 제1편 제3부 '행위 비급여 목록' 원문 확인 — 도수치료 서-122(MX122, 2026-07-01 관리급여 전환 전 판), 증식치료 서-142(MY142~144), 근골격 체외충격파치료 조-84(SZ084), 하지정맥류 고주파정맥내막폐쇄술 저-201·광투시정맥흡입제거술 저-202·시아노아크릴레이트 복재정맥 폐색술 조-303·레이저정맥폐쇄술 조-304·초음파유도 혈관경화요법 조-305·경피적 기계화학 정맥폐색술 조-308
+- 2027-01-17 MED-1418 [verified] 백내장 수술의 급여 구조와 다초점(조절성) 인공수정체 — 『건강보험요양급여비용』 2026년 1월판 제2편 질병군(포괄수가) 안과 적용지침: 수정체 소절개(연성 렌즈)·대절개(경성 렌즈) 수술 질병군 점수로 급여, 조절성 인공수정체는 질병군 비급여 목록 '2. 치료재료 (1)'이라 사용 시 질병군 총액에서 인공수정체 제외금액(별표 2의6)을 빼고 산정, 비급여 보고 기준에서도 '조절성 인공수정체' 항목
+- 2027-01-17 MED-1419 [verified] 실손에서 자주 나오는 고가 비급여 항목의 근거 — 로봇 보조 수술 조-961(QZ966, 소요재료 포함), 하이푸(고강도 초음파 집속술: 전립선암 조-511, 자궁근종 MR유도 조-565·초음파유도 조-566, 간암 조-844, 뇌 조-630), 고주파 자궁근종용해술 조-564, 증상 있는 갑상선 양성결절 고주파열치료술 조-612·레이저 조-611은 행위 비급여 목록, 진공보조 유방 생검(맘모톰) 유도초음파 노-987은 비급여·유방 침생검 나-864는 급여·초음파유도 진공보조 유방 양성병변 절제술은 급여 결정 신청 중 신의료기술(비급여 보고), 영양·비타민 주사는 '단순 피로·권태' 비급여, 비급여 MRI 경과관찰
+- 2027-01-17 MED-1430 [verified] 건강검진 실시기준(보건복지부고시 제2026-6호) — 일반건강검진 대상(20~64세 의료급여 포함)·검사항목 11종·연령별 추가 항목 시기(이상지질혈증 4년마다, B형간염 40세, C형간염 56세, 골밀도 54·60·66세 여성, 폐기능 56·66세, 인지 66세 이상 2년마다, 우울증·조기정신증, 생활습관 40·50·60·70세, 노인신체기능 66·70·80세), 비용 공단 전액
+- 2027-01-17 MED-1431 [verified] 건강검진 실시기준 [별표 4·별첨] 일반건강검진 결과 판정기준 — 정상A·정상B·질환의심 수치(혈압 140/90, 공복혈당 126, 총콜레스테롤 240·LDL 160·HDL 40 미만·중성지방 200, BMI 30, 허리 남90·여85, 간수치, e-GFR 60, 골밀도 T -2.5 등)
+- 2027-01-17 MED-1432 [verified] 국민건강보험법 제52조·시행령 제25조와 건강검진기본법 제3조 — 일반건강검진 대상(직장가입자, 세대주 지역가입자, 20세 이상 지역가입자·피부양자), 주기(2년마다 1회 이상, 비사무직 직장가입자 매년), 국가건강검진의 범위
+- 2027-01-17 MED-1433 [verified] 일반건강검진 후 확진검사 본인부담 면제 — 시행령 별표 2 제3호타목1)과 요양급여 세부사항(고혈압·당뇨병·결핵·우울증·조기정신증·이상지질혈증 의심자, 진찰료·당검사·당화혈색소 등 1회, 의원·병원(결핵은 종합·상급종합도), 다음 해 3월 31일까지)
+- 2027-01-17 MED-1434 [verified] 요양병원 입원 일당정액 수가 — 『건강보험요양급여비용』 2026년 1월판 제3편: 환자군 5개(의료최고도 690.15점+약제·재료 13,000원, 의료고도 634.48점+7,980원, 의료중도 516.96점+6,630원, 의료경도 509.01점+5,170원, 선택입원군 329.07점+4,270원), 입원 181~270일 −5%·271~360일 −10%·361일~ −15%(요양병원입원료 점수 기준, 퇴원 후 90일 안 재입원은 합산), 9인 이상 병실 −30%, CT·MRI·전문재활·투석 등은 별도 산정 / 국민건강보험법 시행령 [별표 2]: 요양시설·외래가 더 적합한 고시 환자군은 본인부담 40%
+- 2027-01-17 MED-1435 [verified] 한방 급여·비급여 경계 — 추나요법(하-71 단순·복잡·특수추나)은 사전교육 이수·신고 한의사가 한방 진료과목 기관(요양병원 제외)에서 지정 질환에 연 20회까지 급여(고시 2021-10호), 본인부담 50%(장관이 따로 정한 추나 80%, 시행령 [별표 2] 거목), 한의사 1인당 1일 18명까지(2019-64호) / 약침술(허-1)·한방물리요법(허-2, 경피경근온열·경피적외선조사·경피경근한냉 3종 제외)은 행위 비급여 목록, 3종은 급여(하-70 계열) / 한약첩약은 비급여(요양급여 기준 규칙 [별표2], 비급여 보고 항목)
+- 2027-01-17 MED-1436 [verified] F-18 FDG PET(PET-CT) 건강보험 급여기준(고시 제2021-183호, 2021-07-01 시행) — 암·뇌혈관·심장·희귀·중증난치·결핵 산정특례 질환 범주에서 고형암·림프종·형질세포종은 병기설정·치료 중 효과판정·완치 판정·재발판정(재발 소견 있을 때만)·방사선치료 계획 시 급여, 갑상선암은 예후 나쁜 세포형·측경부·원격 전이 의심 때만(재발은 Tg>2ng/mL), 간세포암은 이식·절제 전 간외 전이 확인과 간외 재발 의심 때만, 허혈성 심질환 생존능 치료 전후 각 1회, 부분 뇌전증 수술 전후 각 1회, 그 밖은 전액 본인부담
+- 2027-01-17 MED-1437 [verified] NGS(차세대염기서열분석) 유전자 패널검사 급여기준(고시 제2023-226호, 2023-12-01) — 선별급여 승인기관에서 실시, 고형암 필수유전자(HER2·EGFR·ALK·KRAS·NRAS·BRAF·BRCA1/2·KIT·PDGFRA·IDH1/2·MYC·MYCN), 혈액암·유전성 망막색소변성·난청·샤르코마리투스 등, 비유전성은 진단 시 1회(재발·치료불응 시 1회 추가), 본인부담 진행·전이·재발 비소세포 폐선암 50%·그 밖 진행성 고형암 80%·고형암 외 대상 질환 80%·그 밖 산정특례 암 90%(의사소견서) / 동반진단: PIK3CA(알펠리십용, HR+·HER2− 진행성 유방암, 2023-121호)
+- 2027-01-17 MED-1438 [verified] 응급실 경증·비응급 환자 본인부담 90% — 국민건강보험법 시행규칙 [별표 6](2026-09-28 시행본): 한국 응급환자 중증도 분류기준(KTAS)상 경증응급환자가 권역응급의료센터·전문응급의료센터·권역외상센터를 이용하거나, 비응급환자가 이들 또는 지역응급의료센터를 이용하면 응급실 진료비(응급의료수가 등, 상급종합병원 진찰료 제외)의 100분의 90을 본인이 부담 / 시행령 [별표 2] 너목: 장관 고시 경증질환자의 상급종합병원 외래는 고시 본인부담률
+- 2027-01-17 MED-1439 [verified] 장애인복지법 시행령·시행규칙 [별표 1] — 장애 종류 16종(2026-07-01 췌장장애 신설)과 '심한 장애'·'심하지 않은 장애' 구분 기준(지체·뇌병변·시각·청각·신장·심장·호흡기·간·장루요루·뇌전증·췌장 등)
+- 2027-01-17 MED-1440 [verified] 장애정도판정기준(보건복지부고시 제2025-228호, 2026-07-01 시행) — 유형별 장애진단 시기(일반 6개월, 뇌병변 6개월·파킨슨 1년, 심장 1년, 호흡기·간 최초 진단 후 1년+최근 2개월 치료, 신장 투석 3개월, 뇌전증 성인 2년, 췌장 6개월), 진단 전문의, 재판정(원칙 2년 후)
+- 2027-01-17 MED-1441 [verified] 국민연금 장애연금 — 수급 요건(법 제67조, 초진일 기준 가입·납부 요건, 장애결정 기준일 초진 후 1년 6개월), 장애등급 1~4급(시행령 별표 2), 연금액(1급 기본연금액 100%·2급 80%·3급 60%, 4급 일시보상 225%), 재심사(장애심사규정)
+- 2027-01-17 MED-1442 [verified] 산재보험 장해급여 — 법 제57조·[별표 2] 장해급여표(연금 1급 329일~7급 138일, 일시금 1급 1,474일~14급 55일)와 시행령 제53조·[별표 6] 장해등급 1~14급 기준, 1~3급 연금 강제, 조정(5급 이상 2개 +3등급 등)
+- 2027-01-17 MED-1443 [verified] 요양병원 '선택입원군'과 본인부담 40%의 연결 — 심평원 고시 제2021-43호(2021-05-01 시행) '[요양병원] 선택입원군 급여기준': 국민건강보험법 시행령 [별표 2] 제1호 가목 2)(요양시설·외래가 적합한 고시 환자군, 본인부담 40%)를 적용받는 경우로서 일정 기간 입원치료가 필요하나 의료최고도·고도·중도·경도에 해당하지 않는 환자에게 선택입원군(요-7)을 산정 / 고시 제2026-150호(2026-07-01): 제3편에 따로 없으면 행위·약제·치료재료 기준을 요양병원에도 동일 적용(관리급여 포함)
+- 2027-01-17 MED-1444 [verified] 응급의료센터 경증·비응급 환자 본인부담률 90% 인상의 연혁과 적용 세부 — 보건복지부 응급의료과-3605호(2024-09-12)·질의응답: 국민건강보험법 시행규칙 [별표 6] 개정(보건복지부령 제1055호, 2024-09-12)으로 2024-09-13 응급실 진료분부터 KTAS 4등급(경증응급)은 권역·전문응급의료센터·권역외상센터, KTAS 5등급(비응급)은 여기에 지역응급의료센터까지 응급실 진료비 본인부담 90%, 산정특례·임신부·6세 미만 등도 예외 없이 90%, 선별급여 포함, 본인부담상한제 적용 제외, 의료급여는 변동 없음
+- 2027-01-17 MED-1445 [verified] 상급종합·종합병원 외래 처방 약제비 본인부담 차등 대상 경증질환 목록 — 「본인일부부담금 산정특례에 관한 기준」(보건복지부 고시 제2026-162호, 2026-07-31 시행) [별표 6]: 상급종합병원 처방 약국 본인부담 50%, 종합병원 처방 40%를 적용하는 105개 질환군(특정기호 V252·V352·V452 — 감기·위염·고혈압(I10.9)·합병증 없는 2형 당뇨(E11.9)·고지혈증·요통·골다공증·노년백내장·우울에피소드 등), 인슐린 사용 당뇨와 의원→종합병원 의뢰 90일 등 제외(V100)
+- 2027-01-17 MED-1446 [verified] 입원 병실별 건강보험 입원료 — 『건강보험요양급여비용』 2026년 1월판 가-2 입원료: 2·3·4·5·6인실 이상 입원료가 급여 목록에 종별로 따로 있음(상급종합 6인실 이상 1,011.42점 ~ 2인실 2,589.23점, 종합병원 2인실 2,022.69점, 병원 2인실 1,280.20점, 의원은 4인실까지), 1인실은 급여 목록에 없고 상급병실료 1인실은 비급여 보고 항목 / 「1인실 입원료 일부 지원 대상 등의 요건에 관한 고시」(제2025-17호, 2025-02-01): 아동·분만병원 요건(주산기·산부인과·소아청소년과 환자 비율 등)
+- 2027-01-17 MED-1447 [verified] 외래진료 횟수 과다 본인부담 90% — 국민건강보험법 시행령 [별표 2] 제5호의2: 2024-07-01부터 연간 외래진료 365회 초과분 요양급여비용의 90% 본인부담(아동·임산부 제외, 장애인·희귀난치·중증질환자 중 고시 대상 제외), 대통령령 제36675호(2026-09-15 공포)로 기준을 300회로 낮추는 개정규정은 2027-01-01 시행 예정 / 「외래진료 본인부담차등 기준 등에 관한 고시」(제2024-131호) 적용 제외 대상: 산정특례 대상자가 해당 질환으로 외래진료, 산정특례 대상 중증장애인(별표6 경증질환으로 365회 초과는 제외), 과다의료이용심의위원회가 불가피하다고 의결한 사람
+- 2027-01-17 MED-1450 [verified] 상급병실(2·3인실) 건강보험 적용 연혁 — 2015-09-01 종합병원 이상 일반병상 70% 확보(4인실 급여화에 따른 '4인실로 신고하는 1~3인실' 한시 수가), 2018-07-01 상급종합·종합병원 일반병상 80% 확보·2·3인실 급여 확대(고시 2018-127호 '상급종합, 종합병원 2~3인실 급여확대로 고시변경', 1인실을 2인실로 신고하는 한시 수가는 2018-12-31까지), 2019-07-01 병원·한방병원 2·3인실 급여(예비급여과-1258호 질의응답: 2인실 40%·3인실 30%, 상급종합 50·40%, 종합 40·30%)
+- 2027-01-17 MED-1451 [verified] 실손의료보험 표준약관(보험업감독업무시행세칙 [별표 15], 2026-05-06 개정) — 기본형(급여 실손의료비): 상해급여·질병급여, 입원 본인부담금 80% 보상(자기부담 연 200만 원 초과분 보상), 통원 공제(의원 1만 원·종합병원 이상 2만 원·20%·건보 본인부담률 중 큰 금액), 연 5천만 원·통원 1회 20만 원 한도, 보상하지 않는 사항
+- 2027-01-17 MED-1452 [verified] 실손의료보험 표준약관 특별약관1(중증 비급여 실손의료비, 2026-05-06 개정) — 산정특례 대상 질환의 비급여: 입원 70% 보상, 통원 3만 원·30% 공제(연 100회), 3대 비급여(근골격계 이학요법·체외충격파 350만 원·50회, 주사료 250만 원·50회, MRI 300만 원), 연 5천만 원 한도, 상급병실료 50%(1일 평균 10만 원)
+- 2027-01-17 MED-1453 [verified] 실손의료보험 표준약관 특별약관2(비중증 비급여 실손의료비, 2026-05-06 개정) — 산정특례 외 질환의 비급여: 입원 50% 보상(의원 1회 300만 원 한도), 통원 1일 5만 원·50% 공제(연 100일), 도수·체외충격파·일반 주사료는 보상하지 않음, MRI 연 200만 원, 연 1천만 원 한도, 보험금 실적 연동 5단계 할인·할증
+- 2027-01-17 MED-1456 [verified] 실손의료보험 세대별 비교(금융위원회 보도자료 2021-06-29 4세대 출시, 2026-05-06 5세대 출시) — 세대 구분(1세대 ~2009.9, 2세대 2009.10~2017.3, 3세대 2017.4~2021.6, 4세대 2021.7~, 5세대 2026.5.6~), 자기부담률(3세대 급여 10%/20%·비급여 20%/30% → 4세대 20%·30% → 5세대 통원은 건보 본인부담률 연동), 보험료 비교
+- 2027-01-17 MED-1458 [verified] 국민연금 장애심사규정 [별표] 국민연금 장애등급 판정기준 — 내부장애(신장: 투석 2급·투석+검사 1급·eGFR 15 미만 3급·이식 4급, 간: 이식 4급·Child-Pugh 등 세부, 심장·폐 이식 4급, 호흡기 산소요법·이동 시 호흡곤란 등, 악성신생물 1~3급과 '근치 절제 후 보조요법은 비해당')
+- 2027-01-17 MED-1459 [verified] 산재보험법 시행규칙 제46조·[별표 5] 신체부위별 장해등급 판정 세부기준 — 판정 시기(요양 종결 후 증상 고정, 6개월 원칙), 흉복부장기 장해(간병 필요 1·2급, 노무불능 3급, 노동능력 1/4 5급·1/2 7급, 직종 제한 9급, 지장 11급), 신장·방광·요도·생식기 장해 등급
+- 2027-01-17 MED-1460 [verified] 산재보험법 시행규칙 [별표 5] 신체부위별 장해등급 판정 세부기준 — 흉복부 외 9개 부위(눈·귀·코·입·신경계통·흉터·척주·팔과 손가락·다리와 발가락)의 정의와 등급 기준
+- 2027-01-17 MED-1462 [verified] 의료법 비대면진료 법제화(법률 제21238호, 2025-12-23 공포, 공포 후 1년이 지난 날 시행) — 제34조의2~제34조의9: 대면진료 원칙, 비대면진료 허용 요건(같은 증상 대면 기록 또는 같은 지역·희귀질환자 등), 의원급 원칙, 처방 제한, 비대면진료 비율 상한, 중개업 신고
+- 2027-01-17 MED-1464 [verified] 해외여행 실손의료보험 표준약관(보험업감독업무시행세칙 별표 15 손해보험 5, 2026-05-06 개정 반영) — 해외 의료비는 가입금액 한도 실제 부담액 전액, 귀국 후 국내 치료는 일반 실손 기준(급여 기본형 + 중증·비중증 비급여 특약), 보상하지 않는 사항
+- 2027-01-17 MED-1467 [verified] 금융분쟁조정위원회 조정결정 제2026-9호 — 간편심사보험 청약서의 '질병으로 인한 입원'은 질병 증상으로 입원치료·관리 필요성이 있어 체류한 경우로 해석, 혈우병 환자의 임상시험 참여 입원은 고지 대상 아님(인용, 간병인사용 질병입원일당 228만 원)
+- 2027-01-17 MED-1468 [verified] 금융분쟁조정위원회 조정결정 제2026-8호 — 간편심사보험 청약서의 '추가검사 필요소견'은 입원·수술 필요소견에 준하는 검사로, 혈소판 수치 경과관찰용 일반혈액검사는 해당하지 않음(인용, 특정암 진단비 310만 원·보험료 납입면제)
+- 2027-01-17 MED-1469 [verified] 금융분쟁조정위원회 조정결정 제2023-2호 — 모기에 물려 생긴 일본뇌염은 약관상 '급격하고도 우연한 외래의 사고로 입은 상해'로 보기 어려워 상해중환자실입원일당 지급 책임 없음(기각)
+- 2027-01-17 MED-1470 [verified] 금융분쟁조정위원회 조정결정 제2021-22호 — 생체접착제(시아노아크릴레이트)로 복재정맥을 폐색하는 베나실 시술은 질병수술비 특약의 '수술'에 해당(인용, 양측 각각 지급)
+- 2027-01-17 MED-1471 [verified] 금융분쟁조정위원회 조정결정 제2021-21호 — 폐경 전 호르몬수용체 양성 전이성 유방암의 내분비요법 일환으로 시행한 양측 난소절제술은 '암의 직접적인 치료 목적' 수술로 암수술비 지급(인용)
+- 2027-01-17 MED-1472 [verified] 금융분쟁조정위원회 조정결정 제2021-15호 — 경막외강 유착박리술(경피적 경막외 신경성형술)은 카테터의 물리적 조작이 있어 약관상 '천자'가 아닌 '수술'에 해당, 질병수술비·추간판장애수술비 지급(인용)
+- 2027-01-17 MED-1475 [verified] 금융분쟁조정위원회 조정결정 제2018-14호 — 항암약물치료가 이어지는 동안 심한 부작용을 치료하며 다음 항암을 받기 위해 한 입원은 '암의 치료를 직접 목적으로 한 입원'으로 암입원보험금 지급(인용)
+- 2027-01-17 MED-1476 [verified] 금융분쟁조정위원회 조정결정 제2018-2호 — 조직검사로 악성(KCD 행동양식 /3)으로 진단된 직장 신경내분비종양(Grade 1)은 CI보험의 '중대한 암'에 해당, 경계성종양 아님(인용, CI보험금 지급)
+- 2027-01-17 MED-1477 [verified] 금융분쟁조정위원회 조정결정 제2017-3호 — 생전 진단 없이 사망한 피보험자의 부검감정서가 급성심근경색을 확정적으로 진단했다면 약관상 사망자 진단 조항에 따라 급성심근경색증 진단비 지급(인용)
+- 2027-01-17 MED-1478 [verified] 금융분쟁조정위원회 조정결정 제2017-1호 — 태아보험 청약 6일 전 산전 초음파에서 태아 심장 기형 의심·정밀검사 필요 소견을 듣고도 알리지 않은 것은 계약 전 알릴 의무 위반(기각)
+- 2027-01-17 MED-1479 [verified] 금감원 분쟁해결기준 — 도수치료 실손보험금 분쟁은 치료필요성 평가·치료효과 평가·호전 여부·치료기간·치료횟수를 우선 고려하고(①② 평가는 ROM·VAS/NRS·영상·근력·자세 등 객관적 검사 2개 이상), 재평가·금기증·병원 진료과목·청구이력을 보조지표로 종합 검토
+- 2027-01-17 MED-1480 [verified] 금감원 분쟁판단기준 — 제2형 당뇨병 환자의 위소매절제술은 건강보험 급여 기준(BMI 27.5 이상, 내과적 치료로 혈당 조절 안 됨)을 충족하면 당뇨병 직접 치료 목적 수술로 보아 특정질병 수술보험금 지급 권고
+- 2027-01-17 MED-1481 [verified] 금감원 분쟁판단기준 — 표적항암약물허가치료비의 '최초 처방일'은 의무기록지의 치료계획 기재일이 아니라 해당 약제의 처방전 발급일 또는 실제 치료 시작일로 판단(전문의 3인 자문)
+- 2027-01-17 MED-1482 [verified] 금감원 보도자료 2026년 상반기 금융민원 접수 및 처리 동향 — 민원 78,979건(+39.5%) 중 보험 51%(손보 38%·생보 13%), 분쟁민원은 보험이 87%, 손보 민원 30,136건은 보험금 산정·지급 49%·면부책 13%, 생보 9,827건은 모집 27%·보험금 산정·지급 26%
+- 2027-01-17 MED-1483 [verified] 금감원 보도자료 2025년 상반기 금융민원 접수 및 처리 동향 — 민원 57,359건(+1.9%), 권역 비중 보험 49%(손보 37%·생보 12%), 분쟁민원 비중 보험 84%, 손보 21,452건(+9.1%, 보험금 산정·지급 53%), 생보 6,685건(+1.5%, 모집 34%)
+- 2027-01-17 MED-1484 [verified] 금감원 보도자료 '최근 민원사례로 알아보는 실손의료보험 관련 유의사항'(2026-05) — 단체실손 가입 시 개인실손 납입중지 가능, 단체실손 종료 후 1개월 이내 무심사 재개, 전환 후 6개월(지급사유 있으면 3개월) 이내 철회, 해외여행실손 국내의료비는 국내실손과 비례보상
+- 2027-01-17 MED-1485 [verified] 금감원 보도자료 '금융분쟁조정위원회, 간편심사보험(유병자보험)의 계약전 알릴의무 범위를 명확화'(2026-07) — 제2026-8호(추가검사)·제2026-9호(질병으로 인한 입원) 두 결정 소개, 정기검사·추적관찰과 임상시험 입원은 고지 대상 아님
+- 2027-01-17 MED-1486 [verified] 금감원 보도자료 '체외충격파 치료 분쟁조정기준 마련'(2026-06) — 대한의사협회 가이드라인 기반, 7개 부위 적응증·연간 12회(부위당 6회, 주 1회)·금기증 3요건을 모두 충족하면 원칙적으로 치료 필요성 인정, 2026-07-01부터 분쟁조정 실무 반영
+- 2027-01-17 MED-1487 [verified] 금감원 분쟁조정사례 — 요양병원 입원 고주파치료·비밸브재건술 등 비급여 치료는 의사 소견만이 아니라 증상 개선의 객관적 의학적 증거가 있어야 실손보험금 지급, 입증자료 없으면 부지급
+- 2027-01-17 MED-1488 [verified] 금감원 분쟁조정사례 — 말하는 기능 장해는 4종 어음(양순음·치조음·구개음·후두음) 중 한 어음의 일부 자음만 발음하지 못해도 그 어음 발음 불가로 볼 수 있고, 장기 치료 후 호전 없으면 영구장해로 보아 후유장해보험금 지급 필요
+- 2027-01-17 MED-1489 [verified] 금감원 분쟁조정사례 — 2009년 가입 약관이 제5차 KCD 기준 경계성종양을 보장하면, 진단 시점(제8차)에 양성신생물로 바뀐 요로상피성 유두종도 가입 당시 기준으로 경계성종양진단보험금 지급(보험사 부당)
+- 2027-01-17 MED-1490 [verified] 금감원 분쟁조정사례 — 어깨 FIMS 시술은 일반적으로 입원이 필요한 시술이 아니어서, 합병증이나 경과관찰 필요성이 확인되지 않으면 실손 입원의료비가 아닌 통원의료비 한도로 지급(심평원 공개심의사례 제2023-233호 인용)
+- 2027-01-17 MED-1491 [verified] 금감원 분쟁조정사례 — 4세대 실손은 갱신 전 12개월 동안의 비급여 보험금 '지급액'이 100만 원 이상이면 3~5단계로 할증, 여러 해 치료비를 한꺼번에 청구해 연간 지급액이 100만 원을 넘으면 할증될 수 있음
+- 2027-01-17 MED-1492 [verified] 금감원 분쟁조정사례 — 2016년 이후 실손은 건강보험 요양급여 대상 수술방법·치료재료를 쓰지 않은 경우를 보상하지 않는 '시력교정술'로 정해, 비급여 다초점 인공수정체 백내장 수술은 실손 지급 대상이 아니라고 판단(2017년 가입자)
+- 2027-01-17 MED-1493 [verified] 금감원 분쟁조정사례 — 위험분담제 대상 항암제(키트루다) 비용 중 제약회사로부터 환급받을 금액은 실제 부담하지 않은 의료비여서 실손보험금 지급 대상에서 제외(이득금지원칙, 법원 판단 인용)
+- 2027-01-17 MED-1494 [verified] 금감원 분쟁조정사례 — 2021년 7월 이후 실손 약관은 성장호르몬제 투여 비용 중 전액본인부담금을 보상하지 않아, 특발성 저신장 성장호르몬 치료비 실손 청구 거절은 부당하지 않음
+- 2027-01-17 MED-1495 [verified] 금감원 분쟁조정사례 — 실손 약관은 의치·보청기·목발·보조기 등 진료재료 구입·대체 비용을 보상하지 않아, 측부인대 파열 후 다리 고정용 바코패드 구입비는 보조기로 보아 지급 대상 아님
+- 2027-01-17 MED-1496 [verified] 금감원 분쟁조정사례 — 본인부담상한제 면책 조항이 없는 2009년 10월 이전 실손이라도, 국민건강보험공단에서 환급받을 본인부담상한액 초과분은 실제 부담액이 아니어서 실손 지급 대상 아님(법원 판결 인용)
+- 2027-01-17 MED-1497 [verified] 금감원 분쟁조정사례 — 3세대 실손 기본형은 비급여 주사료를 보상하지 않아, 비급여 주사료 특약에 가입하지 않은 사람의 관절강내 무릎 주사(골수 흡인물 주사)는 실손 지급 대상 아님
+- 2027-01-17 MED-1498 [verified] 금감원 분쟁조정사례 — 2세대 이후 실손은 치과치료의 비급여 의료비를 보상하지 않아, 충치 치료 후 금 인레이 비용은 실손 지급 대상 아님
+- 2027-01-17 MED-1499 [verified] 금감원 분쟁조정사례 — 실손 약관은 한방치료의 비급여 의료비를 보상하지 않아, 뇌경색 치료 후 한방병원 입원 중 받은 약침·한약 첩약 비용은 실손 지급 대상 아님
+- 2027-01-17 MED-1500 [verified] 금감원 분쟁조정사례 — 실손 약관은 건강검진·예방접종·진료와 무관한 각종 비용을 보상하지 않아, 비자 발급용 건강검진·대상포진 백신·진단서 발급비는 실손 지급 대상 아님
+- 2027-01-17 MED-1501 [verified] 금감원 분쟁조정사례 — 유방암 수술·항암·방사선 치료를 마친 뒤 통증으로 한방병원·요양병원에 입원해 컨디션 회복 치료(비타민 주사 등)만 받은 경우 '암의 치료를 직접 목적으로 한 입원'이 아니어서 암입원보험금 불인정(제3 의료기관 자문 안내)
+- 2027-01-17 MED-1502 [verified] 금감원 분쟁조정사례 — 유방암 수술 후 요양 중 구토·식욕부진·수면장애로 요양병원에 입원해 면역치료·통증완화치료만 받은 경우 암의 직접 치료가 없어 암입원일당 불인정
+- 2027-01-17 MED-1503 [verified] 금감원 분쟁조정사례 — 코로나19는 법정감염병이지만 약관이 정한 '특정전염병' 목록에 없으면 특정전염병 진단보험금 지급 대상 아님
+- 2027-01-17 MED-1504 [verified] 금감원 분쟁조정사례 — 단체보험 피보험자가 퇴직하면 피보험자 계약이 해지되므로, 퇴직 약 한 달 뒤 받은 암 진단은 암진단보험금 지급 대상 아님
+- 2027-01-17 MED-1505 [verified] 금감원 분쟁조정사례 — 심근경색 확정진단을 위해 받은 관상동맥조영술은 치료를 직접 목적으로 생체에 절단·절제 등 조작을 가하는 수술이 아니어서 수술보험금 지급 대상 아님(법원 판단 인용)
+- 2027-01-17 MED-1506 [verified] 금감원 분쟁조정사례 — 안구건조증 치료 IPL 시술은 약관상 수술(절단·절제 등)이나 신의료기술평가위원회가 인정한 '최신 수술기법'에 해당하지 않아 수술보험금 지급 대상 아님(법원 판결 인용)
+- 2027-01-17 MED-1507 [verified] 금감원 분쟁조정사례 — 입원보험금 1회 입원당 120일 한도 약관에서, 같은 질병 재입원은 최종 입원 퇴원일로부터 180일이 지나야 새 입원으로 보므로 160일 만의 재입원은 지급 대상 아님
+- 2027-01-17 MED-1508 [verified] 금감원 분쟁조정사례 — 청약서가 '투약은 의사가 약을 처방하는 행위로 약을 사지 않았어도 기재'라고 명시했다면, 고지혈증약을 처방받고 먹지 않았어도 미고지는 계약 전 알릴 의무 위반
+- 2027-01-17 MED-1509 [verified] 금감원 분쟁조정사례 — 고혈압 치료 사실을 보험설계사에게 말로만 알리고 청약서에는 '아니오'로 답했다면, 설계사는 고지 수령 권한이 없어 보험사에 고지한 것으로 볼 수 없음(법원 판결 인용, 해지 정당)
+- 2027-01-17 MED-1510 [verified] 금감원 분쟁조정사례 — 보험기간 중 암 진단확정이 있었다면 그 뒤 고지의무 위반으로 계약이 해지되었더라도, 같은 암의 치료(표적항암약물치료)에 대한 보험금은 지급해야 함(보험사 부당)
+- 2027-01-17 MED-1511 [verified] 금감원 분쟁조정사례 — 가입 전 3개월 이내 건강검진 결과지의 중뇌동맥 협착 의심·MRA 추가검사 권유 소견을 알리지 않은 것은 고지의무 위반(표준사업방법서·법원 판결 인용, 해지 정당)
+- 2027-01-17 MED-1512 [verified] 금감원 분쟁조정사례 — 협심증(I20)은 급성심근경색증 진단비 특약이 정한 급성심근경색증(I21)·후속심근경색증(I22)·급성심근경색 후 합병증(I23)에 해당하지 않아 지급 대상 아님
+- 2027-01-17 MED-1513 [verified] 금감원 분쟁조정사례 — 시체검안서 사인이 '급성 심장사'로만 적혀 있고 생전 급성심근경색 진단·치료 기록이 없으면 급성심근경색증 진단비 지급 대상 아님
+- 2027-01-17 MED-1514 [verified] 금감원 분쟁조정사례 — 뇌혈관질환 진단을 받았어도 영상판독상 출혈·협착 소견이 없는 등 객관적 검사결과가 불충분하면 진단 사실만으로 보험사고로 단정할 수 없어, 공신력 있는 제3 의료기관 자문으로 판단하도록 안내(대법원 2013다208661 인용)
+- 2027-01-17 MED-1515 [verified] 금감원 분쟁조정사례 — 디스크 치료 이력은 알렸지만 3개월 이내 만성 위궤양·위축성 위염 투약 처방을 빠뜨린 것처럼 일부만 고지하는 것도 고지의무 위반(해지 정당)
+- 2027-01-17 MED-1516 [verified] 금감원 분쟁조정사례 — 일반적으로 보험약관의 '입원비' 지급대상 질병에서 정신장해(F00~F99)를 제외하고 있어, 신경증성 우울증(F34.1) 입원은 입원비 지급 대상 아님
+- 2027-01-17 MED-1517 [verified] 생명보험협회 보험금 지급관련 비교공시(2026년 상반기) — 업계 보험금 부지급률 1.08%, 청구이후 해지비율 0.55%, 신속지급비율 93.0%(전년 같은 반기 0.92%·0.46%·93.4%)
+- 2027-01-17 MED-1518 [verified] 생명보험협회 보험금 부지급사유 및 추가소요지급 사유별 건수(2026년 상반기) — 부지급 14,490건 중 약관상 면·부책 7,642건, 고지의무 위반 6,377건(전년 같은 반기 10,398건)
+- 2027-01-17 MED-1520 [verified] 생명보험협회 보험금 청구·지급 관련 소송공시(2026년 상반기) — 보험금 청구 10,335,568건 대비 본안소송 신규 256건(0.0025%), 민사조정 19건
+- 2027-01-17 MED-1521 [verified] 생명보험협회 의료자문 관련 비교공시(2026년 상반기) — 회사 평균 의료자문 실시율 0.08%, 자문을 통한 부지급률 33.94%·일부지급률 40.88%
+- 2027-01-17 MED-1522 [verified] 생명보험협회 민원건수 공시(2026년 2분기) — 업계 민원 4,862건, 그중 보험금 '지급' 유형 2,356건(전년 같은 분기 1,675건)
+- 2027-01-17 MED-1523 [verified] 생명보험협회 분쟁관련 소제기현황(2026년 1~6월) — 분쟁조정 신청 5,444건(중·반복 제외 4,191건), 소제기 12건(0.2%)
+- 2027-01-17 MED-1524 [verified] 손해보험협회 장기손해보험 보험금 부지급률 등 비교공시 요약(2026년 상반기) — 업계평균 부지급률 1.20%, 청구이후 해지비율 0.17%, 신속지급비율 96.86%(전년 같은 반기 1.34%·0.20%·96.40%)
+- 2027-01-17 MED-1525 [verified] 손해보험협회 장기손해보험 보험금 부지급사유 및 추가소요사유별 건수(2026년 상반기) — 부지급 69,647건 중 약관상 면·부책 59,407건, 고지의무 위반 7,752건, 보험사기 1,154건
+- 2027-01-17 MED-1526 [verified] 손해보험협회 의료자문 현황 공시(2026년 상반기) — 16개사 청구 약 5,023만 건 중 의료자문 21,982건, 자문을 통한 부지급 2,330건·일부지급 4,474건(합계는 직접 계산)
+- 2027-01-17 MED-1528 [verified] 손해보험협회 민원건수 공시(2026년 2분기) — 17개사 민원 10,893건(자체 3,321·대외 7,572), 보상(보험금) 유형 7,924건(직접 합산)
+- 2027-01-17 MED-1529 [verified] 손해보험협회 분쟁중 소제기 현황(2026년 1~6월) — 분쟁조정 신청 28,776건(중·반복 제외 19,155건), 소제기 114건(0.4%), 그중 금융사 제기 58건
+- 2027-01-17 MED-1530 [verified] 2025년 실손의료보험 사업실적(잠정)(금융감독원 보도자료, 2026-06-03 게시) — 계약 3,622만 건, 지급보험금 17.0조 원(비급여 57.1%), 경과손해율 101.0%, 도수치료 등 근골격계 2.7조 원
+- 2027-01-17 MED-1531 [verified] 2026년 상반기 보험회사 경영실적(잠정)(금융감독원 보도자료, 2026-08-27 게시) — 당기순이익 9조 138억 원(+13.0%), 생보 보험손익 -26.2%, 수입보험료 134.9조 원
+- 2027-01-17 MED-1532 [verified] 2025년 보험회사 경영실적(잠정)(금융감독원 보도자료, 2026-03-30 게시) — 당기순이익 12조 2,172억 원(-14.5%), 손보 보험손익 -32.2%(장기·자동차 손해율 상승)
+- 2027-01-17 MED-1533 [verified] 2025년 금융민원 및 금융상담 등 동향(금융감독원 보도자료, 2026-04-21 게시) — 금융민원 128,419건 중 보험 49.0%, 손보 민원 48,281건(+19.6%) 중 보험금 산정·지급 52.8%
+- 2027-01-17 MED-1534 [verified] 2026년 상반기 보험사기 적발현황 및 대응방안(금융감독원 보도자료, 2026-09-28 게시) — 적발금액 6,200억 원(+9.1%), 53,865명, 장기보험 2,645억 원(+14.9%), 진단서 위변조 등 과다청구 증가
+- 2027-01-17 MED-1535 [verified] 2025년 보험사기 적발현황 및 향후 대응방안(금융감독원 보도자료, 2026-03-31 게시) — 적발금액 1조 1,571억 원(+0.6%), 105,743명(-3.0%), 사고내용조작 54.9%, 병원의 자동차보험 치료비 과장청구 273억 원(+582.5%)
+- 2027-01-17 MED-1536 [verified] 보험금 관련 제3의료자문의 신뢰성 제고를 위한 금융감독원-대한의사협회 업무협약(보도자료, 2026-02-04 게시) — 소비자가 의협 의료자문단을 선택, 뇌·심혈관·정형외과 후유장해 정액보험 대상 시범운영(2026년 2·3분기)
+- 2027-01-17 MED-1537 [verified] 보험통계로 본 평균수명의 변화(보험개발원 보도자료, 2024-01) — 제10회 경험생명표 개정(2023-11 완료), 평균수명 남 86.3세·여 90.7세(제9회 대비 +2.8·+2.2세), 65세 기대여명 남 23.7·여 27.1년
+- 2027-01-17 MED-1538 [verified] 보험개발원 보험통계조회서비스(INCOS) 생명보험 연령별 암발생 건수(2022~2024) — 2024년 암진단 사고 140,995건(남 58,815·여 82,180), 60~64세 24,813건 최다
+- 2027-01-17 MED-1539 [verified] 보험개발원 보험통계조회서비스(INCOS) 생명보험 연령별 암수술 건수(2022~2024) — 2024년 암수술 사고 72,140건(남 30,611·여 41,529), 60~64세 13,117건 최다
+- 2027-01-17 MED-1540 [verified] 2024년 건강보험 보장률 64.9%(국민건강보험공단 보도자료, 2025-12-30) — 법정 본인부담률 19.3%·비급여 본인부담률 15.8%, 총 진료비 138.6조 원 중 비급여 21.8조 원, 종별·4대 중증·연령·소득·다빈도 질병별 보장률
+- 2027-01-17 MED-1541 [verified] 2023년 건강보험 보장률 64.9%(전년 대비 -0.8%p)(국민건강보험공단 보도자료, 2025-01-07) — 독감 치료주사 등 비급여 증가, 의원 57.3%(-3.4%p), 4대 중증 81.8%(+0.3%p), 총 진료비 133.0조 원
+- 2027-01-17 MED-1542 [verified] 2024년도 건강보험환자 진료비 실태조사 보고서·통계표(국민건강보험공단, 국가승인통계 제350005호) — 조사 설계(층화집락추출, 99,773곳 중 2,961곳), 입원 68.6%·외래 55.1%·약국 69.1%, 종별 비급여 항목 구성, OECD 보장률과의 차이
+- 2027-01-17 MED-1543 [verified] 2024 건강보험통계연보 진료비 총괄(국민건강보험공단·건강보험심사평가원, 2025-11-28 게시) — 2024년 건강보험 진료비 116조 2,375억 원(+4.9%), 급여비 87조 5,774억 원, 연 500만 원 초과 9.2%가 진료비 53.2% 사용, 노인 진료비 52조 1,935억 원
+- 2027-01-17 MED-1544 [verified] 13개 만성질환 진료현황(2024 건강보험통계연보 주요 통계 21) — 2024년 진료인원 2,294만 명, 진료비 46조 4,693억 원, 고혈압 762만 명·관절병증 744만 명·당뇨병 397만 명, 악성신생물 진료비 11조 4,648억 원
+- 2027-01-17 MED-1545 [verified] 중증질환 산정특례 진료현황과 신규 암 등록환자 진료비(2024 건강보험통계연보) — 2024년 산정특례 진료인원 282만 명(암 149만 7천 명), 신규 암 등록 372,734명, 신규 등록자 1인당 진료비 약 1,509만 원
+- 2027-01-17 MED-1546 [verified] 췌장암 건강보험 보장률(국민건강보험공단 2024년도 건강보험환자 진료비 실태조사 통계표) — 2024년 70.5%, 비급여 본인부담률 20.4%(2020년 12.2%에서 상승)
+- 2027-01-17 MED-1547 [verified] 폐암 건강보험 보장률(국민건강보험공단 2024년도 건강보험환자 진료비 실태조사 통계표) — 2024년 77.5%, 2020년 82.2%에서 낮아짐
+- 2027-01-17 MED-1548 [verified] 간암 건강보험 보장률(국민건강보험공단 2024년도 건강보험환자 진료비 실태조사 통계표) — 2024년 75.3%, 비급여 본인부담률 11.1%
+- 2027-01-17 MED-1549 [verified] 위암 건강보험 보장률(국민건강보험공단 2024년도 건강보험환자 진료비 실태조사 통계표) — 2024년 72.8%, 비급여 본인부담률 17.4%
+- 2027-01-17 MED-1550 [verified] 대장암(결장·직장) 건강보험 보장률(국민건강보험공단 2024년도 건강보험환자 진료비 실태조사 통계표) — 2024년 결장암 74.6%·직장암 73.0%, 비급여 본인부담률 15.7%·17.8%
+- 2027-01-17 MED-1551 [verified] 유방암 건강보험 보장률(국민건강보험공단 2024년도 건강보험환자 진료비 실태조사 통계표) — 2024년 62.9%로 상위 50위 암 가운데 낮은 편, 비급여 본인부담률 24.1%
+- 2027-01-17 MED-1552 [verified] 전립선암 건강보험 보장률(국민건강보험공단 2024년도 건강보험환자 진료비 실태조사 통계표) — 2024년 72.7%, 비급여 본인부담률 18.8%
+- 2027-01-17 MED-1553 [verified] 혈액암(백혈병·림프종·골수종) 건강보험 보장률(국민건강보험공단 2024년도 건강보험환자 진료비 실태조사 통계표) — 2024년 백혈병 88.1%(1인당 중증·고액진료비 1위), 다발골수종 등 84.7%, 비호지킨 림프종 82.0%
+- 2027-01-17 MED-1554 [verified] 뇌혈관질환(뇌경색·뇌출혈) 건강보험 보장률(국민건강보험공단 2024년도 건강보험환자 진료비 실태조사 통계표) — 2024년 산정특례 뇌혈관질환 87.9%, 뇌경색증 75.3%(법정 본인부담률 21.3%), 뇌내출혈 79.9%
+- 2027-01-17 MED-1555 [verified] 심장질환(급성심근경색 포함) 건강보험 보장률(국민건강보험공단 2024년도 건강보험환자 진료비 실태조사 통계표) — 2024년 산정특례 심장질환 90.3%, 급성 심근경색증 81.1%
+- 2027-01-17 MED-1556 [verified] 치매 건강보험 보장률(국민건강보험공단 2024년도 건강보험환자 진료비 실태조사 통계표) — 2024년 71.7%, 법정 본인부담률 24.7%로 상위 50위 질환 중 높은 편, 비급여 3.6%
+- 2027-01-17 MED-1557 [verified] 암질환(산정특례 대상자) 건강보험 보장률(국민건강보험공단 2024년도 건강보험환자 진료비 실태조사 통계표) — 2024년 75.0%(2021년 80.2%에서 하락), 비급여 본인부담률 16.0%, 요양병원 암 보장률 36.3%
+- 2027-01-17 MED-1558 [verified] 위암 진료실인원·진료비 5년 추이(국민건강보험공단 『건강보험통계연보』 2020~2024 질병통계) — 2024년 C16 157,759명, 진료비 6,486억 원, 1인당 약 411만 원
+- 2027-01-17 MED-1559 [verified] 대장암(결장·직장) 진료실인원·진료비 5년 추이(국민건강보험공단 『건강보험통계연보』 2020~2024 질병통계) — 2024년 C18 88,788명, 진료비 5,166억 원, 1인당 약 582만 원
+- 2027-01-17 MED-1560 [verified] 간암 진료실인원·진료비 5년 추이(국민건강보험공단 『건강보험통계연보』 2020~2024 질병통계) — 2024년 C22 77,640명, 진료비 7,451억 원, 1인당 약 960만 원
+- 2027-01-17 MED-1561 [verified] 췌장암 진료실인원·진료비 5년 추이(국민건강보험공단 『건강보험통계연보』 2020~2024 질병통계) — 2024년 C25 27,773명, 진료비 4,109억 원, 1인당 약 1479만 원
+- 2027-01-17 MED-1562 [verified] 폐암 진료실인원·진료비 5년 추이(국민건강보험공단 『건강보험통계연보』 2020~2024 질병통계) — 2024년 C34 129,980명, 진료비 15,922억 원, 1인당 약 1225만 원
+- 2027-01-17 MED-1563 [verified] 유방암 진료실인원·진료비 5년 추이(국민건강보험공단 『건강보험통계연보』 2020~2024 질병통계) — 2024년 C50 265,388명, 진료비 16,984억 원, 1인당 약 640만 원
+- 2027-01-17 MED-1564 [verified] 갑상선암 진료실인원·진료비 5년 추이(국민건강보험공단 『건강보험통계연보』 2020~2024 질병통계) — 2024년 C73 412,319명, 진료비 3,991억 원, 1인당 약 97만 원
+- 2027-01-17 MED-1565 [verified] 전립선암 진료실인원·진료비 5년 추이(국민건강보험공단 『건강보험통계연보』 2020~2024 질병통계) — 2024년 C61 144,176명, 진료비 5,815억 원, 1인당 약 403만 원
+- 2027-01-17 MED-1566 [verified] 뇌경색 진료실인원·진료비 5년 추이(국민건강보험공단 『건강보험통계연보』 2020~2024 질병통계) — 2024년 I63 531,477명, 진료비 22,144억 원, 1인당 약 417만 원
+- 2027-01-17 MED-1567 [verified] 급성심근경색 진료실인원·진료비 5년 추이(국민건강보험공단 『건강보험통계연보』 2020~2024 질병통계) — 2024년 I21 140,501명, 진료비 6,469억 원, 1인당 약 460만 원
+- 2027-01-17 MED-1568 [verified] 치매(알츠하이머병 포함) 진료실인원·진료비 5년 추이(국민건강보험공단 『건강보험통계연보』 2020~2024 질병통계) — 2024년 F00 655,021명, 진료비 24,508억 원, 1인당 약 374만 원
+- 2027-01-17 MED-1569 [verified] 당뇨병 진료실인원·진료비 5년 추이(국민건강보험공단 『건강보험통계연보』 2020~2024 질병통계) — 2024년 E11 3,606,521명, 진료비 32,971억 원, 1인당 약 91만 원
+- 2027-01-17 MED-1570 [verified] 고혈압 진료실인원·진료비 5년 추이(국민건강보험공단 『건강보험통계연보』 2020~2024 질병통계) — 2024년 I10 7,359,281명, 진료비 45,259억 원, 1인당 약 61만 원
+- 2027-01-17 MED-1571 [verified] 백내장 진료실인원·진료비 5년 추이(국민건강보험공단 『건강보험통계연보』 2020~2024 질병통계) — 2024년 H25 1,209,027명, 진료비 8,453억 원, 1인당 약 70만 원
+- 2027-01-17 MED-1572 [verified] 무릎관절증 진료실인원·진료비 5년 추이(국민건강보험공단 『건강보험통계연보』 2020~2024 질병통계) — 2024년 M17 3,290,686명, 진료비 21,738억 원, 1인당 약 66만 원
+- 2027-01-17 MED-1573 [verified] 추간판장애(디스크: 요추 등 M51, 경추 M50) 진료실인원·진료비 5년 추이(국민건강보험공단 『건강보험통계연보』 2020~2024 질병통계) — 2024년 M51 1,914,747명, 진료비 9,812억 원, 1인당 약 51만 원
+- 2027-01-17 MED-1574 [verified] 위암 환자수·요양급여비용 5년 추이(건강보험심사평가원 보건의료빅데이터개방시스템 '질병 소분류(3단 상병) 통계', 심사년도 2021~2025) — 2025년 C16 160,504명, 6,651억 원, 1인당 약 414만 원
+- 2027-01-17 MED-1575 [verified] 대장암(결장·직장) 환자수·요양급여비용 5년 추이(건강보험심사평가원 보건의료빅데이터개방시스템 '질병 소분류(3단 상병) 통계', 심사년도 2021~2025) — 2025년 C18 90,864명, 5,393억 원, 1인당 약 594만 원
+- 2027-01-17 MED-1576 [verified] 폐암 환자수·요양급여비용 5년 추이(건강보험심사평가원 보건의료빅데이터개방시스템 '질병 소분류(3단 상병) 통계', 심사년도 2021~2025) — 2025년 C34 140,632명, 13,239억 원, 1인당 약 941만 원
+- 2027-01-17 MED-1577 [verified] 유방암 환자수·요양급여비용 5년 추이(건강보험심사평가원 보건의료빅데이터개방시스템 '질병 소분류(3단 상병) 통계', 심사년도 2021~2025) — 2025년 C50 279,923명, 16,369억 원, 1인당 약 585만 원
+- 2027-01-17 MED-1578 [verified] 갑상선암 환자수·요양급여비용 5년 추이(건강보험심사평가원 보건의료빅데이터개방시스템 '질병 소분류(3단 상병) 통계', 심사년도 2021~2025) — 2025년 C73 422,583명, 3,849억 원, 1인당 약 91만 원
+- 2027-01-17 MED-1579 [verified] 간암 환자수·요양급여비용 5년 추이(건강보험심사평가원 보건의료빅데이터개방시스템 '질병 소분류(3단 상병) 통계', 심사년도 2021~2025) — 2025년 C22 79,565명, 7,535억 원, 1인당 약 947만 원
+- 2027-01-17 MED-1580 [verified] 췌장암 환자수·요양급여비용 5년 추이(건강보험심사평가원 보건의료빅데이터개방시스템 '질병 소분류(3단 상병) 통계', 심사년도 2021~2025) — 2025년 C25 31,192명, 4,558억 원, 1인당 약 1461만 원
+- 2027-01-17 MED-1581 [verified] 전립선암 환자수·요양급여비용 5년 추이(건강보험심사평가원 보건의료빅데이터개방시스템 '질병 소분류(3단 상병) 통계', 심사년도 2021~2025) — 2025년 C61 156,053명, 4,648억 원, 1인당 약 298만 원
+- 2027-01-17 MED-1582 [verified] 뇌경색 환자수·요양급여비용 5년 추이(건강보험심사평가원 보건의료빅데이터개방시스템 '질병 소분류(3단 상병) 통계', 심사년도 2021~2025) — 2025년 I63 542,750명, 19,759억 원, 1인당 약 364만 원
+- 2027-01-17 MED-1583 [verified] 급성심근경색 환자수·요양급여비용 5년 추이(건강보험심사평가원 보건의료빅데이터개방시스템 '질병 소분류(3단 상병) 통계', 심사년도 2021~2025) — 2025년 I21 146,914명, 6,211억 원, 1인당 약 423만 원
+- 2027-01-17 MED-1585 [verified] 2026년 비급여 진료비용 공개(보건복지부·심평원 보도자료, 2026-09-03) — 74,449개 의료기관 753개 항목(행위 460·치료재료 262·제증명 31, 전년 693개에서 60개 늘림), 공통 593개 항목 중 평균가격 상승 436개(73.5%)·하락 146개(24.6%), 물가 3.2% 반영 시 하락 448개(75.5%), 병원급 운영 1위 상급병실료(1인실)·2위 도수치료
+- 2027-01-17 MED-1586 [verified] 2026년 비급여 공개 근골격 항목 종별 가격(열외군 제외, 천 원) — 체외충격파치료 전체 중간 70·평균 77.9(+1.9%), 상급종합 중간 130·평균 136.6, 의원 중간 70·평균 76.1 / 증식치료 전체 중간 50·평균 64.4(+0.9%), 악관절 증식치료 신설 평균 약 10만 원 / 신장분사치료 전체 중간 20·평균 25.5(+2.0%)
+- 2027-01-17 MED-1587 [verified] 2026년 비급여 공개 치과 임플란트(1치아, 열외군 제외, 천 원) — 전체 중간 1,190·평균 1,181(-0.9%), 상급종합 중간 2,300, 치과의원 중간 1,100·평균 1,140, 재료별 지르코니아 소계 중간 1,100·평균 1,125
+- 2027-01-17 MED-1588 [verified] 2025년 비급여 진료비용 공개(보건복지부·심평원, 2025-09-03) — 693개 항목, 공통 571개 중 평균 인상 367개(64.3%), 도수치료 종별 가격(천 원): 전체 중간 100·평균 108(+1.3%), 상급종합 중간 60·평균 64, 종합병원 70·75, 병원 90·96, 한방병원 130·137, 의원 100·113 / 증식치료·체외충격파·폐렴구균·임플란트·약침 표
+- 2027-01-17 MED-1589 [verified] 2025년 비급여 공개 신규 안과 항목 가격(천 원) — 샤임프러그 사진촬영[편측][분석 포함]: 95곳, 최소 5·최대 2,000·중간 66·평균 126(의원급 중간 100·평균 158, 변동계수 151.8로 편차 큼) / 간섭에 의한 눈물지질층 두께 측정: 149곳, 중간 38·평균 52
+- 2027-01-17 MED-1590 [verified] 2025년 하반기 병원급 비급여 보고 분석(보건복지부·건보공단, 2026-09-09) — 2025년 9월분 1,251개 항목 7,499억 원(연 환산 약 9.0조 원), 상위 항목 상급병실료 1인실 561억·도수치료 552억·임플란트(지르코니아) 314억·연조직 재건용 재료 281억·싸이모신알파1 274억·요천추 MRI 254억, 영양주사 158억·조절성 인공수정체 49억, 요양병원 1위 싸이모신알파1
+- 2027-01-17 MED-1591 [verified] 2025년 상반기 전체 의료기관 비급여 보고 분석(보건복지부·건보공단, 2026-01-29) — 2025년 3월분 1,251개 항목 2조 1,019억 원(전년 3월 대비 +11.4%), 의과 1위 도수치료 1,213억·2위 체외충격파 753억·3위 1인실 595억, 근골격 5개 항목이 의과의 21.9%(2,419억), 영양주사 4위·조절성 인공수정체 5위, 관리급여 3개 항목 선정
+- 2027-01-17 MED-1592 [verified] 관리급여 적용 항목 선정(비급여관리정책협의체 제4차, 2025-12-09) — 우선 검토 5개(도수치료·체외충격파·경피적 경막외강 신경성형술·방사선온열치료·언어치료) 중 도수치료·신경성형술·방사선온열치료 3개 선정, 체외충격파·언어치료는 추후 재논의 / 제3차(2025-11-14) 선정 기준 구체화
+- 2027-01-17 MED-1593 [verified] 관리급여 법적 근거 — 「국민건강보험법 시행령」 일부개정(2026-02-19 공포·시행): 제18조의4제1항 선별급여 실시 사유에 제4호 '사회적 편익 제고를 목적으로 적정한 의료 이용을 위한 관리가 필요한 경우' 신설, 선별급여 적합성평가 주기를 장관이 단축·연장 가능, 관리급여 본인부담률 95%는 고시로
+- 2027-01-17 MED-1595 [verified] 의료개혁 2차 실행방안(제8차 의료개혁특위, 2025-03-19) 중 비급여 적정 관리·실손보험 개혁 — 관리급여 신설(가격·진료기준, 본인부담 95%, 5년 한시 후 재평가), 미용·성형과 병행되는 불필요 급여 제한, 선택비급여 코드 표준화·비급여 통합 포털 / 실손: 입원 자기부담 20% 유지·외래는 건강보험 본인부담률 연동(비응급 권역응급실 4세대 18%→81%), 중증·비중증 비급여 특약 분리, 보험료 30~50% 인하 기대, 1~2세대 계약 재매입
+- 2027-01-17 MED-1596 [verified] 비급여 관리 개선 및 실손보험 개혁방안 정책토론회(의료개혁특위, 2025-01-09) — 치료재료 등 필수 비급여는 원칙적 급여화, 남용 우려 비급여는 가칭 '관리급여', 미용·성형과 병행되는 급여 전액 본인부담(병행진료 급여 제한), 실손 급여 자기부담률 건강보험 연동, 주요(예: 10개) 과잉 비급여 분쟁조정기준, 실손 가입자 상위 9%가 보험금 약 80% 수령, 실 보험료 인하 최대 50% 내외 추산
+- 2027-01-17 MED-1597 [verified] 과잉 우려 큰 비급여 적정 관리체계 추진계획(2025년 제10차 건강보험정책심의위원회, 2025-05-22) — 관리급여(가격·급여기준 설정, 본인부담 95%), 대상은 비급여 보고제도(연 2회 3·9월분)와 상세내역 조사(표본 2,274곳, 연 1회 전년 6·12월분)로 진료비·진료량·증가율·가격 편차를 모니터링해 비급여관리정책협의체가 선정, 요양급여 위원회 평가 후 건정심 최종 결정
+- 2027-01-17 MED-1598 [verified] 상급병실료 비급여 가격 분포(심평원 비급여 진료비 정보 화면, 2026 공개분 조회) — 1인실 전체 중간 15만 원·평균 16.3만 원(최저 5천~최고 100만 원), 상급종합 중간 37.5만·평균 39.5만, 종합병원 중간 23만, 병원 중간 18만, 요양병원 중간 10만, 의원 중간 12만 원 / 2인실 비급여는 요양병원·의원(중간 4.25만·6만 원)에만 있고 상급종합·종합병원은 0건
+- 2027-01-17 MED-1599 [verified] 근골격 비급여 가격 분포(심평원 비급여 진료비 정보 화면, 2026 공개분·열외군 포함) — 도수치료 전체 중간 10만 원·평균 11.1만 원(상급종합 중간 7.3만, 의원 중간 10만), 체외충격파 전체 중간 8만·평균 9.7만(상급종합 13만), 증식치료 사지관절 중간 5만·척추 중간 7만 원
+- 2027-01-17 MED-1600 [verified] 비급여 MRI 부위별 가격 분포(심평원 비급여 진료비 정보 화면, 2026 공개분) — 뇌·경추·요천추·견관절·슬관절 일반 촬영 모두 전체 중간 45만 원(평균 47.5만~49.8만 원), 상급종합 중간 76.9만~79.5만 원, 종합병원 52만~55만, 병원 45만, 의원 40만 원 / 유방 MRI 전체 중간 52.5만 원
+- 2027-01-17 MED-1601 [verified] 비급여 초음파 가격 분포(심평원 비급여 진료비 정보 화면, 2026 공개분) — 갑상선·부갑상선 전체 중간 5만 원(상급종합 18.5만), 유방·액와부 일반 중간 10만(상급종합 22.1만)·정밀 19만, 상복부(간·담낭·담도·비장·췌장) 일반 중간 8만·정밀 16.5만, 여성생식기 일반 중간 7만 원 / 진공보조 유방생검 시 유도초음파 전체 중간 100만 원(최고 990만 원)
+- 2027-01-17 MED-1602 [verified] 로봇 보조 수술 비급여 가격 분포(심평원 비급여 진료비 정보 화면, 2026 공개분, 소요재료 포함) — 갑상선암 근치수술 중간 1,200만 원, 전립선정낭전적출술 1,200만, 신부분절제술 1,200만, 직장·에스장절제술 1,300만, 전자궁적출술 1,255만 원, '기타' 부위 중간 1,200만 원(최저 50만~최고 5,000만)
+- 2027-01-17 MED-1603 [verified] 다초점(조절성) 인공수정체 비급여 가격 분포(심평원 비급여 진료비 정보 화면, 2026 공개분, 제품별) — ACRYSOF IQ PANOPTIX 중간 280만 원, ACRYSOF IQ VIVITY 중간 200만, TECNIS SYNERGY OPTIBLUE 중간 280만, TECNIS EYHANCE 중간 110만 원(최저 33만~최고 608만 원)
+- 2027-01-17 MED-1604 [verified] 「비급여 진료비용 등의 고지 지침」(보건복지부 고시 제2023-192호, 2023-10-25 시행) — 고지 대상(비급여 목록·세부사항 비급여·제증명수수료, 외국인 비가입자 제외), 원내 책자·메뉴판·벽보 비치와 홈페이지 초기 화면 게시, 상급병실료·초음파·MRI는 별도 장으로 고지, 진료 전 설명 대상은 보고·공개 기준 [별표 1] 제1호 항목(가격 직접 설명)
+- 2027-01-17 MED-1605 [verified] 비급여진료비용및제증명수수료통계 작성 변경 승인(국가데이터처 고시 제2026-184호, 2026-04-09 고시, 2026-09-30 변경) — 작성기관 심평원(승인번호 제354006호, 2020-02-06), 조사항목 693개 → 753개(신설 102·삭제 42·변경 및 보완 63), 사유는 보고 및 공개 기준에 따른 공개항목 변경
+- 2027-01-17 MED-1606 [verified] 제9차 한국표준질병·사인분류(KCD-9) 고시 — 통계청 고시 제2025-299호(2025-07-01 전부개정), 2026-01-01 시행, 제8차(고시 제2020-175호, 2020-06-15) 개정, 고시 범위는 제1권 분류표·제2권 지침서·제3권 색인, 개정 이유: 코드 신설 67개·삭제 91개, 용어 정비, 신생물 형태분류를 ICD-O-3.2 기준으로 정비
+- 2027-01-17 MED-1607 [verified] 제9차 한국표준질병·사인분류 개정 보도자료(통계청, 2025-07-01) — 2026-01-01 시행, ICD-10 체계 유지, 코드 수 소분류 2,085→2,084·세분류 12,503→12,506·세세분류 6,139→6,113(추가 67·삭제 91), 포함·제외 84개 변경, 신생물 형태분류 125개 정비, 주요 예: F32.2 치료저항성 우울증 세분, J82.1 호산구성 천식 신설, K29.60 위의 장상피화생, I50.1 좌심실부전 박출률별 세분, 코로나19 특수목적코드 정리, 한의병명 U86~U87로 이동
+- 2027-01-17 MED-1661 [verified] 뇌출혈(지주막하출혈·뇌내출혈 등) 진료실인원·진료비 5년 추이(국민건강보험공단 『건강보험통계연보』 2020~2024 질병통계) — 2024년 I60-I62 102,914명, 진료비 11,188억 원, 1인당 약 1087만 원
+- 2027-01-17 MED-1662 [verified] 협심증 진료실인원·진료비 5년 추이(국민건강보험공단 『건강보험통계연보』 2020~2024 질병통계) — 2024년 I20 698,967명, 진료비 10,685억 원, 1인당 약 153만 원
+- 2027-01-17 MED-1663 [verified] 심부전 진료실인원·진료비 5년 추이(국민건강보험공단 『건강보험통계연보』 2020~2024 질병통계) — 2024년 I50 182,312명, 진료비 3,726억 원, 1인당 약 204만 원
+- 2027-01-17 MED-1664 [verified] 파킨슨병 진료실인원·진료비 5년 추이(국민건강보험공단 『건강보험통계연보』 2020~2024 질병통계) — 2024년 G20 127,167명, 진료비 5,360억 원, 1인당 약 421만 원
+- 2027-01-17 MED-1665 [verified] 우울증(우울에피소드·재발성 우울장애) 진료실인원·진료비 5년 추이(국민건강보험공단 『건강보험통계연보』 2020~2024 질병통계) — 2024년 F32 1,036,083명, 진료비 6,982억 원, 1인당 약 67만 원
+- 2027-01-17 MED-1666 [verified] 골다공증 진료실인원·진료비 5년 추이(국민건강보험공단 『건강보험통계연보』 2020~2024 질병통계) — 2024년 M81 1,260,228명, 진료비 3,623억 원, 1인당 약 29만 원
+- 2027-01-17 MED-1667 [verified] 척추협착증(기타 척추병증 M48) 진료실인원·진료비 5년 추이(국민건강보험공단 『건강보험통계연보』 2020~2024 질병통계) — 2024년 M48 1,915,222명, 진료비 10,696억 원, 1인당 약 56만 원
+- 2027-01-17 MED-1668 [verified] 어깨병변(회전근개 증후군 포함, M75) 진료실인원·진료비 5년 추이(국민건강보험공단 『건강보험통계연보』 2020~2024 질병통계) — 2024년 M75 2,402,168명, 진료비 9,745억 원, 1인당 약 41만 원
+- 2027-01-17 MED-1669 [verified] 방광암 진료실인원·진료비 5년 추이(국민건강보험공단 『건강보험통계연보』 2020~2024 질병통계) — 2024년 C67 46,231명, 진료비 2,229억 원, 1인당 약 482만 원
+- 2027-01-17 MED-1670 [verified] 신장암 진료실인원·진료비 5년 추이(국민건강보험공단 『건강보험통계연보』 2020~2024 질병통계) — 2024년 C64 45,455명, 진료비 1,873억 원, 1인당 약 412만 원
+- 2027-01-17 MED-1671 [verified] 자궁경부암 진료실인원·진료비 5년 추이(국민건강보험공단 『건강보험통계연보』 2020~2024 질병통계) — 2024년 C53 24,426명, 진료비 1,123억 원, 1인당 약 460만 원
+- 2027-01-17 MED-1672 [verified] 난소암 등 기타 여성생식기관 암 진료실인원·진료비 5년 추이(국민건강보험공단 『건강보험통계연보』 2020~2024 질병통계) — 2024년 C51-C52·C56-C58 28,642명, 진료비 2,524억 원, 1인당 약 881만 원
+- 2027-01-17 MED-1673 [verified] 혈액암(백혈병·림프종·골수종) 진료실인원·진료비 5년 추이(국민건강보험공단 『건강보험통계연보』 2020~2024 질병통계) — 2024년 C91-C95 28,333명, 진료비 6,301억 원, 1인당 약 2224만 원
+- 2027-01-17 MED-1674 [verified] 만성콩팥병(만성신장병, N18) 진료실인원·진료비 5년 추이(국민건강보험공단 『건강보험통계연보』 2020~2024 질병통계) — 2024년 N18 344,573명, 진료비 28,225억 원, 1인당 약 819만 원
 
-## PubMed 신규 가이드라인·RCT·메타분석 (2026-12-16 이후)
+## PubMed 신규 가이드라인·RCT·메타분석 (2026-12-17 이후)
 
-- 없음
+**간암**
+- Dynamic skeletal muscle deterioration predicts poorer survival in hepatocellular carcinoma: a systematic review and meta-analysis. (2026 Oct 24) https://pubmed.ncbi.nlm.nih.gov/43199912/
 
 ## 아직 감시하지 않는 것
 
