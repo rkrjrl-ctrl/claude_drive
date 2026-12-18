@@ -1,196 +1,6 @@
 {
-"updated": "2026-12-18T23:01+09:00",
+"updated": "2026-12-19T00:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://www.newsis.com/view/NISX20261210_0003904539",
-"t": "2026-12-10T23:06+09:00",
-"tok": [
-"10월",
-"11월",
-"CPI",
-"에서",
-"인플레"
-],
-"g": "https://www.newsis.com/view/NISX20261210_0003904539"
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfNnBDQnQtQTVEcHZqazdmdXR3WEpIbWkyWmVNRkFUU0NrRU1zNS0wX2pwT0V3LUp0RzAxZ0NOTWVzbkNWc3JTNkFOQ1BpdFpsc2lPRGZTd1V2dkZPMlRNYzE4dE9kQXU4?oc=5",
-"t": "2026-12-10T23:06+09:00",
-"tok": [
-"11월",
-"CPI",
-"근원",
-"금리",
-"대비",
-"동월",
-"물가",
-"미국",
-"연준",
-"이후",
-"인상",
-"전년",
-"향방은"
-],
-"g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfNnBDQnQtQTVEcHZqazdmdXR3WEpIbWkyWmVNRkFUU0NrRU1zNS0wX2pwT0V3LUp0RzAxZ0NOTWVzbkNWc3JTNkFOQ1BpdFpsc2lPRGZTd1V2dkZPMlRNYzE4dE9kQXU4?oc=5"
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8wN3BjY2tDQ25nQ3NfblQyUHN4TkpHbWpBV0pBb2NkOXlkaTFqRjAwWWRLaTJVZ0x1b09QbTZiLXBZbjI1NF9iUktPWVdnS1lKMWhnV2wwTWtUaGZXZG1BWHVETjREUmU4c2FKVlVR?oc=5",
-"t": "2026-12-10T23:06+09:00",
-"tok": [
-"11월",
-"cpi",
-"대비",
-"미국",
-"발표",
-"상승",
-"소비자물가지수",
-"전년"
-],
-"g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfNnBDQnQtQTVEcHZqazdmdXR3WEpIbWkyWmVNRkFUU0NrRU1zNS0wX2pwT0V3LUp0RzAxZ0NOTWVzbkNWc3JTNkFOQ1BpdFpsc2lPRGZTd1V2dkZPMlRNYzE4dE9kQXU4?oc=5"
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAycXE1RTljWWV0QkI1TVVJRFpXcHUybENHdTlIaUhQWVJjNXpMdENsWjRhd2NTZTIwR0JkS0IyOWpHYmY0blBNM2UzVjkxYmxTMkt4eGpod2tlbEhN?oc=5",
-"t": "2026-12-10T23:06+09:00",
-"tok": [
-"11월",
-"CPI",
-"미국",
-"부합",
-"예상",
-"전년비",
-"전월비"
-],
-"g": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAycXE1RTljWWV0QkI1TVVJRFpXcHUybENHdTlIaUhQWVJjNXpMdENsWjRhd2NTZTIwR0JkS0IyOWpHYmY0blBNM2UzVjkxYmxTMkt4eGpod2tlbEhN?oc=5"
-},
-{
-"kind": "속보",
-"link": "https://www.hankyung.com/article/202612103087i",
-"t": "2026-12-10T23:06+09:00",
-"tok": [
-"11월",
-"CPI",
-"상승",
-"연율",
-"하락"
-],
-"g": "https://www.hankyung.com/article/202612103087i"
-},
-{
-"kind": "속보",
-"link": "https://www.mt.co.kr/world/2026/12/10/2026121022340748020",
-"t": "2026-12-10T23:06+09:00",
-"tok": [
-"11월",
-"CPI",
-"근원",
-"미국",
-"상승",
-"전년비"
-],
-"g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfNnBDQnQtQTVEcHZqazdmdXR3WEpIbWkyWmVNRkFUU0NrRU1zNS0wX2pwT0V3LUp0RzAxZ0NOTWVzbkNWc3JTNkFOQ1BpdFpsc2lPRGZTd1V2dkZPMlRNYzE4dE9kQXU4?oc=5"
-},
-{
-"kind": "속보",
-"link": "https://www.hankyung.com/article/2026121030937",
-"t": "2026-12-10T23:06+09:00",
-"tok": [
-"11월",
-"대비",
-"부합",
-"소비자물가",
-"예상치",
-"전년"
-],
-"g": "https://www.hankyung.com/article/2026121030937"
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBSSWFxeXFrZW5mc1U4YmJ6M21ZV09uNmN1NXVWWUZlNUVZeWVfYWEzZVV2S21GX29ZZ2gwaHE2RjZ3WGRlcXQ2U1Z1b0lmUWJLY25WY2FOTGw?oc=5",
-"t": "2026-12-10T23:06+09:00",
-"tok": [
-"11월",
-"CPI",
-"대비",
-"미국",
-"부합",
-"상승",
-"예상치",
-"전년"
-],
-"g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfNnBDQnQtQTVEcHZqazdmdXR3WEpIbWkyWmVNRkFUU0NrRU1zNS0wX2pwT0V3LUp0RzAxZ0NOTWVzbkNWc3JTNkFOQ1BpdFpsc2lPRGZTd1V2dkZPMlRNYzE4dE9kQXU4?oc=5"
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9aVUh2ZGYzaXBMRDVZelVkSU9FZG1sRTBvVl8wNjk5NHNWc1YwRTZqenNCSkYyWWRfYmpSSWsxZzlPaFZsRVl2UXVIVDlLZmd3Nlh4NS1zT3EyWkpvYUE0eUI1aWVzdkRWd3VaYkhyZlo2REk?oc=5",
-"t": "2026-12-10T23:06+09:00",
-"tok": [
-"11월",
-"대비",
-"동기",
-"미국",
-"상승",
-"소비자물가",
-"시장",
-"예상치",
-"일치",
-"전년"
-],
-"g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfNnBDQnQtQTVEcHZqazdmdXR3WEpIbWkyWmVNRkFUU0NrRU1zNS0wX2pwT0V3LUp0RzAxZ0NOTWVzbkNWc3JTNkFOQ1BpdFpsc2lPRGZTd1V2dkZPMlRNYzE4dE9kQXU4?oc=5"
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOREZJM3M4QkhwUDRUMGVSU0RzN3lHcjdJV29PLXlqOFFYa3Z6TUxDcFJ0WXYwcnF1bTRxVTBNREM0alZSYkt1TTNGU2Jfa3o5cmlhV3BWZmpCNEhjdGY1TGNsclRPYzQxOXM0elhuWDBoOXcwNHR2MjBIWXhXXzA2UA?oc=5",
-"t": "2026-12-11T00:06+09:00",
-"tok": [
-"11월",
-"CPI",
-"근원",
-"넉달",
-"만에",
-"전년",
-"전월",
-"최저"
-],
-"g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfNnBDQnQtQTVEcHZqazdmdXR3WEpIbWkyWmVNRkFUU0NrRU1zNS0wX2pwT0V3LUp0RzAxZ0NOTWVzbkNWc3JTNkFOQ1BpdFpsc2lPRGZTd1V2dkZPMlRNYzE4dE9kQXU4?oc=5"
-},
-{
-"kind": "속보",
-"link": "https://www.newsis.com/view/NISX20261210_0003904556",
-"t": "2026-12-11T00:06+09:00",
-"tok": [
-"금리",
-"뉴욕증시",
-"우려",
-"인상",
-"인플레",
-"추가",
-"출발",
-"하락"
-],
-"m": 1,
-"g": "https://www.newsis.com/view/NISX20261210_0003904556"
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5EX0toLVoxR3NvZ19KYmc2Mk1kSW5GY1BZTjVHaXFTNWc3dW5aRXhLTy1zVjNHa2xZeERWTVNkQWpUMXRsaXJCWEhnc2pTVDZKRzQxZ294dWZSNDlBUzV2ajQ1YzNiTXlI?oc=5",
-"t": "2026-12-11T00:06+09:00",
-"tok": [
-"11월",
-"CPI",
-"강세",
-"마이크론",
-"미국",
-"방향성은",
-"브로드컴",
-"상승",
-"증시"
-],
-"g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfNnBDQnQtQTVEcHZqazdmdXR3WEpIbWkyWmVNRkFUU0NrRU1zNS0wX2pwT0V3LUp0RzAxZ0NOTWVzbkNWc3JTNkFOQ1BpdFpsc2lPRGZTd1V2dkZPMlRNYzE4dE9kQXU4?oc=5"
-},
 {
 "kind": "속보",
 "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBzWU9ieVRmb2Z1Z0hWZXpNRWdYVlJPTjk2SkwtNHFDaDVxVUtmalFXOUdjVEhUanc3MVJ4QlVFR29SNXNKeFBzMDFPTW1YRklQZ3BOXzNsb9IBUkFVX3lxTE5iZlZUVFAwblFQeFpQVnJBOXRMYzlHZ1NJS1ZxRjZMc0ZWcFhHcmhkX05XN0o4SGYzdHNRaXRNWXJrZ0RzdmVBTnByQVM3U1BuMXc?oc=5",
@@ -10257,6 +10067,22 @@
 "아니고",
 "아파트가"
 ]
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Fa3hCUEN0LURrV3dtcTlJNWNSRUNEUUtsQ0FZRzE3QUVKTTF3LU5yNTJwVnpCNHdXNzFqNDIxalVCbjQ4SC16Uk5NN1h3WFhLR0EzMThueHp2dml0OHBEQjFoN3pKbTVf?oc=5",
+"t": "2026-12-19T00:06+09:00",
+"tok": [
+"2만4300선",
+"4만9000선",
+"나스닥",
+"뉴욕증시",
+"다우",
+"엇갈린",
+"초반",
+"흐름"
+],
+"g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Fa3hCUEN0LURrV3dtcTlJNWNSRUNEUUtsQ0FZRzE3QUVKTTF3LU5yNTJwVnpCNHdXNzFqNDIxalVCbjQ4SC16Uk5NN1h3WFhLR0EzMThueHp2dml0OHBEQjFoN3pKbTVf?oc=5"
 }
 ]
 }
