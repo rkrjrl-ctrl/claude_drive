@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T09:06+09:00",
+"updated": "2026-12-18T09:46+09:00",
 "items": [
 {
 "kind": "gov",
@@ -11188,6 +11188,53 @@
 "시작",
 "신약",
 "판매"
+]
+},
+{
+"kind": "속보",
+"link": "https://view.asiae.co.kr/article/2026121809222403402",
+"t": "2026-12-18T09:46+09:00",
+"tok": [
+"대리인",
+"대법원장",
+"미칠",
+"민주주의에",
+"사안",
+"영향",
+"이종석",
+"탄핵소추"
+],
+"g": "https://view.asiae.co.kr/article/2026121809222403402"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5rZmg2V2FhRy1VZ2Y1QjlRWG9aWDJ2U0U0UlBKX1hnbW1JNzJqZE5WdlJRX3RtQml5NTlmWnh5VWpadHlDd1RQeUNhbWNIN0M0eTBXMXdyeTdhREVEQlBoV09wQUFpcC1sakI3TGU0RdIBc0FVX3lxTFBpNDhlWlRDZ1NBaUpMR3c2UTkxdGNkby1zdXpBV05ySVJoYzlIQ0daZmZSV0lmZXZRdkJpVG9hcHlwakc1U2ZXNlJ3dEdCcjhTTHJac2xKckcwZzREc1VVb1pVeHN0cjVzTEtRTkxROUV3ZjQ?oc=5",
+"t": "2026-12-18T09:46+09:00",
+"tok": [
+"37",
+"5134",
+"71",
+"상승세",
+"코스닥은",
+"코스피",
+"하락한"
+],
+"m": 1,
+"g": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5rZmg2V2FhRy1VZ2Y1QjlRWG9aWDJ2U0U0UlBKX1hnbW1JNzJqZE5WdlJRX3RtQml5NTlmWnh5VWpadHlDd1RQeUNhbWNIN0M0eTBXMXdyeTdhREVEQlBoV09wQUFpcC1sakI3TGU0RdIBc0FVX3lxTFBpNDhlWlRDZ1NBaUpMR3c2UTkxdGNkby1zdXpBV05ySVJoYzlIQ0daZmZSV0lmZXZRdkJpVG9hcHlwakc1U2ZXNlJ3dEdCcjhTTHJac2xKckcwZzREc1VVb1pVeHN0cjVzTEtRTkxROUV3ZjQ?oc=5"
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBFWTJlZFkxLUhfaTBhbE4xWUlqSlNHMjV0YzVuamJZSC1TeFNfX2pLN2VvajFuaEZ1VmV5UkotQnZXZ0xPNkV0WXRkOWFLN1BKM2FFMmI0Q0M?oc=5",
+"t": "2026-12-18T09:46+09:00",
+"tok": [
+"10년",
+"1위",
+"교보생명",
+"보험업계",
+"선두",
+"수익률도",
+"퇴직연금",
+"평가"
 ]
 }
 ]
