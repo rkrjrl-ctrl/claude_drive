@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-19T02:06+09:00",
+"updated": "2026-12-19T03:06+09:00",
 "items": [
 {
 "kind": "속보",
@@ -10069,6 +10069,39 @@
 "하락"
 ],
 "g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5rOURYaERJTGxYVktTRWM3VV9TUDdGdzdZZVEyV2ZCS1kyWUlfSkV6bHQ2VmdmOHZQV2czSXlmbjJlQXg2a04tenlCNE1SaU11VkFiZlFSeWJHUTdvY0FzYVBlbl9FMHRl?oc=5"
+},
+{
+"kind": "주목",
+"link": "https://www.newsis.com/view/NISX20261219_0003915773",
+"t": "2026-12-19T03:06+09:00",
+"tok": [
+"14",
+"가능성",
+"기준금리",
+"동결",
+"물가",
+"불안에",
+"시사",
+"인상",
+"중앙은행"
+]
+},
+{
+"kind": "크게",
+"link": "https://news.jtbc.co.kr/article/NB12333788",
+"t": "2026-12-19T03:06+09:00",
+"tok": [
+"고려대",
+"규탄",
+"번진다",
+"서명",
+"서울대",
+"연세대도",
+"이어",
+"조희대",
+"캠퍼스마다",
+"탄핵"
+]
 }
 ]
 }
