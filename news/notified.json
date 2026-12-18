@@ -1,91 +1,6 @@
 {
-"updated": "2026-12-18T16:06+09:00",
+"updated": "2026-12-18T17:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9OdEY4OXV4V3hpQmRLdTZDeFBFa2E4SGtyXzRtNS1POTlHTno0bGhoemstY3l5elpHalVVaUR0Z2ZDT0ZDejNjWHNQcnRVMk1oek9BZGJEYS1NczllYzBzbDY0ZjJsckpncE4weVRUTQ?oc=5",
-"t": "2026-12-10T17:06+09:00",
-"tok": [
-"기준금리",
-"미국",
-"반등",
-"상승",
-"인상에도",
-"코스피"
-],
-"m": 1,
-"g": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9OdEY4OXV4V3hpQmRLdTZDeFBFa2E4SGtyXzRtNS1POTlHTno0bGhoemstY3l5elpHalVVaUR0Z2ZDT0ZDejNjWHNQcnRVMk1oek9BZGJEYS1NczllYzBzbDY0ZjJsckpncE4weVRUTQ?oc=5"
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE02MkUxNl9od3lZc0o0V1ZuWjBwRUN5aE9MLV9melJrN1UwYjY4b21XY0kxakV0OEpmSVFaWnFOS3lCX3ZncXpLYU43MW1tdw?oc=5",
-"t": "2026-12-10T17:06+09:00",
-"tok": [
-"1조원대",
-"공지",
-"불안",
-"비트코인",
-"사전",
-"업비트서",
-"없어",
-"이동",
-"투자자"
-],
-"g": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE02MkUxNl9od3lZc0o0V1ZuWjBwRUN5aE9MLV9melJrN1UwYjY4b21XY0kxakV0OEpmSVFaWnFOS3lCX3ZncXpLYU43MW1tdw?oc=5"
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0yM0prSDBmREFfOVlUZ1BudFl4NWJ4NW45YnpPZEMybExzM1VJLVpqTXlCXzBfbTJnRzFxUm1jcU1rYzY4Rk9Yc0Q2eFhEZlNyc2hwZjBLeDNZajRuN2hobzYzZlZuT09v?oc=5",
-"t": "2026-12-10T17:06+09:00",
-"tok": [
-"고3",
-"대상",
-"실시",
-"아카데미",
-"예방",
-"이천시",
-"전세사기",
-"찾아가는",
-"피해",
-"학생"
-]
-},
-{
-"kind": "크게",
-"link": "https://www.khan.co.kr/article/202612101539001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
-"t": "2026-12-10T17:06+09:00",
-"tok": [
-"1등급",
-"3배",
-"76",
-"국어도",
-"수능",
-"수학",
-"쉬워져",
-"영어",
-"영향력",
-"정시",
-"지난해",
-"커질"
-]
-},
-{
-"kind": "크게",
-"link": "https://news.jtbc.co.kr/article/NB12332362",
-"t": "2026-12-10T17:06+09:00",
-"tok": [
-"2명씩",
-"475명",
-"4명",
-"만점자",
-"부정행위",
-"수능",
-"재학생",
-"제외",
-"졸업생",
-"채점"
-]
-},
 {
 "kind": "단독",
 "link": "https://www.econovill.com/news/articleView.html?idxno=760386",
@@ -10926,6 +10841,103 @@
 "실수",
 "염려",
 "화재"
+]
+},
+{
+"kind": "단독",
+"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5PSkg2UUVlV1RQX1BET19QeWVsd3kzRHcxUEo4ZWdUMnRpbDczTmlIMW5WdlFpMFRiUzY4OG9aMjk5ZmhURHV3UVJON0N4VFE2ZWhjWkZVUmtkZEpPNFktdFVRclZKY1dUVm96eQ?oc=5",
+"t": "2026-12-18T17:06+09:00",
+"tok": [
+"국내",
+"랜섬웨어",
+"반도체",
+"상장사",
+"장비기업",
+"조직",
+"주장",
+"진위",
+"코스닥",
+"킬린",
+"파악",
+"필요",
+"해킹"
+]
+},
+{
+"kind": "속보",
+"link": "https://www.yna.co.kr/view/AKR20261218141100073",
+"t": "2026-12-18T17:06+09:00",
+"tok": [
+"GDP",
+"방위",
+"비핵3원칙은",
+"유지",
+"일단",
+"지출"
+],
+"g": "https://www.yna.co.kr/view/AKR20261218141100073"
+},
+{
+"kind": "속보",
+"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008899923&plink=RSSLINK&cooper=RSSREADER",
+"t": "2026-12-18T17:06+09:00",
+"tok": [
+"GDP",
+"방위",
+"비핵3원칙은",
+"유지",
+"일단",
+"지출"
+],
+"g": "https://www.yna.co.kr/view/AKR20261218141100073"
+},
+{
+"kind": "단독",
+"link": "https://www.chosun.com/economy/realty/redevelop/2026/12/18/ME4TQZBQMRRWGYZXG43GGOLEGI/",
+"t": "2026-12-18T17:06+09:00",
+"tok": [
+"174억",
+"고분양가",
+"낮춰",
+"반발에",
+"반포124",
+"수수료",
+"절반으로",
+"책정"
+]
+},
+{
+"kind": "속보",
+"link": "https://www.newsis.com/view/NISX20261218_0003915544",
+"t": "2026-12-18T17:06+09:00",
+"tok": [
+"깊은",
+"대법원장",
+"독립",
+"사법권",
+"서울남부지법",
+"유감",
+"침해",
+"탄핵소추",
+"판사들"
+],
+"g": "https://www.newsis.com/view/NISX20261218_0003915544"
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ubFNRZC1rSDJRVVgyQnNfVl96SG8zNG9vR2hrRkxfcFFVYXlLc0llZjRuMVRRWnRZZU1MU0tGa084VHZlbUJoVGRvYmlJem1KNlBuQjNnRHJTb2p0eWRVRUJZZw?oc=5",
+"t": "2026-12-18T17:06+09:00",
+"tok": [
+"가격",
+"가중",
+"매매",
+"부담",
+"상승률",
+"서울",
+"아파트",
+"앞지른",
+"월세",
+"주거비"
 ]
 }
 ]
