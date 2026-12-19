@@ -1,40 +1,6 @@
 {
-"updated": "2026-12-19T12:06+09:00",
+"updated": "2026-12-19T13:06+09:00",
 "items": [
-{
-"kind": "단독",
-"link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9EbUZtbTNyZlVXQnl4bjlmZk5HTlctMWVOcDNsVC1zRXNBRFRNMVludzJ2Ukh3RE42MFBSMTFmSlRKd0xXRkVtbWtNdmNHWlV5MkF6ZHJ2T3VQTVFlcTNQNHM1Z21NenlFRVlGNTFObDTSAXRBVV95cUxNVEF0T0ppRUpYS040OVZOVTdiaXB0TzNGc1FkOUpaNGpobnZNUnMwdjIxbklNNmg4NkRYbXhhVmtLS3pjbnRqYlNsUkxLNktrdFFxVHVwOG1mai1aLXRrXy04Y0NtYzVzVi1kaXotaFA3UG40Wg?oc=5",
-"t": "2026-12-11T13:06+09:00",
-"tok": [
-"66",
-"D램",
-"SK하이닉스",
-"가격",
-"단가",
-"변수",
-"삼성",
-"상한이",
-"장기계약",
-"점유율"
-]
-},
-{
-"kind": "단독",
-"link": "https://www.donga.com/news/Inter/article/all/20261211/135183311/1",
-"t": "2026-12-11T13:06+09:00",
-"tok": [
-"국가서",
-"권위자",
-"나타나는",
-"대법원장",
-"민주주의",
-"이유로",
-"탄핵",
-"판결",
-"헌법학",
-"후퇴"
-]
-},
 {
 "kind": "속보",
 "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9fdU9yQjdoNjFMcmdtcGxkVGpYcktfb3ltbmZTMjE5cE5zSEh6RUNtWGl3NWwtcFlhNkwtMUppemw4VHlDSFdZWGlUUGVhbEtIYTlTWXNSQnloQjFXLTl1T29zMms3MXhnMFdYb0N3?oc=5",
@@ -9646,6 +9612,21 @@
 "투자자"
 ],
 "g": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBFN2tjOEx4dnZWNm1pR202XzkydFplSFBDSk1EQWlUblVRQTE3U0lDZ0hnNVhmaHk2YU5XcU14OXJFMGZIWU9GMzh5MXA5VkpPYVpYQ3dleXB5bmxfcUVTY2pR?oc=5"
+},
+{
+"kind": "크게",
+"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5nOUt1VG8yc3c4bXdKd2ZBVDUtYkxSZGp2azBVeXNsOFhLam5kcEZpWExjMDJPSnNTSTRGaktfNXVmYzkxcFFTU01obzliNVBMYkNoVTFwU2pFdw?oc=5",
+"t": "2026-12-19T13:06+09:00",
+"tok": [
+"노골적",
+"되면",
+"무역적자",
+"압박",
+"주한미군",
+"철수",
+"트럼프",
+"해결"
+]
 }
 ]
 }
