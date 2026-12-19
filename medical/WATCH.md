@@ -1,77 +1,116 @@
 # 자동 감시 결과 (자동 생성 — 직접 수정 금지)
 
-- 실행일: 2026-12-18  /  감시 url 2334개  /  자료 2334건  /  이번에 확인 2098개(연속 실패로 쉼 236개, 시간 초과로 넘김 0개)
+- 실행일: 2026-12-19  /  감시 url 2334개  /  자료 2334건  /  이번에 확인 2099개(연속 실패로 쉼 235개, 시간 초과로 넘김 0개)
 - 이 파일은 **감지만** 한다. 원문 내용 확인·자료 갱신은 Claude Code가 한다.
 
-## 원문 변경 확정 (65건)
+## 원문 변경 확정 (104건)
 
-- MED-0281 — https://pmc.ncbi.nlm.nih.gov/articles/PMC13277410/
-- MED-0282 — https://pmc.ncbi.nlm.nih.gov/articles/PMC12230268/
-- MED-0283 — https://pmc.ncbi.nlm.nih.gov/articles/PMC12146613/
-- MED-0284 — https://pmc.ncbi.nlm.nih.gov/articles/PMC12766015/
-- MED-0285 — https://pmc.ncbi.nlm.nih.gov/articles/PMC11794900/
-- MED-0286 — https://pmc.ncbi.nlm.nih.gov/articles/PMC11790997/
-- MED-0287 — https://pmc.ncbi.nlm.nih.gov/articles/PMC11790984/
-- MED-0288 — https://pmc.ncbi.nlm.nih.gov/articles/PMC13009686/
-- MED-0576 — https://www.who.int/news-room/fact-sheets/detail/blindness-and-visual-impairment
-- MED-0582 — https://www.who.int/news-room/fact-sheets/detail/chronic-obstructive-pulmonary-disease-(copd)
-- MED-0585 — https://www.who.int/news-room/fact-sheets/detail/dementia
-- MED-0586 — https://www.who.int/news-room/fact-sheets/detail/depression
-- MED-0589 — https://www.who.int/news-room/fact-sheets/detail/dyslipidaemia
-- MED-0591 — https://www.who.int/news-room/fact-sheets/detail/epilepsy
-- MED-0593 — https://www.who.int/news-room/fact-sheets/detail/fragility-fractures
-- MED-0616 — https://www.who.int/news-room/fact-sheets/detail/osteoarthritis
-- MED-0621 — https://www.who.int/news-room/fact-sheets/detail/pneumonia
-- MED-0624 — https://www.who.int/news-room/fact-sheets/detail/post-traumatic-stress-disorder
-- MED-0625 — https://www.who.int/news-room/fact-sheets/detail/pre-eclampsia
-- MED-0626 — https://www.who.int/news-room/fact-sheets/detail/rheumatic-heart-disease
-- MED-0629 — https://www.who.int/news-room/fact-sheets/detail/schizophrenia
-- MED-0635 — https://www.who.int/news-room/fact-sheets/detail/spinal-cord-injury
-- MED-0637 — https://www.who.int/news-room/fact-sheets/detail/sugars-and-dental-caries
-- MED-0756 — https://www.nice.org.uk/guidance/ng69
-- MED-0828 — https://medlineplus.gov/bloodclots.html
-- MED-0834 — https://medlineplus.gov/breastcancer.html
-- MED-0836 — https://medlineplus.gov/calcium.html
-- MED-0843 — https://medlineplus.gov/cerebralpalsy.html
-- MED-0852 — https://medlineplus.gov/chroniclymphocyticleukemia.html
-- MED-0883 — https://medlineplus.gov/diverticulosisanddiverticulitis.html
-- MED-0886 — https://medlineplus.gov/emphysema.html
-- MED-0899 — https://medlineplus.gov/hdlthegoodcholesterol.html
-- MED-0912 — https://medlineplus.gov/hepatitis.html
-- MED-0923 — https://medlineplus.gov/howtopreventdiabetes.html
-- MED-0929 — https://medlineplus.gov/hypothyroidism.html
-- MED-0941 — https://medlineplus.gov/leukemia.html
-- MED-0949 — https://medlineplus.gov/metabolicsyndrome.html
-- MED-0988 — https://medlineplus.gov/pulmonaryrehabilitation.html
-- MED-1005 — https://medlineplus.gov/spinalmuscularatrophy.html
-- MED-1023 — https://medlineplus.gov/vasculardiseases.html
-- MED-1108 — https://pmc.ncbi.nlm.nih.gov/articles/PMC11794292/
-- MED-1109 — https://pmc.ncbi.nlm.nih.gov/articles/PMC8419613/
-- MED-1110 — https://pmc.ncbi.nlm.nih.gov/articles/PMC11739644/
-- MED-1111 — https://pmc.ncbi.nlm.nih.gov/articles/PMC12230267/
-- MED-1112 — https://pmc.ncbi.nlm.nih.gov/articles/PMC11511309/
-- MED-1113 — https://pmc.ncbi.nlm.nih.gov/articles/PMC11621661/
-- MED-1225 — https://www.data.go.kr/data/15101151/fileData.do
-- MED-1227 — https://www.data.go.kr/data/15159616/fileData.do
-- MED-1228 — https://www.data.go.kr/data/15104692/fileData.do
-- MED-1229 — https://www.data.go.kr/data/15074889/fileData.do
-- MED-1231 — https://www.data.go.kr/data/15117753/fileData.do
-- MED-1232 — https://www.data.go.kr/data/15117426/fileData.do
-- MED-1233 — https://www.data.go.kr/data/3051778/fileData.do
-- MED-1281 — https://pmc.ncbi.nlm.nih.gov/articles/PMC7987480/
-- MED-1282 — https://pmc.ncbi.nlm.nih.gov/articles/PMC10792381/
-- MED-1367 — https://www.who.int/news-room/fact-sheets/detail/the-top-10-causes-of-death
-- MED-1370 — https://www.who.int/news-room/fact-sheets/detail/radon-and-health
-- MED-1371 — https://www.who.int/news-room/fact-sheets/detail/ultraviolet-radiation
-- MED-1372 — https://www.who.int/news-room/fact-sheets/detail/ambient-(outdoor)-air-quality-and-health
-- MED-1375 — https://www.who.int/news-room/fact-sheets/detail/mental-health-of-older-adults
-- MED-1378 — https://www.who.int/news-room/fact-sheets/detail/rehabilitation
-- MED-1689 — https://www.data.go.kr/data/15067467/fileData.do
-- MED-2093 — https://www.law.go.kr/precInfoP.do?precSeq=606493&part=prec606493
-- MED-2094 — https://www.law.go.kr/precInfoP.do?precSeq=204231&part=prec204231
-- MED-2201 — https://www.kihasa.re.kr/news/event/view?seq=76736
+- MED-0120 — https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=7&idx=0
+- MED-0121 — https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=8&idx=0
+- MED-0122 — https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=2&idx=0
+- MED-0123 — https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=6&idx=0
+- MED-0141 — https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=26&idx=0
+- MED-0160 — https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=12&idx=0
+- MED-0161 — https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=4&idx=0
+- MED-0162 — https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=11&idx=0
+- MED-0163 — https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=15&idx=0
+- MED-0164 — https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=14&idx=0
+- MED-0165 — https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=10&idx=0
+- MED-0254 — https://www.gastrokorea.org/bbs2/index.php?code=guide2&number=2297&mode=view
+- MED-0255 — https://www.gastrokorea.org/bbs2/index.php?code=guide2&number=2018&mode=view
+- MED-0256 — https://www.gastrokorea.org/bbs2/index.php?code=guide2&number=2016&mode=view
+- MED-0257 — https://www.gastrokorea.org/bbs2/index.php?code=guide2&number=2006&mode=view
+- MED-0568 — https://www.who.int/news-room/fact-sheets/detail/ageing-and-health
+- MED-0569 — https://www.who.int/news-room/fact-sheets/detail/alcohol
+- MED-0570 — https://www.who.int/news-room/fact-sheets/detail/anaemia
+- MED-0571 — https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance
+- MED-0572 — https://www.who.int/news-room/fact-sheets/detail/anxiety-disorders
+- MED-0573 — https://www.who.int/news-room/fact-sheets/detail/asthma
+- MED-0574 — https://www.who.int/news-room/fact-sheets/detail/autism-spectrum-disorders
+- MED-0575 — https://www.who.int/news-room/fact-sheets/detail/bipolar-disorder
+- MED-0577 — https://www.who.int/news-room/fact-sheets/detail/breast-cancer
+- MED-0579 — https://www.who.int/news-room/fact-sheets/detail/cancer
+- MED-0580 — https://www.who.int/news-room/fact-sheets/detail/cardiovascular-diseases-(cvds)
+- MED-0581 — https://www.who.int/news-room/fact-sheets/detail/cervical-cancer
+- MED-0583 — https://www.who.int/news-room/fact-sheets/detail/colorectal-cancer
+- MED-0584 — https://www.who.int/news-room/fact-sheets/detail/deafness-and-hearing-loss
+- MED-0587 — https://www.who.int/news-room/fact-sheets/detail/diabetes
+- MED-0588 — https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease
+- MED-0592 — https://www.who.int/news-room/fact-sheets/detail/falls
+- MED-0594 — https://www.who.int/news-room/fact-sheets/detail/headache-disorders
+- MED-0595 — https://www.who.int/news-room/fact-sheets/detail/healthy-diet
+- MED-0596 — https://www.who.int/news-room/fact-sheets/detail/heart-attack
+- MED-0597 — https://www.who.int/news-room/fact-sheets/detail/hepatitis-b
+- MED-0598 — https://www.who.int/news-room/fact-sheets/detail/hepatitis-c
+- MED-0599 — https://www.who.int/news-room/fact-sheets/detail/hiv-aids
+- MED-0600 — https://www.who.int/news-room/fact-sheets/detail/human-papilloma-virus-and-cancer
+- MED-0601 — https://www.who.int/news-room/fact-sheets/detail/hypertension
+- MED-0602 — https://www.who.int/news-room/fact-sheets/detail/infertility
+- MED-0603 — https://www.who.int/news-room/fact-sheets/detail/influenza-(seasonal)
+- MED-0604 — https://www.who.int/news-room/fact-sheets/detail/kidney-disease
+- MED-0605 — https://www.who.int/news-room/fact-sheets/detail/low-back-pain
+- MED-0606 — https://www.who.int/news-room/fact-sheets/detail/lung-cancer
+- MED-0607 — https://www.who.int/news-room/fact-sheets/detail/measles
+- MED-0608 — https://www.who.int/news-room/fact-sheets/detail/menopause
+- MED-0609 — https://www.who.int/news-room/fact-sheets/detail/mental-disorders
+- MED-0610 — https://www.who.int/news-room/fact-sheets/detail/mpox
+- MED-0611 — https://www.who.int/news-room/fact-sheets/detail/multiple-sclerosis
+- MED-0612 — https://www.who.int/news-room/fact-sheets/detail/musculoskeletal-conditions
+- MED-0614 — https://www.who.int/news-room/fact-sheets/detail/opioid-overdose
+- MED-0615 — https://www.who.int/news-room/fact-sheets/detail/oral-health
+- MED-0617 — https://www.who.int/news-room/fact-sheets/detail/palliative-care
+- MED-0618 — https://www.who.int/news-room/fact-sheets/detail/parkinson-disease
+- MED-0619 — https://www.who.int/news-room/fact-sheets/detail/patient-safety
+- MED-0622 — https://www.who.int/news-room/fact-sheets/detail/polycystic-ovary-syndrome
+- MED-0623 — https://www.who.int/news-room/fact-sheets/detail/post-covid-19-condition-(long-covid)
+- MED-0627 — https://www.who.int/news-room/fact-sheets/detail/rheumatoid-arthritis
+- MED-0628 — https://www.who.int/news-room/fact-sheets/detail/road-traffic-injuries
+- MED-0630 — https://www.who.int/news-room/fact-sheets/detail/sepsis
+- MED-0631 — https://www.who.int/news-room/fact-sheets/detail/sexually-transmitted-infections-(stis)
+- MED-0632 — https://www.who.int/news-room/fact-sheets/detail/shingles-(herpes-zoster)
+- MED-0633 — https://www.who.int/news-room/fact-sheets/detail/sickle-cell-disease
+- MED-0634 — https://www.who.int/news-room/fact-sheets/detail/sodium-reduction
+- MED-0636 — https://www.who.int/news-room/fact-sheets/detail/stroke
+- MED-0638 — https://www.who.int/news-room/fact-sheets/detail/suicide
+- MED-0639 — https://www.who.int/news-room/fact-sheets/detail/syphilis
+- MED-0640 — https://www.who.int/news-room/fact-sheets/detail/tobacco
+- MED-0641 — https://www.who.int/news-room/fact-sheets/detail/trans-fat
+- MED-0642 — https://www.who.int/news-room/fact-sheets/detail/tuberculosis
+- MED-0785 — https://www.nice.org.uk/guidance/ng158
+- MED-0816 — https://medlineplus.gov/aorticaneurysm.html
+- MED-0844 — https://medlineplus.gov/cervicalcancer.html
+- MED-0855 — https://medlineplus.gov/colonoscopy.html
+- MED-0862 — https://medlineplus.gov/cpr.html
+- MED-0864 — https://medlineplus.gov/ctscans.html
+- MED-0878 — https://medlineplus.gov/diabeticfoot.html
+- MED-0879 — https://medlineplus.gov/diabeticheartdisease.html
+- MED-0882 — https://medlineplus.gov/dislocatedshoulder.html
+- MED-0909 — https://medlineplus.gov/hemophilia.html
+- MED-0927 — https://medlineplus.gov/hyperthyroidism.html
+- MED-0940 — https://medlineplus.gov/legionnairesdisease.html
+- MED-0947 — https://medlineplus.gov/mentaldisorders.html
+- MED-0950 — https://medlineplus.gov/migraine.html
+- MED-0967 — https://medlineplus.gov/ovariancancer.html
+- MED-0968 — https://medlineplus.gov/oxygentherapy.html
+- MED-0989 — https://medlineplus.gov/radiationtherapy.html
+- MED-0993 — https://medlineplus.gov/respiratoryfailure.html
+- MED-1002 — https://medlineplus.gov/sjogrenssyndrome.html
+- MED-1004 — https://medlineplus.gov/smoking.html
+- MED-1366 — https://www.who.int/news-room/fact-sheets/detail/noncommunicable-diseases
+- MED-1368 — https://www.who.int/news-room/fact-sheets/detail/cancer-in-children
+- MED-1369 — https://www.who.int/news-room/fact-sheets/detail/asbestos
+- MED-1373 — https://www.who.int/news-room/fact-sheets/detail/household-air-pollution-and-health
+- MED-1374 — https://www.who.int/news-room/fact-sheets/detail/mental-health-strengthening-our-response
+- MED-1376 — https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work
+- MED-1377 — https://www.who.int/news-room/fact-sheets/detail/meningitis
+- MED-1379 — https://www.who.int/news-room/fact-sheets/detail/disability-and-health
+- MED-1380 — https://www.who.int/news-room/fact-sheets/detail/universal-health-coverage-(uhc)
+- MED-1381 — https://www.who.int/news-room/fact-sheets/detail/hepatitis-d
+- MED-1400 — https://www.ijthyroid.org/journal/view.html?doi=10.11106/ijt.2024.17.1.1
+- MED-1465 — https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=13&idx=0
+- MED-1466 — https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=16&idx=0
 
-## 접속 3회 이상 연속 실패 (239건)
+## 접속 3회 이상 연속 실패 (249건)
 
 - MED-0010 — 28회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/renewal_popup/poster/20260608_poster_longdesc_1.html
 - MED-0014 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/bbsDummy.do?brdBltNo=45666&brdScnBltNo=4&pgmid=HIRAA030023080000
@@ -81,24 +120,22 @@
 - MED-0030 — 28회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/nhis/minwon/wbhapa01000m01.do?mode=view&articleNo=10946900
 - MED-0081 — 4회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-17, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C219/cancer/view.do?cancer_seq=3749&menu_seq=3754
 - MED-0087 — 4회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-15, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C219/cancer/view.do?cancer_seq=3749&menu_seq=3767
+- MED-0092 — 4회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-18, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C220/cancer/view.do?cancer_seq=3773&menu_seq=3791
 - MED-0094 — 9회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-15, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C214/cancer/view.do?cancer_seq=3797&menu_seq=3808
+- MED-0101 — 4회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-18, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C220/cancer/view.do?cancer_seq=3773&menu_seq=3784
 - MED-0102 — 5회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-15, 7일마다 재시도) — https://www.cancer.go.kr/lay1/S1T261C262/contents.do
 - MED-0109 — 8회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-15, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C214/cancer/view.do?cancer_seq=3797&menu_seq=3802
 - MED-0113 — 9회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-15, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C218/cancer/view.do?cancer_seq=4949&menu_seq=4954
 - MED-0115 — 9회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-15, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C221/cancer/view.do?cancer_seq=5117&menu_seq=5122
 - MED-0117 — 15회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.cancer.go.kr/lay1/S1T648C650/contents.do
 - MED-0153 — 3회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-12-15, 7일마다 재시도) — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=19618
-- MED-0154 — 3회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-12-12, 7일마다 재시도) — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=17106
 - MED-0157 — 28회 — URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.seoulhp.com/seoul/cmmn/file/fileDown.do?atchFileId=79e740a49bff47a1aa20365c7d80153f&fileSn=4&menuNo=100136
 - MED-0166 — 3회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-12-15, 7일마다 재시도) — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=18847&chapter=1
 - MED-0167 — 9회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-12-15, 7일마다 재시도) — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=18847&chapter=2
 - MED-0168 — 9회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-12-15, 7일마다 재시도) — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=18847&chapter=3
-- MED-0169 — 3회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-12-12, 7일마다 재시도) — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=18847&chapter=4-6
 - MED-0170 — 3회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-12-15, 7일마다 재시도) — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=18847&chapter=7
 - MED-0171 — 3회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-12-15, 7일마다 재시도) — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=18847&chapter=8-9
-- MED-0172 — 3회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-12-12, 7일마다 재시도) — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=18579
 - MED-0174 — 6회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-12-17, 7일마다 재시도) — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=10288
-- MED-0175 — 3회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-12-12, 7일마다 재시도) — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=10597
 - MED-0232 — 5회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-12-13, 7일마다 재시도) — https://www.guideline.or.kr/func/download_chronic.php?number=701
 - MED-1028 — 23회 — UnicodeEncodeError: 'ascii' codec can't encode characters in position 16-18: ordinal not in range(12 (마지막 시도 2026-12-14, 7일마다 재시도) — https://ilsan.m.chamc.co.kr/asset/file/유방암_진료권고안(2023).pdf?chapter=1
 - MED-1029 — 23회 — UnicodeEncodeError: 'ascii' codec can't encode characters in position 16-18: ordinal not in range(12 (마지막 시도 2026-12-14, 7일마다 재시도) — https://ilsan.m.chamc.co.kr/asset/file/유방암_진료권고안(2023).pdf?chapter=2
@@ -140,6 +177,7 @@
 - MED-1255 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA030023010000&brdScnBltNo=4&brdBltNo=45654
 - MED-1256 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-15, 7일마다 재시도) — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=8&apndBrdTyNo=5&apndBltNo=487&part=gastric
 - MED-1257 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-15, 7일마다 재시도) — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=8&apndBrdTyNo=5&apndBltNo=487&part=colorectal
+- MED-1258 — 5회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-18, 7일마다 재시도) — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=8&apndBrdTyNo=5&apndBltNo=487&part=lung
 - MED-1259 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-15, 7일마다 재시도) — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=8&apndBrdTyNo=5&apndBltNo=487&part=breast
 - MED-1260 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-15, 7일마다 재시도) — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=8&apndBrdTyNo=5&apndBltNo=487&part=liver
 - MED-1261 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-15, 7일마다 재시도) — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=8&apndBrdTyNo=5&apndBltNo=487&part=thyroid
@@ -309,11 +347,22 @@
 - MED-2303 — 5회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-13, 7일마다 재시도) — https://consumer.knia.or.kr/disclosure/item/01.do?part=2026q3
 - MED-2304 — 5회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-13, 7일마다 재시도) — https://consumer.knia.or.kr/disclosure/item/09.do?part=2026q3
 - MED-2334 — 5회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-13, 7일마다 재시도) — https://kpub.knia.or.kr/etcDisc/cardPayment/cardPaymentIdx.do
-- MED-0092 — 4회 — URLError: <urlopen error timed out> — https://www.cancer.go.kr/lay1/program/S1T211C220/cancer/view.do?cancer_seq=3773&menu_seq=3791
-- MED-0101 — 4회 — URLError: <urlopen error timed out> — https://www.cancer.go.kr/lay1/program/S1T211C220/cancer/view.do?cancer_seq=3773&menu_seq=3784
-- MED-1258 — 5회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=8&apndBrdTyNo=5&apndBltNo=487&part=lung
+- MED-0082 — 3회 — URLError: <urlopen error timed out> — https://www.cancer.go.kr/lay1/program/S1T211C219/cancer/view.do?cancer_seq=3749&menu_seq=3760
+- MED-0083 — 3회 — URLError: <urlopen error timed out> — https://www.cancer.go.kr/lay1/program/S1T211C219/cancer/view.do?cancer_seq=3749&menu_seq=3761
+- MED-0084 — 3회 — URLError: <urlopen error timed out> — https://www.cancer.go.kr/lay1/program/S1T211C219/cancer/view.do?cancer_seq=3749&menu_seq=3762
+- MED-0085 — 3회 — URLError: <urlopen error timed out> — https://www.cancer.go.kr/lay1/program/S1T211C219/cancer/view.do?cancer_seq=3749&menu_seq=3765
+- MED-0093 — 3회 — URLError: <urlopen error timed out> — https://www.cancer.go.kr/lay1/program/S1T211C213/cancer/view.do?cancer_seq=4661&menu_seq=4672
+- MED-0108 — 3회 — URLError: <urlopen error timed out> — https://www.cancer.go.kr/lay1/program/S1T211C213/cancer/view.do?cancer_seq=4661&menu_seq=4666
+- MED-0110 — 3회 — URLError: <urlopen error timed out> — https://www.cancer.go.kr/lay1/program/S1T211C215/cancer/view.do?cancer_seq=5237&menu_seq=5242
+- MED-0111 — 3회 — URLError: <urlopen error timed out> — https://www.cancer.go.kr/lay1/program/S1T211C217/cancer/view.do?cancer_seq=4757&menu_seq=4762
+- MED-0112 — 3회 — URLError: <urlopen error timed out> — https://www.cancer.go.kr/lay1/program/S1T211C216/cancer/view.do?cancer_seq=3317&menu_seq=3322
+- MED-0114 — 3회 — URLError: <urlopen error timed out> — https://www.cancer.go.kr/lay1/program/S1T211C212/cancer/view.do?cancer_seq=3341&menu_seq=3346
+- MED-0154 — 4회 — TimeoutError: 총 20초 초과 — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=17106
+- MED-0169 — 4회 — TimeoutError: 총 20초 초과 — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=18847&chapter=4-6
+- MED-0172 — 4회 — TimeoutError: 총 20초 초과 — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=18579
+- MED-0175 — 4회 — TimeoutError: 총 20초 초과 — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=10597
 
-## 재확인 기한 도래·30일 이내 (328건)
+## 재확인 기한 도래·30일 이내 (985건)
 
 - 2026-12-01 MED-1254 [verified] 「요양급여의 적용기준 및 방법에 관한 세부사항(약제)」 현행 고시 확인 — 보건복지부고시 제2026-222호(2026-10-29 발령, 2026-11-01 시행, 일부개정): 스프라바토나잘스프레이·보노프라잔 2종·옥스루모주 신설, 고가의약품 급여관리 기준·에독사반(명칭)·크리스비타·아일리아·루센티스(망막정맥폐쇄 황반부종으로 확대)·보톡스·프레비미스 변경, 국가법령정보센터에는 개정문만 있고 통합 전문은 없음  ⚠ 기한 지남
 - 2026-12-01 MED-1256 [verified] 심평원 허가초과 항암요법 목록(기준일 2026-10-15) 위암 항목 — 신청기관에 한해 인정된 허가초과 요법 5개(펨브롤리주맙 3·4차 이상·EBV 양성 2차·MSI-H 1차 ECOG 2-3, 니볼루맙+이필리무맙 MSI-H 수술 전후, 수술 전후 FLOT 계열) 모두 약값 전액 본인부담(100/100), 불승인 요법 36개(PD-L1 양성 1차 펨브롤리주맙 단독·75세 이상 니볼루맙 단독·HIPEC 등)  ⚠ 기한 지남
@@ -364,9 +413,9 @@
 - 2026-12-17 MED-1407 [verified] 건강보험 차상위 본인부담 경감(시행령 별표 2 제3호라목) — 희귀난치성·중증질환자는 입원 식대 20%만, 6개월 이상 치료 필요자·18세 미만은 병원급 14%·의원 외래 1,000원 등, 소득인정액 기준 중위소득 50% 이하·부양의무자 요건  ⚠ 기한 지남
 - 2026-12-17 MED-1454 [verified] 질병·상해보험 표준약관(손해보험 회사용) <부표 9> 장해분류표와 후유장해 지급 조문 — 13개 신체부위, 영구장해 원칙·한시장해(5년 이상이면 지급률의 20%), 180일 판정, 지급률 예(두 눈 실명 100%, 장기이식·평생 투석 75%, 뇌졸중 12개월 후 평가, 만성간질환 비대상)  ⚠ 기한 지남
 - 2026-12-17 MED-1594 [verified] 도수치료 관리급여 시행(보건복지부 보도자료, 2026-07-01) — 1회 43,850원 동일 가격·본인부담률 95%, 기존 1회 평균 약 11만 원, 주 2회·연 15회(관절 구축·강직은 최대 24회), 기준 초과분은 건강보험·환자 모두 청구 불가, 피로회복·체형교정 목적은 건강보험·실손 미적용, 3년 주기 평가 / Q&A: 가산 미적용·1일 1회·연간=1~12월  ⚠ 기한 지남
-- 2026-12-18 MED-1609 [partial] KCD 9차 개정에 따른 상병마스터·질병코드 모니터링 지표 목록 반영 안내(대한병원협회 공지 보험 2025-458, 2025-12-23, 심평원 분류체계개발부-443 공문 2025-12-16 인용) — 2026-01-01 시행 KCD-9를 건강보험 청구용 상병마스터에 반영, 심평원 누리집 보험인정기준 자료실·요양기관업무포털 마스터파일에서 조회
-- 2026-12-18 MED-1688 [verified] 초기(1·2세대) 실손 가입자 '선택형 할인 특약'·'계약전환 할인(재매입)' 2026년 11월 시행 예정(금융위원회 보도자료, 2026-05-06, 5세대 실손 출시) — 선택형 할인: 기존 계약 유지하며 ①비급여 물리치료(도수치료 등)·체외충격파·비급여 주사제 ②비급여 MRI·MRA 보장 제외 ③자기부담률 20% 선택 시 전체 기준 약 30~40% 할인 / 계약전환 할인: 5세대 전환 시 일정 기간 할인(예: 3년간 50%), 6개월 시행 후 연장 검토, 6개월 내 철회 허용(3개월 내 무조건)
-- 2026-12-18 MED-1689 [verified] 건강보험심사평가원 상병마스터(공공데이터포털 15067467, '상병마스터_20250930', 등록 2025-11-04, 47,798행) — 청구용 상병기호·한글명·영문명·완전코드구분·주상병사용구분·법정감염병구분·성별·상하한 연령·양한방구분 / 직접 확인 결과 9차 신설 코드(D37.60·I20.81·I50.10·J82.10·F32.21·K29.60·B34.20·U86.0) 없음, 8차 코드(I50.04·U22.2·U18.0) 있음 → 9차 반영 전 파일, 다음 등록 예정 2026-11-30
+- 2026-12-18 MED-1609 [partial] KCD 9차 개정에 따른 상병마스터·질병코드 모니터링 지표 목록 반영 안내(대한병원협회 공지 보험 2025-458, 2025-12-23, 심평원 분류체계개발부-443 공문 2025-12-16 인용) — 2026-01-01 시행 KCD-9를 건강보험 청구용 상병마스터에 반영, 심평원 누리집 보험인정기준 자료실·요양기관업무포털 마스터파일에서 조회  ⚠ 기한 지남
+- 2026-12-18 MED-1688 [verified] 초기(1·2세대) 실손 가입자 '선택형 할인 특약'·'계약전환 할인(재매입)' 2026년 11월 시행 예정(금융위원회 보도자료, 2026-05-06, 5세대 실손 출시) — 선택형 할인: 기존 계약 유지하며 ①비급여 물리치료(도수치료 등)·체외충격파·비급여 주사제 ②비급여 MRI·MRA 보장 제외 ③자기부담률 20% 선택 시 전체 기준 약 30~40% 할인 / 계약전환 할인: 5세대 전환 시 일정 기간 할인(예: 3년간 50%), 6개월 시행 후 연장 검토, 6개월 내 철회 허용(3개월 내 무조건)  ⚠ 기한 지남
+- 2026-12-18 MED-1689 [verified] 건강보험심사평가원 상병마스터(공공데이터포털 15067467, '상병마스터_20250930', 등록 2025-11-04, 47,798행) — 청구용 상병기호·한글명·영문명·완전코드구분·주상병사용구분·법정감염병구분·성별·상하한 연령·양한방구분 / 직접 확인 결과 9차 신설 코드(D37.60·I20.81·I50.10·J82.10·F32.21·K29.60·B34.20·U86.0) 없음, 8차 코드(I50.04·U22.2·U18.0) 있음 → 9차 반영 전 파일, 다음 등록 예정 2026-11-30  ⚠ 기한 지남
 - 2026-12-31 MED-2030 [verified] 요양병원 의료혁신 및 간병서비스 제도화 위한 대국민 토론회 — 올해 중 계획 확정, 내년 상반기 시행 예정(보건복지부 보도자료, 2026-07-28)
 - 2026-12-31 MED-2033 [verified] 국민 간병 부담 완화 위한 입원서비스 정책 로드맵 논의 착수 — 간호·간병통합서비스 제도 혁신 협의체(보건복지부 보도참고자료, 2026-09-30)
 - 2026-12-31 MED-2301 [verified] 국민건강보험공단 공지 「2026년도 보험료율 기준 안내」(2025-12-26 등록) — 2026년 외국인 지역가입자 평균보험료 158,630원(전년 대비 3.80% 인상), 직장 보험료율 7.19%·재산 점수당 211.5원·장기요양보험료율 0.9448%; 공단 「재외국민 및 외국인 지역보험료 부과기준」 화면 — 산정액이 전년도 11월 말 전체 평균보험료보다 적으면 다음 해 1~12월에 평균보험료 부과, 영주(F-5)·결혼이민(F-6)은 내국인 기준, 유학생 50%·종교·인도적체류 30% 경감(소득 연 360만 원·과표재산 1억3,500만 원 이하)
@@ -643,11 +692,670 @@
 - 2027-01-17 MED-1672 [verified] 난소암 등 기타 여성생식기관 암 진료실인원·진료비 5년 추이(국민건강보험공단 『건강보험통계연보』 2020~2024 질병통계) — 2024년 C51-C52·C56-C58 28,642명, 진료비 2,524억 원, 1인당 약 881만 원
 - 2027-01-17 MED-1673 [verified] 혈액암(백혈병·림프종·골수종) 진료실인원·진료비 5년 추이(국민건강보험공단 『건강보험통계연보』 2020~2024 질병통계) — 2024년 C91-C95 28,333명, 진료비 6,301억 원, 1인당 약 2224만 원
 - 2027-01-17 MED-1674 [verified] 만성콩팥병(만성신장병, N18) 진료실인원·진료비 5년 추이(국민건강보험공단 『건강보험통계연보』 2020~2024 질병통계) — 2024년 N18 344,573명, 진료비 28,225억 원, 1인당 약 819만 원
+- 2027-01-18 MED-1473 [verified] 금융분쟁조정위원회 조정결정 제2019-17호 — 암보험약관 '원발부위 기준 조항'은 갑상선암을 소액암으로 낮추는 근거가 아니며, 원발부위가 갑상선인 림프절 전이(C77.0)로 진단확정되면 일반암 '암치료비' 지급(인용, 보험료 납입면제)
+- 2027-01-18 MED-1474 [verified] 금융분쟁조정위원회 조정결정 제2019-5호 — 병리 전문의의 조직검사 결과를 토대로 한 임상의(비뇨의학과 전문의)의 방광암(C67.9) 진단도 약관상 '암 진단확정'으로 인정, 상피내암이 아닌 암 보험금 지급(인용)
+- 2027-01-18 MED-1519 [verified] 생명보험협회 옛 보험금 부지급률·불만족도·지급지연율 공시(2020~2022년 자료 화면) — 업계평균 부지급률 0.76~0.93%, 불만족도(청구 후 해지비율) 0.33~0.55%, 지급지연율(건수) 4.70~8.97%
+- 2027-01-18 MED-1527 [verified] 손해보험협회 보험금 청구·지급 관련 소송공시(2026년 상반기) — 청구 1만 건당 본안소송 회사별 0.17~3.93건(16개사 합산 약 0.35건), 보험금청구 소송(보험사 피고) 선고 545건 중 보험사 전부승소 337건, 소송관리위원회 불승인 비율 회사별 0~66.7%
+- 2027-01-18 MED-1584 [verified] 치매(알츠하이머병 치매·혈관성 치매·상세불명 치매) 환자수·요양급여비용 5년 추이(건강보험심사평가원 보건의료빅데이터개방시스템 '질병 소분류(3단 상병) 통계', 심사년도 2021~2025) — 2025년 F00 694,639명, 21,193억 원, 1인당 약 305만 원
+- 2027-01-18 MED-1611 [verified] 대법원 2018. 7. 24. 선고 2017다256828 판결 — 약관이 제3차 KCD 분류기준과 용어를 인용한 경우, 병리학회가 경계성(/1)으로 보는 1㎝ 미만 직장 유암종도 제3차 KCD상 '소화기관의 악성 신생물'로 보는 해석이 가능해 작성자 불이익 원칙에 따라 '암'에 해당(파기환송)
+- 2027-01-18 MED-1612 [verified] 대법원 2018. 7. 24. 선고 2017다285109 판결 — 'D37.5(행동양식 불명)' 진단 후 대학병원에서 'C20 직장 암양 종양'으로 최종 진단받은 1㎝ 미만 직장 유암종은 작성자 불이익 원칙상 제6차 KCD의 '소화기관의 악성 신생물'로 '암'에 해당(상고기각, 보험사 패소)
+- 2027-01-18 MED-1613 [verified] 대법원 2012. 5. 24. 선고 2011다13968, 13975 판결 — '암'과 '경계성 종양'을 구분해 보험금을 달리 정한 약관에서, 수술 담당 의사가 '직장유암종'으로 진단한 질병을 '암'으로 본 원심이 정당(상고기각, 보험사 패소)
+- 2027-01-18 MED-1614 [verified] 대법원 2020. 10. 15. 선고 2020다234538, 234545 판결 — 암 진단확정을 '병리 또는 진단검사의학 전문의'가 하도록 정한 약관에서는 고액암도 같은 요건이 필요해, 이비인후과 전문의가 '두개안면골의 악성신생물(C41)'로 적은 진단서만으로는 고액암진단비 지급사유가 아님(파기환송, 보험사 승)
+- 2027-01-18 MED-1615 [verified] 대법원 2018. 6. 28. 선고 2018다203395 판결 — 병리학적 진단이 원칙이고 임상학적 진단은 병리 진단이 불가능할 때만 인정하는 약관에서, 임상적으로 악성에 준하더라도 병리학적으로 양성이 명백한 수막종(D32.9)은 '암'이 아니며 작성자 불이익 원칙도 적용되지 않음(상고기각)
+- 2027-01-18 MED-1616 [verified] 대법원 2011. 2. 10. 선고 2010다93011 판결 — 암과 상피내암을 구분한 약관의 '상피내암'은 다의적이어서 작성자 불이익 원칙상 점막내 암종을 제외한 상피내 암종만 해당한다고 제한 해석, 대장 점막암(D01) 진단도 KCD 기준상 악성 신생물인지 다시 심리하라(일부 파기환송)
+- 2027-01-18 MED-1617 [verified] 대법원 2025. 3. 13. 선고 2023다250746 판결 — 갑상선암(C73)과 림프절 전이(C77.9)를 진단받은 경우, C77~C80을 원발부위 기준으로 분류하는 '원발부위 기준 분류조항'은 보장 범위·보험금액과 직결되는 보험계약의 중요한 내용이라 보험사가 구체적·상세하게 설명할 의무가 있음(파기환송)
+- 2027-01-18 MED-1618 [verified] 대법원 2025. 4. 3. 선고 2023다245058 판결 — 원발부위 기준 분류조항을 설명하지 않아 계약 내용으로 주장할 수 없더라도, 보험사는 일반암 진단 보험금에서 이미 지급한 갑상선암(소액암) 보험금을 공제한 차액과 지연손해금만 지급하면 됨(일부 파기자판)
+- 2027-01-18 MED-1619 [verified] 대법원 2025. 5. 15. 선고 2023다274056 판결 — 원발부위 기준 조항은 설명의무 대상인 중요한 내용이지만, 갑상선암(C73)·림프절 전이(C77.0)에 대해 보험사가 이미 고액질병(일반암) 보험금을 지급했다면 갑상선암 보험금을 추가로 청구할 수 없음(상고기각)
+- 2027-01-18 MED-1620 [verified] 대법원 2010. 9. 30. 선고 2010다40543 판결 — '암의 치료를 직접 목적으로 하는 수술'은 암 제거·증식 억제에 한정되지 않고 암으로 직접 발현된 중대한 병적 증상의 호전을 위한 수술도 포함하나, 간이식으로 암이 없어진 뒤 합병증(담도문합부 협착) 치료를 위한 풍선확장술은 해당하지 않음(상고기각)
+- 2027-01-18 MED-1621 [verified] 대법원 2010. 7. 22. 선고 2010다28208, 28215 판결 — 수술을 '암의 치료를 직접 목적으로 수술을 받는 행위'로만 정하고 표준 수술로 제한하지 않은 약관에서, 유방암 폐전이에 시행한 폐색전술(관을 넣어 약물 등을 주입)은 넓은 의미의 수술로 암수술급여금 지급 대상(파기환송)
+- 2027-01-18 MED-1622 [verified] 대법원 2024. 1. 25. 선고 2023다283913 판결 — 질병입원의료비 특약은 요양급여 중 피보험자가 최종 부담하는 부분을 담보하므로, 본인부담상한액을 넘어 국민건강보험공단에서 환급받는 금액은 보상 대상이 아니며 약관이 일의적이어서 작성자 불이익 원칙도 적용되지 않음(일부 파기환송)
+- 2027-01-18 MED-1623 [verified] 대법원 2024. 7. 11. 선고 2024다223949 판결 — 실손 입원의료비 특약은 피보험자가 실제 부담한 금액만 담보하므로, 면역항암제를 전액본인부담으로 처방받은 뒤 위험분담제로 제약회사에서 돌려받은 환급금은 보상 대상이 아니고 이 점은 설명의무 대상도 아님(상고기각)
+- 2027-01-18 MED-1624 [verified] 대법원 2024. 10. 31. 선고 2023다240916 판결 — 입원의료비 특약은 피보험자가 의료기관과의 계약에 따라 실제로 부담하는 비급여 진료비를 담보하므로, 병원에서 받은 '지인할인' 금액은 보상 대상이 아니며 약관이 다의적이지 않아 고객 유리 해석도 하지 않음(파기환송)
+- 2027-01-18 MED-1625 [verified] 대법원 2026. 8. 12. 선고 2023다282927 판결 — 공무원단체보험 실손의료비 특약은 공무상요양비 중 피보험자가 최종 부담하는 부분을 담보하므로, 가해 차량 보험사에서 향후치료비를 합의금으로 받은 뒤 공무원연금공단에 반환한 공무상요양비는 실손 보상 대상이 아님(일부 파기환송)
+- 2027-01-18 MED-1626 [verified] 대법원 2009. 5. 28. 선고 2008도4665 판결 — '입원'은 의료진의 지속적 관찰·관리, 계속적 처치가 필요해 통원이 오히려 불편하거나 통원을 감당할 수 없는 경우 등에 병원 안에 체류하며 치료받는 것으로, 6시간 이상 체류 기준만으로 판단하지 않고 증상·진단·치료 내용과 경위 등을 종합 판단(상고기각, 사기죄 사건)
+- 2027-01-18 MED-1627 [verified] 대법원 2025. 1. 9. 선고 2024다272941 판결 — 고지의무 위반과 보험사고 사이에 인과관계가 없다는 점(상법 제655조 단서)의 증명책임은 계약자 측에 있고 인과관계를 조금이라도 인정할 여지가 있으면 단서가 적용되지 않음, 백혈구·혈소판 증가 진료의뢰서 미고지 후 만성 골수성 백혈병 진단 사안(파기환송, 보험사 승)
+- 2027-01-18 MED-1628 [verified] 대법원 2024. 4. 16. 선고 2023다293620 판결 — 보험사는 질문표의 '운전 차량 종류·용도' 같은 고지 항목을 빠짐없이 적어야 하고 안 적으면 해지될 수 있다는 점을 구체적·상세하게 설명할 의무가 있고, 설명의무 이행의 증명책임은 보험사에 있음(파기환송, 고지의무 위반 해지 판단 다시)
+- 2027-01-18 MED-1629 [verified] 대법원 2024. 6. 27. 선고 2024다219766 판결 — 계약 당시 실제 직업(건설 일용직)을 사무원으로 고지했더라도 보험기간 중 직업이 바뀌지 않았다면 상법 제652조 통지의무 위반이 아니며, 고지의무 해지 제척기간(안 날부터 1월, 계약일부터 3년)이 지나도 통지의무 위반으로 해지할 수 없음(상고기각, 보험사 패소)
+- 2027-01-18 MED-1630 [verified] 대법원 2022. 3. 31. 선고 2020다256675, 256682 판결 — '질병 치료를 위한 외과적 수술 등 과정의 의료과실·부작용·합병증 손해는 보상하지 않는다'는 상해보험 면책조항은 일반인이 쉽게 예상하기 어려워, 표준약관에 있다는 이유만으로 설명의무가 면제되지 않음(파기환송)
+- 2027-01-18 MED-1631 [verified] 대법원 2015. 3. 26. 선고 2014다229917, 229924 판결 — 정액 상해보험은 기왕장해가 있어도 약정 보험금 전액 지급이 원칙이므로, 같은 부위 기존 장해 해당 보험금을 차감하는 '기왕장해 감액규정'은 설명의무 대상(상고기각, 보험사 패소)
+- 2027-01-18 MED-1632 [verified] 대법원 2025. 6. 12. 선고 2025다203058 판결 — 자살 면책조항이 있어도 정신질환 등으로 자유로운 의사결정을 할 수 없는 상태에서 자살했다면 보험사고인 사망에 해당할 수 있고, 자살 즈음 환각·망상·명정 상태가 아니었다는 사정만으로 이를 부정할 수 없음(이명·주요우울장애 치료 중 자살, 파기환송)
+- 2027-01-18 MED-1633 [verified] 대법원 2019. 10. 31. 선고 2016다258063 판결 — '외과적 수술, 그 밖의 의료처치를 원인으로 한 손해는 보상하지 않는다(회사가 부담하는 상해로 인한 경우는 보상)'는 상해보험 면책조항상, 미용 목적 종아리근육 퇴축술 중 프로포폴 투여 후 저산소성 뇌손상으로 사망한 사고는 보험보호 대상에서 배제된 상해(파기환송, 보험사 승)
+- 2027-01-18 MED-1634 [verified] 대법원 2026. 4. 2. 선고 2025다211789 판결 — '보험기간 중 교통재해로 사망하였을 때' 지급하는 약관은 다의적이어서 작성자 불이익 원칙상 교통재해만 보험기간 중 발생하면 되고 사망까지 보험기간 중일 필요는 없어, 보험기간 중 교통사고 후 종료 뒤 사망해도 교통재해 사망보험금 지급(파기환송)
+- 2027-01-18 MED-1635 [verified] 대법원 2025. 2. 20. 선고 2022다306048, 306055, 306062 판결 — 지정 보험수익자가 먼저 사망하고 계약자가 재지정하지 않은 채 사망·보험사고가 생겼는데 그 수익자의 상속인도 이미 없으면, 순차 상속인 중 당시 생존자가 수익자가 되고 여럿이면 법정상속분 비율로 보험금청구권 취득(상고기각)
+- 2027-01-18 MED-1636 [verified] 금융분쟁조정위원회 조정결정 제2012-14호 — 약관이 제4차 KCD 기준으로 '암'을 정의했다면, 제5차 KCD 시행 후 경계성으로 바뀐 '악성 경계형의 유두상 장액성 낭선종'(난소)도 가입 당시 기준으로 암 진단자금 6,000만 원 지급(경계성종양 600만 원이 아님, 인용)
+- 2027-01-18 MED-1637 [verified] 금감원 분쟁조정사례 — 연금보험에 부가된 암진단 특약이 연금 개시 전 '제1보험기간'만 보장하는 상품에서, 55세 이후(제2보험기간) 다발성 골수종(C90.0) 진단은 암진단 보험금 지급 대상 아님
+- 2027-01-18 MED-1638 [verified] 금감원 분쟁조정사례 — '청약일 이후 5년 동안 그 질병으로 추가 진단·치료가 없으면 부담보 해제' 약관에서, 보험금을 청구하지 않았어도 5년 안에 허리디스크 악화로 통원치료를 받았다면 부담보가 풀리지 않아 입원보험금 부지급
+- 2027-01-18 MED-1639 [verified] 금감원 분쟁조정사례 — 담석 제거 수술 중 과다출혈로 사망한 경우, '외과적 수술·의료처치를 원인으로 한 손해 불보상' 조항을 계약 때 제대로 설명했다고 보기 어려워 그 조항을 적용한 재해(상해)사망보험금 부지급은 부당
+- 2027-01-18 MED-1640 [verified] 금감원 분쟁조정사례 — 가입 후 보험사가 상품을 바꾸며 장해보험금 지급사유에 '추간판탈출증'을 추가했어도, 계약 당시 약관이 적용되는 것이 원칙이라 소급 조항이 없으면 기존 계약자는 지급 대상 아님(대법원 판단 인용)
+- 2027-01-18 MED-1641 [verified] 금감원 분쟁조정사례 — 장해지급률 3% 이상 80% 미만(보험금 A)과 80% 이상(보험금 B)을 구분 보장하는 상품에서, 같은 교통사고로 장해율이 60%에서 90%로 늘어 B를 청구하면 이미 받은 A를 공제하고 지급하는 처리는 부당하지 않음
+- 2027-01-18 MED-1642 [verified] 금감원 분쟁조정사례 — 밭에서 풀을 베다 넘어져 허리를 다쳤다는 농업안전재해보험 청구는, 의료기록 등으로 농작업 중 우발적 외래사고가 객관적으로 확인되지 않고 가입 전부터 허리통증 치료 이력이 있어 부지급(사고 증명책임은 청구자)
+- 2027-01-18 MED-1643 [verified] 금감원 분쟁조정사례 — 암보장개시일(90일)이 지났더라도 약관이 '계약일부터 2년 이내 지급사유 발생 시 50% 지급'으로 정했다면, 가입 2년 안에 진단받은 직장암(C20)에 가입금액 50%만 지급한 것은 부당하지 않음
+- 2027-01-18 MED-1644 [verified] 금감원 분쟁조정사례 — 동일 질병 통원을 발병일부터 365일 한도로 30일까지 보상하는 실손에서, 통원일수(30일)를 다 쓰지 않았어도 최종 통원일부터 180일이 지나지 않은 면책기간 중 통원의료비는 보상 대상 아님
+- 2027-01-18 MED-1645 [verified] 금감원 분쟁조정사례 — 실손 약관이 '자동차보험·산재보험에서 보상받는 의료비는 보상하지 않되 본인이 실제 부담한 의료비의 40%는 보상'으로 정했다면, 산재보험 적용 시 본인부담의료비의 40%만 지급한 처리는 부당하지 않음
+- 2027-01-18 MED-1646 [verified] 금감원 분쟁조정사례 — 왼쪽 다리 전 기간 부담보 계약에서 청약 후 5년간 보험금을 청구하지 않았어도 그 부위 치료 이력이 있으면 부담보가 해제되지 않음(부담보 해제는 청구 여부가 아니라 추가 진단·치료 사실로 판단)
+- 2027-01-18 MED-1647 [verified] 금감원 분쟁조정사례 — 수술을 '절단·절제 등 조작'으로 정의하고 천자를 제외한 약관에서, 항암제 투여용 케모포트 삽입술은 중심정맥 도관 삽입·유지로 '천자'에 해당해 수술비 지급 대상 아님(정의 조항 없는 공제약관은 대법원이 지급 판단, 2017다229758)
+- 2027-01-18 MED-1648 [verified] 금감원 분쟁조정사례 — 황반변성 치료용 아바스틴 유리체강 주입술은 대법원(2015. 5. 28. 선고 2014다222015)이 시술에 불과해 약관상 수술이 아니라고 판시한 뒤로 수술보험금 지급 권고 곤란(안구주입술 별도 보장 상품은 가능)
+- 2027-01-18 MED-1649 [verified] 금감원 분쟁조정사례 — 지하철 출입문 사고로 어깨 회전근개파열 입원 중 소화불량·역류성 식도염 치료를 함께 받았더라도, 입원이 상해 치료만을 직접 목적으로 했다면 질병입원일당은 지급 대상 아님
+- 2027-01-18 MED-1650 [verified] 금감원 분쟁조정사례 — 수술분류표 방식 약관에서 '피부의 수술'은 피부이식수술만 열거하므로 머리 피부 양성종양적출술은 질병수술보험금 대상 아님, 다만 근육층까지 제거했다면 '근골의 수술'로 받을 수 있음
+- 2027-01-18 MED-1651 [verified] 손해보험협회 자동차보험 보험금 부지급률 등 비교공시(2026년 상반기) — 업계평균 부지급률 0.46%, 신속지급 99.99%, 부지급 13,654건 중 배상책임 면책 7,075건·보험사기 5,072건
+- 2027-01-18 MED-1652 [verified] 생명보험협회 보험사기 유죄확정판결 관련 소송공시(2026년 상반기) — 22개사 신규 55건(부당이득반환청구), 선고 24건 중 보험사 전부승소 22건, 기말 48건(직접 합산)
+- 2027-01-18 MED-1653 [verified] 보험개발원 보험통계조회서비스(INCOS) 생명보험 연령별 입원 건수(2022~2024) — 2024년 질병·재해 입원 사고 1,588,962건(남 617,223·여 971,739), 60~64세 240,517건 최다
+- 2027-01-18 MED-1654 [verified] 보험개발원 보험통계조회서비스(INCOS) 생명보험 담보별 계약건수(2022~2024) — 2024년 사망 3,921만 건, 암발생 2,686만 건, 질병·재해입원 1,992만 건, 암수술 1,211만 건
+- 2027-01-18 MED-1655 [verified] 보험개발원 보험통계조회서비스(INCOS) 생명보험 담보별 사고발생건수(2022~2024) — 2024년 암발생 140,995건(계약 1만 건당 약 52건), 질병·재해입원 1,588,962건(1만 건당 약 797건), 사망 52,172건
+- 2027-01-18 MED-1656 [verified] 2025년 보험회사 판매채널 영업효율 및 감독방향(금융감독원 보도자료, 2026-04-29 게시) — 유지율 13회차 87.9%·25회차 73.8%·61회차 45.7%, 불완전판매비율 0.022%, 전속설계사 정착률 51.4%, 설계사 71.2만 명
+- 2027-01-18 MED-1657 [verified] 정착지원금 과다 지급 경쟁 등으로 인한 보험계약 부당승환 우려 — 소비자경보 '주의'(금융감독원 보도자료, 2026-05-12 게시): 2026년 1분기 부당승환 민원 211건(직전 분기 137건, +54.0%)
+- 2027-01-18 MED-1658 [verified] 대형 법인보험대리점(GA)의 2024년도 내부통제 실태 평가 결과(금융감독원 보도자료, 2025-11-26 게시) — 75개사 평균 3등급, 1~2등급 29개사(38.6%), 4~5등급 22개사(29.3%)
+- 2027-01-18 MED-1659 [verified] 생명보험협회 불완전판매비율 등 비교공시(2026년 상반기) — 생보 합계 유지율 13회차 88.3%·25회차 77.1%·61회차 39.0%, 불완전판매비율 0.04%, 청약철회비율 6.32%
+- 2027-01-18 MED-1660 [verified] 손해보험협회 보험판매 비교공시(2026년 상반기) — 업계평균 유지율 13회차 87.09%·25회차 72.13%·61회차 50.61%, 불완전판매비율 0.01%, 청약철회비율 4.20%
+- 2027-01-18 MED-1675 [verified] 당뇨병 환자수·요양급여비용 5년 추이(건강보험심사평가원 보건의료빅데이터개방시스템 '질병 소분류(3단 상병) 통계', 심사년도 2021~2025) — 2025년 E11 3,728,718명, 10,943억 원, 1인당 약 29만 원
+- 2027-01-18 MED-1676 [verified] 고혈압 환자수·요양급여비용 5년 추이(건강보험심사평가원 보건의료빅데이터개방시스템 '질병 소분류(3단 상병) 통계', 심사년도 2021~2025) — 2025년 I10 7,506,541명, 13,322억 원, 1인당 약 18만 원
+- 2027-01-18 MED-1677 [verified] 백내장 환자수·요양급여비용 5년 추이(건강보험심사평가원 보건의료빅데이터개방시스템 '질병 소분류(3단 상병) 통계', 심사년도 2021~2025) — 2025년 H25 1,232,926명, 8,275억 원, 1인당 약 67만 원
+- 2027-01-18 MED-1678 [verified] 무릎관절증 환자수·요양급여비용 5년 추이(건강보험심사평가원 보건의료빅데이터개방시스템 '질병 소분류(3단 상병) 통계', 심사년도 2021~2025) — 2025년 M17 3,358,430명, 19,954억 원, 1인당 약 59만 원
+- 2027-01-18 MED-1679 [verified] 추간판장애(디스크: 요추 등 M51, 경추 M50) 환자수·요양급여비용 5년 추이(건강보험심사평가원 보건의료빅데이터개방시스템 '질병 소분류(3단 상병) 통계', 심사년도 2021~2025) — 2025년 M51 1,877,898명, 8,791억 원, 1인당 약 47만 원
+- 2027-01-18 MED-1680 [verified] 난소암 환자수·요양급여비용 5년 추이(건강보험심사평가원 보건의료빅데이터개방시스템 '질병 소분류(3단 상병) 통계', 심사년도 2021~2025) — 2025년 C56 27,657명, 2,070억 원, 1인당 약 749만 원
+- 2027-01-18 MED-1681 [verified] 1인당 중증·고액진료비 상위 50위 질환 목록과 질환별 건강보험 보장률(국민건강보험공단 2024년도 건강보험환자 진료비 실태조사 통계표) — 상위 30위 80.2%·50위 78.5%(2024년), 1위 백혈병 88.1%, 낮은 쪽은 자궁부위 암 50.5%·기타 여성생식기관 암 58.9%·유방암 62.9%
+- 2027-01-18 MED-1685 [verified] 제9차 KCD 정오표 1~3차(국가데이터처 통계분류포털, 2025-08-29·10-31·12-23) — 제1권 분류표 정오 약 106건·제3권 색인 정오 33건, 대부분 한글·영문·띄어쓰기 오류 수정, 신생물 관련은 C41.01·C96.0 표기와 형태분류 M8213/3·M8409/0·M8442/1·M8451/1·M8472/1(난소 경계성 종양 계열 참조코드 D39.1 삭제)·M9476/3, 순환계는 I22.0·I22.1·I68.8 한글 수정 — 코드 신설·삭제·행동양식 변경 없음
+- 2027-01-18 MED-1687 [verified] 체외충격파 의료기관 자율 가이드라인 7월 시행(보건복지부 보도참고자료, 2026-06-17, 비급여관리정책협의체 2026년 제2차) — 대한의사협회 마련: 부위당 최대 6회·연 최대 12회(초과 시 실손 적용 제외), 7개 부위 적응증(어깨 석회성 건염·회전근개 건변증, 외·내측상과염, 대전자 통증 증후군, 슬개건염, 아킬레스건염, 족저근막염, 경·요추부 근막통증증후군), 1회 2,000타 이상·주 1회·같은 회차 다부위 불인정, 금기증, 실손 적용 제한 사전 고지, 금감원은 분쟁조정기준 반영
+- 2027-01-18 MED-1690 [verified] 금융분쟁조정위원회 조정결정 제2012-12호 — 생전 병력·심전도·심장효소 등 검사 없이 자다가 사망하고 부검 사인이 '동맥경화성 심혈관계질환'인 경우, 약관이 정한 급성심근경색증(I21~I23) 진단확정으로 볼 수 없어 진단급여금 2,000만 원 청구 기각
+- 2027-01-18 MED-1691 [verified] 금융분쟁조정위원회 조정결정 제2012-16호 — 간경변증 등으로 오래 치료받다 간암 진단 후 사망했어도, 의료자문상 직접 사인이 간경변 악화로 인한 자발성 복막염·패혈증이고 간암은 2cm대 Ⅱ병기로 사망 기여가 적다면 '암을 직접적인 원인으로 사망'에 해당하지 않아 암사망보험금 5,000만 원 청구 기각
+- 2027-01-18 MED-1692 [verified] 금융분쟁조정위원회 조정결정 제2013-4호 — 건강검진에서 '갑상선 결절, 당장 치료 불필요, 경과관찰 위한 추적검사' 소견만 받은 경우는 알릴 의무 사항으로 보기 어렵고 고의·중과실도 없어, 고지의무 위반 해지를 취소하고 갑상선암 진단·수술·입원급여금 1,230만 원 지급(인용)
+- 2027-01-18 MED-1693 [verified] 금융분쟁조정위원회 조정결정 제2012-21호 — 유방암 유방절제 후 시행한 복직근 피판 유방재건술은 건강보험 비급여지만 '미모를 위한 성형수술' 면책에 해당하지 않아, 국민건강보험 미적용(40%)으로 삭감한 질병입원의료비 717만 2,840원 추가 지급(인용)
+- 2027-01-18 MED-1694 [verified] 금융분쟁조정위원회 조정결정 제2015-21호 — 결장암 내시경 절제 후 잔존암 가능성(약 10%)으로 의사 권유에 따라 받은 대장절제술은 결과적으로 암이 발견되지 않았어도 '암의 치료를 직접 목적으로 한 수술'이어서 암수술비 500만 원 지급(인용)
+- 2027-01-18 MED-1695 [verified] 금융분쟁조정위원회 조정결정 제2015-12호 — 약관이 뇌졸중을 'I60~I63, I65~I66'으로 정의했다면 파킨슨 질환에 동반된 30%의 경미한 경동맥 협착(I65.2)도 뇌졸중에 해당하고, 주 진단명이 아니거나 경미하다는 이유로 거절할 수 없어 진단급여금 1,000만 원 지급(인용)
+- 2027-01-18 MED-1696 [verified] 금융분쟁조정위원회 조정결정 제2016-3호 — 2016. 1. 1. 개정 전 실손 약관에서는 백내장 치료 목적의 다초점 인공수정체 삽입이 '안경·콘택트렌즈를 대체하기 위한 시력교정술'(라식·라섹 등)에 해당하지 않고 비급여라는 이유로도 거절할 수 없어 인공수정체 비용 지급(인용)
+- 2027-01-18 MED-1697 [verified] 금융분쟁조정위원회 조정결정 제2016-12호 — 경추통 진단으로 약 2개월 반 동안 받은 22회 도수치료는 객관적 검사 결과·치료효과 평가가 없고 적정 횟수(주 2~3회, 4주, 총 8~12회 소견)를 넘어 실손 통원의료비 지급 대상으로 보기 어려워 청구 기각
+- 2027-01-18 MED-1698 [verified] 금융분쟁조정위원회 조정결정 제2016-14호 — 남성의 여성형 유방증으로 받은 유선절제·봉합 수술은 비급여라는 이유만으로 외모개선 목적 '유방축소술'로 단정할 수 없고, 질병 발생 가능성 등 치료 필요성이 인정되어 실손 입원의료비 지급(인용)
+- 2027-01-18 MED-1699 [verified] 금융분쟁조정위원회 조정결정 제2017-16호 — 개별 고지 절차 없이 편입되는 단체보험에서 피보험자(직원 배우자)가 14년 전 진단받은 암과 같은 고환암(C62.1)으로 보험기간 중 진단확정되었다면, 재발이라는 이유로 '보험기간 중 진단확정'이 아니라거나 계약이 무효라고 볼 수 없어 암진단보험금 지급(인용)
+- 2027-01-18 MED-1700 [verified] 금융분쟁조정위원회 조정결정 제2017-18호 — 5년 갱신형 허혈성심질환진단비 담보는 갱신마다 보험기간이 5년으로 새로 정해지므로, 첫 진단비를 받은 뒤 갱신된 보험기간 중 다시 진단받으면 그 기간의 '최초 진단'으로 진단비 지급(80세 만기 비갱신형 담보는 소멸, 일부 인용)
+- 2027-01-18 MED-1701 [verified] 금융분쟁조정위원회 조정결정 제2017-19호 — 국가유공자 배우자가 보훈병원 통원 시 국가보훈처가 병원에 직접 낸 의료비 지원금은 실손 약관상 공제 사유가 아니어서, 지원금 공제 전 의료비를 기준으로 실손보험금을 산정해 지급(인용, 2017년 결정)
+- 2027-01-18 MED-1702 [verified] 금융분쟁조정위원회 조정결정 제2018-7호 — 오른쪽 허벅지 지방종 고지로 그 부위 부담보 특약을 붙인 뒤 같은 부위에서 소포성 림프종(C82)이 진단되면 암 진단·수술 보험금은 면책되지만, 보험료 납입면제는 보험금과 성질이 달라 암 진단 이후 보험료 반환·납입면제(일부 인용)
+- 2027-01-18 MED-1703 [verified] 금융분쟁조정위원회 조정결정 제2021-17호 — '정신질환 상태에서 자신을 해친 경우'를 면책 예외로 둔 옛 약관에서, 알코올 의존성증후군·우울로 수년간 입원치료를 받다가 만취 상태에서 매트리스에 불을 질러 화상으로 사망한 경우 자유로운 의사결정을 할 수 없는 상태의 사망으로 보아 재해사망보험금 지급(인용)
+- 2027-01-18 MED-1704 [verified] 대법원 2021. 2. 4. 선고 2017다281367 판결 — 주요우울장애로 자유로운 의사결정을 할 수 없는 상태에서 자살했다는 의학적 견해는 함부로 부정할 수 없어 원심의 면책 판단은 잘못이지만, 유족이 공무상 우울증을 주장하며 유족보상금 소송까지 한 이상 '과실 없이 보험사고를 알 수 없었던 경우'가 아니어서 보험금청구권 소멸시효 완성(상고기각)
+- 2027-01-18 MED-1705 [verified] 대법원 2022. 11. 10. 선고 2022다241493 판결 — 실직 등으로 정신건강이 급격히 나빠져 2~3차례 자살 시도 후 정신건강의학과 전문의에게 중증 우울에피소드를 진단받은 피보험자가 자살한 경우, 적극적 치료를 안 받았다거나 자살 과정이 우발적이지 않다는 사정만으로 면책을 인정한 원심은 잘못(파기환송)
+- 2027-01-18 MED-1706 [verified] 대법원 2024. 5. 9. 선고 2021다297529 판결 — 생전에 주요우울장애 진단·치료가 없었더라도 나이·성행, 자살 경위, 남긴 말·기록, 주변인 진술 등 모든 자료로 의학적 견해를 확인해 발병 가능성과 자유로운 의사결정 불가 상태를 판단할 수 있고, 진단서가 없다는 이유만으로 면책을 인정한 원심은 잘못(파기환송)
+- 2027-01-18 MED-1707 [verified] 대법원 2024. 5. 9. 선고 2023다269597 판결 — 진단·진료 이력은 없지만 극심한 업무 스트레스와 연이은 사망사고 목격으로 정신적 고통을 받다 자살했고 업무상 재해로 인정된 경우, 장소·방법만을 근거로 자유로운 의사결정이 가능했다고 본 원심은 심리미진(파기환송)
+- 2027-01-18 MED-1708 [verified] 대법원 2016. 10. 27. 선고 2013다90891, 90907 판결 — '신경계 장해로 다른 부위에 장해가 생기면 높은 지급률만 적용' 조항은 관계가 인정되는 장해 사이 비교일 뿐, 신경계 장해로 서로 다른 여러 부위에 장해가 생기면 파생 장해들의 합산 지급률과 신경계 장해 지급률 중 높은 것에 별개 장해(추간판탈출증)를 더해 산정(파기환송)
+- 2027-01-18 MED-1709 [verified] 대법원 2023. 7. 13. 선고 2019다214248, 214255 판결 — '180일이 지나도록 치료 중이면 그 전일 진단으로 장해 결정' 약관이 있어도 보험금청구권 소멸시효가 180일 경과일이나 실제 진단일부터 진행하는 것은 아니며, 장해보험금을 받은 뒤 장해가 악화된 경우 추가 보험금의 소멸시효는 악화를 알았거나 알 수 있었을 때부터 진행(파기환송)
+- 2027-01-18 MED-1710 [verified] 대법원 2014. 7. 24. 선고 2013다43956, 43963 판결 — '사고일부터 180일 내 신체 일부 또는 기능의 영구 상실'을 후유장해 지급사유로 정한 약관은 장해의 진단확정까지 180일 안에 이루어질 것을 요구하지 않아, 180일 내 시작된 복합부위통증증후군 하지 장해가 약 3년 6개월 뒤 신체감정으로 확정되어도 지급 여지(파기환송)
+- 2027-01-18 MED-1711 [verified] 대법원 2002. 10. 11. 선고 2002다564 판결 — 상해보험 약관에 '이미 존재한 신체장해·질병의 영향으로 상해가 중하게 된 경우 그 영향이 없었을 때에 상당하는 금액을 지급'한다는 감액 규정이 있으면 감액할 수 있고, 그 '중하게 된 경우'에는 피보험자가 사망에 이른 경우도 포함(파기환송)
+- 2027-01-18 MED-1712 [verified] 대법원 2005. 10. 27. 선고 2004다52033 판결 — 후유장해지급률 합계 80% 이상을 지급 요건으로 하고 기왕증 기여도 감액을 따로 정한 약관에서는, 약관대로 산정한 지급률 합계가 80% 이상이면 지급의무가 생기고 기왕증은 보험금액 산정 때 기여분을 감액하면 됨(파기환송)
+- 2027-01-18 MED-1713 [verified] 대법원 2007. 4. 13. 선고 2006다49703 판결 — 정액형 상해보험은 약관에 감액 규정이 없으면 피보험자의 체질·소인이 후유장해에 기여했다는 이유로 보험금을 감액할 수 없고, 기왕증 공제 조항을 기여도 감액 규정으로 볼 수 없어 직전 추락사고의 기여도만큼 공제할 수 없음(상고기각, 보험사 패소)
+- 2027-01-18 MED-1714 [verified] 대법원 2023. 6. 29. 선고 2022다298109 판결 — 자기신체사고 자동차보험은 상해보험 성격이고, 약관에 기왕증·질병 영향으로 상해가 중하게 된 경우 그 영향이 없었을 때 상당액을 지급하기로 했는데 기여도 반영 없이 지급했다면, 보험자는 기여도를 반영한 금액과의 차액 반환을 구할 수 있음(일부 파기환송)
+- 2027-01-18 MED-1715 [verified] 대법원 2006. 1. 12. 선고 2004도6557 판결 — 입원수속 후 병실을 배정받아 6시간 이상 체류했더라도 실제 치료 시간·내용·목적을 종합하면 실질이 통원치료일 수 있고, 입원 필요가 없는 환자들의 보험금 수령 목적을 알면서 입원을 허가하고 입원확인서를 발급한 의사는 사기방조(상고기각)
+- 2027-01-18 MED-1716 [verified] 대법원 2017. 5. 31. 선고 2016도12865 판결 — 병원장 등이 환자들에게 허위 입·퇴원확인서를 발급해 보험금 편취를 방조했다는 기소에서, 정범인 환자들의 사기죄가 성립하지 않으면 방조범인 병원장 등의 죄도 성립할 수 없어 사기방조 유죄를 파기(일부 파기환송)
+- 2027-01-18 MED-1717 [verified] 대법원 2019. 4. 3. 선고 2014도2754 판결 — 고지의무를 위반해 보험계약을 맺었다는 사정만으로 보험금 편취 고의의 기망행위로 단정할 수 없고, 이미 발생한 보험사고를 숨기거나 사고 발생 개연성이 농후함을 알면서 또는 사고를 조작할 의도로 계약하는 등 '보험사고의 우연성'을 해칠 정도여야 사기죄의 기망행위(일부 파기환송)
+- 2027-01-18 MED-1718 [verified] 대법원 2022. 1. 13. 선고 2021도10855 판결 — 통원치료로 충분한 병증인데 15회 입원진료를 받고 보험금을 청구해 편취한 공소사실에서, 보험사기방지 특별법(2016. 9. 30. 시행) 시행 전에 보험금을 받아 기수에 이른 범행에는 같은 법을 적용할 수 없음(파기환송)
+- 2027-01-18 MED-1719 [verified] 대법원 2025. 9. 25. 선고 2024도11951 판결 — 이륜자동차 운전 중 사고 불보장 특약이 있는 보험에서 전동킥보드 사고를 '넘어져서 다침'으로 적고 응급초진차트를 일부러 빼고 청구한 것은 사회통념상 권리행사로 용인할 수 없는 기망행위이고, 보험사가 설명의무를 안 해 지급 의무가 있을 수 있더라도 마찬가지(파기환송)
+- 2027-01-18 MED-1720 [verified] 금융감독원 금융통계정보시스템(FISIS) 손해보험 보험종류별 경과손해율(2022년 12월 이전, 통계 중단) — 장기보험 경과손해율 2022년 대형사 81~86%(삼성화재 81.10%, 현대해상 85.39%), 자동차 2019년 정점
+- 2027-01-18 MED-1721 [verified] 보험개발원 보험통계조회서비스(INCOS) 장기손해보험 피보험자 연령별 보험계약 사고실적(2022~2023) — 2023년 사고 1,742만 건·지급보험금 13.3조 원, 질병 911만 건·8.35조 원, 암관련질병 50.5만 건·3.45조 원
+- 2027-01-18 MED-1722 [verified] 의료계·플랫폼 협력으로 '실손24' 연계율 제고(금융위원회 보도자료, 2026-09-30, 금감원 누리집 게재) — 의료기관 연계율 47.7%(105,643곳 중 50,340곳), 가입자 521만 명, 누적 청구 461만 건(2026-09-28 기준)
+- 2027-01-18 MED-1723 [verified] 주요 민원사례로 알아보는 소비자 유의사항 — 보험계약대출(금융감독원 보도자료, 2025-04-01) — 잔액 71.6조 원(2024년 말), 연금 개시 전 미상환 시 연금 수령 제한, 미납이자는 원금에 합산
+- 2027-01-18 MED-1724 [verified] 약관대출 대출정보 관리방식 개선 — 2026년 7월 1일부터 약관대출 건별 청약철회 가능(금융감독원·생보협회·손보협회 보도자료, 2026-06-30 게시)
+- 2027-01-18 MED-1725 [verified] 최근 민원사례로 알아보는 종신보험 가입시 유의사항(금융감독원 보도자료, 2026-04-16 게시) — 원데이클래스·박람회·사내교육·농축협 창구에서 저축상품처럼 권유, 계약취소·보험료 환급 사례
+- 2027-01-18 MED-1726 [verified] 달러보험 가입시 소비자 핵심 유의사항 및 주요 민원사례 — 소비자경보 '주의'(2026-2호, 금융감독원 보도자료, 2026-01-15 게시): 판매 11,977건(2023) → 40,594건(2024) → 95,421건(2025.1~10월)
+- 2027-01-18 MED-1727 [verified] 생명보험협회 보험계약대출(약관대출) 금리 공시(2026년 8월 취급분) — 금리연동형 평균 3.86~4.90%, 금리확정형 4.22~7.50%, 가산금리 대부분 1.50%
+- 2027-01-18 MED-1728 [verified] 정부, 전국 요양시설 종신보험 가입실태 전수조사 실시 및 관리 강화(복지부·금융위·금감원 보도참고자료, 2026-04-16) — 약 3만 개 비영리 장기요양기관 대상, 시설 운영자금의 종신보험료 전용 의혹 대응
+- 2027-01-18 MED-1729 [verified] 2023년(2주기 1차) 혈액투석 적정성 평가결과 공개(건강보험심사평가원 보도자료, 2025-02-20) — 평가대상 환자 2009년 1만 7,720명 → 2023년 4만 3,664명(+146.4%), 972기관 중 1등급 110곳(11.3%), 종합점수 평균 82.4점
+- 2027-01-18 MED-1730 [verified] 당뇨병·고혈압 방치하면 혈액투석 위험 높아져(건강보험심사평가원 보도자료, 2022-04-07) — 2018년 혈액투석 평가대상 환자 31,238명 중 당뇨병 40.8%·고혈압 27.8%, 원인질환 68.6%가 당뇨병·고혈압
+- 2027-01-18 MED-1731 [verified] Status and trends in epidemiologic characteristics of diabetic end-stage renal disease — an analysis of the 2021 Korean Renal Data System(대한신장학회 KORDS, Kidney Res Clin Pract 2024) — 투석 환자 중 당뇨병성 46.4~51.0%(2001~2021), 당뇨병성 환자 중 복막투석 2001년 40% 이상 → 2021년 15% 미만
+- 2027-01-18 MED-1732 [verified] 의료비 부담 완화 위해 226만 명에게 본인부담상한액 초과금 3조 760억 원 환급(보건복지부·국민건강보험공단 보도자료, 2026-08-30) — 2025년 진료분, 1인당 평균 약 136만 원, 소득 하위 50% 이하가 대상자의 89.1%, 65세 이상 57.9%
+- 2027-01-18 MED-1733 [verified] 2024년도 재난적의료비 50,735건, 1,582억 원 지원으로 역대 최고(보건복지부·국민건강보험공단 보도자료, 2025-02-21) — 건수 +51.1%·금액 +56.6%, 건당 평균 312만 원, 중증질환 건당 400만 원, 2025년 예산 1,424억 원
+- 2027-01-18 MED-1734 [verified] 산정특례 중증질환별 진료비·급여비와 1인당 법정 본인부담(2024 건강보험통계연보, 2024년 진료분) — 암 산정특례 1,496,952명, 진료비 12조 9,091억 원, 1인당 진료비 약 862만 원·법정 본인부담 약 72.6만 원(8.4%, 직접 계산)
+- 2027-01-18 MED-1735 [verified] 성·연령 구간별 건강보험 보장률(국민건강보험공단 2024년도 건강보험환자 진료비 실태조사 통계표) — 전체 6~18세 52.4%가 가장 낮고 85세 이상 76.5%가 가장 높음, 외래 6~18세 44.4%(비급여 31.5%), 45~64세 여성 입원 비급여 27.4%
+- 2027-01-18 MED-1736 [verified] 뇌출혈(뇌내출혈·지주막하출혈 등) 환자수·요양급여비용 5년 추이(건강보험심사평가원 보건의료빅데이터개방시스템 '질병 소분류(3단 상병) 통계', 심사년도 2021~2025) — 2025년 I61 59,661명, 7,669억 원, 1인당 약 1285만 원
+- 2027-01-18 MED-1737 [verified] 협심증 환자수·요양급여비용 5년 추이(건강보험심사평가원 보건의료빅데이터개방시스템 '질병 소분류(3단 상병) 통계', 심사년도 2021~2025) — 2025년 I20 704,202명, 6,596억 원, 1인당 약 94만 원
+- 2027-01-18 MED-1738 [verified] 심부전 환자수·요양급여비용 5년 추이(건강보험심사평가원 보건의료빅데이터개방시스템 '질병 소분류(3단 상병) 통계', 심사년도 2021~2025) — 2025년 I50 191,665명, 3,077억 원, 1인당 약 161만 원
+- 2027-01-18 MED-1739 [verified] 파킨슨병 환자수·요양급여비용 5년 추이(건강보험심사평가원 보건의료빅데이터개방시스템 '질병 소분류(3단 상병) 통계', 심사년도 2021~2025) — 2025년 G20 131,409명, 4,523억 원, 1인당 약 344만 원
+- 2027-01-18 MED-1740 [verified] 우울증(우울에피소드·재발성 우울장애) 환자수·요양급여비용 5년 추이(건강보험심사평가원 보건의료빅데이터개방시스템 '질병 소분류(3단 상병) 통계', 심사년도 2021~2025) — 2025년 F32 1,068,768명, 6,583억 원, 1인당 약 62만 원
+- 2027-01-18 MED-1741 [verified] 골다공증(병적 골절 없는 골다공증, M81) 환자수·요양급여비용 5년 추이(건강보험심사평가원 보건의료빅데이터개방시스템 '질병 소분류(3단 상병) 통계', 심사년도 2021~2025) — 2025년 M81 1,312,865명, 2,490억 원, 1인당 약 19만 원
+- 2027-01-18 MED-1742 [verified] 방광암 환자수·요양급여비용 5년 추이(건강보험심사평가원 보건의료빅데이터개방시스템 '질병 소분류(3단 상병) 통계', 심사년도 2021~2025) — 2025년 C67 49,223명, 2,353억 원, 1인당 약 478만 원
+- 2027-01-18 MED-1743 [verified] 신장암 환자수·요양급여비용 5년 추이(건강보험심사평가원 보건의료빅데이터개방시스템 '질병 소분류(3단 상병) 통계', 심사년도 2021~2025) — 2025년 C64 48,145명, 1,710억 원, 1인당 약 355만 원
+- 2027-01-18 MED-1744 [verified] 자궁경부암 환자수·요양급여비용 5년 추이(건강보험심사평가원 보건의료빅데이터개방시스템 '질병 소분류(3단 상병) 통계', 심사년도 2021~2025) — 2025년 C53 24,777명, 1,163억 원, 1인당 약 469만 원
+- 2027-01-18 MED-1745 [verified] 만성콩팥병(만성 신장병, N18) 환자수·요양급여비용 5년 추이(건강보험심사평가원 보건의료빅데이터개방시스템 '질병 소분류(3단 상병) 통계', 심사년도 2021~2025) — 2025년 N18 364,938명, 28,117억 원, 1인당 약 770만 원
+- 2027-01-18 MED-1749 [verified] 비급여관리정책협의체 2026년 제1차 회의(보건복지부 보도참고자료, 2026-03-05) — 2025-12 관리급여 선정 때 보류한 2개 항목 방향 정리: 언어치료는 급여화 방안 등을 포함해 추가 검토, 체외충격파치료는 의료계(의협) 자율시정 계획을 우선 진행하고 모니터링 결과에 따라 관리급여 지정 여부 검토, 관리급여 3개 항목(도수·신경성형술·방사선온열)은 가격·급여기준 절차 진행
+- 2027-01-18 MED-1750 [verified] 실손보험 개혁 최종안(금융위원회 보도자료, 2025-04-01) — 급여: 입원 자기부담 20%, 외래는 건보 본인부담률 연동(최저 20%, 최소공제 1만/2만 원), 임신·출산 급여 신규 보장 / 비급여: 중증(산정특례 질환, 특약1)은 현행 유지+상급종합·종합병원 입원 연간 자기부담 한도 500만 원 신설, 비중증(특약2)은 연간 한도 1천만 원·통원 일당 20만 원·입원 회당 300만 원, 자기부담 입원 50%·외래 Max(50%, 5만 원), 도수·체외충격파·증식 등 근골격 치료와 비급여 주사제 보험금 미지급 / 실손보험료 인상률 2022 14.2%·2023 8.9%·2024 1.5%·2025 7.5%
+- 2027-01-18 MED-1751 [verified] 실손보험 개혁방안 주요 Q&A(금융위원회 정책문답, 2025-04-01) — 비중증 특약2에서 도수치료 등 근골격 치료·비급여 주사제를 뺀 이유: 2023년 실손 비급여 보험금 8.2조 원 중 근골격 2.3조·주사제 2.3조 원(56%), 증가율 11.2%·25.5%, 보험금 받은 계약 비율 8.3%·11.6% / 관리급여 전환 시 신규 실손 자기부담은 입원 20%·외래 95%(건보 본인부담 95%인 경우), 기존 세대별 부담 예시 / 2025년 필요 인상률 17.6% 대비 실제 7.5%, 실손 보험손익 2024년 약 -1.6조 원
+- 2027-01-18 MED-1752 [verified] 실손보험 청구 전산화 2단계(의원·약국) 확대 시행(금융위원회 보도자료, 2025-10-23) — 2025-10-25부터 의원·약국 9.7만 곳으로 넓혀 모든 요양기관(10.5만 곳) 대상, 2025-10-21 기준 104,541곳 중 10,920곳(10.4%) 연계(1단계 병원·보건소 54.8%, 2단계 의원·약국 6.9%), 실손24 앱·홈페이지로 계산서·영수증·세부산정내역서·처방전 전자 전송, 제3자·자녀 청구, 미참여 기관 '참여 요청하기'
+- 2027-01-18 MED-1753 [verified] 실손24 청구 전산화 2단계 시행 6개월 점검(금융위원회 보도자료, 2026-04-15) — 2026-04-01 기준 104,925곳 중 29,849곳(28.4%) 연계(1단계 56.1%, 2단계 의원·약국 26.2%), 실손24 청구 국민 140만 명·180만 건(전체 실손 계약 3,915만 건 대비 낮음), 저조 원인은 대형 EMR 업체 참여 거부 등, 개선책: 보험개발원 기술 지원·EMR 업체 없이 연계 신청·인센티브, 다른 보험 가입내역 조회·보험사 앱 연계
+- 2027-01-18 MED-1754 [verified] 금융분쟁조정위원회 조정결정 제2016-31호 — 무릎 동요관절 장해는 장해분류표 판정기준대로 정상 측과 장해 측을 비교해 판정해야 하며, 비교 결과 5mm 이상 동요로 보기 어려운 전방십자인대 재건술 후 무릎은 일반후유장해 아님(기각)
+- 2027-01-18 MED-1755 [verified] 금융분쟁조정위원회 조정결정 제2016-23호 — 가입 8년 10개월 전 유방암 수술과 완치 후 예방 목적 놀바덱스(타목시펜) 투약을 알리지 않았더라도, 정황상 사기 의사를 단정할 수 없어 상조보험의 '사기에 의한 계약' 조항으로 지급 거절할 수 없음(인용)
+- 2027-01-18 MED-1756 [verified] 금융분쟁조정위원회 조정결정 제2016-26호 — 과거 자궁근종 수술 병력 때문에 불가피하게 한 제왕절개는 실손 약관의 '임신·출산(제왕절개 포함)·산후기(O00~O99)' 면책으로 입원의료비는 기각, 그러나 질병입원일당 특약의 '질병을 원인으로 하지 않는 제왕절개' 면책에는 해당하지 않아 입원일당 지급(일부 인용)
+- 2027-01-18 MED-1757 [verified] 금융분쟁조정위원회 조정결정 제2016-16호 — 코골이·수면무호흡 수술 후 퇴원하며 착용한 하악전방유도장치는 퇴원 후 일상 사용 목적이라 '입원제비용'이 아니고, 탈부착이 가능한 '보조기'여서 실손 입원의료비 대상 아님(기각)
+- 2027-01-18 MED-1758 [verified] 금융분쟁조정위원회 조정결정 제2016-5호 — 무지외반증 교정 골절술 때 넣은 내고정물을 빼는 제거술은 처음부터 제거를 전제로 한 일련의 치료 과정이어서 '무지외반증 치료를 직접 목적으로 하는 수술'로 보아 여성만성질병·16대질병 수술비 지급(인용)
+- 2027-01-18 MED-1759 [verified] 금융분쟁조정위원회 조정결정 제2016-6호 — 발목 골절·아킬레스건 손상 시 다리를 고정하는 리바운드 에어워커는 탈부착·각도 조정이 되는 '보조기'로 실손 입원의료비 보상 제외(기각)
+- 2027-01-18 MED-1760 [verified] 금융분쟁조정위원회 조정결정 제2016-7호 — 자동차상해 약관이 노동능력상실률을 맥브라이드식으로 정했어도 그 표에 없는 외모 추상장애(안와골절 후 안구함몰)는 국가배상법 시행령 신체장해등급표 등으로 판정할 수 있어, 추상장애로 인한 상실수익액 보험금 지급(인용)
+- 2027-01-18 MED-1761 [verified] 금융분쟁조정위원회 조정결정 제2015-16호 — 목을 맨 피보험자를 가족이 줄을 끊어 구조하다 떨어져 머리를 부딪쳐 뇌부종으로 사망했다면, 사망의 직접 원인은 구조 중 추락이고 자살 시도와의 인과관계는 단절되어 재해사망보험금과 이미 지급한 일반사망보험금의 차액 지급(인용)
+- 2027-01-18 MED-1762 [verified] 금융분쟁조정위원회 조정결정 제2015-17호 — 아파트 10층 베란다에서 추락 사망했고 빨래건조대·젖은 빨래가 있어 실족 가능성이 있으면 상해사고로 일단 추정되고, 유서·자살 동기 등 명백한 정황을 보험사가 입증하지 못하면 자살 면책 불가로 상해사망보험금 8,000만 원 지급(인용)
+- 2027-01-18 MED-1763 [verified] 금융분쟁조정위원회 조정결정 제2018-15호 — 항암화학요법을 마치고 잔존·전이·재발 소견이 없는 상태에서 면역력 회복 목적으로 고주파 온열암치료를 받으며 한 약 4개월 반 입원은 후유증·합병증 치료를 위한 입원일 뿐 '암의 치료를 직접 목적으로 한 입원'이 아니어서 암입원보험금 청구 기각
+- 2027-01-18 MED-1764 [verified] 금융분쟁조정위원회 조정결정 제2010-101호 — 뇌출혈·후유증으로 192일 입원 중 주말 등 22회 39박 62일 외출·외박을 했다면 '계속 입원'과 '의사 관리하 치료 전념'의 입원 정의를 충족하지 않아 장기입원 건강생활비(31·121·181일) 지급 거절은 부당하지 않음(기각)
+- 2027-01-18 MED-1765 [verified] 금융분쟁조정위원회 조정결정 제2009-90호 — 백혈병 조혈모세포이식 후 골수 내 백혈병은 완치되었고 이식편대숙주병·거대세포바이러스 감염 등 합병증 치료를 위해 한 입원은 '암의 치료를 직접 목적으로 한 입원'이 아니어서 암입원급여금 청구 기각
+- 2027-01-18 MED-1766 [verified] 부산지방법원 2003. 8. 28. 선고 2002나16405 판결 — 암보험의 '입원'은 통원이 불가능한 경우로 한정되지는 않지만 암의 치료를 직접 목적으로 하는 입원이어야 하므로, 항암제(UFT) 복용 기간은 인정하고 면역력 강화 대체요법인 '헬릭스' 주사만 맞은 입원 기간은 불인정(일부 인용)
+- 2027-01-18 MED-1767 [verified] 광주고등법원 2010. 3. 10. 선고 2009나6539(본소), 6546(반소) 판결 — 유방암 폐전이 환자가 16일간 입원해 헬릭소 주사·물리치료·한방 침·뜸 치료를 받았으나 그것이 암 치료에 반드시 필요한 치료라는 증거가 없어 암입원급여금 지급 대상인 '입원'이 아님(이 판결의 폐색전술 부분은 대법원이 파기)
+- 2027-01-18 MED-1768 [verified] 서울서부지방법원 2025. 4. 11. 선고 2024나44829 판결 — 실손 입원의료비를 받으려면 의사의 입원 필요 인정에 더해 자택 치료가 곤란해야 하고 6시간 이상 체류해도 치료 실질이 입원이어야 하는데, 10~20분 수술인 백내장 수술 후 하루 머물며 통상 처치만 받은 경우는 입원 필요성 불인정(항소기각)
+- 2027-01-18 MED-1769 [verified] 금감원 보도참고자료 '금융꿀팁 200선 (70) 암보험 가입자가 꼭 알아야 할 필수정보: 암진단비, 암입원비'(2017-11) — 진단확정은 병리 전문의·조직검사 기준, 진단 시점은 조직검사 결과보고일, 가입 1~2년 내 50% 감액 등, 입원했다고 무조건 암입원비가 나오지 않고 면역 대체요법(압노바·헬릭소)·고주파온열·타목시펜·후유증 치료 입원은 불인정 사례
+- 2027-01-18 MED-1770 [verified] 금감원 보도자료 '금융감독원·남양주북부경찰서·건강보험공단, 숙박형 요양병원의 조직적 보험사기 적발'(2024-11) — 일상생활이 가능한 환자를 특별한 치료 없이 장기 입원시켜 피부미용 시술을 하고 통증치료 등 허위 진료기록으로 실손보험금 60억 원·건보 요양급여 12억 원 편취 혐의, 의사·상담실장·환자 등 141명 검거
+- 2027-01-18 MED-1771 [verified] 금융분쟁조정위원회 조정결정 제2021-14호 — 비닐하우스 주변 예초는 오이 재배와 직접 관련된 '농업작업'이고, 보험기간 중 재해로 장해가 생겼다면 장해 진단확정이 보험기간 종료 약 2년 뒤여도 재해장해·간병·재활급여금 지급(인용, 장해지급률 50%)
+- 2027-01-18 MED-1772 [verified] 금융분쟁조정위원회 조정결정 제2016-25호 — 약관이 '장애인복지법 시행령에서 정한 언어장애인이 된 경우' 위로금을 준다고만 했다면 언어장애인 '등록'까지 요구할 수 없고, 자폐성장애 1급으로 등록된 아이도 의학적으로 언어장애 판정이 가능하면 지급(인용)
+- 2027-01-18 MED-1773 [verified] 금융분쟁조정위원회 조정결정 제2010-104호 — 하나의 사고로 상완신경총이 손상되어 어깨관절(20%)과 손가락관절(30%) 장해가 생겼다면, 팔과 손가락은 별개 신체부위이고 whole arm type 신경 손상은 파생장해로 보지 않아 지급률을 합산한 50% 인정(인용)
+- 2027-01-18 MED-1774 [verified] 금융분쟁조정위원회 조정결정 제2008-24호 — 경추골절(척추 부위)과 척수 좌상에 의한 사지마비(신경계 부위)는 동일 신체부위가 아니고 하나가 다른 것에서 파생하는 관계도 아니어서, 두 장해 지급률을 합산해 재해장해급여금 등을 추가 지급(인용)
+- 2027-01-18 MED-1775 [verified] 금융분쟁조정위원회 조정결정 제2010-7호 — 2004년 경도 추간판탈출증(6급 14호) 장해치료비를 받은 뒤 2009년 교통사고로 같은 부위 후유장해 진단을 받았어도 장해등급이 그대로 6급 14호면 약관의 '가중된 장해'가 아니어서 휴일 교통재해 장해치료비 차액 청구 기각
+- 2027-01-18 MED-1776 [verified] 금융분쟁조정위원회 조정결정 제2011-53호 — 두통으로 찍은 MRI에서 6년 전과 변화 없는 '경도의 다발성 소혈관 허혈병변'만 있고 신경학적 결손이 없는 무증상 뇌경색은 약관상 뇌졸중(뇌경색증 I63) 진단확정으로 볼 수 없어 진단급여금 청구 기각
+- 2027-01-18 MED-1777 [verified] 금융분쟁조정위원회 조정결정 제2009-30호 — 가입 전 직장 건강검진 심전도에서 'QS 소견', '구 전벽 심근경색 의증, 필요시 정밀검사' 결과를 받고도 5년 이내 심혈관질환 질문에 '해당 없음'으로 답했다면 고지의무 위반이고 이후 심근경색과 인과관계도 있어 해지·부지급 정당(기각)
+- 2027-01-18 MED-1778 [verified] 금융분쟁조정위원회 조정결정 제2018-9호 — '보험기간 중 진단확정된 질병으로 장애가 발생하고 1·2급 장애인이 되었을 때' 지급 특약은 진단과 장애 발생이 보험기간 중이면 1급 판정이 계약 해지 후여도 지급하고, 다의적이면 계약자에게 유리하게 해석(당뇨병성 망막병증 시각장애, 인용)
+- 2027-01-18 MED-1779 [verified] 서울지방법원 2003. 6. 25. 선고 2002나52953 판결 — 백혈병 치료 중 항암제 투여를 위해 경정맥·쇄골하정맥 등에 도관을 넣는 '중심정맥관삽입술'은 항암제 투여 수단이지 암 치료를 '직접 목적'으로 하는 수술이 아니어서 암수술급부금 300만 원 청구 기각(1심 취소)
+- 2027-01-18 MED-1780 [verified] 손해보험협회 실손의료보험 보험료 인상률 및 손해율 공시(표준화실손) — 2026년 보험료 인상률(전체 합계) 대형 손보 21.0~23.6%, 생보 13.2~19.7%, 2025년 손해율 현대해상 124.1%·농협손보 124.3%
+- 2027-01-18 MED-1781 [verified] 손해보험협회 노후실손의료보험 보험료 인상률 및 손해율 공시 — 2026년 기본형 합계 인상률 메리츠 15.8%·삼성화재 18.5%·삼성생명 18.8%·한화생명 20.6%, 2025년 손해율 대체로 65~94%
+- 2027-01-18 MED-1782 [verified] 손해보험협회 유병력자실손의료보험 보험료 인상률 및 손해율 공시 — 2026년 기본형 합계 인상률 손보 11~19%(삼성화재 19.1%), 2024년엔 다수가 인하, 손해율 2023 → 2025년 상승
+- 2027-01-18 MED-1783 [verified] '26.6월말 기준 보험회사 지급여력비율(K-ICS) 현황(금융감독원 보도자료, 2026-09-16 게시) — 경과조치 후 215.2%(생보 206.8%, 손보 230.9%), 경과조치 전 203.6%
+- 2027-01-18 MED-1784 [verified] 2025년 우리나라 신대체요법 현황보고서(대한신장학회 등록위원회, 2026-09-14 게시) — 2024년 말 말기콩팥병 유병 126,944명(혈액투석 99,703명 78.5%·신장이식 19,406명 15.3%·복막투석 7,835명 6.2%), 2023년 신규 13,773명, 원인 당뇨병 50.6%(2025년)
+- 2027-01-18 MED-1785 [verified] 말기콩팥병 팩트시트 2024(대한신장학회 등록위원회, 2024-03-11 발행) — KORDS 등록자료 기준 2022년 유병 134,826명(2010년 58,860명의 2.3배), 신규 18,598명, 원인 당뇨병 48%, 환자 평균 65.9세·65세 이상 56.6%, 신규 중 혈액투석 84%
+- 2027-01-18 MED-1786 [verified] 연령별 1인당 건강보험 진료비(2024 건강보험통계연보 '연령별 성별 진료현황(총계)', 2024년 진료분) — 전체 1인당 약 239만 원, 60~64세 298만 원, 70~74세 497만 원, 85세 이상 738만 원(진료실인원 기준, 직접 계산)
+- 2027-01-18 MED-1792 [verified] 신의료기술의 안전성·유효성 평가결과 고시(보건복지부 고시 제2026-209호, 2026-10-08) 중 실손 분쟁 잦은 시술 — 고강도초음파집속술(하이푸, 9호): 초음파유도는 간암, MR유도는 자궁근종에만 사용 인정·유방암·췌장암·신장암·직장암 등은 근거 없음 / 267호 초음파유도하 하이푸[자궁근종·자궁선근증] 안전·유효 / 643호 MR유도 하이푸[뇌] 운동장애 / 652호 국소 재발 갑상선암 수술 고위험군 고주파절제술 / 983호 극초단파 자궁근종용해술(임신 희망 환자 주의)
+- 2027-01-18 MED-1793 [verified] 금융분쟁조정위원회 조정결정 제2011-46호 — 혈구탐식성 림프조직구증(D76.1)은 항암치료를 받았어도 약관의 '다발성 소아암 분류표'(C70~C96 등 열거)에 없고 제6차 KCD 개정에서도 악성으로 바뀌지 않아 다발성 소아암 진단급여금(7,000만 원) 대상 아님(기각, 기지급 일반암 2,000만 원 외 추가 없음)
+- 2027-01-18 MED-1794 [verified] 금융분쟁조정위원회 조정결정 제2011-35호 — 진단 당시 D76.0이던 랑게르한스세포 조직구증이 제6차 KCD(2011-01 시행)에서 C96(악성신생물)으로 바뀌었고 약관이 '제5차 개정 이후 추가 해당 질병 포함' 조항의 적용 시점을 정하지 않았다면, 작성자 불이익 원칙상 개정 전 진단에도 다발성 소아암 진단급여금(경계성종양 400만 원 공제) 지급(인용)
+- 2027-01-18 MED-1795 [verified] 금융분쟁조정위원회 조정결정 제2011-39호 — 약관이 암 진단방법을 '조직 또는 혈액검사의 현미경 소견'으로만 정하고 미세침흡인세포검사를 명시하지 않았다면, 갑상선암 진단 시점은 미세침 '의증' 진단일이 아니라 수술 후 조직검사 진단일이어서 계약 10년 경과 후 진단으로 150% 지급(1,000만 원 추가, 인용)
+- 2027-01-18 MED-1796 [verified] 금융분쟁조정위원회 조정결정 제2010-55호 — 약관이 미세침흡인검사(FNAB)를 조직·혈액검사와 함께 암 진단방법으로 명시했다면, 계약 5년이 되기 전 FNAB 결과보고일에 유두상 갑상선암 진단확정이 있어 보험가입금액 50% 지급은 정당(기각)
+- 2027-01-18 MED-1797 [verified] 금융분쟁조정위원회 조정결정 제2010-110호 — 미세침흡인검사에서 갑상선 유두암 소견이 나와 갑상선·림프절 절제술을 받았으나 수술 후 조직검사에서 갑상샘 양성신생물(D34)·다결절성 갑상샘종으로 최종 진단되었다면 암 관련 보험금(4,220만 원) 지급 대상 아님(기각)
+- 2027-01-18 MED-1798 [verified] 금융분쟁조정위원회 조정결정 제2011-26호 — 수술 정의 조항(절단·적제, 천자 제외) 없이 '암의 치료를 직접 목적으로 수술'만 정한 1993년 약관에서는 급성 림프모구성 백혈병 치료를 위한 중심정맥관 삽입술(2회)·요추천자 항암제 주입술(3회)도 암수술급여금 지급(1,200만 원, 인용)
+- 2027-01-18 MED-1799 [verified] 금융분쟁조정위원회 조정결정 제2011-17호 — 해외에서 T세포 림프종 치료 중 어린이보험에 가입하고 2년 뒤 종신보험에도 가입한 피보험자가 급성골수성백혈병으로 사망한 경우, 해지권 제척기간·어린이보험 취소권 행사기간(5년)은 지나 주계약 사망·입원급여금은 지급하되, 암보장특약은 책임개시일 전 암 진단으로 무효, 종신보험은 '뚜렷한 사기 의사'로 취소(일부 인용)
+- 2027-01-18 MED-1800 [verified] 금융분쟁조정위원회 조정결정 제2009-32호 — 가입 약 4년 6개월 전 입천장 선양낭성암종 치료 후 5년 넘게 치료 없이 지내다 가입 후 뇌·뇌막 속발성 악성신생물(C79.3)로 재발한 경우, 암보장개시일 전 진단 무효 조항이나 상법 제644조로 계약 무효를 주장할 수 없어 암진단보험금 4,000만 원 지급(인용)
+- 2027-01-18 MED-1801 [verified] 금융분쟁조정위원회 조정결정 제2013-26호 — 전화(TM) 가입 시 '5년 이내 암 치료' 여부만 묻고 '진단' 여부는 묻지 않았고 유방암 진단도 영상의학 소견(유방촬영·초음파)일 뿐 병리 진단확정이 아니었다면, 치료받지 않은 유방암 진단 미고지를 약관상 '뚜렷한 사기 의사'로 볼 수 없어 사망보험금 전액 지급(인용)
+- 2027-01-18 MED-1802 [verified] 금융분쟁조정위원회 조정결정 제2010-19호 — 재발·폐전이 자궁경부암 방사선 치료 후 생긴 신장주위 농양·괴사 근막염·수신증은 치료하지 않으면 며칠 안에 사망할 수 있는 상태였으므로, 그 합병증 수술(요관부목 교체, 괴사조직 제거·피부이식, 신배액관 삽관 등)도 '암의 치료를 직접 목적으로 한 수술'로 보아 암수술급여금 지급(인용)
+- 2027-01-18 MED-1803 [verified] 금융분쟁조정위원회 조정결정 제2009-99호 — 유방암 부분절제술 후 절단면에서 종양세포가 발견되어 12일 뒤 받은 추가 절제술도 수술분류표의 '관혈적 악성신생물 근치수술(5종)'에 해당하고, 5종은 60일 1회 한도 같은 횟수 제한이 없어 수술자금 다시 지급(인용)
+- 2027-01-18 MED-1804 [verified] 금융분쟁조정위원회 조정결정 제2010-91호 — 보험기간 중 유방암(여성특정암) 진단을 받고 만기 뒤 받은 입원·유방절제술도 진단·입원·수술이 하나의 보험사고(일련의 사고)여서 암수술비·암입원비 지급(인용)
+- 2027-01-18 MED-1805 [verified] 금융분쟁조정위원회 조정결정 제2009-106호 — 수술을 '절단·적제, 흡인·천자 제외'로 정의한 약관에서도 간경변 합병증인 식도정맥류 출혈에 시행한 내시경 경화요법·결찰술은 생명을 위협하는 합병증 치료여서 '성인 11대 질환' 수술급여금 지급(인용)
+- 2027-01-18 MED-1806 [verified] 금융분쟁조정위원회 조정결정 제2012-3호 — 수술분류표 방식 약관에서 경막외신경감압(성형)술은 특수 카테터로 약물을 주입하는 비관혈 시술이어서 '신경관혈수술'(2종)이 아니라 'Fiberscope 또는 혈관 Basket Catheter에 의한 장기수술'(1종)로 본 처리가 정당(기각)
+- 2027-01-18 MED-1807 [verified] 금융분쟁조정위원회 조정결정 제2005-57호 — 수술을 '절단·적제 등 조작, 흡인·천자 등 제외'로 정의한 약관에서 백혈병 항암제 투여를 위한 중심정맥천자(도관 삽입·유지)는 천자 등의 조치여서 수술급여금 지급 대상 아님(기각)
+- 2027-01-18 MED-1808 [verified] 금융분쟁조정위원회 조정결정 제2011-55호 — 전신마취 아래 기구로 함몰된 코뼈를 들어 올려 맞춘 비관혈적 정복술은 약관의 '의료기구로 생체에 절단·절제 등 조작'에 해당하고, 2007년 금감원 약관 개선 권고 취지에도 맞아 골절수술비 지급(인용)
+- 2027-01-18 MED-1809 [verified] 금융분쟁조정위원회 조정결정 제2011-33호 — 수술분류표의 '체외충격파쇄석술(ESWL, 2종)'은 결석 파쇄 수술이고, 어깨 석회성 힘줄염에 외래에서 시행하는 체외충격파치료(ESWT)는 염증 반응을 유도하는 보존적 치료여서 수술급여금 대상 아님(기각)
+- 2027-01-18 MED-1810 [verified] 금융분쟁조정위원회 조정결정 제2009-31호 — 수술분류표의 '충격파에 의한 체내결석 파쇄술(2종)'의 결석을 비뇨기계로 한정할 근거가 없고, 견관절 석회성 건염도 의사들이 결석과 혼용하며 분쇄 치료한다는 점에서 체외충격술에 수술급여금 지급(인용)
+- 2027-01-18 MED-1811 [verified] 금융분쟁조정위원회 조정결정 제2010-9호 — '충격파에 의한 체내결석파쇄술(2종, 시술 개시일부터 60일간 1회 한도)'에서 좌측 요관결석 쇄석술 후 33일 만에 받은 좌측 신장결석 쇄석술은 서로 다른 부위 결석 치료여서 별도 수술급여금 지급(인용)
+- 2027-01-18 MED-1812 [verified] 금융분쟁조정위원회 조정결정 제2011-27호 — 무릎관절증(M17)으로 인공관절 전치환술 후 10개월 만에 부정정렬로 삽입물이 이완되어 받은 재치환술은 진단코드가 T84(인공삽입물 기계적 합병증)라도 무릎관절증 치료를 위한 수술이어서 특정질병 수술자금 지급(인용)
+- 2027-01-18 MED-1813 [verified] 금융분쟁조정위원회 조정결정 제2010-80호 — 수술 정의 기준 없이 '9대 질환의 치료를 직접 목적으로 수술'만 정한 약관에서 혈액투석을 위한 동정맥루조성술은 만성신부전(N18) 치료의 필수 수술이어서 수술급여금 지급(인용)
+- 2027-01-18 MED-1814 [verified] 금융분쟁조정위원회 조정결정 제2010-49호 — '동시에 2종류 이상의 수술을 받은 경우 1회만 지급' 약관에서 양측 무릎 반월상 연골판 파열로 같은 날 받은 관절경하 부분절제술은 서로 다른 부위라도 동시 2종류 수술이어서 1회 지급이 정당(기각)
+- 2027-01-18 MED-1815 [verified] 금융분쟁조정위원회 조정결정 제2007-34호 — 계류유산으로 시행한 자궁소파술은 개인 선택의 인공임신중절술과 목적이 다르고 기구로 생체를 적제하는 수술이어서 수술분류표 '50. 기타의 자궁수술(2종)'에 해당, 2종 수술급여금 지급(인용)
+- 2027-01-18 MED-1816 [verified] 금융분쟁조정위원회 조정결정 제2010-10호 — 수술분류표에서 'Fiberscope에 의한 복부장기수술(1종)'을 시술 개시일부터 60일간 1회 한도로 정했다면, 대장내시경 용종절제술 4일 뒤 받은 내시경적 지혈술은 60일 안이어서 수술급여금 불인정(기각)
+- 2027-01-18 MED-1817 [verified] 금융분쟁조정위원회 조정결정 제2010-8호 — 수술분류표 없이 정의(기구로 생체에 절단·적제 등 조작, 흡인·천자 제외)만 둔 선천이상 특약에서 '기구'에 레이저 장비를 포함하지 않는다고 볼 수 없고, 혈관레이저가 이상 혈관을 태워 제거하는 것은 적제에 준해 화염상 모반(Q82.5) 레이저수술에 수술급여금 지급(인용)
+- 2027-01-18 MED-1818 [verified] 금융분쟁조정위원회 조정결정 제2010-69호 — 개인택시 사업자가 뇌동맥류 파열 뇌출혈로 치료받았는데 병원이 자동차보험 처리를 하고 택시조합 상조회 공제가 치료비를 낸 경우, 상해 면책이 아닌 질병이고 '피보험자가 부담하는 비용'은 실제 지출 주체를 묻지 않는 뜻으로도 해석되어 공제 지급 치료비의 40%를 질병입원의료비로 지급(인용)
+- 2027-01-18 MED-1819 [verified] 금융분쟁조정위원회 조정결정 제2010-51호 — 의사가 질병을 낫게 할 목적으로 한 의료행위면 약관상 '치료'이고, 이명 재훈련 치료는 보건복지부가 인정한 비급여 의료행위이며 치료기기(레브134)도 식약청 허가 의료기기여서 질병통원의료비 지급(인용)
+- 2027-01-18 MED-1820 [verified] 금융감독원 FISIS 생명보험 보험금 현황(일반계정, 23.3월 이후) — 22개 생보사 2025년 보험금 12.62조 원 중 만기 9.63조 원·사망 2.92조 원·재해 735억 원(직접 합산)
+- 2027-01-18 MED-1821 [verified] 금융감독원 FISIS 생명보험 보험계약 유지율(13·25회차) 2015~2025년 회사별 추이 — 대형사 25회차 2019~2023년 60%대 저점 후 2025년 75~77%(삼성 77.24%, 한화 75.11%, 교보 74.97%)
+- 2027-01-18 MED-1822 [verified] 금융감독원 FISIS 손해보험 보험계약 유지율(13·25회차) 2015~2025년 회사별 추이 — 대형 손보 25회차 2025년 72~73%(DB 73.63%, 현대 73.37%, 삼성 72.43%, KB 71.87%), 통신판매 중심사는 50% 안팎
+- 2027-01-18 MED-1823 [verified] 공정·타당한 보험금 산정·지급을 위한 소비자 보호 원칙·절차 마련 — 「손해사정 업무위탁 등에 관한 모범규준」 개정(금융위원회 보도자료, 2023-03-27): 삭감·부지급 실적 평가 금지, 자회사 위탁 50% 이상 시 공시
+- 2027-01-18 MED-1824 [verified] 금융분쟁조정위원회 조정결정 제2010-83호 — 아놀드-키아리 증후군(Q07.0)은 질병입원·의료비 특약의 면책 사유 '선천성 뇌질환'에 해당하지 않음: 약관에 정의가 없으면 KCD상 뇌의 선천기형(Q00~Q04)으로 제한 해석(Q07은 '신경계통의 기타 선천기형'), 같은 회사 2009-4 개정 약관과 2009-9 질병보험 표준약관도 Q00~Q04로 규정, 작성자 불이익 원칙 — 질병입원급여금·입원·통원의료비 지급(인용)
+- 2027-01-18 MED-1825 [verified] 금융분쟁조정위원회 조정결정 제2009-75호 — 가입 약 100일 전 초음파검사에서 갑상선 양성신생물(0.6cm) 진단과 6개월 후 재검 권유를 받고도 알리지 않은 것은 계약전 알릴의무 위반: 청약서의 '정밀검사(심전도, 방사선, 건강진단 등)'는 예시 나열이라 초음파도 포함(2006-13호 결정), 고의·중과실 인정, 인수지침상 인수 거절 대상, 양성신생물과 갑상선암 사이 인과관계 인정 — 해지·보험금 부지급 정당(기각)
+- 2027-01-18 MED-1826 [verified] 금융분쟁조정위원회 조정결정 제2009-7호 — 산재 허리 부상 후 요추 추간판탈출증(수술·재수술, 척추 4급 장해 기지급)과 신경인성 방광(방광 4급 장해)은 '신체의 동일부위' 장해가 아님: 장해분류해설은 척추를 '목뼈 이하 모두 동일 부위'로만 정해 방광을 포함하지 않고, '하나의 장해로 다른 장해가 생기면 동일 부위로 본다'는 조항도 없음 — 두 보험사 모두 방광장해 4급 재해장해보험금 별도 지급(인용)
+- 2027-01-18 MED-1827 [verified] 금융분쟁조정위원회 조정결정 제2009-14호 — 사고 후 양측 전농 진단, 우측 인공와우 이식 후 보조기구 착용 청력 42dB: 인공와우로 회복된 청력은 청력기능 치료가 아니라 보조기구로 보완한 것(의수·의족과 같은 사회통념), 수술을 먼저 받았다고 지급하지 않는 것은 불합리, 장해해설이 시력은 교정시력 기준을 명시하나 청력은 언급이 없어 작성자 불이익 원칙 → 자연상태 청력 기준 '두 귀 청력 완전 영구 상실' 장해 2급(장해치료비 3,500만·생활비 9,000만 원) 지급(인용)
+- 2027-01-18 MED-1828 [verified] 금융분쟁조정위원회 조정결정 제2003-70호(2004-02-17) — 자택에서 숨진 채 발견된 피보험자의 시체검안서에 '직접사인: 뇌졸중으로 추정'만 있어도, 다른 사망 원인을 볼 근거가 없고 추정에 의학적 오류가 없으면 약관상 '임상학적 소견'에 의한 진단확정으로 보아 뇌졸중 진단자금 1,000만 원 지급: '생존시 1회'는 생존 중 발생한 뇌졸중을 사후에 진단한 경우도 포함, 보험금 확인만을 위한 부검 요구는 사회통념상 수긍 어려움, 96-23호 결정 인용(인용)
+- 2027-01-18 MED-1829 [partial] 금융분쟁조정위원회 조정결정 96조정-23(1996-07-25, 노후적립연금보험) — 휴게소에서 어지러움을 호소하며 쓰러져 이송 중 사망, 사체검안서에 직접사인 심폐정지·중간선행사인 '뇌출혈(추정)': 사망직전 정황과 병원 도착 시 동공 완전 팽창 등을 종합한 담당의사 소견은 부검 등 정밀검사가 따로 요구되지 않는 한 반증이 없으면 사실로 인정하고, 약관상 성인병 진단확정 요건인 '임상검사적 소견'에 해당 — 성인병 사망 인정(인용)
+- 2027-01-18 MED-1832 [verified] 금융분쟁조정위원회 조정결정 제2009-53호 — 알코올성 간경화 환자가 패혈증으로 사망해도 과로사관련 특정질병(간의 질환 K70~K77) 사망 아님: 가입 전부터 알코올성 간염으로 통원·투약해 간질환이 보장개시일 이전 발병, 사망진단서상 사인은 패혈증이고 간질환과의 직접 인과관계를 보여줄 객관적 의료자료 없음 — 기타질병사망만 인정(기각)
+- 2027-01-18 MED-1833 [verified] 금융분쟁조정위원회 조정결정 제2008-71호 — 야구공에 맞아 함몰된 광대뼈·위턱뼈·코뼈를 입술 안쪽 절개로 복원한 수술은 성형수술비 특약 지급사유 아님: 특약은 1차(주된) 치료 뒤에도 안면부에 남은 반흔·추상을 없애는 성형수술을 보상하는데 이 수술 자체가 주된 치료였고, 수술 뒤 반흔·추상도 없으며 비용은 일반상해의료비로 이미 전액 보상(기각)
+- 2027-01-18 MED-1834 [verified] 금융분쟁조정위원회 조정결정 제2010-11호 — 다친 집게손가락(좌 제2수지)을 치료하려고 멀쩡한 가운뎃손가락(제3수지)에서 피판을 떼어 이식한 뒤 생긴 제3수지 후유장해는 상해의 직접 결과가 아니라 의료처치로 인한 손해로 면책: 피보험자가 예견·동의한 의료행위는 '우연한' 사고가 아님(기각)
+- 2027-01-18 MED-1835 [verified] 금융분쟁조정위원회 조정결정 제2009-74호 — 약관이 '고지의무 관련 조사'에만 동의 의무를 두었다면, 서류를 갖춘 장해급여금 청구를 인감증명서 제출·병원 동행 같은 조사에 동의하지 않았다는 이유로 거절할 수 없음: 합리적 의심의 반증 없이 조사 동의만 요구한 지급 유예·거절은 부당, 작성자 불이익 — 어깨관절 6급 장해급여금과 지연이자 지급(인용)
+- 2027-01-18 MED-1836 [verified] 금융분쟁조정위원회 조정결정 제2009-76호 — 쇄골 골절 11개월 뒤 받은 금속판 제거술은 골절 치료의 일련 과정이어도 '사고일부터 180일 이내 의료비'를 한도로 한 일반상해의료비와 '180일 한도' 상해임시생활비 특약의 지급 대상 아님: 기간 제한 자체가 부당하다고 보기 어려움(기각)
+- 2027-01-18 MED-1837 [verified] 금융분쟁조정위원회 조정결정 제2010-92호 — 군인보험 등급별 장애특약에서 신우암으로 1급 장애보험금을 받아 1급 특약이 소멸한 뒤 방광암으로 다시 1급 판정을 받아도 2급 장애보험금 대상 아님: 등급별 특약은 그 등급에만 지급하고, 방광암은 신우암의 방광 내 재발(전이)로 보아 별개 보험사고가 아님(기각)
+- 2027-01-18 MED-1838 [verified] 금융분쟁조정위원회 조정결정 제2009-61호 — 혈구탐식성 림프조직구증(D76.1)은 KCD상 악성신생물이 아니지만, 항암·면역억제 치료가 필요하고 예후가 일반 암보다 나쁜 등 임상학적 소견으로 암으로 인정: 약관이 병리학적 진단이 불가능할 때 임상학적 진단을 인정하고 대법원 2002다19940 취지도 같음 — 암진단·암입원보험금 지급(인용)
+- 2027-01-18 MED-1839 [verified] 금융분쟁조정위원회 조정결정 제2008-89호 — 갑상선 양성결절 고주파 열치료술은 수술급여금 대상 아님: 수술 정의가 없는 약관은 평균적 고객 기준으로 '수술을 대신해 완치율이 높고 의학계가 일반적으로 인정하는 첨단 치료기법'까지 포함해 해석하지만, 2007년 12월 복지부 비급여 '처치 및 수술료' 고시만으로 그에 해당한다고 볼 수 없고, 제출 논문도 장기 효율·안전성 검증이 필요하다고 결론(기각)
+- 2027-01-18 MED-1840 [verified] 금융분쟁조정위원회 조정결정 제2007-22호 — 갑상선 결절 고주파열치료는 수술 정의가 없는 약관에서도 수술급여금 대상 아님: 몸을 째거나 도려내 병을 고치는 일반적 의미의 수술이 아니라 바늘 끝 열로 종양 크기를 줄이는 중간적 치료로 의료적 처치에 가깝고, 당시 국내 일부 병원만 시행하는 초기 단계여서 첨단 치료기법으로도 보기 어려움 — 보험사가 1회분만 지급한 처리 부당하지 않음(기각)
+- 2027-01-18 MED-1841 [verified] 금융분쟁조정위원회 조정결정 제2007-10호 — 갑상선 결절 에탄올주입술은 약관상 수술 아님: 병소를 주사기로 찔러 내용물을 흡인하고 에탄올을 넣었다가 다시 빼는 치료로, 약관이 수술에서 뺀 '흡인·천자 등의 조치'에 해당; 신청인이 든 '첨단 치료기법' 조항은 다른 상품 특약이라 적용 불가(기각)
+- 2027-01-18 MED-1842 [verified] 금융분쟁조정위원회 조정결정 제2006-66호 — 당뇨병성 유리체출혈 수술 때 넣은 실리콘오일을 6개월 뒤 빼는 실리콘오일제거술도 당뇨병(E11.3) 치료를 직접 목적으로 한 수술: 삽입술과 이어지는 일련의 치료 과정이고 빼지 않으면 백내장·각막증 합병증이 생겨 일정 기간 안에 제거해야 함 — '현대인의 12대 질병' 수술비 추가 지급(인용)
+- 2027-01-18 MED-1843 [verified] 금융분쟁조정위원회 조정결정 제2008-8호 — 딸에게 간을 이식해 주려고 받은 간좌엽 절제술(생체 간 기증)은 상해·질병 담보 모두 보상 대상 아님: 기증자가 스스로 선택한 수술이어서 '우연성'이 없고, 기증자 자신의 질병을 치료하려는 입원도 아님 — 입원비·수술비·입원제비용 불인정(기각)
+- 2027-01-18 MED-1844 [verified] 금융분쟁조정위원회 조정결정 제2007-79호 — 목(경부)에 남은 다발성 비후성 반흔(합계 약 34cm)은 '두부 및 안면부' 추상만 정한 옛 장해등급분류표상 장해 아님: 장해등급분류표는 한정적으로 해석(대법원 2002다29510), 얼굴 반흔 약 2cm도 안면부 추상 기준(5cm 이상)에 못 미침 — 재해·교통재해 장해급여금 불인정(기각)
+- 2027-01-18 MED-1845 [verified] 금융분쟁조정위원회 조정결정 제2007-25호 — 상완골 골절·요골신경 손상 뒤 복합부위통증증후군(CRPS II)으로 팔을 거의 쓰지 못해도, 손목만 완전강직이고 어깨·팔꿈치는 약간 움직이면 '한 팔의 3대 관절 중 1관절'(4급)이지 2급이 아님: 2급 3호는 '한 팔 및 한 다리'를 모두 못 쓸 때(기각)
+- 2027-01-18 MED-1846 [verified] 금융분쟁조정위원회 조정결정 제2006-65호 — 뇌내출혈 뒤 식물인간 상태로 장기 입원한 피보험자의 계약은 쓰러진 날이 아니라 1급 장해를 확인한 '후유상태 확인서' 발행일(약 3년 8개월 뒤)에 소멸: 그 전까지는 치료기간 — 소멸일 이전 입원분 장기입원급여금과 사망보험금 지급, 이후 입원분은 불지급(일부 인용)
+- 2027-01-18 MED-1847 [verified] 금융분쟁조정위원회 조정결정 제2005-100호 — 쌀 40kg을 옮기다 허리를 삐끗한 뒤 수술받은 분리성 척추전방전위증(L4-5·L5-S1)의 후유장해는 재해로 인한 것이 아님: 이미 있던 질병으로 보이고 건강한 사람이면 그 정도로 생기기 어려운 '경미한 외부요인', 담당의의 '질병 50%·재해 50%' 소견에도 기여도 비율 지급 불인정(기각)
+- 2027-01-18 MED-1848 [verified] 금융분쟁조정위원회 조정결정 제2005-33호 — 약관이 진단방법으로 '미세침흡인검사(fine needle aspiration biopsy)'를 정했다면 책임개시일 전 미세침흡인 세포검사(FNAC)로 받은 갑상선 유두암 진단도 암 확정진단: 의료계는 조직·세포 흡인검사를 엄격히 구분하지 않고 정확도 약 95%로 그 결과만으로 수술하는 것이 통례 — 책임개시일 전 진단으로 계약 무효 처리 정당(기각)
+- 2027-01-18 MED-1849 [verified] 금융분쟁조정위원회 조정결정 제2005-25호 — 동계 훈련 중 쓰러진 고혈압성(자발성) 뇌내출혈은 재해(과도한 저온)로 인한 1급 장해 아님: 외상이 없고 CT상 외상과 무관한 자발성 출혈 소견, 재해분류표는 과로를 재해에서 빼며 영하 7도 안팎 저온이 직접·주요 원인이라는 객관적 자료 없음, 입증책임은 청구권자(대법원 2003다26211) — 재해 관련 보험금 불인정(기각)
+- 2027-01-18 MED-1850 [verified] 금융분쟁조정위원회 조정결정 제2005-1호 — 10년 동안 증상 없던 대동맥 축착(Q25.1)도 질병입원의료비 특약의 면책 '선천성 기형, 변형 및 염색체 이상(Q00~Q99)'에 해당: 위험률 산정 때 선천성 기형을 빼고 그만큼 보험료를 받지 않았으므로 늦게 나타나도 면책, 면책 조항 없는 옛 약관을 받았다는 주장은 입증 없음(기각)
+- 2027-01-18 MED-1851 [verified] 의료법 일부개정(법률 제21111호, 2025-11-11 공포) — 2026-11-12 시행분: 조산사 임무 구체화(산전·산후관리, 보건 교육·상담)와 조산사 면허 응시자격 확대(조산사회 교육과정). 정신병원 한의과 설치(2026-01-01)·무자격 대리수술 교사 처벌 강화(2026-02-12)는 이미 시행
+- 2027-01-18 MED-1852 [verified] 국민건강보험법 일부개정(법률 제21687호, 2026-05-26 공포) — 2026-11-27 시행분: 건강보험료·가산금 부과제척기간 3년(부정한 방법은 6년) 도입, 거짓 직장가입자 신고 사용자 가산금 100분의 40(개정 이유: 현재의 4배 수준), 신고자 포상금. 2027-01-01 시행분: 요양기관별 요양급여비용 차등·공공정책급여(개정 이유 기준)
+- 2027-01-18 MED-1853 [verified] 노인장기요양보험법 일부개정(법률 제21690호, 2026-05-26 공포) — 2026-11-27 시행분: 장기요양기본계획에 중장기 재정 전망·보험료 부과체계 추가와 국회 보고, 장기요양보험료율 비율 소수점 다섯째자리 반올림, 건강보험법 부과제척기간 준용
+- 2027-01-18 MED-1854 [verified] 국민건강보험법 일부개정(법률 제21235호, 2025-12-23 공포, 2026-12-24 시행) — 요양급여내역 확인시스템(제41조의6) 신설: 여러 의료기관의 같은 치료 반복·과다 이용을 진료 단계에서 확인, 심평원 위탁. 시행령 제36675호(2026-09-15 공포)로 위탁 규정(12-24), 보수총액 통보 3월 31일·분할납부 완화(10-01), 외래 연 300회(2027-01-01)
+- 2027-01-18 MED-1857 [verified] 의료법 일부개정(법률 제21776호, 2026-06-09 공포, 2026-12-10 시행) — 병무청 확인신체검사 대상자 진료기록 제출 요구, 의료인·개설자의 전자의무기록 열람 접속기록 별도 보관. 같은 날 시행되는 재난적의료비 지원에 관한 법률 타법개정(의료기기법 제21775호)은 '희소·긴급도입 필요 의료기기'를 '긴급도입 의료기기'로 바꾸는 용어 정비
+- 2027-01-18 MED-1858 [verified] 금융분쟁조정위원회 조정결정 제2008-13호 — 가입 2년 전 단순 종합검진에서 받은 '고콜레스테롤·간 내 석회화·만성 경부염' 소견은 청약서 질문(특정 병명 진단, 진찰 결과 정밀검사 등) 대상이 아니고, 정밀검사 권유도 없어 고의·중과실도 없음 — 알릴의무 위반 해지는 부당, 계약 부활(인용)
+- 2027-01-18 MED-1859 [verified] 금융분쟁조정위원회 조정결정 제2008-27호 — 사랑니 발치 중 의사 실수로 혀 신경(설신경)이 손상된 의료사고는 피보험자가 예측할 수 없는 '우연한 사고'로 상해에 해당하고, 의료처치 면책조항의 단서('회사가 부담하는 상해로 인한 경우에는 보상')에 따라 그 손상을 치료한 의료처치 손해도 보상 — 상해 보험금 지급(인용)
+- 2027-01-18 MED-1860 [verified] 금융분쟁조정위원회 조정결정 제2008-15호 — 뇌종양 수술 후 사지마비에 질병 '장애보상금'을 받았다가, 응급처치 의료과실로 사지마비가 됐다는 판결로 '재해장해자금'을 받았다면 기지급 장애보상금을 뺀 지급은 정당: 같은 사지마비에 질병·재해 보험금을 중복 지급할 사유 없음(기각)
+- 2027-01-18 MED-1861 [verified] 금융분쟁조정위원회 조정결정 제2009-16호 — 가입 전 고혈압으로 두 차례(7일·1일) 투약 처방을 받고 알리지 않았다면 중대한 과실: 확장기 혈압이 모두 90mmHg를 넘어 고혈압 진단이 가능한 수준이었고, 뇌출혈 내원 기록에 '평소 혈압이 높다는 말을 들었다'고 적힘 — 자발성 뇌실질 출혈 후 알릴의무 위반 해지 정당(기각)
+- 2027-01-18 MED-1862 [verified] 금융분쟁조정위원회 조정결정 제2009-80호 — 가입 전 두 차례 직장검진 초음파에서 '갑상선 좌엽 낭성 결절, 내분비내과 진료 또는 추적검사 필요'를 받고 알리지 않았다면 알릴의무 위반: 고지 의무는 아는 사실 자체이고 위험 판단은 보험사 몫, 2년 뒤 갑상선암과 의학적 인과관계 — 해지·부지급 정당(기각)
+- 2027-01-18 MED-1863 [verified] 금융분쟁조정위원회 조정결정 제2008-2호 — 가입 전 유방촬영술에서 '유방결절(양성 추정)'과 유방초음파 권유를 받고, 질초음파 자궁근종 소견까지 알리지 않았다면 적어도 중대한 과실: 외래기록의 '유방초음파 권유' 기재가 '권장하지 않았다'는 사후 소견서보다 우선, 결절이 1년 뒤 유방암으로 진단돼 인과관계 인정 — 해지·부지급 정당(기각)
+- 2027-01-18 MED-1864 [verified] 금융분쟁조정위원회 조정결정 제2005-38호 — 가입 넉 달 전 조직검사로 지방육종(C49.9)을 진단받고 적부심사 때 '지방종'으로 적은 경우: 일반인이 지방종과 지방육종을 구분하기 어렵고 보험사가 확인하지 않은 중과실이 있어 알릴의무 해지·사기 취소는 부당하나, 책임개시일 전 암 확정진단을 알고 가입했으므로 상법 제644조·암특약에 따라 계약 무효(기각)
+- 2027-01-18 MED-1865 [verified] 금융분쟁조정위원회 조정결정 제2009-60호 — 어린이 의료보장보험에서 보험기간 중 재해로 5급 장해가 된 피보험자의 '특수교육자금'(장해 2차년도부터 매년 생존 시 200만 원)은 보험기간 만료일(20세)까지만 지급: 약관에 지급기한이 없어도 보험기간은 보장받는 기간이고, 청약 녹취에서 '만 스무 살까지 보장'을 두 번 설명 — 작성자 불이익 원칙 적용 대상 아님(기각)
+- 2027-01-18 MED-1866 [verified] 금융분쟁조정위원회 조정결정 제2009-15호 — 모텔 욕실에서 쓰러진 채 숨진 피보험자는 부검 사인이 '불명'이어도 재해사망: 지병 없이 양쪽 폐부종(외부 수분 유입으로 판단), 짓이겨진 비누·후두부 광범위 두피하출혈·틀어진 샤워기 정황상 미끄러져 머리를 부딪혀 의식을 잃고 물이 폐로 들어가 질식사, 뇌실질 손상 없고 심장마비라면 두피하출혈이 생기기 어려워 내인성 급사 가능성 희박 — 재해사망보험금 지급(인용)
+- 2027-01-18 MED-1867 [verified] 금융분쟁조정위원회 조정결정 제2008-31호 — 폐선박 정리작업 중 다른 폐선박을 밀다 바다에 떨어져 익사한 사고는 교통재해분류표의 수상운수사고('선박사고가 없는 수상운수 관련 익수' V92 — 선박에서 추락으로 인한 익수): 폐선박도 물의 부력으로 이동 가능해 선박 기능을 완전히 잃었다고 볼 수 없음 — 특정사고 사망보험금 지급(인용)
+- 2027-01-18 MED-1868 [verified] 금융분쟁조정위원회 조정결정 제2005-73호 — 친구 방에서 잠자다 엎드린 채 숨진 피보험자의 사인 불명 '청장년급사증후군'은 재해사망 아님: 외상·약물·독물 없고, 법의학상 청장년급사증후군은 내인사(內因死), 혈중알코올 0.05% 미만과 구직 스트레스는 우발적 외래 사고가 아님 — 일반재해사망보험금 불인정(기각)
+- 2027-01-18 MED-1869 [verified] 금융분쟁조정위원회 조정결정 제2003-69호 — 교모세포종으로 치료받다 숨지기 약 3개월 전 장애인복지법상 뇌병변 1급 장애 판정을 받았어도 약관상 1급 장해 아님: 약관의 장해는 충분한 치료 뒤 증상이 고정된 영구 훼손이고, 질병이 악화돼 치료가 끝나지 않은 채 사망에 이르는 과정의 상태는 장해로 볼 수 없음(대법원 99다65752로 확정된 광주고법 판결 취지) — 장해연금 불인정(기각)
+- 2027-01-18 MED-1870 [verified] 금융분쟁조정위원회 조정결정 제2003-60호 — 군병원에 124일 입원한 부사관이 군의관 허락을 받아 주말마다 외출·외박한 29일은 약관상 '입원' 아님: 그동안 의사의 관리 아래 치료에 전념했다고 볼 수 없고 육군 입·퇴원 규정은 보험약관 해석의 기준이 아님; 치아우식증 치료로 잇몸을 절개한 것도 수술분류표가 제외하는 '치·치육의 처치' — 입원·수술급여금 추가 불인정(기각)
+- 2027-01-18 MED-1871 [verified] 금융분쟁조정위원회 조정결정 제2003-64호 — 암 책임개시일 전에 진단된 유방암이 약 3년 뒤 뼈로 전이된 '전이성 골암'은 책임개시일 이후 '최초로' 진단확정된 암이 아님: 수술 후에도 핵의학검사 등으로 추적관찰 중이어서 치료가 종결됐다고 보기 어렵고, 골암은 유방암에서 전이된 것 — 암진단급여금 불인정(기각)
+- 2027-01-18 MED-1872 [verified] 금융분쟁조정위원회 조정결정 제2003-43호 — 뇌실질내출혈·해면상혈관종으로 입원했던 병원에 장비가 없어 퇴원 후 다른 병원에서 감마나이프 수술을 받고 당일 퇴원했다면, 입원의료비 담보의 수술비가 아니라 통원의료비 담보의 통원수술비 대상: '입원'의 의미가 분명해 '입원에 준하여'로 해석할 수 없음(기각)
+- 2027-01-18 MED-1873 [verified] 금융분쟁조정위원회 조정결정 제2004-53호 — 바나나 껍질을 밟아 넘어졌다고 주장한 요추 4-5번 추간판탈출증 장해(6급)는 재해로 인한 것이 아님: MRI상 퇴행성 변화·디스크 간격 감소, 첫 진료기록에 '20일 전 아침에 일어나 굽히다 삐끗했다'고 적혀 있고 낙상을 뒷받침할 자료 없음, 질병·체질 요인에 가해진 경미한 외부요인은 재해에서 제외(대법원 93다29396) — 재해장해급여금 불인정(기각)
+- 2027-01-18 MED-1874 [superseded] 금융분쟁조정위원회 조정결정 제2012-14호 — 난소의 '악성 경계형 유두상 장액성 낭선종'은 진단 시점인 제5차 KCD에서 경계성종양으로 바뀌었어도, 약관이 '암'을 제4차 KCD 악성신생물(C56)로 정했으므로 암: '제5차 이후 추가되는 질병은 포함' 조항은 범위 확장만 뜻하고 축소는 예정하지 않음, 작성자 불이익 — 경계성종양 600만 원 외에 5,400만 원 추가 지급(인용)
+- 2027-01-18 MED-1875 [verified] 금융분쟁조정위원회 조정결정 제2003-71호 — 쓰러진 지 약 40분 만에 도착 시 사망(DOA)한 피보험자의 시체검안서 직접사인 '급성심근경색(의증)'도 임상학적 소견에 의한 사망원인 확인으로 인정: 약관이 임상학적 소견만으로도 진단확정을 허용하고 사망 후 확인 조항(사망일=진단확정일)이 있으며, 보험금 확인만을 위한 부검 요구는 부당 — 급성심근경색 치료자금 1,500만 원 지급(인용)
+- 2027-01-18 MED-1876 [verified] 금융분쟁조정위원회 조정결정 제2001-43호 — 개두술 후 조직검사로 진단된 비전형적 뇌수막종(D32.9, 수막의 양성 신생물)은 약관상 암 아님: 담당의가 '뇌 악성신생물' 병명을 '뇌 신생물'로 정정했고, 뇌수막종은 대부분 양성으로 완치 가능하며 방사선 치료도 불필요 — 다른 보험사가 암으로 지급했어도 암보험금 불인정(기각)
+- 2027-01-18 MED-1877 [verified] 금융분쟁조정위원회 조정결정 제2000-54호 — 난소 조직검사로 '원인미상 난소암'을 먼저 진단받았으나 이후 위암이 난소로 전이된 크루켄버그 종양으로 밝혀졌다면 '최초로 진단확정된 암'은 원발암인 위암: 먼저 발견된 부위로 암 종류를 정하는 것은 불합리하고, 난소암 진단은 원발·전이까지 판단한 것이 아님 — 다발성암 특약의 위암 치료비 지급(인용)
+- 2027-01-18 MED-1878 [verified] 금융분쟁조정위원회 조정결정 제2001-26호 — 암 책임개시일 전 혈액검사(LAP 점수) 판독보고서에 '만성골수성백혈병 가능성'만 적혔다면 암 진단확정 아님: 담당의도 혈액검사는 보조검사이고 골수검사가 필요하다고 확인, 책임개시 후 골수검사일에 진단확정 — 암진단 보험금 지급(인용)
+- 2027-01-18 MED-1879 [verified] 금융분쟁조정위원회 조정결정 제2002-15호 — 약관이 암 진단을 '조직(Fixed tissue) 또는 혈액검사'의 현미경 소견으로 정했다면 미세침흡인검사(FNA)는 세포검사여서 진단확정 방법이 아님: 책임개시 하루 전 FNA로 갑상선 유두암이 나왔어도 계약 무효 처리는 부당, 수술 후 조직검사일 기준(인용)
+- 2027-01-18 MED-1880 [verified] 금융분쟁조정위원회 조정결정 제2001-37호 — 가입 5년 안에 대장암 수술과 6개월 항암 투약을 받고도 청약서에 '없다'고 쓴 것은 고의·중과실 알릴의무 위반(모집인은 고지 수령권 없음), 이후 진단된 간암은 CT상 대장암 전이 가능성이 커 인과관계 인정(인과관계 부존재 입증책임은 계약자, 대법원 92다28259) — 해지·특정암 진단자금 부지급 정당(기각)
+- 2027-01-18 MED-1881 [verified] 금융분쟁조정위원회 조정결정 제2016-13호 — 보험료 미납으로 실효된 암보험을 부활한 뒤 1년 안에 난소암 진단을 받아도 '1년 미만 50% 감액'을 부활일부터 다시 적용할 수 없음: 부활은 종전 계약의 효력 회복이고 약관은 부활 시 90일 면책기간만 준용하도록 정했으며, 감액기간 설명도 없었음 — 암진단급여금 전액 지급(인용)
+- 2027-01-18 MED-1882 [verified] 금융분쟁조정위원회 조정결정 제2000-48호 — 직장에서 지갑 분실 혐의자로 추궁을 받은 뒤 생긴 졸중풍(뇌경색) 후유장해 3급은 재해장해 아님: 심한 정신적 충격(추궁)이 있었는지 입증되지 않았고, 있었더라도 일상적 수준을 넘었는지 판단이 어려우며, 뇌경색은 고혈압 등 질병으로 생긴다는 의학적 견해(분조위 97-43) — 재해장해보험금 불인정(기각)
+- 2027-01-18 MED-1883 [verified] 금융분쟁조정위원회 조정결정 제2001-12호 — 등산 중 쓰러져 머리에 찰과상·타박상을 입은 피보험자의 뇌경색 1급 장해는 재해로 인한 것이 아님: 첫 의원 소견 '두부외상 흔적 뚜렷하지 않음, 자발성 뇌경색 추정', 의료자문상 전형적 내경동맥 폐쇄로 뇌경색이 먼저 와서 넘어진 것 — 1급 장해는 인정하되 고혈압 특별인수조건에 따른 일반사망보험금 1,350만 원만 지급(재해장해 불인정)
+- 2027-01-18 MED-1884 [verified] 금융분쟁조정위원회 조정결정 98-45 — 대장암으로 8일 입원 후 수술 대기 중 의사 허락으로 5일 집에 있다가 28일 재입원했다면 '31일 이상 계속 입원'(암요양급여금)에 해당: 퇴원 전후 입원이 의학상 중요한 관계가 있고 퇴원이 치료 계획에 따른 일시 퇴원이면 계속 입원으로 해석, 병원 사정 등으로 인한 불이익을 피보험자에게 지울 수 없음(인용)
+- 2027-01-18 MED-1885 [verified] 금융분쟁조정위원회 조정결정 제2021-8호 — 손 열상의 창상봉합술(변연절제 포함, 심평원 코드 SC022)은 상해수술비 약관상 '수술': 죽거나 오염된 조직을 수술용 가위로 잘라내고 층별로 봉합하는 행위는 '절단·절제 등의 조작'이고 흡인·천자·신경차단과 유사하지 않음, 수술 여부는 형식이 아니라 치료행위의 실질로 판단 — 상해수술비 100만 원 지급(인용)
+- 2027-01-18 MED-1886 [verified] 금융분쟁조정위원회 조정결정 제2006-44호 — 폐암 경추 전이 압박골절에 1회로 할 사이버나이프 수술을 척수 보호를 위해 3회로 나눠 시행했다면 각각 수술로 인정: 동일 병소 분할 수술을 1회로 본다는 제한 규정이 없고, 담당의가 환자 상태상 불가피하게 나눴음 — 암수술자금·수술급여금 2회분 추가 지급(인용)
+- 2027-01-18 MED-1887 [verified] 금융분쟁조정위원회 조정결정 제2002-3호 — 급성 림프구성 백혈병의 조혈모세포 이식 전에 받은 양측 사랑니(제3대구치) 발거술은 암수술급여금 대상 아님: 외과적 수술이긴 하나 구강 염증이 있으면 골수이식이 실패할 수 있어 치주염 치료를 직접 목적으로 하면서 백혈병 치료 효과를 높이려 한 것 — 암 치료 직접 목적 수술 아님(기각)
+- 2027-01-18 MED-1888 [verified] 금융분쟁조정위원회 조정결정 제2001-27호 — 백혈병 치료를 위해 두 차례 시행한 중심정맥관삽입술은 각각 암 치료를 직접 목적으로 한 수술: 마취 상태에서 도관을 삽입해 항암치료를 하는 외과적 치료방법이고, 말초혈관으로 줄 수 없는 항암제 주입·조혈모세포 이식에 필수적(의료자문), 약관에 지급 횟수 1회 제한이 없음 — 1회분 외 추가 지급(인용)
+- 2027-01-18 MED-1889 [verified] 금융분쟁조정위원회 조정결정 제2001-47호 — 1기 위암 수술 후 요양병원 입원 62일은 암 치료를 직접 목적으로 한 입원 아님: 주로 휴식·운동·예배·숯찜질·헬릭소 투약으로 입원이 꼭 필요한 치료가 아니고, 재발·합병증이 없었으며, 위절제 후 복통·식욕부진은 후유증, 요양병원에 암 치료 장비도 없었음 — 암입원급여금 불인정(기각)
+- 2027-01-18 MED-1890 [verified] 금융분쟁조정위원회 조정결정 제2000-6호 — 의장병이 경련성 질환으로 군병원에 162일 입원했다면, 민간병원보다 길다는 이유만으로 60일분만 줄 수 없음: 군의관 기록상 퇴원 때까지 경과를 관찰해 의사 관리 아래 치료 목적 입원이고, 피보험자 귀책 지연 증거가 없으며, 입원특약 보험료는 군인·민간인을 모두 포함해 산출 — 전체 입원기간 입원급여금 지급(인용)
+- 2027-01-18 MED-1891 [verified] 금융분쟁조정위원회 조정결정 98-18 — 췌장암 입원 중 받은 경피적 담즙배액술·위루술·복수배액술은 암 치료를 직접 목적으로 한 수술: 췌장암 합병증인 황달과 소화장애를 덜기 위한 생명 보존 차원의 불가피한 수술이고, 1995년 생보 약관해석 통일기준도 암수술이 불가능해 합병증 수술을 하지 않으면 생명 유지가 불가능한 경우 암수술자금을 지급하도록 함 — 암수술자금 지급(인용)
+- 2027-01-18 MED-1892 [verified] 금융분쟁조정위원회 조정결정 제2018-6호 — 특약 보험기간 중 넘어져 요추 압박골절을 입고 특약 만료 약 2년 5개월 뒤 장해진단(척추 약간의 기형 15%)을 받아도 재해장해급여금 지급: 약관은 '보험기간 중 재해로 장해상태가 되었을 때'를 지급사유로 할 뿐 진단까지 기간 내에 요구하지 않음(대법원 2013다43956), '계약 효력 소멸 시 재해일부터 2년' 조항은 장해 악화 기준 조항이지 진단 기한·면책 조항이 아님 — 150만 원 지급(인용)
+- 2027-01-18 MED-1893 [verified] 금융분쟁조정위원회 조정결정 제2010-6호 — 계단 낙상(일반재해)으로 요추 추간판탈출증 4급 장해치료비를 받은 뒤 휴일 교통사고로 같은 부위에 다시 4급(중도 운동장해) 진단을 받았다면 '동일 부위 가중장해'로 보아 휴일 교통재해 장해치료비와 일반재해 장해치료비의 차액 지급: 수술 방식이 달라진 새 장해이고, 같은 등급이라도 재해 유형별 지급액이 달라 추가 보험금이 존재 — 1,400만 원 지급(인용)
+- 2027-01-18 MED-1894 [verified] 금융분쟁조정위원회 조정결정 제2001-53호 — 넘어져 두개골 골절·뇌출혈 수술 후 중추신경계 4급 장해 보험금을 받은 피보험자에게 뇌출혈 후유증으로 왼팔 마비(3급, 한 팔 완전 영구 사용 불가)가 남았다면 3급 인정: 약관에 '중추신경계 장해로 팔을 못 쓰는 경우 제외' 규정이 없고 단순 팔 기능 상실은 3급인데 뇌 손상으로 인한 경우 4급은 형평에 어긋남, 다만 동일 부위(중추신경계)에서 비롯돼 최상위 3급 하나만 적용 — 4급과 3급 차액 지급(인용)
+- 2027-01-18 MED-1895 [verified] 금융분쟁조정위원회 조정결정 제2002-13호 — 가입 전 교통사고로 경추 추간판탈출증 5급 장해(다른 보험사에서 보상)가 있던 피보험자가 가입 후 요추 추간판탈출증 5급 장해를 입어도 추가 장해보험금 없음: 약관상 척추는 '목뼈 이하 모두 동일 부위'이고 책임개시 전 장해는 이미 지급된 것으로 보아 등급 변화가 없으면 추가분이 없음, 경추 장해 미고지 해지도 정당(기각)
+- 2027-01-18 MED-1896 [verified] 금융분쟁조정위원회 조정결정 제2001-42호 — 미숙아로 태어나 백질연화증 진단을 받은 아기가 보험 가입 당일 '뇌성마비(의증)' 진단을 받았어도 가입 전에 1급 장해상태였다고 볼 수 없음: 의증은 확정이 아니고, 뇌성마비가 곧 1급 장해도 아니며, 질병 장해 시점은 의사가 최종적으로 장해를 인정한 때로 뇌성마비 확정·1급 진단 모두 가입 후 — 장해보험금 지급(인용)
+- 2027-01-18 MED-1897 [verified] 금융분쟁조정위원회 조정결정 제2019-2호 — 보험기간 중 간암 진단 뒤 알릴의무 위반(관절염 등 통원·장기 투약)으로 계약이 해지되고 그 후 사망했다면 질병사망보험금 없음: 특약 지급사유는 '보험기간 중 질병의 직접 결과로 사망'이어서 보험사고는 질병 발생이 아니라 사망이고, 해지 전 사고가 아니므로 상법 제655조 단서(인과관계 없음 시 지급) 적용 안 됨 — 청구 기각
+- 2027-01-18 MED-1898 [verified] 금융분쟁조정위원회 조정결정 제2019-1호 — 보험사가 '간경화 미고지'를 사유로 해지 통지했다가 간경화는 고의·중과실이 없다고 인정한 뒤 '당뇨 미고지'로 해지가 적법하다고 주장할 수 없음: 해지 통지에는 불고지 사실을 구체적으로 적어야 하고(약관 제19조 제4항), 다른 사유로 전용하는 것은 허용되지 않으며(대법원 2004다55377 심리불속행), 당뇨는 안 날부터 1개월 제척기간이 지남 — 간세포암 진단 후 계약 유효 확인(인용)
+- 2027-01-18 MED-1899 [verified] 금융분쟁조정위원회 조정결정 제2012-13호 — 가입 5개월 전 건강검진 자궁경부 세포검사에서 '고등급 편평상피내 병변(HSIL), 빨리 부인과 상담' 소견을 받고 추가 진찰 없이 가입했다면, 청약서 질문(3개월 내 진단·치료, 5년 내 진찰 결과 정밀검사 등) 어디에도 해당하지 않아 알릴의무 위반 아님: 질문표 밖 사항도 중요 사항일 수 있으나 그때는 보험사가 고의·중과실을 입증해야 함 — 해지 취소, 자궁경부암 보험금 지급(인용)
+- 2027-01-18 MED-1900 [verified] 금융분쟁조정위원회 조정결정 제2017-9호 — 상조보험의 '청약서 고지 대상 질병으로 과거 진단·치료를 받았다면 그 질병 관련 보험금을 지급하지 않는다'(5년 무치료 시 보장)는 계약 전 발병 부담보 조항은 무효: 고의·중과실이나 해지 제척기간과 무관하게 지급을 거절할 수 있게 해 상법 고지의무 규정보다 불리(상법 제663조 위반)하고 약관규제법 제6조·제7조에도 위배, 가입 2년 경과 후 사고라 해지도 불가, 조사 미동의도 면책 사유 아님 — 만성폐쇄성폐질환 사망 장례비 등 지급(인용)
+- 2027-01-18 MED-1901 [verified] 금융분쟁조정위원회 조정결정 제2020-9호 — 교통사고 의료비를 자동차보험·공제가 지급한 뒤 피해자 과실(20%)만큼 합의금에서 뺐다면, 그 과실상계분 의료비는 실손 특약에서 90%가 아니라 '국민건강보험 요양급여 절차를 거치지 아니한 경우'로 보아 40%만 보상: 자동차보험 진료는 건강보험 절차를 거치지 않았음 — 90% 청구 중 40% 초과분 기각(일부 기각)
+- 2027-01-18 MED-1902 [verified] 금융분쟁조정위원회 조정결정 제2016-22호 — 병원 용역업체 직원의 어머니가 그 병원의 '파견·용역 직원 진료비 감면' 제도로 위암 치료비를 감면받았어도, 2012년 가입 실손 약관('병원의 직원복리후생제도로 감면받으면 감면 전 의료비 기준')에 따라 감면 전 의료비로 보상: 약관이 피보험자를 병원 소속 직원으로 한정하지 않았고, '근로소득에 포함되는 경우만'으로 좁힌 2016년 개정 표준약관은 이전 계약에 적용 안 됨(대법원 2008다89514) — 426만여 원 추가 지급(인용)
+- 2027-01-18 MED-1903 [verified] 금융분쟁조정위원회 조정결정 제2016-15호 — 의료급여 수급권자는 2007년 실손 약관의 '국민건강보험을 적용받지 못한 경우'(진료비 총액의 40% 보상)에 해당하지 않음: 의료급여는 건강보험과 함께 공보험이고 요양급여 절차를 사실상 따르며, 실손은 공보험 밖에서 실제 부담한 의료비를 보상하는 것이고, 2010-04 표준약관도 같은 취지로 '또는 의료급여법'을 명시 — 공단부담금 포함 총액 40% 청구 기각(기각)
+- 2027-01-18 MED-1904 [verified] 금융분쟁조정위원회 조정결정 98-9 — 방문수금 계약에서 모집인이 계약자 부재로 이웃 주민에게만 '효력상실 예고안내 수령증'을 받았다면 계약자에게 서면 예고가 전달되지 않아 실효 효력 없음: 부활 후 책임개시 전 간암 진단, 3차 실효 뒤 사망했어도 계약 유효 상태 사망 — 3대 성인병 사망보험금 지급(인용)
+- 2027-01-18 MED-1905 [verified] 금융분쟁조정위원회 조정결정 98-27 — 3주간 계속 야간작업 뒤 퇴근해 급성 심장마비로 숨진 피보험자에게 과로사관련 특정질병 사망보험금 지급: 부검이 없고 원인불명 급사에 관행적으로 쓰는 진단명이라는 보험사 주장에도, 업무상 질병(허혈성 심장질환)으로 산재 인정, 검안서 직접사인 급성 심장마비, 자연 악화가 명백히 증명되지 않은 점을 종합(인용)
+- 2027-01-18 MED-1906 [verified] 금융분쟁조정위원회 조정결정 98-14 — 가입 71일째 CT에서 '전이성 세포암 추정' 소견, 97일째 조직검사로 세포암 진단이면 책임개시일(90일 경과) 이후 진단확정: CT 소견은 'Impression(추정·의심)'이지 진단확정(Diagnosis)이 아니고, 임상학적 진단은 병리학적 진단이 불가능할 때만 인정 — 계약 무효 부당, 암 관련 보험금 지급(인용)
+- 2027-01-18 MED-1907 [verified] 금융분쟁조정위원회 조정결정 99-42 — '계약일 또는 성인병 책임개시일 전에 성인병으로 진단확정돼 있으면 계약 무효(알았든 몰랐든 불문)'라는 건강보험 약관 조항은 고혈압 진단에도 기간 제한 없이 적용돼 고지의무 해지·제척기간·인과관계 규정을 형해화하므로 상법 제663조·약관규제법 제6조 위반으로 무효 — 3년 전 고혈압 진단 후 가입, 고혈압성 뇌출혈 보험금 지급(인용)
+- 2027-01-18 MED-1908 [verified] 금융분쟁조정위원회 조정결정 99-60 — 채무·가정 문제가 있던 피보험자가 밀폐된 방에 신나를 뿌려 놓고 소주를 마신 뒤 숨진 채 발견됐어도 자살 면책 아님: 자해 의사가 추정돼도 음주·신나만으로는 자해 실행의 착수(방화 등)로 보기 어렵고, 자살 입증책임은 보험사, 검안서도 '기타 사고사, 과음에 의한 심장마비사' — 종신보험 보험금 지급(인용)
+- 2027-01-18 MED-1909 [verified] 금융분쟁조정위원회 조정결정 제2001-7호 — 뇌종양(암) 진단 뒤 암과 무관한 고지의무 위반(지방간 투약)으로 계약이 해지된 경우 '암 진단 확정일부터 180일 이내 사망·1급 장해에만 지급'하는 약관 단서는 상법 제655조·제663조에 반해 무효: 암 진단·수술·입원·사망은 일련의 단일 사고(서울고법 2000나35223) — 진단 약 10개월 뒤 사망에도 암사망보험금 지급(인용)
+- 2027-01-18 MED-1910 [verified] 금융분쟁조정위원회 조정결정 제2001-38호 — 보험을 해약한 뒤 CT에서 '간세포암 추정, 2차 진료 의뢰'를 받고 바로 다음 날 이를 숨긴 채 해약을 취소했다면 사기에 의한 해약취소로 보험사가 다시 취소할 수 있음: 해약취소는 사내 지침(1개월 이내)에 따른 합의로 적법하지만, 알았다면 승인하지 않았을 사실을 숨긴 것은 신의칙상 고지의무 위반(대법원 98도3263) — 간암 진단비 불인정(기각)
+- 2027-01-18 MED-1911 [verified] 금융분쟁조정위원회 조정결정 제2003-11호 — 임신 중 임신성 고혈압으로 입원·통원한 의료비는 '임신·출산·유산 또는 외과적 수술로 생긴 손해는 원인의 직간접을 묻지 않고 보상하지 않는다'는 건강보험 면책조항에 해당: 임신과 임신성 고혈압은 의료경험칙상 상당인과관계가 있음 — 입원의료비 등 불인정(기각)
+- 2027-01-18 MED-1912 [verified] 금융분쟁조정위원회 조정결정 98-12 — 작업 중 약 14kg 용접기를 로프로 들어 올리다 미끄러지며 허리를 다쳐 요추 추간판탈출증·척추분리증 수술 후 3급 장해를 받은 피보험자에게 재해장해급여금 지급: 8년 전 6일 입원한 '요추염좌'는 추간판탈출증으로 진전되는 병이 아니어서 기왕증으로 보기 어렵고, 퇴행성이라는 객관적 입증이 없음(인용)
+- 2027-01-18 MED-1913 [verified] 금융분쟁조정위원회 조정결정 98-26 — 교통사고로 왼눈 망막박리 등 수술 후 교정시력 0.2·나안시력 0.02인 피보험자가 교정할수록 복시가 심해져 교정이 의미 없다면 복시 진단 시점에 '한 눈의 시력을 영구히 잃었을 때'(3급)로 봄: '영구히'는 호전 기대 불가·호전 여부 확정 불가·확정까지 상당 기간 소요를 포함하고, 노동부 장해판정기준도 부등상으로 양안시가 곤란하면 나안시력으로 측정 — 3급 장해 소득보장급여금 지급(인용)
+- 2027-01-18 MED-1914 [verified] 금융분쟁조정위원회 조정결정 98-33 — 계약 유효 중 교통사고를 당하고 보험료 미납으로 실효된 뒤 '재해일부터 180일 이내 장해' 기간을 넘겨 596일 만에 6급 장해 진단을 받았어도 지급: 의학적으로 불가피하게 치료가 길어진 것이 명백하고 사고와 인과관계를 부정할 수 없으면 기간 제한만으로 거절할 수 없음, 보통우편 실효예고는 도달 입증이 없어 적법한 최고도 아님 — 6급 장해급여금 지급(인용)
+- 2027-01-18 MED-1915 [verified] 금융분쟁조정위원회 조정결정 제2000-21호 — 30년 의처증 끝에 폐쇄병동 입원까지 한 망상장애(F22) 환자가 퇴원 약 1개월 뒤 자살했다면 정신질환 상태의 자살로 면책 사유인 고의 자살은 아니지만, 우발성·외래성이 없어 재해사망도 아님: 일반사망보험금 지급은 정당, 재해사망만 보장하는 보험·공제는 지급 책임 없음(기각)
+- 2027-01-18 MED-1916 [verified] 금융분쟁조정위원회 조정결정 제2000-46호 — (사안 1) 가입 전 약 10년간 정신분열증으로 2,252일 입원한 피보험자의 사망 담보 계약은 상법 제732조상 심신상실·심신박약자 계약으로 무효, 주장한 뺑소니 사고도 입증 없음 / (사안 2) 가입 전 고혈압(190/100) 투약 미고지는 위반이고, 넘어진 뒤 생긴 편마비는 고혈압 관련 대뇌 소혈관 질환 때문으로 재해 장해 아님 — 각 청구 기각
+- 2027-01-18 MED-1917 [verified] 금융분쟁조정위원회 조정결정 제2001-48호 — 만성신부전(신기능 약 30%) 환자가 통풍약 알로퓨리놀 부작용으로 신장기능이 급격히 나빠져 혈액투석(장해 2급)을 시작했다면 재해 장해: 재해분류표가 '치료 시 부작용을 일으키는 약물(Y40~Y59)'을 재해로 예시하고, 담당의가 부작용 기여도 80%·부작용이 없었다면 5~6년 투석 없이 생활 가능하다고 봄, 체질 요인이 병존해도 인과관계가 있으면 재해가 직접 원인(분조위 98-35) — 재해장해연금 지급(인용)
+- 2027-01-18 MED-1918 [verified] 금융분쟁조정위원회 조정결정 제2002-23호 — 근로자가 공사현장에서 넘어져 고관절 장해를 입은 뒤 회사가 든 사용자배상책임 특약 보험금을 사고 3년 넘어 청구했어도 소멸시효 미완성: 특약이 '산재보험 급부가 이루어진 경우에 한해 초과 손해를 보상'하므로 산재 급부는 청구의 정지조건이고, 시효는 근로복지공단 지급일(2000년 5월)부터 진행(민법 제166조·제766조, 대법원 99다37856) — 후유장해보험금 지급(인용)
+- 2027-01-18 MED-1919 [verified] 금융분쟁조정위원회 조정결정 제2011-34호 — 도로 주차구역에 거치대로 고정해 작업 중이던 콘크리트 펌프카의 붐이 떨어져 발을 다친 사고는 교통재해 아님: 펌프카는 사람·물건을 운반하는 교통기관이 아니라 건설기계이고 '유사 기관'이라도 도로에서 운반·주행 중 사고가 아니었음 — 일반재해 장해급여금만 지급한 처리 정당(기각)
+- 2027-01-18 MED-1920 [verified] 금융분쟁조정위원회 조정결정 제2012-4호 — 공장 옥상에서 크레인 저항기를 점검하다 슬레이트 지붕을 밟아 지붕이 부서지며 7~8m 아래로 떨어져 숨진 사고는 주택종합보험의 '붕괴 상해' 아님: 약관상 붕괴는 외력이 아닌 통상적 사용 중 내부결함·부식 등으로 갑자기 무너지는 것이고 균열·파손으로 일부가 떨어지는 것은 제외, 이 사고는 몸무게라는 외력에 의한 국부 파손 — 붕괴상해 사망보험금 1억 원 불인정(기각)
+- 2027-01-18 MED-1921 [verified] 금융분쟁조정위원회 조정결정 제2012-19호 — 두드러기로 스테로이드를 약 3개월(하루 8mg, 총 256mg) 복용하고 2년 넘게 지나 대퇴골두 무혈성 괴사로 인공관절 수술을 받았다면, 약물 부작용은 급격·우연·외래성을 갖추고 단순 투약은 의료처치 면책도 아니지만 이 사건은 복용량이 최소 위험량보다 아주 적고 발병까지 기간이 길어 인과관계를 인정하기 어려움 — 상해 보험금 불인정(기각)
+- 2027-01-18 MED-1922 [verified] 금융분쟁조정위원회 조정결정 제2013-15호 — 뇌종양(성상세포종) 수술·방사선 치료 후 뇌부종 치료를 위한 스테로이드 부작용으로 대퇴골두 무혈성 괴사가 생겨 인공관절 치환술을 받았다면 상해: 부작용 인과관계에 다툼이 없고 급격·우연·외래성을 갖추며, 부작용을 예견할 수 없는 경구 투약은 '외과적 수술, 그 밖의 의료처치' 면책이 아님(대법원 2008다78491 취지) — 상해 보험금 지급(인용)
+- 2027-01-18 MED-1923 [verified] 금융분쟁조정위원회 조정결정 제2000-25호 — 직장 검진에서 혈압이 140/90~160/100으로 나오고 '주기적 혈압 관리 필요' 소견만 받았을 뿐 고혈압 치료·투약이 없었다면 '최근 5년 이내 치료·복약·입원·수술·정밀검사' 질문의 고지 대상이 아니고, 일반인이 중요 사항으로 인식하기도 어려워 고의·중과실도 없음 — 뇌경색 사망 질병사망보험금·뇌졸중 치료비 지급(인용)
+- 2027-01-18 MED-1924 [verified] 금융분쟁조정위원회 조정결정 제2000-15호 — 전화 권유 후 팩스로 주고받은 약식 청약서가 표준청약서의 '계속 7일 이상 치료' 같은 제한 없이 '5년 이내 진료·치료·투약' 전부를 묻는다면 표준청약서 기준으로 제한 해석: 4년 전 내시경 만성위염과 1년에 1~2일 통원은 중요 사항 불고지가 아니고 고의·중과실도 없음, 고지 시점은 약관대로 청약 시 — 해지 부당, 위암 진단확정보험금 4천만 원 지급(인용)
+- 2027-01-18 MED-1925 [verified] 금융분쟁조정위원회 조정결정 제2000-7호 — 미숙아·뇌백질연화증·간질 치료 사실을 숨기고 가입한 어린이 건강보험은 고지의무 위반 해지 정당(모집인에게 말해도 모집인은 고지 수령권 없음), 뇌성마비 진단 뒤 가입한 두 번째 계약은 가입 당시 이미 1급 장해상태(보험사고 발생)여서 상법 제644조로 무효 — 장해보험금 불인정(기각)
+- 2027-01-18 MED-1926 [verified] 금융분쟁조정위원회 조정결정 제2001-46호 — 가입 전 고혈압(190/90 등)·당뇨 투약을 청약서와 건강진단서에 '없다'고 쓴 경우, 보험사 지정 건강진단 의사가 마침 과거에 치료한 의사였다는 것만으로 보험사가 알았거나 중과실로 몰랐다고 볼 수 없음: 고지위반 해지 정당, 고혈압·당뇨는 협심증의 주요 요인이라 인과관계 인정 — 관상동맥 수술비 불인정(기각)
+- 2027-01-18 MED-1927 [verified] 금융분쟁조정위원회 조정결정 제2001-50호 — 보험료 미납으로 해지된 계약을 부활할 때 부활청약서가 과거 5년 병력을 묻는데 실효 전에 받은 B형간염 75일 투약을 '없다'고 썼다면 부활계약에도 고지의무 위반 적용: 실효 전 치료는 알리지 않아도 된다는 규정이 없고 역선택 방지 취지, B형간염과 간경화의 인과관계 인정 — 해지 정당, 간질환 입원급여금 불인정(기각)
+- 2027-01-18 MED-1928 [verified] 금융분쟁조정위원회 조정결정 제2002-4호 — 청약서 자필서명을 계약자 본인이 아닌 생질녀가 대신 했고 모집인이 '아픈 데 없냐'고만 물었다면, 알려야 할 사항을 제대로 설명했다고 볼 수 없어(상법 제638조의3, 약관규제법 제3조) 가입 전 만성위염 장기 치료 미고지에 고지의무 위반을 적용할 수 없음 — 계약 원상회복, 위암 치료자금 3천만 원 지급(인용)
+- 2027-01-18 MED-1929 [verified] 금융분쟁조정위원회 조정결정 제2002-8호 — 가입 10일 전 검진에서 혈압 153/100·심계항진, 외래기록에 '1년 전 고혈압 진단' 기재가 있어도 투약·정기 진료가 없고 가입 2일 뒤 재진 혈압은 정상(127/81)이었다면 '5년 이내 고혈압 진단' 미고지에 고의·중과실 없음, 심계항진은 증상일 뿐 병명이 아님(분조위 제2000-25호) — 종신보험 해지 부당(인용)
+- 2027-01-18 MED-1930 [verified] 금융분쟁조정위원회 조정결정 제2003-32호 — 30개월 아이의 발달장애 투약·뇌파 이상 미고지는 고지의무 위반이지만, 2년 안에 지급사유(뇌발달장애 1급)가 생겨 상법상 3년 제척기간이 적용되는데 해지를 계약일 3년 뒤에 해 해지 무효(계약 원상회복), 가입 전 1급 상태도 아니어서 무효 아님 — 다만 1급 진단 뒤 2년이 지나 청구해 보험금 청구권은 소멸시효 완성이고, 해지를 피하려 제척기간 경과를 기다린 청구는 신의칙 위반(보험금 불인정)
+- 2027-01-18 MED-1931 [verified] 금융분쟁조정위원회 조정결정 제2003-59호 — 가입 3개월 전 유방 몽우리로 맘모그램·초음파를 받아 '현저한 비대칭 음영, 악성 아님, 6개월 후 검진' 결과를 받았어도 고지 대상 '중요한 사항'이 아니고 고의·중과실도 없음: 건강상태표의 악성·양성 종양 등에 해당하지 않고, 정상 소견의 정밀검사 사실은 '현재·과거 질병' 수준의 위험이 아님(대법원 2003다12847 취지) — 해지 취소, 유방암 보험금 2,278만 원 지급(인용)
+- 2027-01-18 MED-1932 [verified] 금융분쟁조정위원회 조정결정 제2010-42호 — 화재보험 붕괴상해사망 특약에서 탄광 갱도 천장 탄더미 붕괴로 매몰 사망한 사고: 약관에 '건축구조물' 정의가 없고 갱도 시설물도 구조물로 볼 여지가 커 작성자 불리 해석상 '건축구조물 붕괴'에 해당하고, 설령 아니더라도 보상 범위(건물·건축구조물 한정)를 설명하지 않아 약관을 주장할 수 없음 — 사망보험금 1억 원 지급(인용)
+- 2027-01-18 MED-1933 [verified] 금융분쟁조정위원회 조정결정 제2010-105호 — 1993년 승모판 치환술(조직판막)을 받은 사람이 가입 5년 안에 낙태 수술 전 검사로 심장 초음파·심전도를 받아 '관찰 요망'(좌심방 확대·판막 협착) 소견이 나왔는데 알리지 않았다면, 낙태 전 검사였더라도 고의·중과실이 인정되고 판막질환은 인수 불가 대상이라 중요 사항 — 해지·부지급 정당(기각)
+- 2027-01-18 MED-1934 [verified] 금융분쟁조정위원회 조정결정 제2011-11호 — 전화(TM)로 가입한 건강상해보험에서 '계약 후 이륜자동차를 직접 사용하게 되면 알려야 한다'는 조항은 보험료율과 보험금을 정하는 중요한 내용이라 설명 대상이고, 녹취에 '직무가 바뀌면 연락하라'는 안내만 있어 설명하지 않은 것 — 이륜차 사고 사망에 계약후 알릴의무 위반 비례 삭감은 부당, 보험금 전액 지급(인용, 대법원 2009다91316 취지)
+- 2027-01-18 MED-1935 [verified] 금융분쟁조정위원회 조정결정 제2011-18호 — 가입 1년 전 수능 앞둔 불안으로 다면적 인성검사(MMPI)를 받고 '관찰·추적' 기록만 있었고 투약이 없었다면 청약서의 '정밀검사'에 해당하지 않아 고지의무 위반 아님, 가입 뒤 정신분열병으로 향정신병 약을 먹던 중 아파트 4층에서 추락 사망한 것은 정신질환으로 자유로운 의사결정을 할 수 없는 상태의 사망이라 면책 아님 — 사망보험금 지급(인용)
+- 2027-01-18 MED-1936 [verified] 금융분쟁조정위원회 조정결정 제2011-57호 — 34주 조산아의 소아과·안과 진료기록에 '눈 맞춤??', '눈을 잘 못 맞춤, 3개월 뒤'라고만 적혀 있었다면 청약서가 묻는 '질병 의심 소견(진단서·소견서 발급)'이나 '추가검사(재검사)'에 해당하지 않고, 진료의뢰서는 청약 뒤에 발급돼 고지 대상이 아님 — 가입 직후 뇌성마비·뇌실주위백질연화증 진단 입원에 대한 해지·부지급 부당(인용)
+- 2027-01-18 MED-1937 [verified] 금융분쟁조정위원회 조정결정 제2012-17호 — 가입 3주 전 목·사타구니 림프절 종대로 진료의뢰서를 받고 조직검사를 예약한 사실을 알리지 않은 것은 고지의무 위반이라 해지는 정당하지만, 그 림프절은 끝까지 '반응성 증식'이었고 비호지킨 림프종은 복강 안에서 새로 생긴 것이라 인과관계가 없음 — 사망·암진단·암입원 보험금 1억 7,700만 원 지급(인용)
+- 2027-01-18 MED-1938 [verified] 금융분쟁조정위원회 조정결정 제2012-23호 — 학생으로 상해보험에 가입한 뒤 피자집에서 일하다 오토바이 배달 중 사고로 하반신 마비가 된 사안에서 직업 변경 미통지는 계약후 알릴의무 위반이지만, 비례 삭감도 일부 해지라 보험사가 안 날부터 1개월 안에 해야 하는데(대법원 2002다63312, 2009다91965) 그 뒤에 합의했고 보험료도 계속 받아 해지권을 포기한 것, 그 합의도 '분쟁 이외 사항의 착오'로 취소할 수 있음 — 삭감분 추가 지급(인용)
+- 2027-01-18 MED-1939 [verified] 금융분쟁조정위원회 조정결정 제2022-4호 — 청약서가 '오토바이(50cc 미만 포함)' 운전 여부만 묻는데 페달이 달리고 시속 25km를 넘으면 모터가 멈추는 전동자전거(450W)를 근거리 이동에 써 온 것을 알리지 않았다면, 이륜차 부담보 특약이 붙는 사항이라 중요 사항일 수는 있어도 고의·중과실이 없음: 운전면허 없는 지적장애 피보험자 기준, 설계사가 미리 체크한 서류에 덧쓰기만 했고 오토바이만 물었음 — 교통사고 사망 일반상해사망보험금 6천만 원 지급(인용)
+- 2027-01-18 MED-1940 [verified] 금융분쟁조정위원회 조정결정 98-1 — 사망 20여 일 전부터 신경정신과에서 '정신과적 관찰'로 4회 통원하던 중 아파트에서 투신 사망한 사안에서, 뇌 CT는 정상이어도 뇌파상 측두엽 다발성 극파가 있어 기질성 장애 가능성도 있고 진단명이 우울증이든 기질성 장애든 정신질환 상태였음이 분명 — 고의 자해 면책 아님, 재해사망보험금 지급(인용)
+- 2027-01-18 MED-1941 [verified] 금융분쟁조정위원회 조정결정 98-3 — 평소 병원에 간 적 없는 사람이 감나무에서 떨어져 당일 사망했는데 사망진단서가 '병사', 사인 '뇌동맥류 파열(추정)에 의한 지주막하 출혈'로 적혀 있어도, 응급실 기록과 두부 촬영·CT에서 두개 기저골 골절·경막하 출혈이 보이고 추락에 의한 두부·뇌손상으로 추정된다는 소견이면 재해사망(인용)
+- 2027-01-18 MED-1942 [verified] 금융분쟁조정위원회 조정결정 98-4 — 부부싸움 중 빙초산을 마시고 입원했다가 42일 만에 폐렴에 의한 패혈성 쇼크로 사망한 사안에서, 유서 등 객관적 증거 없이 자살로 단정할 수 없고 주치의가 폐렴은 약물중독과 직접 인과관계가 없다고 했으며 사망진단서도 병사라 질병 사망 — 일반사망보험금 지급(인용)
+- 2027-01-18 MED-1943 [verified] 금융분쟁조정위원회 조정결정 98-5 — 철도 보선장비를 220V 세척기로 씻다가 '앗' 소리와 함께 쓰러져 사망한 사안에서, 부검상 감전 흔적이 없고 관상동맥경화·심장비대가 있어도 저압 감전은 흔적을 남기지 않는 경우가 많고 심장질환자는 감전에 더 약하다는 법의학 이론상 감전사로 봄 — 재해사망보험금 지급(인용)
+- 2027-01-18 MED-1944 [verified] 금융분쟁조정위원회 조정결정 98-7 — 만취해 새벽에 귀가하다 아파트 2층 계단에 쓰러진 채 발견돼 이송 중 사망한 사안에서, 검안의가 '찬바람과 취중 심장마비 같다'고 했고 팔 찰과상 외에 큰 외상이 없어도, 사인이 될 질병 치료 이력이 없고 최근 3년 직장 검진도 정상이라 체질적 요인을 인정할 객관적 증빙이 없음 — 재해사망·휴일재해사망보험금 지급(인용)
+- 2027-01-18 MED-1945 [verified] 금융분쟁조정위원회 조정결정 98-10 — 신호 대기 중 덤프트럭 추돌로 요추 압박골절 입원 치료 중 C형간염 간경화·외상 후 악화된 간기능 저하·간폐증후군·폐렴으로 사망한 사안에서, 입원 당시 혈당·간수치가 높았어도 사고 전 간염·당뇨 치료 이력이 없고 그 수치로 단기간에 사망할 상태가 아니었으며 사고 부상으로 숨은 질환이 급격히 악화된 것 — 교통재해사망보험금 지급(인용)
+- 2027-01-18 MED-1946 [verified] 금융분쟁조정위원회 조정결정 98-13 — 어선에서 미끄러져 의식을 잃은 뒤 자해 시도·바다 투신 등 이상행동을 하다 동료들이 젖은 채 손발을 묶어 감금하던 중 사망한 사안에서, 부검 소견이 심비대·중증 관상동맥경화에 의한 급성 심장사 추정이어도 심장병 치료 이력이 없고 머리·얼굴·가슴에 다수의 피하출혈 등 외부 가해 흔적이 있어 감금·공포 상황의 외부 충격에 의한 돌연 심장사 — 재해사망보험금 지급(인용)
+- 2027-01-18 MED-1947 [verified] 금융분쟁조정위원회 조정결정 98-19 — 붕어빵 노점을 하던 60세 이상 피보험자가 구청 단속반에 가스통·차 열쇠를 빼앗기고 7m 거리에서 던져준 열쇠를 받으려다 넘어져 사망한 사안에서, 부검이 심장 병변 급사 중 두부 손상 가능성과 외력에 의한 뇌진탕 가능성을 함께 기록했고 사망 11개월 전 심방세동 2개월 통원 외 이력이 없어 강압적 단속 과정의 경미하지 않은 외래 충격에 의한 사망 — 재해사망보험금 지급(인용)
+- 2027-01-18 MED-1948 [verified] 금융분쟁조정위원회 조정결정 98-25 — 모집인이 보험 가입을 조건으로 피보험자에게서 판촉물 22만 원어치를 사고 전화로 가입 의사를 재확인했는데 청약서 서명 전날 새벽 교통사고로 사망한 사안에서, 보험계약은 불요식 낙성계약이라 청약 의사표시가 명백하고 판촉물 구매로 첫 보험료가 대물변제돼 책임이 개시됨(모집인의 첫 보험료 수령권, 대법원 88다카33367) — 재해사망보험금 지급(인용)
+- 2027-01-18 MED-1949 [verified] 금융분쟁조정위원회 조정결정 98-29 — 술을 마시고 귀가하다 도로변 30cm 아래 언덕에서 실족해 엎어진 채 숨진 사안에서, 부검이 없고 검안서 사인이 '미상'이어도 경찰이 넘어져 머리를 부딪친 질식사로 추정했고 '심신이 피폐한 상태의 과음'은 재해를 부정할 사유가 아니며, 재해와 체질 요인이 병존해도 재해가 주요 원인 중 하나면 직접 원인 — 재해사망보험금 지급(인용)
+- 2027-01-18 MED-1950 [verified] 금융분쟁조정위원회 조정결정 98-35 — 술을 마신 뒤 아파트 입구 계단 옆 약 1m 높이 장애인 통로에 쓰러져 피를 흘린 채 발견돼 사망했고 사망진단서가 외인사·불의의 추락·두부외상 뇌출혈인 사안에서, 가입 전 검진의 고혈압·부정맥 판정을 들어 체질 사망이라 해도 외상이면 경막하출혈에서 실질내출혈로, 질병이면 반대로 진행한다는 경험칙상 추락사이고 병존 원인이 있어도 재해가 직접 원인 — 휴일재해사망 등 지급(인용)
+- 2027-01-18 MED-1951 [verified] 금융분쟁조정위원회 조정결정 98-32 — 군인 단체보험 가입신청서가 배우자에게만 '장애 또는 질병 유무'를 막연히 묻고 본인에게는 위험 관련 질문이 없다면 청약서 질문을 대신할 수 없고 고지 기회를 준 것도 아니어서 고혈압 미고지를 이유로 한 해지는 부당, 다만 여관에서 숨진 사인은 부검상 스트레스가 유발한 심인성 내인성 급사라 재해가 아님 — 일반사망보험금 지급(일부 인용)
+- 2027-01-18 MED-1952 [verified] 금융분쟁조정위원회 조정결정 98-36 — 교사가 동료들과 동강에서 고무보트를 타고 이동하다 급류에 뒤집혀 익사한 사안에서, 교통재해분류표가 보트를 교통기관으로 열거하고 탑승 목적을 묻지 않으며 면책은 작업장 구내 직무상 사고뿐이라 레저·래프팅 목적이라도 운행 중 교통기관 탑승 사고 — 교통재해사망보험금 지급(인용)
+- 2027-01-18 MED-1953 [verified] 금융분쟁조정위원회 조정결정 98-39 — 과수원에서 일하다 녹슨 못에 손바닥이 찔리고 5일 잠복기 뒤 개구장애·근육강직이 생겨 파상풍으로 사망한 사안에서, 사망진단서가 병사이고 재해분류표 항목에 파상풍이 없어도 질병 사망 면책은 개별 사정으로 생긴 질병을 빼려는 것이지 우연한 사고의 자연적 결과인 질병까지 빼는 것이 아님 — 재해사망보험금 지급(인용)
+- 2027-01-18 MED-1954 [verified] 금융분쟁조정위원회 조정결정 98-42 — 2.36톤 어선 선주 겸 선장이 기관이 작동하는 상태로 투망하다 손목에 그물이 감겨 전진 타력으로 바다에 떨어져 익사한 사안에서, 어선은 교통기관이고 기관 작동 중 탑승 사고라 운행 중 사고이며, 공장·작업장 구내 직무상 사고 면책은 궤도·육로 교통기관에만 해당하고 면책 조항은 열거 사유 밖으로 넓혀 해석할 수 없음 — 교통재해사망보험금 지급(인용)
+- 2027-01-18 MED-1955 [verified] 금융분쟁조정위원회 조정결정 98-44 — 가입 전 검진 고혈압 진단과 4년간 고혈압약 복용을 알리지 않은 것은 고지의무 위반이고 실인이 찍혀 있어 모집인 임의 기재도 인정되지 않지만, 해지 의사표시는 계약 당사자인 보험계약자(단체보험의 은행 지점)에게 해야 하는데 피보험자의 상속인에게 해 효력이 없음 — 뇌혈관질환·심근경색 추정 사망에 일반사망보험금 지급(인용)
+- 2027-01-18 MED-1956 [verified] 금융분쟁조정위원회 조정결정 99-1 — 고속도로에서 동승 차량이 앞 트럭을 추돌해 의식을 잃은 피보험자를 3차로 차량 옆에 눕혀 구호하던 중 20분 뒤 후속 트럭에 치여 사망한 사안에서, 1차 사고로 사망했다고 단정할 수는 없지만 '직접적인 원인'은 상당인과관계로 보고 어두운 겨울 새벽 고속도로에서 후속 사고는 쉽게 예상되므로 1차 사고와 사망은 상당인과관계 — 차량탑승중 교통재해 사망보험금 지급(인용)
+- 2027-01-18 MED-1957 [verified] 금융분쟁조정위원회 조정결정 제2001-2호 — 졸음운전 추돌로 하악골·비골 골절 등 중상을 입고 출혈·오염 우려로 긴급 관혈적 정복술을 받던 중 혈압이 떨어져 사망했고 국과수가 '심장 병변에 기인한 마취 중 사망'으로 본 사안에서, 이는 의학적 직접 사인 판단일 뿐 법적 인과관계 판단이 아니고 평소 심장 치료 이력이 없으며 의료과실도 없어 심장 병변은 부수 원인 — 교통상해 사망보험금 등 9천만 원 지급(인용)
+- 2027-01-18 MED-1958 [verified] 금융분쟁조정위원회 조정결정 제2001-13호 — 멱살을 잡고 말다툼하다 상대가 손바닥과 머리로 턱·얼굴을 여러 번 쳐 전치 4주 상해를 입고 피보험자도 대항해 상대 팔을 문 사안에서, 운전자상해보험의 '피보험자의 폭력행위로 생긴 손해' 면책은 피보험자가 고의·미필적 고의로 상해를 유발한 경우로 한정되고 상대방 폭력에 의한 상해에는 적용되지 않음 — 의료비 등 지급(인용)
+- 2027-01-18 MED-1959 [verified] 금융분쟁조정위원회 조정결정 제2002-14호 — 알코올성 간경변으로 입원 치료를 받던 사람이 논둑 풀을 예초기로 깎다 땅벌집을 건드려 머리 등을 쏘이고 50분 만에 사망했고 검안서가 직접사인 '쇼크사(벌에 쏘임)', 중간 '간경화증(중증)'인 사안에서, 분류표에 벌과의 접촉이 재해로 들어 있고 과민반응자는 벌에 쏘여 사망할 수 있어 경미한 외인이 아니며 체질 요인이 병존해도 인과관계가 있으면 재해가 직접 원인 — 재해사망보험금 지급(인용)
+- 2027-01-18 MED-1960 [verified] 금융분쟁조정위원회 조정결정 제2002-31호 — 당뇨로 말기 신부전이 돼 혈액투석을 받고 뇌경색·치매 증상으로 보행이 불편하던 노인이 밤에 욕실 문 앞에서 넘어져 경막하출혈로 사망한 사안에서, 사망진단서가 병사(선행 당뇨·고혈압, 중간 만성신부전)이고 자신을 보호할 방어능력이 없었으며 투석 환자는 항응고제 때문에 약간의 외상에도 출혈이 심해 체질적 요인이 있는 사람의 경미한 외부 요인에 의한 사망 — 재해사망 불인정(기각)
+- 2027-01-18 MED-1961 [verified] 금융분쟁조정위원회 조정결정 제2002-39호 — 교통사고 뒤 급성 불안·정신분열증 추정 진단을 받고 정신병원에서 한 달간 주요 우울장애로 치료받은 지 4개월 뒤 농약(그라목손)을 마시고 스스로 구조를 요청했으나 사망한 사안에서, 자살 면책은 보험사가 증명해야 하고 정신질환 상태가 다툼 없이 인정되면 보험사가 그 상태와 사망의 인과관계 부존재를 명백히 증명해야 하는데 부족하며, 정신질환 상태의 자해는 고의가 아니라 우발적 외래 사고(유독물질 중독) — 재해사망보험금 지급(인용)
+- 2027-01-18 MED-1962 [verified] 금융분쟁조정위원회 조정결정 제2002-38호 — 74세 보행자가 오토바이에 치여 외상성 뇌출혈·상완골 개방성 골절 등으로 수술받고 퇴원한 뒤 약 3년 만에 상박골절 부정유합으로 재입원 중 간경화로 사망한 사안에서, 사망진단서가 선행사인 간경화·병사이고 골절로 간경화가 생기는 경우는 거의 없으며 사고 당시 혈액검사에서 이미 알부민·AST가 정상 범위를 벗어나 재해로 간경화가 생겼다는 객관적 증거가 없음 — 재해사망 불인정(기각)
+- 2027-01-18 MED-1963 [verified] 금융분쟁조정위원회 조정결정 제2003-38호 — 시멘트 공장에서 산소용접 중 약 2.4m 높이에서 떨어져 사망했고 산재보험에서 업무상 재해로 보상받은 사안에서, 용접기 호스가 빠지는 소리에 놀랐다는 것은 추정 진술뿐이고, 과로에 의한 사고는 재해분류표에서 제외되며, 국과수가 고도 관상동맥경화에 의한 허혈성 심장질환으로 생명활동이 극도로 떨어진 상태에서 추락했고 추락 손상은 미약하다고 해 추락은 직접 원인이 아니고, 산재 '업무상 재해'와 생명보험 '재해'는 요건이 다름 — 재해사망 불인정(기각)
+- 2027-01-18 MED-1964 [verified] 금융분쟁조정위원회 조정결정 제2005-87호 — 만취 상태로 새벽 대중목욕탕 열탕에서 숨진 사안에서 국과수가 사인을 익사로 추정하면서 고도의 관상동맥경화와 혈중알코올 0.23%를 들어 '주취 중 허혈성 심장병변으로 자구력을 잃었을 가능성'을 적었어도, 익사는 반증이 없으면 외래 사고이고 자구력 상실 원인으로 음주(외부 요인, 대법원 98다28114)와 심장병변이 경합하며, 보험사가 체질 요인이 익사를 배제할 만큼 우월한 사망 원인임을 증명하지 못함 — 상해사망보험금·장제비 지급(인용)
+- 2027-01-18 MED-1965 [verified] 금융분쟁조정위원회 조정결정 제2006-3호 — 납골당 공사 현장에서 대리석을 맞추던 석공이 4.5톤 크레인 트럭이 옮기던 대리석에 허리를 맞아 1급 장해가 된 사안에서, 크레인 장착 화물차는 교통기관이고 본래 용법대로 석재를 옮기다 난 사고라 운행 중 교통사고이며, '토목작업장 구내 직무상 사고' 면책은 사업장·구내 전용 교통기관·직무상 사고 세 요건이 필요한데 납골당은 건축공사라 토목작업장이 아니고 불명확하면 고객에게 유리하게 해석 — 교통재해 장해보험금에서 일반재해 지급분을 뺀 차액 지급(인용)
+- 2027-01-18 MED-1966 [verified] 금융분쟁조정위원회 조정결정 제2006-15호 — 집을 나간 지 나흘 만에 한강에서 숨진 채 발견되고 부검상 익사(플랑크톤 검출)인 사안에서, 경찰이 '비관 자살 추정'이라 했고 카드빚·벌금 미납 수배·당일 교통사고 출두 요청 등이 있었어도 자살 증명은 유서 등 물증이나 합리적 의심을 배제할 명백한 정황이어야 해 부족하고, 익사처럼 외형상 예기치 않은 사고임을 증명하면 일단 보험사고 — 상해사망보험금 지급(인용)
+- 2027-01-18 MED-1967 [verified] 금융분쟁조정위원회 조정결정 제2007-55호 — 빌딩 주차관리원이 작동하지 않는 자동차리프트를 확인하려 리프트 통행로를 걸어가다 발을 헛디뎌 약 5m 아래로 떨어져 사망한 사안에서, 통행로는 리프트의 필수 부속장치라도 교통기관 역할을 나누지 않아 교통기관이 아니고, 탑승은 교통기관의 이동에 따라 함께 이동하는 상태여야 해 걷는 것은 탑승이 아님 — 평일기타교통재해 사망보험금 불인정, 일반재해 처리 정당(기각)
+- 2027-01-18 MED-1968 [verified] 금융분쟁조정위원회 조정결정 제2009-103호 — 44세 남성이 산악자전거 대회 언덕길에서 '컥컥' 거리며 두 번 자전거에서 떨어진 뒤 의식을 잃고 사망했고 검안서 직접사인이 '급성기도폐쇄(추정)', 사망 종류 '기타 불상'인 사안에서, 구급대 도착 때는 토사물이 없었고 병원도 원인이 외부인지 질환인지 모른다고 했으며 충돌·외상 흔적이 없어 외래성 증명이 없고, 재해가 아니면 교통재해도 아님 — 재해사망·휴일교통재해·상해사망 불인정(기각, 돌연사 위로금만 기지급)
+- 2027-01-18 MED-1969 [verified] 금융분쟁조정위원회 조정결정 제2010-47호 — 공군 조종사가 F-5 전투기 비행훈련 중 추락해 순직한 사안에서, 교통재해분류표의 항공기에 전투·훈련 목적 기구를 빼는 면책 조항이 없고 예시 끝에 '등'이 있어 종류를 제한해 해석할 수 없으며, 전화 가입 당시 상담원이 비행장 굉음과 '조종사'라는 답을 듣고도 인수했음 — 교통재해사망보험금 5천만 원 추가 지급(인용)
+- 2027-01-18 MED-1970 [verified] 금융분쟁조정위원회 조정결정 제2010-38호 — 한강에서 제트스키를 타다 파도에 몸이 떴다 떨어지며 왼쪽 엉덩이를 부딪쳐 대퇴골 전자하 골절, 고관절 강직(6급 장해)이 된 사안에서, 제트스키는 엔진·핸들이 달린 소형 배로 수상레저안전법상 요트·모터보트와 같은 수상레저기구이고 약관에 레저 기구 제외 조항이 없어 교통기관 — 교통재해 장해급여금 등 차액 550만 원 지급(인용)
+- 2027-01-18 MED-1971 [verified] 금융분쟁조정위원회 조정결정 제2010-68호 — 신호를 어긴 오토바이를 승용차로 따라가 언쟁하다 상대가 멱살을 잡고 넘어뜨려 팔이 부러진(8주) 사안에서, 피보험자도 상대 멱살을 잡고 흔들어 넘어뜨리는 유형력을 행사해 기소유예를 받았고, 스스로 따라가 차에서 내려 싸움에 끼어든 이상 상해를 예측할 수 있어 우연한 사고가 아니라 예견된 고의 사고 — 상해입원·통원의료비 폭력행위 면책 정당(기각)
+- 2027-01-18 MED-1972 [verified] 금융분쟁조정위원회 조정결정 제2010-100호 — 리조트 마운틴코스터를 타다 앞 코스터를 뒤에서 들이받아 경추 수술 뒤 4급 장해가 된 사안에서, 마운틴코스터는 자체 동력 없이 제동장치만 있고 리프트로 정상에 올라가 레일 위를 미끄러져 내려오는 썰매형 놀이기구로 사람·물건 운반 목적이 없어 모노레일과 다르고, 제트스키 결정과 같게 볼 수 없음 — 교통재해 장해보상급여금 불인정(기각)
+- 2027-01-18 MED-1973 [verified] 금융분쟁조정위원회 조정결정 제2010-99호 — 직장 야유회 중 저수지에서 2인 1조로 땅콩보트를 타다 정박한 보트와 부딪쳐 장골·천추 골절로 고관절 장해가 된 사안에서, 땅콩보트는 자체 동력 없이 모터보트에 줄로 연결돼 끌려가는 튜브로 사전상 요트·모터보트·보트와 다르고, 모터보트에 계속 고정된 고유 장치도 아니며 이름만 보트 — 휴일 교통재해 장해급여금 불인정(기각)
+- 2027-01-18 MED-1974 [verified] 금융분쟁조정위원회 조정결정 제2010-109호 — 자다 깨 큰 대접으로 물을 마시던 중 호흡이 힘들어지며 가슴을 두드리다 쓰러져 사망했고 검안서가 질식사 추정, 신청인 측 법의학 자문이 기도폐쇄성 질식사(외인사)인 사안에서, 금감원 의뢰 법의학 자문상 의식이 정상이었는데 기침·구역 반사가 없었고 구급대 기도 확보 때 이물이 없었으며, 후두경련은 30~60초면 풀리고, 미주신경 반사 심정지는 창백·무청색증인데 흉통·청색증이 있었음 — 일반재해사망 불인정(기각)
+- 2027-01-18 MED-1975 [verified] 금융분쟁조정위원회 조정결정 제2011-4호 — 매장 에스컬레이터를 타고 내려온 뒤 바닥에 떨어진 욕실화 걸이를 밟고 넘어져 제2요추 압박골절 장해가 된 사안에서, CCTV상 승강장 디딤판을 완전히 벗어나 걷다가 넘어졌고 원인도 에스컬레이터와 무관한 바닥 이물이라 운행 중 탑승이나 승강장 구내 사고가 아님 — 교통재해 장해급여금 불인정(기각)
+- 2027-01-18 MED-1976 [verified] 금융분쟁조정위원회 조정결정 제2011-28호 — 등산 중 넘어져 요추염좌·급성 기관지염으로 입원했다가 사흘 뒤 급성 심근경색·심인성 쇼크로 사망하고, 주치의가 심근경색 추가검사 없이 기관지염 치료만 해 의료과실 80% 판결까지 받은 사안에서, 사망진단서상 병사이고 수술·처치 같은 외부 작용 없이 주의의무 위반(부작위)으로 질병이 자연 경과한 것이라 '명백히 가시적인 외부 사고'가 아님, 사랑니 발치 중 신경손상(2008-27)과 다름 — 상해사망 불인정(기각)
+- 2027-01-18 MED-1977 [verified] 금융분쟁조정위원회 조정결정 제2010-48호 — 식당에서 냉장고 문에 가슴을 부딪쳐 늑골·요추 골절로 입원했다가 섬망, 색전증, 패혈증·다발성 장기부전으로 사망(사망진단서 병사, 중간 뇌경색)한 사안에서, 골전위가 심하지 않은 단순 늑골골절로 패혈증이 생기는 경우는 임상에서 거의 없고, 수액·진통주사만 맞아 '외과적·내과적 처치 합병증(Y83~Y84)'에도 해당하지 않음 — 재해사망 불인정(기각)
+- 2027-01-18 MED-1978 [verified] 금융분쟁조정위원회 조정결정 제2008-32호 — 간질(뇌전증)로 매달 약을 먹던 사람이 새벽 비 온 뒤 염전을 살피다 깊이 약 30cm 염전 수로에 넘어져 숨진 사안(검안서 직접사인 질식, 중간 기도 내 흡인, 선행 간질)에서, 간질 자체로 질식·호흡장해·삼킴장해가 생기지 않으므로 물 흡인 질식은 경미한 외인이 아니고 '질병에 의한 호흡장해·삼킴장해' 제외에도 해당하지 않음 — 재해사망보험금 1억 원 지급(인용)
+- 2027-01-18 MED-1979 [verified] 금융분쟁조정위원회 조정결정 제2012-35호 — 회식 뒤 만취해 지하 주점 계단 위에서 비틀거리다 떨어져 목이 아래로 완전히 꺾인 채 무호흡 상태로 발견되고 저산소성 뇌손상 뒤 폐렴·패혈증으로 2달 만에 사망한 사안에서, 경추 골절·뇌 외상이 없고 담당의가 확률상 내인성 심장급사 가능성이 높다고 했어도 질병 없는 39세 남성이고 호흡이 불가능한 자세로 '체위성 질식'이 생긴 것으로 보여 우발적 외래 사고 — 재해사망보험금 1억 원 추가 지급(인용)
+- 2027-01-18 MED-1980 [verified] 금융분쟁조정위원회 조정결정 제2013-13호 — 술을 마신 뒤 찜질방 74℃ 불가마실에서 잠들었다 입구 앞에서 거품을 문 채 숨진 사안에서, 검안서 사인 '미상'이고 부검이 없어도 인과관계는 의학적·과학적이 아니라 사회적·법적 인과관계면 되고(대법원 2006다72734, 음주 후 사우나 급사 위험), '부검 안 한 불이익은 유족 몫'이라는 판례(2010다12241, 에어컨 사망)는 저체온 사망의 인과를 더 인정하지 않는다는 뜻일 뿐이며, 질병 사망은 보험사가 증명해야 함 — 상해사망보험금 3천만 원 지급(인용)
+- 2027-01-18 MED-1981 [verified] 금융분쟁조정위원회 조정결정 제2013-14호 — 차량 접촉사고 뒤 택시를 타는 모습을 끝으로 실종됐다가 10일 뒤 해상 다리 공사 현장 부근에서 변사체로 발견된 사안에서, 해경은 실족 추락 익사로 추정했지만 검안 기록에 '물을 먹지 않은 상태(익사 아닌 것으로 추정)'가 있고 유족이 부검을 거부해 사인을 알 수 없으며 사고 개연성을 보여줄 다른 증빙도 없어 상해 증명이 안 됨 — 상해사망보험금 2억 원 불인정(기각)
+- 2027-01-18 MED-1982 [verified] 금융분쟁조정위원회 조정결정 제2016-21호 — 뇌경색 뒤 중등도 우울병 에피소드로 약 3년간 통원 치료받던 전역 군인이 아내가 재산을 빼돌린다며 112에 신고한 직후 자택 아파트 16층에서 투신한 사안에서, 주치의·금감원 자문의·보험사 1차 자문의가 모두 투신 당시 자유로운 의사결정을 할 수 없는 상태였다고 했고 유서·신변 정리 등 계획 정황이 없음 — 정신질환 상태의 외래 사망은 재해(대법원 2005다49713), 재해사망·휴일재해사망보험금 9,500만 원 지급(인용)
+- 2027-01-18 MED-1983 [verified] 금융분쟁조정위원회 조정결정 제2017-2호 — 직장인보험 산업재해사망 특약이 '산재보험법상 업무상 재해로 사망(질병으로 인한 사망은 제외)'으로 정한 사안에서, 산재보험법상 업무상 재해는 업무상 사고와 업무상 질병을 모두 포함하므로 괄호의 '질병 제외'는 업무와 무관한 질병을 빼는 뜻으로 해석하고 불명확하면 고객에게 유리하게 해석하며(대법원 2010다93011), 보험사도 업무상 질병 사망자를 포함한 산재사망률로 보험료를 산출함 — 근로복지공단이 장시간·야간 근로 과로로 업무상 질병을 인정한 급성심장사에 산업재해사망보험금 1억 원 지급(인용)
+- 2027-01-18 MED-1984 [verified] 금융분쟁조정위원회 조정결정 제2017-10호 — 피보험자 남편이 자택에서 아들과 함께 숨진 채 발견되고 보험수익자인 아내는 의식불명으로 10개월 뒤 사망한 연탄 동반자살 사안에서, 남편은 보장개시 2년 뒤 자살이라 자살 면책 제한에 해당하고, 아내가 며칠 전 함께 수면제를 처방받았다는 것만으로는 자살방조(형법 제252조)의 실행 원조와 인식이 증명되지 않으며 면책 증명은 고도의 개연성이어야 함(대법원 2010다6857) — '수익자가 고의로 피보험자를 해친 경우' 면책 아님, 사망보험금 지급(인용)
+- 2027-01-18 MED-1985 [verified] 금융분쟁조정위원회 조정결정 98-43 — 결핵약(에탐부톨 포함)을 가입 전후 오래 먹다 에탐부톨 유발 시신경병증(의증)으로 양안 시력 0.02가 돼 1급 장해(양안 실명)가 된 사안에서, 재해분류표가 '치료상 부작용을 일으키는 약품'을 열거하고 약물 복용은 외래성을 갖추며, 시신경 부작용 확률이 0.1%로 낮고 1·2차 약이 듣지 않아 처방대로 3차 약을 먹어 선택의 여지가 없었으므로 예측 불가능·불가피해 우발성도 충족(급격성은 시간만으로 정하지 않음) — 질병 1급만 지급한 데서 재해 1급 장해급여금 지급(인용)
+- 2027-01-18 MED-1986 [verified] 건강보험 '무사고 계약전환 제도' 계약자 중심 개선(금융감독원 보도자료, 2026-10-05 게시) — 손보 9·생보 9개사 운영, 2026-05 말 전환제도 부가 계약 1,081만 건 중 가입 1년 경과 657만 건의 17.6%(116만 건)만 할인 적용, 안내 확대·비대면 즉시 신청·회사가 가장 유리한 전환유형 적용, 전산·약관 정비 2027-01까지
+- 2027-01-18 MED-1987 [verified] 의료기관 부당청구 방지 및 보험사기 근절을 위한 금융감독원-건강보험심사평가원 업무협약(금융감독원 보도자료, 2026-09-16 게시) — 보험사기·부당청구 요양기관 정보 공유, 실손·자동차보험 청구정보를 활용한 이상징후(과잉진료 등) 공동 대응, 전문성 교류·공동 홍보
+- 2027-01-18 MED-1988 [verified] 2026년 상반기 자동차보험 사업실적(잠정)(금융감독원 보도자료, 2026-09-15 게시) — 원수보험료 10조 6,384억 원(+4.2%), 손해율 84.9%(+1.6%p)·사업비율 17.0%(+0.6%p)·합산비율 101.9%로 보험손익 △1,848억 원(6년 만에 적자 전환), 사고 174.5만 건(-4.5%)에도 인적·물적 보상 증가
+- 2027-01-18 MED-1989 [verified] 2026-09-10부터 자동차보험 치료비 보상 절차 개편(금융감독원 보도자료, 2026-09-02 게시, 표준약관 개정·FAQ) — 상해 12~14급 경상환자 중 염좌·단순 타박상 환자가 8주를 넘겨 치료받으려면 사고일부터 7주 안에 서류 제출, 자동차손해배상진흥원 전문의료인이 7일 안에 검토(임산부·영유아 제외), 향후치료비는 1~11급 중상환자에게만 지급(2026-10-25 보험기간 개시 계약부터)
+- 2027-01-18 MED-1990 [verified] 무료 강연·박람회에서 보험 가입 시 소비자 유의사항(금융감독원 보도자료, 2026-09-21 게시) — 2025년 소비자경보 뒤에도 민원이 이어져 2026-08 불시 암행점검, 브리핑 영업(케이크 만들기 강의 중 종신보험 저축 권유)·박람회 영업(기존 계약 깎아내려 승환 유도, 특약 만기 은폐) 사례와 단계별 유의사항(설계사 확인·고지의무 직접 이행·해피콜·3만 원 초과 금품 거절)
+- 2027-01-18 MED-1991 [verified] 하지정맥류(I83) 진료실인원·진료비 5년 추이(국민건강보험공단 『건강보험통계연보』 2020~2024 질병통계) — 2024년 232,388명(다빈도 222위)·진료비 643억 원, 2022년 250,683명 정점 뒤 감소, 입원 43,645명·292억 원
+- 2027-01-18 MED-1992 [verified] 하지정맥류 혈관내 시술·검사 비급여 가격(심평원 비급여 진료비 정보, 2026 공개분, 종별 전국 값) — 레이저정맥폐쇄술 중간 180만 원(n 664)·시아노아크릴레이트(베나실) 200만 원(n 504)·고주파정맥내막폐쇄술 170만~200만 원·기계화학 폐색술 200만 원, 의원 중간값이 상급종합의 1.6~3배, 하지정맥류 도플러 초음파 중간 13만 원
+- 2027-01-18 MED-1993 [verified] 대상포진(B02) 진료실인원·진료비 5년 추이(국민건강보험공단 『건강보험통계연보』 2020~2024 질병통계) — 2024년 757,824명(다빈도 95위)·진료비 1,767억 원, 입원 25,927명·468억 원, 1인당 약 23만 원
+- 2027-01-18 MED-1994 [verified] 대상포진 예방접종 비급여 가격(심평원 비급여 진료비 정보, 2026 공개분, 종별 전국 값) — 싱그릭스 1회 중간 25만 원(n 13,269), 조스타박스 17만 원(n 8,221), 스카이조스터 15만 원(n 11,591), 의원·병원·상급종합 중간값 차이는 작음
+- 2027-01-18 MED-1995 [verified] 대상포진 항바이러스제 급여기준(심평원 보험인정기준) — 팜시클로버 경구제(팜비어정 등)는 '대상포진 감염증과 재발성 생식기포진 감염증 치료'에 급여(그 외에는 저렴한 약 실패 뒤에만 전액 본인부담 투여), 발라시클로버 경구제(발트렉스정 등)는 허가 범위 내 급여, 아시클로버 제제(조비락스 등)는 허가 범위 내 급여에 바이러스성 포도막염·급성망막괴사·전정신경염·조혈모세포이식 예방 허가초과 인정
+- 2027-01-18 MED-1996 [verified] 대상포진 후 신경통 약 급여기준(심평원 보험인정기준) — 프레가발린(리리카 등)·가바펜틴(뉴론틴 등)은 대상포진 후 신경통에 급여, 리도카인 패치(리도탑 등)와 함께 쓰면 저렴한 약의 약값은 전액 본인부담이나 2~4주 치료에도 호전이 없어 병용하면 둘 다 급여
+- 2027-01-18 MED-1997 [verified] 악성 흑색종(국가암정보센터) — 한국은 손발바닥·손발톱의 선단 흑자성 흑색종이 52~80%로 가장 흔하고 자외선과 무관, 2023년 C43 발생 713건(전체 암의 0.2%, 조발생률 10만 명당 1.4건), 수술로 완전 절제가 원칙, 진행성은 면역항암제(항PD-1)·BRAF/MEK 표적치료 중심, AJCC 병기별 5년 생존율 ⅠA 97%~Ⅳ 7.5~11%
+- 2027-01-18 MED-1998 [verified] 피부암·기저세포암(국가암정보센터) — 피부암은 원발 피부암으로 좁게는 편평상피세포암·기저세포암·악성흑색종, 크게 흑색종과 비흑색종 피부암으로 나뉨, 2023년 피부암(C43~C44) 발생 9,010건(전체 암의 3.1%, 80대 이상 36.1%), 기저세포암 포함 C44 8,297건(2.9%, 조발생률 10만 명당 16.2건), 기저세포암은 국소 침윤하나 전이가 드묾
+- 2027-01-18 MED-1999 [verified] 피부암 중증(암) 산정특례 등록 인원 5년 추이(국민건강보험공단 『건강보험통계연보』 2020~2024) — 신규 등록 2020년 7,731명 → 2024년 9,091명, 전체 등록 55,772명 → 76,914명, 기타피부의 악성신생물(C44) 입원 2024년 5,230명·233억 원
+- 2027-01-18 MED-2000 [verified] 악성 흑색종 항암요법 급여 범위(심평원 공고 제2026-210호 통합 공고책자, 2026-10-01 시행분) — 수술 불가·전이성 흑색종 고식적요법 7개만 급여: 베무라페닙(BRAF V600E), 다카바진, 빈블라스틴+시스플라틴+다카바진, 다브라페닙, 다브라페닙+트라메티닙(BRAF V600E/K), 니볼루맙·펨브롤리주맙(이전 PD-1/PD-L1 미치료, 1차 이상), 면역관문억제제는 급여인정기관·최대 2년 조건
+- 2027-01-18 MED-2001 [verified] 룩소리티닙 경구제(자카비정) 세부인정기준 변경(보건복지부고시 제2026-192호, 2026-10-01 시행) — 만 12세 이상 스테로이드 불응 급성(MAGIC Grade Ⅱ~Ⅳ)·만성(NIH moderate~severe) 이식편대숙주질환에 급여, 반응 환자만 지속, 급성 최대 6개월·만성 최대 3년(3년 넘으면 소견서로 인정), 개정 사유는 만성 이식편대숙주질환 급여기준 개선
+- 2027-01-18 MED-2002 [verified] 계피 건조엑스 경구제(지텍정75밀리그램) 급여기준 신설(보건복지부고시 제2026-192호, 2026-10-01 시행) — 허가사항 범위(급성 위염 및 만성 위염의 위점막 병변 개선) 내 투여 시 급여, 신규 등재 예정에 따라 위염 진료지침·국내 3상 임상 등을 근거로 신설
+- 2027-01-18 MED-2003 [verified] 치과 크라운 비급여 가격(심평원 비급여 진료비 정보, 2026 공개분, 재료별·종별 전국 값) — 1치 중간값 지르코니아 50만 원(n 22,097)·PFM 40만 원·금 70만 원·올세라믹 60만 원·메탈 33만 원, 치과의원 중간값이 전체와 같고 상급종합이 더 비쌈, 보철 전단계 Post Core 중간 15만 원
+- 2027-01-18 MED-2004 [verified] 치과 충전 비급여 가격(심평원 비급여 진료비 정보, 2026 공개분) — 광중합형 복합레진 충전 우식 1면 중간 10만 원(n 23,066)·2면 12만 원·3면 이상 15만 원, 마모 7만 원·파절 12만 원, 인레이 금 45만 원·레진 30만 원·세라믹 30만 원, 온레이 금 50만 원
+- 2027-01-18 MED-2005 [verified] 치과 임플란트·치석제거 비급여 가격(심평원 비급여 진료비 정보, 2026 공개분, 종별 원값) — 임플란트 1치 중간 지르코니아·PFM 110만 원(상급종합 200만~221만 원), 금 150만 원, 비급여 전악 치석제거(연 1회 급여 외) 중간 6만 원
+- 2027-01-18 MED-2006 [verified] 65세 이상 치과임플란트·틀니 급여기준(심평원 보험인정기준) — 임플란트는 부분 무치악에 분리형 고정체로 PFM 또는 지르코니아 크라운(2025-02-01부터 지르코니아 추가) 보철 시 1인당 평생 2개 급여, 완전 무치악·관골 식립·일체형·다른 보철 재료는 전부 비급여 / 틀니는 완전틀니(레진상·금속상)·금속상 부분틀니 7년에 1회(구강 상태 변화·천재지변 시 1회 추가), 본인부담 30%(2017-11 50→30%)
+- 2027-01-18 MED-2007 [verified] 치석제거(스케일링) 급여기준(심평원 보험인정기준, 고시 제2017-249호) — 치석제거는 원칙적으로 비급여이나 치주질환 부분 치석제거·치주치료 전처치·개심술 전 전악 치석제거는 급여, 후속 치주치료 없이 끝나는 전악 치석제거는 19세 이상 '매년 1~12월' 1회 급여(2018-01-01부터 회계연도 기준)
+- 2027-01-18 MED-2008 [verified] 치과 외래 진료현황 분석(심평원 보도자료, 2023-07-20) — 2022년 치과 외래 환자 2,424만 명(국민의 47.1%), 다빈도 1위 치은염·치주질환 1,809만 명, 스케일링 1,526만 명(29.7%)·1인당 4만 3천 원, 65세 이상 임플란트 80.5만 명(8.7%, 2018년보다 38.9%↑)·1인당 135만 원, 65세 이상 틀니 26.5만 명(24.2%↓)·1인당 176만 원
+- 2027-01-18 MED-2009 [verified] 주요 분쟁사례로 알아보는 치아보험 보상 유의사항(금융감독원 보도자료, 2025-06-24) — ① 보철치료(브릿지·임플란트) 연간 한도는 '발치한 치아 개수' 기준 ② 집에서 스스로 뺀 치아는 보험금 불가 ③ 사랑니·교정 목적 발치는 제외 ④ 보장개시일(통상 계약 후 91일째) 전 진단 충치는 미보장, 1년 안 50% 감액 ⑤ 부활 계약은 부활일부터 다시 90일
+- 2027-01-18 MED-2010 [verified] 임플란트·레진 등 치과치료 관련 보험사기 소비자경보 '주의'(금융감독원 보도자료, 2023-08-31, 소비자경보 2023-20호) — 설계사·치과 공모 조직형 치아보험 사기(가입 때 치료 사실 숨기기, 감액기간 1년 뒤 레진 개수 부풀린 허위 진단서로 9.7억 원 편취), 임플란트만 했는데 치조골 이식술 허위 진단, 같은 날 수술을 여러 날로 쪼개기, 진료일을 보장개시일 뒤로 고치기 — 판결 사례와 4대 유의사항
+- 2027-01-18 MED-2011 [verified] 금감원 분쟁조정사례 — 오래전 부러져 뿌리만 남은 어금니를 빼고 임플란트를 했으나, 약관은 '보장개시일 이후 충치·치주질환·재해로 영구치가 뿌리까지 손상돼 발치'한 경우만 보장하는데 그 손상이 보장개시 뒤 생겼는지 알 수 없어 치과치료(보철) 보험금 부지급이 부당하지 않음
+- 2027-01-18 MED-2012 [verified] 금감원 분쟁조정사례 — 임플란트 치료비 보험금은 '보장개시일 이후 영구치 발거 진단확정 후 임플란트'가 요건이라, 청구 때 발거 진단확정일을 확인할 자료를 내지 않으면 보험사가 추가 서류(진단서·의무기록)를 요구하는 것이 부당하지 않음
+- 2027-01-18 MED-2013 [verified] 대법원 2022다297984(2023-03-16 상고기각, 소액사건, 원심 수원지법 2021나105870) — 치아 파절 진단에 따른 치수절제술(신경치료)은 출혈 등이 없고 특별한 회복시간이 필요 없어 약관상 수술에서 빼는 '천자·신경차단'과 유사하고 최신 수술기법으로 볼 증거도 없어 보험약관상 '수술'이 아님(금감원 주요판례 요지)
+- 2027-01-18 MED-2014 [verified] 한방 비급여 가격(심평원 비급여 진료비 정보, 2026 공개분) — 비급여 추나(급여 기준 밖) 1회 중간 단순 2만 5천 원·복잡 4만 원·특수(탈구) 6만 원·특수(내장기·두개천골) 5만 원, 약침술(경혈) 중간 1만 원(n 27,449, 한방병원 3만 원), 한방물리요법·경피온열검사 가격
+- 2027-01-18 MED-2015 [verified] 실손의료보험 표준약관(2026-05-06 개정, 5세대)의 치과·한방 보상 범위 — 기본형(급여)에는 치과·한방 제외 문구가 없고, 특약1(중증 비급여)·특약2(비중증 비급여)는 치과치료(K00~K08)와 한방치료의 비급여를 보상하지 않음(한의사 외 '의사' 행위분은 보상, 상해의 안면부 골절은 치아 치료 외 보상), 공통으로 치과교정 비급여 제외
+- 2027-01-18 MED-2016 [verified] 자동차보험진료수가에 관한 기준 개정(국토교통부고시 제2024-98호, 2024-02-21) — 경상환자 첩약 1회 처방일수 10일→7일(환자 동의·한의사 소견 시 10일, 2024-07-01 진료분부터), 경상환자 약침 횟수 1주 매일·2~3주 주3회·4~10주 주2회·10주 초과 주1회, 첩약은 개별 처방·조제만 인정하고 처방내역서 제출, 약침은 무균·멸균 약침액만 인정(2024-04-21 진료분부터)
+- 2027-01-18 MED-2017 [verified] 2026년도 자동차보험 선별집중심사 대상항목(심평원 보도자료, 2026-01-05) — 의과 4(동종진피 신규·RHBMP-2 골이식재·신경차단술·척추 MRI), 한의과 4(한의과 다종시술 동시 시행 신규·추나요법·약침술·첩약), 경상환자 장기입원(한의과)·인체조직유래 2차 가공뼈는 제외
+- 2027-01-18 MED-2018 [verified] 2025년 자동차보험 사업실적(잠정)(금융감독원 보도자료, 2026-03-25) — 원수보험료 20조 2,890억 원(-1.8%), 손해율 87.5%(+3.7%p)·합산비율 103.7%로 보험손익 △7,080억 원, 사고 383.8만 건(+0.3%)인데 병원치료비가 한방 6.2%·양방 3.2% 늘어 발생손해액 2.2% 증가
+- 2027-01-18 MED-2019 [verified] 주요 민원사례로 알아보는 소비자 유의사항 — 간병보험 관련 유의사항(금융감독원 보도자료, 2025-04-09)
+- 2027-01-18 MED-2020 [verified] 제7차 공정금융 추진위원회 — 간병인 사용일당 보험약관 개선(금융감독원 보도자료, 2024-11-28)
+- 2027-01-18 MED-2021 [verified] 금감원 분쟁조정사례 — 교통사고 부상 정도가 자동차보험 약관 기준(책임보험 상해등급 1~5급)에 못 미쳐 간병비를 지급받지 못한 사례
+- 2027-01-18 MED-2022 [verified] 국민 간병비 부담 경감방안(보건복지부 보도자료 「간병비 걱정 없는 나라」와 별첨 방안, 2023-12-21)
+- 2027-01-18 MED-2023 [verified] 간호·간병통합서비스 이용 시 하루 간병비 부담 약 9만 원 감소(보건복지부 보도자료, 2024-01-05)
+- 2027-01-18 MED-2024 [verified] 요양병원 간병지원 1단계 시범사업 참여 요양병원 공모(보건복지부 보도자료, 2024-02-22)
+- 2027-01-18 MED-2025 [verified] 요양병원 간병지원 1단계 시범사업 시작 — 10개 지역 20개 요양병원 선정, 참여 환자 모집(보건복지부 보도자료, 2024-04-01)
+- 2027-01-18 MED-2026 [verified] 의료중심 요양병원 혁신 및 간병 급여화 추진방향(안) 공청회(보건복지부 보도자료, 2025-09-22)
+- 2027-01-18 MED-2027 [verified] 의료중심 요양병원 간병 급여화 첫 전문가 자문 회의 — 의료역량이 높은 요양병원 선정기준 논의(보건복지부 보도자료, 2025-11-14)
+- 2027-01-18 MED-2028 [verified] 국민 간병부담 완화 위해 비수도권 상급종합병원 간호·간병통합서비스 제공 병동 확대(2026년 제8차 건강보험정책심의위원회, 보건복지부 보도자료, 2026-04-23)
+- 2027-01-18 MED-2029 [verified] 병원 간병서비스 질 체계적으로 관리 — 병원급 의료기관 대상 「간병서비스 제공 표준지침」 배포(보건복지부 보도참고자료, 2026-06-16)
+- 2027-01-18 MED-2031 [verified] 간병인 직접고용 현장 찾은 제2차관, 요양병원 간병서비스 제도화 논의(보건복지부 보도자료, 2026-08-13)
+- 2027-01-18 MED-2032 [verified] 간호·간병통합서비스 현장 목소리 듣는다 — 참여기관·병상 추이(보건복지부 보도자료, 2026-09-18)
+- 2027-01-18 MED-2034 [verified] 간호·간병통합서비스의 법적 근거와 제공 절차 — 의료법 제4조의2, 의료법 시행규칙 제1조의5, 「간호간병통합서비스 제공 및 운영에 관한 고시」(제2023-170호), 입원 본인부담은 시행령 별표 2의 입원 일반 규정
+- 2027-01-18 MED-2035 [verified] 간병서비스 관리·감독 의무 — 의료법 제47조의3(2024-12-20 신설, 공포 후 1년 경과일 시행)과 시행규칙 제47조의2 대상 의료기관
+- 2027-01-18 MED-2036 [verified] 산정특례 만성신부전 투석(V001 혈액투석·V003 복막투석)과 장기이식(V005 신장·V013 간·V015 심장 등) — 고시 별표 4의2 구분 1·3, 본인부담 10%·5년, 공단 등록기준(2026.9.15.)
+- 2027-01-18 MED-2037 [verified] 산정특례 난치성 뇌전증(V279, G40.01·G40.21·G40.31) — 고시 별표 4의2, 본인부담 10%·5년, 공단 등록기준(항경련제 3종 이상에도 월 1회 이상 발작 등, 2026.9.15.)
+- 2027-01-18 MED-2038 [verified] 산정특례 정신질환(V161) — 조현병·조현정동장애·망상장애 등 F20~F29만 해당(기분장애 F30~F39 없음), 본인부담 10%·5년, 공단 등록기준은 ICD-10 또는 DSM-5 임상진단(2026.9.15.)
+- 2027-01-18 MED-2039 [verified] 유병력자 실손의료보험 출시와 실손 단독화(금융위원회 보도자료, 2018-03-30) — 자기부담률 30%, 최소 자기부담 입원 10만 원·통원 2만 원, 처방조제비와 도수·체외충격파·증식치료, 비급여 주사, 비급여 MRI 보장 제외
+- 2027-01-18 MED-2040 [verified] 보험업감독규정 제7-63조 제2항(2026-05-06 시행) — 노후·유병력자 실손의 정의, 노후실손 공제(입원 30만 원·통원 3만 원 우선공제 후 급여 20%·비급여 30% 이상, 입원 연 500만 원 상한), 통원 회당 100만 원, 변경주기 3년, 중증·비중증 특약과 할인·할증 적용 제외
+- 2027-01-18 MED-2041 [verified] 노후실손의료보험 출시를 위한 보험업감독규정 개정(금융위원회 보도참고, 2014-06-18) — 가입연령 75세까지, 입원 30만 원·통원 3만 원 우선공제 후 급여 20%·비급여 30%, 입원·통원 합산 연 1억 원(통원 회당 100만 원), 보험료 70~80% 수준, 3년마다 재가입, 2014-08-01 시행
+- 2027-01-18 MED-2042 [verified] (노후·유병력자) 실손보험 가입연령·보장연령 확대(금융위원회 보도자료, 2025-02-11) — 가입 70세(유병력자)/75세(노후) → 90세, 보장 100세 → 110세, 2025-04-01 출시, 판매사 노후 9개·유병력자 13개
+- 2027-01-18 MED-2043 [verified] 상법 제657조(보험사고 발생 통지)·제658조(보험금 지급: 지급할 금액을 정한 날부터 10일 내)·제662조(보험금청구권 소멸시효 3년, 2014-03-11 개정 전 2년)와 부칙(법률 제12397호) 적용례
+- 2027-01-18 MED-2044 [verified] 표준약관의 보험금 청구·지급 절차 — 서류 접수 후 3영업일 내 지급, 조사 필요 시 30영업일 내 지급예정일 통지·가지급 50%, 지급 지연이자(보험계약대출이율+가산 최대 8%), 소멸시효 3년(질병·상해보험 손보용과 기본형 실손)
+- 2027-01-18 MED-2045 [verified] 대법원 2015. 9. 24. 선고 2015다30398 판결 — 객관적으로 보험사고 발생 사실을 확인할 수 없는 사정이 있으면 소멸시효는 청구권자가 사고 발생을 알았거나 알 수 있었던 때부터 진행(군 의문사 진상규명 결정일 기준, 순직확인일 아님)
+- 2027-01-18 MED-2046 [verified] 대법원 2013. 9. 26. 선고 2013다34693 판결 — 보험금청구권 시효는 원칙적으로 보험사고 발생 때부터 진행, 의료과실로 사망했다는 주장에도 사망 시점(늦어도 형사고소 시점)부터 진행한다고 본 원심 수긍
+- 2027-01-18 MED-2047 [verified] 대법원 2012. 3. 15. 선고 2010다53198 판결 — 시효 전에 여러 차례 청구했고 보험사가 장해·인과관계를 추가 확인하겠다며 처리를 미룬 경우, 지급 여부 회신 때까지 최고(催告)의 효력이 계속돼 민법 제174조의 6개월이 진행하지 않음
+- 2027-01-18 MED-2048 [verified] 대법원 2010. 5. 27. 선고 2009다44327 판결 — 교통사고로 심신상실 상태가 된 피보험자가 사고 2년 뒤 소를 낸 사안에서, 보험사의 소멸시효 완성 항변은 신의성실 원칙에 반해 허용되지 않는다고 본 원심 수긍
+- 2027-01-18 MED-2049 [verified] 대법원 2026. 8. 12. 선고 2026다200535 판결 — 주계약(또는 특약) 보험금만 소송으로 청구해도, 같은 기본적 법률관계에서 생긴 다른 보험금 청구권의 소멸시효가 중단될 수 있음(운전자보험 중증부상 주계약 소송 → 부상 특약 시효 중단)
+- 2027-01-18 MED-2050 [verified] 금융꿀팁 200선 (71) 보험금 청구에 관한 필수정보 6가지(금융감독원 보도참고자료, 2017-11-09) — 100만 원 이하 사본 제출, 사망보험금은 상속인 고유재산, 가지급 50%, 지정대리청구인, 지급계좌 등록, 수령방법 변경
+- 2027-01-18 MED-2051 [verified] 보험상품 대리청구인 지정 제도 개선(금융감독원 보도자료, 2026-06-30) — 무기명 대리청구인 추가(개인정보 동의 불필요, 배우자·직계존비속), 기명 대리청구인 서류 간소화, 치매보험 → 암·뇌·심혈관 보험까지 확대(2026-07-01부터 순차)
+- 2027-01-18 MED-2052 [verified] 금감원 분쟁조정사례 — 의식이 없는 피보험자(보험금 청구권자)를 대신해 가족이 청구한 진단보험금을 지급받지 못한 사례: 위임이나 성년후견인 지정 없이는 직계가족도 청구 불가, 대리청구인 지정제도 활용 권고
+- 2027-01-18 MED-2053 [verified] 어린이보험 관련 불합리한 관행 개선(금융감독원 보도자료, 2016-07-14) — 태아 가입 시 보장은 출생 이후부터 시작한다는 사실 명확히 안내(16개사 19개 상품 시정요구), 태아 가입자는 1년 내 50% 감액 없이 100% 지급하도록 약관 개선
+- 2027-01-18 MED-2054 [verified] 태아보험 가입 시 알아두면 유익한 사항(금융감독원 정례브리핑, 2008-06-27) — 태아보험은 어린이보험+태아가입특약, 보장은 출생 직후부터, 통상 임신 24주까지 가입, 유산·사산 시 계약 무효, 산전검사로 확인된 기형 미고지 시 보험금 부지급
+- 2027-01-18 MED-2055 [verified] 쌍둥이도 태아보험에 모두 가입할 수 있습니다(금융감독원 보도참고자료, 2012-09-11) — 다태아 모두를 피보험자로 가입 가능, 피보험자 수 기준 보험료, 다태아·인공수정 태아 인수거절 방지, 2012-10-01 시행
+- 2027-01-18 MED-2056 [verified] 실손의료보험 표준약관의 '보험가입 당시 태아' 특례 — 기본형: 선천성 뇌질환(Q00~Q04) 보상, 정신발달장애(F80~F89) 요양급여 18세까지 보상 / 비급여 특약1·2는 Q00~Q04 예외 없이 제외 / 비급여 공통: 선천성 비신생물성모반(Q82.5) 보상
+- 2027-01-18 MED-2057 [verified] 교통사고처리 특례법 제3조(처벌의 특례: 반의사불벌과 예외 — 도주·음주측정 거부와 신호위반 등 12개 항목)·제4조(종합보험 등 가입 시 공소 제기 불가와 예외 — 12개 항목, 중상해, 보험 무효·면책)
+- 2027-01-18 MED-2058 [verified] 운전자보험, 잘 알고 가입하세요(금융감독원 소비자경보 2023-5호 「주의」, 2023-02-24) — 의무보험 아님, 경찰조사 단계까지 확대된 변호사선임비용은 사망·중대법규위반 상해 등에만 제한 지급, 비용손해 담보는 실제 비용만 비례보상, 무면허·음주·뺑소니 보장 안 함
+- 2027-01-18 MED-2059 [verified] 운전자보험 가입 시 소비자 유의사항(금융감독원 보도참고자료, 2020-05-19) — 스쿨존 처벌 강화(민식이법) 뒤 판매 급증, 벌금·형사합의금·변호사비용은 중복 가입해도 비례보상, 기존 계약은 증액 특약으로, 형사합의금은 보험사가 피해자에게 직접 지급 가능
+- 2027-01-18 MED-2060 [verified] 자동차 및 운전자보험의 형사합의금 특약 개선(금융감독원 보도자료, 2017-01-05) — 가해자가 합의금을 먼저 마련하지 않아도 보험회사가 피해자에게 직접 지급(보험금 수령권 위임), 2017-03-01 신규 계약부터, 손보협회 비교공시
+- 2027-01-18 MED-2061 [verified] 운전자보험 가입자가 자동차사고로 「변호사 선임 비용」 청구 시 알아두어야 할 사항(금융감독원 보도자료, 2014-04-23) — 도주·음주·무면허로 공소제기됐으나 무죄가 확정되면 면책조항을 적용하지 않고 변호사 선임비용을 지급하도록 지도
+- 2027-01-18 MED-2062 [verified] 주요 분쟁사례로 알아보는 소비자 유의사항 — 교통사고처리지원금 특약(금융감독원 보도자료, 2024-08-28): 형사절차 종결 후 합의는 보상 안 함, 중대법규위반 사고는 피해자 통상 6주 이상 진단, 일반사고는 중상해·1~3급 부상, 보상한도 내 실제 합의금만 실손 보상, 수사기관 제출 합의서 필요
+- 2027-01-18 MED-2063 [verified] 금감원 분쟁조정사례 — 교통사고로 검찰에 송치됐으나 공소가 제기되기 전에 지출한 변호사선임비용을 지급받지 못한 사례(약관 지급사유가 '공소제기(기소)된 경우')
+- 2027-01-18 MED-2064 [verified] 금감원 분쟁조정사례 — 자가용으로 배달 아르바이트 중 낸 교통사고는 '영업 목적 운전 중 사고' 면책에 해당해 교통사고처리지원금을 받지 못한 사례(등록 용도가 아니라 운전 목적·영리성·반복성으로 판단)
+- 2027-01-18 MED-2065 [verified] 대법원 2023. 4. 27. 선고 2022다303216 판결 — 상해의 요건 '외래의 사고'는 질병·체질적 요인이 아닌 외부 요인에 의한 모든 것, 외래성과 결과 사이 인과관계의 증명책임은 보험금청구자; 계단 낙상 입원 중 사망에서 질식 추정을 쉽게 인정한 원심 파기
+- 2027-01-18 MED-2066 [verified] 대법원 2003. 11. 28. 선고 2003다35215 판결 — '우연한 사고'의 의미와 증명책임(청구자), 교통상해 의료비 같은 손해보험형 상해보험은 대위 약정이 없으면 피보험자가 가해자(자동차보험)로부터 배상받아도 보험금을 지급해야 함
+- 2027-01-18 MED-2067 [verified] 광주지방법원 2023. 9. 14. 선고 2022가합50361 판결 — 사다리 추락 사망 사안에서 방사선 판독(두개골 골절)·사망진단서(중증 두부 손상)로 골절분류표상 골절(S02)·5대골절(S07)의 진단 확정을 인정해 골절진단비 지급, 직업 고지·통지의무 위반 주장 배척
+- 2027-01-18 MED-2068 [verified] 주요 민원사례로 알아보는 소비자 유의사항 — 상해·질병보험(수술비, 진단비 등)(금융감독원 보도자료, 2024-05-23): 진단비는 약관이 정한 방법의 진단확정과 충분한 검사 근거가 있어야 지급, 뇌혈관진단비 약관 예시(의사 진단 + 병력·신경학적 검진과 CT·MRI·뇌혈관조영술·PET·SPECT·뇌척수액검사 등, 사망 시 예외)
+- 2027-01-18 MED-2069 [verified] 금감원 분쟁조정사례 — 보험가입 당시 한국표준질병·사인분류(KCD)에 따라 보험금을 지급받은 사례(2009년 가입 당시 5차 KCD상 경계성종양이던 요로상피성 유두종이 8차 개정으로 양성신생물이 됐어도 가입 당시 기준 지급, 진단시점 기준 약관도 있으니 확인)
+- 2027-01-18 MED-2070 [verified] 신생아 관련 보험사고, 이제는 질병코드와 관계없이 진단명 기준으로 보험금 드려요(금융감독원 보도자료, 2013-08-30) — 출생 28일 이내는 KCD상 P코드를 우선 부여해 I코드 등 일반코드로만 정한 진단비가 거절되던 문제, 신생아 경막하출혈에 뇌출혈 진단급여금 지급 사례, 2013-09-01부터 진단명 기준 심사
+- 2027-01-18 MED-2071 [verified] 금융분쟁조정위원회 조정결정 제2005-26호(2005-04-26) — 동계 전술훈련 중 헬기 조종석에서 쓰러진 뇌출혈(고혈압성 뇌출혈 의증, 비외상성)은 과로·추위를 이유로 들어도 '외래의 사고'로 인한 상해가 아니어서 손해보험사의 상해 관련 보험금 지급책임 없음
+- 2027-01-18 MED-2072 [verified] 금감원 분쟁해결기준 — 암보험 보험금 지급: 비침범성 유두상 요로상피성암종(M8130/2)은 제자리신생물(D00~D09)이지 악성신생물(C)이 아니며, 병리검사 결과와 다른 임상의 진단으로는 약관상 일반암 진단확정이 인정되지 않을 수 있음
+- 2027-01-18 MED-2073 [verified] 금감원 분쟁해결기준 — 질병보험 보험금 지급: 직장유암종 사례로 본 KCD 개정 기준(가입 시 KCD상 암이면 진단 시 경계성으로 바뀌어도 지급, 가입 시 경계성이었다가 진단 시 암이면 지급; 현행 약관은 진단 시 KCD 기준으로 개정)
+- 2027-01-18 MED-2074 [verified] 금융꿀팁 200선 (70) 암보험 가입자가 꼭 알아야 할 필수정보: 암진단비·암입원비(금융감독원 보도참고자료, 2017-11-03) — 약관상 진단확정(병리 현미경 소견), 90일 면책·1~2년 50% 감액·유방암 90일 내 10%, 진단 시점은 조직검사 결과보고일, 갑상선암·기타피부암·경계성종양·제자리암은 일반암의 10~30%
+- 2027-01-18 MED-2075 [verified] 암보험 가입 시 유의사항(금융감독원 보도자료, 2011-01-31) — 90일 면책(갱신 후 계약·갑상선암·기타피부암·어린이암보험 예외), 1~2년 50% 감액, 소액암(갑상선암·기타피부암)과 암 이외 질병(경계성종양·제자리암)은 암보험금의 10~30%, 갱신형 보험료 상승과 갱신 불가 조건
+- 2027-01-18 MED-2076 [verified] 대법원 2010. 12. 9. 선고 2010다71158 판결 — '암 또는 중대한 암'과 '상피내암'을 나눠 상피내암을 보험금에서 제외하거나 적게 주는 약관의 '상피내암'은 다의적이므로, 작성자 불이익 원칙에 따라 점막내 암종(intramucosal carcinoma)을 제외한 상피내 암종(intraepithelial carcinoma)만 해당(같은 취지 대법원 2011다1118)
+- 2027-01-18 MED-2077 [verified] 서울중앙지방법원 2022. 6. 13. 선고 2021가단5216646 판결 — 갑상선암(C73)이 목 림프절로 전이(C77)된 사안에서 원발부위 기준 특약을 설명하지 않았으므로 보험사가 이를 주장할 수 없어, 소액암(갑상선암) 300만 원 외에 일반암 4,000만 원도 지급
+- 2027-01-18 MED-2078 [verified] 아는 만큼 혜택받는 보험료 할인·납입면제 관련 제도 안내(금융감독원 보도자료, 2014-01-21) — 납입면제 조건 예시(장해율 50% 이상(일부 손보 80%), 암보험은 장해 50% 또는 암 발생, 건강보험은 장해 50% 또는 급성심근경색·뇌출혈 등), 보험금 지급조건과 납입면제 조건이 다를 수 있어 직접 신청해야 하는 경우
+- 2027-01-18 MED-2079 [verified] 대법원 2007. 12. 28. 선고 2005다63221 판결 — '피보험자가 사망 또는 1~3급 장해상태가 되면 차회 이후 보험료 납입을 면제'하는 약관에서 보험료는 면제 청구 시점과 상관없이 장해상태가 발생한 다음 납입기일부터 면제
+- 2027-01-18 MED-2080 [verified] 갱신형 실손의료비 보험 및 정기보험 가입 시 유의사항(금융감독원 보도자료, 2010-06-28) — 갱신형 실손은 갱신 때 연령 증가만으로 약 14~20% 상승(위험률 상승 시 더 큼), 대체납입 특약은 해지환급금 소멸 가능, 위험률이 떨어지는 정기보험은 갱신형이 유리하고 암보험처럼 위험률이 오르는 상품은 비갱신형이 유리
+- 2027-01-18 MED-2081 [verified] 주요 민원사례로 알아보는 소비자 유의사항 — 보험료 미납으로 인한 보험계약의 해지 및 부활(질병·상해보험 편)(금융감독원 보도자료, 2024-09-11): 카드 교체 시 정보 변경, 납입최고 14일(1년 미만 7일) 뒤 해지, 부활 2~3년 내 청약, 부활 때 알릴의무 재이행, 해지 후~부활 전 사고 미보장, 자동대출납입·감액
+- 2027-01-18 MED-2082 [verified] 보험계약이 보험료 미납으로 해지되었다면? — 보험계약 실효·부활 관련 법률관계 및 대처방법(금융감독원 보도자료, 2015-01-07): 보험사는 실효 안내 없이 임의 해지 불가, 통지는 도달해야 효력(입증책임 보험사, 보통우편은 도달 추정 안 됨·등기는 추정), 2년 내 부활, 감액완납·자동대출납입
+- 2027-01-18 MED-2083 [verified] 보험계약을 부활시킬 수 있는 기간이 연장(2년 → 3년)됩니다(금융감독원 보도자료, 2015-10-14) — 상법상 적립금 반환청구권 시효가 3년으로 늘어난 점 등을 반영, 보험업감독업무시행세칙 개정을 거쳐 2016년 1월 시행 예정
+- 2027-01-18 MED-2084 [verified] 보험회사의 불합리한 보험계약 부활 관행 개선(금융감독원 보도자료, 2016-11-24) — 실효 계약을 부활할 때 원치 않는 특약을 빼거나 가입금액을 줄여서 부활할 수 있도록 업무절차 개선(2017년 상반기 중 회사별 지침 개선)
+- 2027-01-18 MED-2085 [verified] 금감원 분쟁조정사례 — 모바일(카카오톡) 전자문서로 한 보험료 납입최고(독촉)를 열람한 사실이 전자문서 유통증명서로 확인돼 미납 해지가 부당하지 않은 사례(같은 쟁점 caseSlno 17: 전자적 안내 수신 동의 + 본인인증 열람)
+- 2027-01-18 MED-2086 [verified] 금감원 분쟁조정사례 — 보험료 미납으로 해지된 상태에서 생긴 발목 골절은 미납 보험료를 모두 내고 부활시킨 뒤 치료를 받았어도 보험금 지급 대상이 아닌 사례(같은 사례 caseSlno 74)
+- 2027-01-18 MED-2087 [verified] 금감원 분쟁조정사례 — 보험료 연체로 해지된 계약을 3개월 뒤 부활 청약했으나 심장질환 치료 이력으로 일부 진단비 담보를 감액하는 조건부 인수를 받은 사례(부활도 청약·승낙 절차라 회사의 인수심사 가능)
+- 2027-01-18 MED-2088 [verified] 금융분쟁조정위원회 조정결정 제2004-32호(2004-07-27) — 보통우편 미납 안내의 도달은 확인되지 않았으나, 등기우편 납입최고·해지 통지서를 집배원이 부재중인 신청인 대신 이웃에게 전달했고 이웃이 다음 날 집 대문에 넣어 둔 경우 도달로 보아 해지 적법, 이후 교통사고 보험금 청구 기각
+- 2027-01-18 MED-2089 [verified] 금융분쟁조정위원회 조정결정 제2011-60호(2011-11-22) — 해지 전 보험금을 받은 질병(비파열성 대뇌동맥류) 이력이 신계약 인수지침상 거절 사유라는 이유로 미납 해지 계약의 부활 청구를 거절할 수 없음, 부활 승인 결정
+- 2027-01-18 MED-2090 [verified] 대법원 2002. 7. 26. 선고 2000다25002 판결 — 보통우편 발송만으로는 도달이 추정되지 않아 송달 효력을 주장하는 쪽이 도달을 입증해야 함, 실효됐다는 직원 말만 믿고 해지환급금을 받은 것은 해지 의사가 아님, 연체 시 일정기간 뒤 당연 실효된다는 약관은 무효
+- 2027-01-18 MED-2091 [verified] 대법원 2022. 8. 19. 선고 2017다245620 판결 — 형이 동생을 피보험자로 가입한 종합보험(사망 특약만 법정상속인, 나머지는 동생이 수익자)에서 보험료 미납 해지를 하려면 상법 제650조 제3항에 따라 동생에게도 납입 최고가 필요하고, 전체 보험료를 최고하고 일부 특약만 해지할 수 없음
+- 2027-01-18 MED-2092 [verified] 민사집행법 제246조(압류금지채권) 제1항 제7호와 시행령 제6조(압류금지 보장성 보험금 등의 범위, 2026-02-01 시행판) — 사망보험금 1,500만 원 이하, 실제 치료비 보장 보험금 전액, 그 밖의 치료·장애회복 보험금의 1/2, 채권자 해지로 생긴 해약환급금 전액, 그 밖의 해약환급금·만기환급금 각 250만 원 이하
+- 2027-01-18 MED-2093 [verified] 대법원 2025. 5. 29. 선고 2023다240466 판결 — 보장성보험 계약자가 파산해 파산관재인이 보험계약을 해지하며 생긴 해약환급금은 민사집행법 시행령 제6조 제1항 제3호 가목(채권자 해지, 전액 압류금지)에 해당하지 않고 유추적용도 안 됨, 나목에 따라 일정액(당시 150만 원) 이하만 파산재단에서 제외
+- 2027-01-18 MED-2094 [verified] 대법원 2018. 12. 27. 선고 2015다50286 판결(같은 날 2015다61606도 같은 법리) — 민사집행법 제246조 제1항 제7호의 입법 취지, 보장성·저축성이 섞인 하나의 보험계약은 저축성 부분만 분리해 해지·압류할 수 없고, 만기환급금이 납입보험료를 넘어도 보장성이 주된 성격이면 압류금지 보장성보험
+- 2027-01-18 MED-2095 [verified] 보험금 압류사실을 고객에게 즉시 알려주는 서비스, 전체 보험회사로 확대 실시(금융감독원 보도자료, 2012-08-02) — 압류 사실을 모른 채 사고 뒤 청구했다가 보험금·해지환급금이 채권자에게 지급된 민원, 압류 시 SMS·유선 즉시 안내를 전체 보험사로 자율 확대
+- 2027-01-18 MED-2096 [verified] 상법 제733조(보험수익자의 지정 또는 변경의 권리)·제734조(지정권 등의 통지) — 계약자가 지정·변경권, 지정 없이 계약자 사망 시 피보험자가 수익자, 수익자 사망 후 재지정 없으면 수익자의 상속인, 지정 전 사고 시 피보험자 또는 수익자의 상속인, 계약 후 지정·변경은 보험자에게 통지해야 대항, 타인의 생명보험이면 피보험자 서면동의(제731조 준용)
+- 2027-01-18 MED-2097 [verified] 대법원 2020. 2. 6. 선고 2017다215728 판결 — 단체규약에 명시 없이 피보험자 서면동의 없이 피보험자·상속인 아닌 자를 단체보험 수익자로 지정하면 무효(피보험자 또는 상속인이 수익자), 상속인이 수익자인 보험금청구권은 상속재산이 아닌 상속인 고유재산, 상속인 1인이 포기한 몫은 다른 상속인에게 당연히 귀속되지 않음
+- 2027-01-18 MED-2098 [verified] 대법원 2017. 12. 22. 선고 2015다236820 판결 — 상해보험에서 수익자를 단지 피보험자의 '법정상속인'으로 지정하면 특별한 사정이 없는 한 보험금청구권 비율을 상속분에 따르는 취지이므로, 상속인이 여럿이면 각자 상속분 범위에서 청구
+- 2027-01-18 MED-2099 [verified] 대법원 2023. 6. 29. 선고 2019다300934 판결 — 자신을 피보험자로, 생존 시 자신·사망 시 상속인을 수익자로 지정한 생명보험의 사망보험금청구권은 상속인 고유재산; 1억 원 일시납 상속연금형 즉시연금도 생명보험이므로 사망보험금 수령은 상속재산 처분행위가 아님
+- 2027-01-18 MED-2100 [verified] 대법원 2022. 8. 11. 선고 2020다247428 판결 — 피상속인이 자신을 피보험자로 하고 공동상속인이 아닌 제3자를 수익자로 지정·변경해 제3자가 생명보험금을 받으면 유류분 산정 기초재산에 들어가는 증여로 보고(상속개시 전 1년 내이거나 쌍방이 유류분 침해를 알았을 때), 가액은 원칙적으로 보험금 × 피상속인 납입 보험료 비율
+- 2027-01-18 MED-2101 [verified] 대법원 2018. 7. 12. 선고 2017다235647 판결 — 약관이 계약자 지위 변경에 보험자 승낙을 요구하면 계약자 일방의 의사표시만으로 지위를 이전할 수 없고, 유증으로 이전하는 경우도 같으며, 유언집행자가 이전 의무를 지더라도 보험자가 승낙하기 전에는 계약자 지위가 바뀌지 않음
+- 2027-01-18 MED-2102 [verified] '보험금을 받을 자' 정하고, 바꿀 수 있습니다 — 사망보험금 수익자 지정·변경권 안내 강화(금융감독원 보도자료, 2014-06-30): 세월호 피해자 사망보험금이 부양하지 않은 이혼 부모에게 가는 사례, 사망보장 계약 중 수익자 지정 19.9%, 미지정 시 사망보험금은 민법상 법정상속인(부양 여부 무관)
+- 2027-01-18 MED-2103 [verified] 상속인 금융거래 조회서비스, 알아두면 편리합니다(금융감독원 보도자료, 2024-03-27) — 2023년 사망자 352,700명 중 275,739명(78.2%) 이용, 접수처(금감원·주민센터·은행·우체국 등), 안심상속 서비스(사망일이 속한 달 말일부터 1년 이내), 계좌 유무·예금액·채무액만 통지, 3개월간 조회, 조회 신청 시 계좌 거래정지
+- 2027-01-18 MED-2104 [verified] 실손 보상이 된다는 의사 말만 믿고 고가의 신의료기술 치료를 받았다가는 큰 낭패(금융감독원 소비자경보 2024-13호 「주의」, 2024-03-21) — 골수 흡인물 무릎주사(무릎 줄기세포 주사, 2023-07 신의료기술)는 KL 2~3·ICRS 3~4 무릎 골관절염만 대상, 2017-04 이후(3·4세대) 실손은 별도 특약 가입 시만 연 250만 원·50회, 전립선결찰술은 4가지 요건 모두 충족해야
+- 2027-01-18 MED-2105 [verified] 최근 판례로 알아보는 실손보험 등 관련 소비자 유의사항(금융감독원 보도자료, 2025-03-11) — 백내장 수술은 실질적 입원 필요성이 없으면 통원의료비만(대법원 2024다305643), 본인부담상한제·위험분담제 환급금·지인할인 금액은 실손 제외, 피부질환 제외 규정이 있으면 티눈절제술은 질병수술비 제외(대법원 2023다241421)
+- 2027-01-18 MED-2106 [verified] 주요 분쟁사례로 알아보는 소비자 유의사항 — 실손보험(금융감독원 보도자료, 2025-07-16): 신경성형술(PEN)은 입원 필요성 없으면 통원(30만 원 내외)만, 비만 치료 수술·약제(위소매절제술·삭센다·위고비) 제외(당뇨 등 치료 목적 급여는 보상), 의사 의료행위가 아닌 보습제 구입비 제외(대법원 2018다251622), 연속 3개월 이상 해외 체류 시 보험료 환급
+- 2027-01-18 MED-2107 [verified] 백내장 실손보험금 지급기준 정비 추진(금융위원회·금융감독원 보도참고자료, 2023-12-28) — 만 65세 이상·단초점(급여) 렌즈·종합병원 이상 수술은 서류 간소화, 기저질환·합병증·타 수술 병행 시 객관적 증빙으로 입원보험금, 2021년~발표일 이전 수술에 소급, 만 70세 이상·의료급여 수급권자는 입원 심사 없이 지급(상생)
+- 2027-01-18 MED-2108 [verified] 금융감독원, 백내장 수술 관련 보험금 누수 방지를 위해 특별대응 강구(보도참고, 2022-04-05) — 손보사 백내장 지급보험금 2022.1.1~3.11(70일) 2,689억 원, 실손 지급 중 백내장 비중 6.8% → 9.1% → 12.4%, 대한안과의사회 공동대응, 2022-04-18~05-31 특별 신고·포상
+- 2027-01-18 MED-2109 [verified] 금감원 분쟁해결기준 — 체외충격파 치료 관련 실손보험금(2026-06-30 등록): 적정 치료 여부는 ㈎ 치료대상(적응증) ㈏ 치료횟수·방법 ㈐ 금기증 여부를 주로 보고, 중증·다부위 복합질환 등 특수 사정이 있으면 일부 기준 미충족이라도 치료 필요성을 종합 검토(1세대 실손 과잉진료 분쟁)
+- 2027-01-18 MED-2110 [verified] 대법원 2022. 8. 25. 선고 2019다229202 전원합의체 판결 — 위법한 임의 비급여 진료로 실손보험금을 받은 피보험자에게 보험자가 부당이득반환채권을 가져도, 피보험자에게 자력이 있으면 보험자가 피보험자를 대위해 병원에 진료비 반환을 청구할 보전의 필요성이 없음(같은 취지 2021다304045, 2020다259100, 2022다216688)
+- 2027-01-18 MED-2111 [verified] 대법원 2024. 12. 24. 선고 2023다205487 판결 — 실손 약관 변경으로 다초점 인공수정체 비용이 보장에서 빠지자 안과의원이 실손 적용 검사비는 올리고 렌즈 비용은 공급가보다 낮춰 정했고 환자는 진료비 내역대로 청구한 사안에서, 내역을 일관 적용·실제 진료·내역대로 청구했다면 보험사에 대한 공동불법행위(기망)로 보기 어렵다
+- 2027-01-18 MED-2112 [verified] 치매보험금 분쟁을 선제적으로 예방할 수 있도록 보험약관을 개선하겠습니다(금융감독원 보도자료, 2019-07-03) — 진단은 치매 전문의(신경과·정신건강의학과)의 종합 평가로 하고 뇌영상검사 등 일부 검사에서 소견이 없어도 다른 검사로 진단 가능, 근거 없는 특정 치매질병코드·약제 투약 조건 삭제, 2019-10 신규 상품부터, 기존 상품은 뇌영상 이상 없음·코드 미해당만으로 거절 말도록 지도
+- 2027-01-18 MED-2113 [verified] 치매보험 가입 시 경증치매 진단기준을 잘 살펴보고 가입하시기 바랍니다(금융위원회·금융감독원 보도참고자료, 2019-03-28) — 경증치매 고액보장 상품 판매 급증, 경증치매는 뇌영상검사 없이 CDR 등으로 진단 가능하나 일부 약관이 뇌영상 결과를 필수로 정해 분쟁 소지, CDR 0.5 최경도·1 경증·2 중등도·3~5 중증
+- 2027-01-18 MED-2114 [verified] 금융꿀팁 200선 (85) 치매보험 가입 시 유의사항(금융감독원 보도참고자료, 2018-05-04) — 중증뿐 아니라 경증치매도 보장하는지(중증 CDR 3~5 또는 장기요양 1~2등급, 경증 CDR 1~2 또는 장기요양 3~4등급; 중증 비율 2.1%, 경증 진단금은 중증의 1/10 수준), 80세 이후 보장, 지정대리청구인, 목돈마련용 아님
+- 2027-01-18 MED-2115 [verified] 치매보험 관련 불합리한 관행 개선(금융감독원 브리핑자료, 2016-05-25) — 중증치매 발생률이 81~100세 평균 18.0%(61~80세 0.24%)인데 다수 상품이 80세 이하만 보장, 보장기간을 80세 초과로 연장하도록 약관 변경권고(9개사 19개 상품), 설명의무 강화; 2015년 말 치매(간병 포함) 보험 보유 635만 건
+- 2027-01-18 MED-2116 [verified] 치매보험 가입 시 보험금 대리청구인 지정하세요(금융감독원 보도자료, 2013-07-16) — 계약자=피보험자인 치매보장상품은 본인 청구가 어려워 대리청구인 지정 내용·절차를 약관에 명기하고 가입 시 또는 늦어도 가입일부터 2년 이내(치매 면책기간 고려) 지정, 계약 체결 시 설명 의무화
+- 2027-01-18 MED-2117 [verified] 노후 대비 '간병보험' 가입 시 유의사항(금융감독원 보도자료, 2012-07-05) — 간병보험은 중증치매·활동불능 시 정액 지급(장기요양보험은 실손형 급여), 중증치매 예시 정의(간이인지기능 19점 이하 + CDR 3점 이상이 90일 이상 지속), 지급사유 유형(회사기준·장기요양 1~3등급 공적기준·혼합), 보장개시(치매 2년·활동불능 90일, 상해는 계약일), 진단 후 90일 또는 180일 경과
+- 2027-01-18 MED-2118 [verified] 금감원 분쟁해결기준 — 장기요양등급 심사 중 사망 시 장기요양등급 진단비 지급 여부(2024-09-30 등록): 등급 판정 신청 후 판정 전에 사망하면 계약이 소멸돼, 사망 뒤 1등급 판정이 나와도 계약 소멸 후 지급사유 발생이므로 부지급(대법원 판단과 같음)
+- 2027-01-18 MED-2119 [verified] 대법원 2023. 10. 12. 선고 2020다232709 판결 — '노인장기요양보험 수급대상으로 인정되었을 경우' 지급하는 신(新)장기간병요양진단비는 보험기간 중 공단 등급판정위원회의 등급 판정을 받은 경우를 말하므로, 수급대상 정도의 심신상태가 확인돼도 판정 전 사망으로 계약이 소멸했다면 지급사유 아님(원심 파기)
+- 2027-01-18 MED-2120 [verified] 서울중앙지방법원 2022. 4. 7. 선고 2019가합569578 판결 — 계단 낙상(흉추 압박골절) 뒤 CDR 3점 치매를 상해 후유장해(장해분류표 '뚜렷한 치매 CDR 3점 = 지급률 60%')로 청구한 부분은 낙상과 치매의 상당인과관계가 증명되지 않아 고도후유장해(80%) 불인정(사망보험금 부분은 별도 판단)
+- 2027-01-18 MED-2121 [verified] 치매 등으로 사무처리 능력이 부족한 자도 상속인 금융거래 조회 가능 — 피한정후견인 「상속인 금융거래 조회서비스」 개시(금융감독원 보도자료, 2016-01-11): 사망자·실종자·피성년후견인에 더해 한정후견 심판문에 조회 권한이 명시된 한정후견인도 피한정후견인 재산 조회 가능
+- 2027-01-18 MED-2122 [verified] 소득세법 제59조의4 제2항 의료비 세액공제(2026-01-01 시행 조문, 2026년 귀속) — 기본공제대상자(나이·소득 제한 없음) 의료비의 15%(미숙아·선천성이상아 20%, 난임시술 30%), 일반 부양가족 의료비는 총급여 3% 초과분 연 700만 원 한도, 본인·6세 이하·65세 이상·장애인·중증·희귀난치·결핵환자는 한도 없음
+- 2027-01-18 MED-2123 [verified] 소득세법 시행령 제118조의5 의료비 세액공제 대상 범위(2026-10-01 시행 현행판, 2026년 귀속) — 의료기관 진료비, 의약품(한약 포함), 장애인 보장구·처방 의료기기, 시력보정용 안경·콘택트렌즈 1명당 연 50만 원, 보청기, 장기요양·장애인활동지원 본인부담금, 산후조리원 출산 1회당 200만 원; 미용·성형·건강증진 의약품 제외
+- 2027-01-18 MED-2124 [verified] 의료비 세액공제에서 실손의료보험금 제외 규정 — 소득세법 시행령 제118조의5 제1항 괄호(제216조의3 제7항의 자로부터 지급받은 실손의료보험금은 제외)와 그 지급자 범위(보험회사, 수협·신협·새마을금고 공제, 군인·교직원·지방행정·경찰·소방 공제회, 우정사업본부); 2020-02-11 부칙 제25조 실손의료보험금 지급자료 제출 적용례
+- 2027-01-18 MED-2125 [verified] 「연말정산 간소화 서비스」 1월 15일(금) 개통(국세청 보도참고자료, 2021-01-13, 2020년 귀속) — 안경구입비·공공임대 월세·실손의료보험금 수령액 자료를 새로 제공, 보험회사에서 실손 지급액을 일괄 수집해 의료비 화면에서 조회, 차감은 의료비를 지출한 연도에서(같은 해·다음 해 수령·두 해분 함께 수령 3사례), 다음 해 수령분은 수정신고(다음 해 5월 말까지면 가산세 없음)
+- 2027-01-18 MED-2126 [verified] 자주 하는 연말정산 실수! 오답노트를 공개합니다(국세청 보도참고자료, 2026-01-23, 2025년 귀속) — 의료비는 실제 지출한 금액만 공제, 실손의료보험금이나 본인부담상한제 사후환급금을 받았으면 그 금액을 의료비에서 제외(예: 100만 원 지출·실손 70만 원 → 30만 원), 연말정산 뒤 상한제 환급금 때문에 수정신고하면 가산세 없음, 과다공제 점검은 매년 하반기
+- 2027-01-18 MED-2127 [verified] 연말정산 공제 실수, 종합소득세 신고로 해결하세요(국세청 보도참고자료, 2026-05-14, 2025년 귀속) — 잘못 공제받은 근로자는 6.1.까지 종합소득세 신고로 가산세 없이 정정, 주요 오류 유형에 의료비 세액공제(본인부담상한제 초과환급금 또는 보험회사 실손의료보험금을 의료비에서 빼지 않고 공제) 포함, 공제 오류 부양가족의 의료비 등도 제외
+- 2027-01-18 MED-2128 [verified] 「연말정산 간소화 서비스」, 1월 15일(목) 개통합니다(국세청 보도참고자료, 2026-01-14, 2025년 귀속) — 45개 항목 공제자료 제공, 장애인활동지원급여 본인부담금 자료 최초 제공, 의료비 자료 표(의료기관 의료비는 난임·미숙아 미구분, 안경·보청기·의료용구는 일부 제공), 조회되지 않는 의료비는 1.15.~1.17. 신고센터, 확정자료 1.20.
+- 2027-01-18 MED-2129 [verified] 「연말정산간소화 서비스」 1월 15일(수) 개통(국세청 보도자료, 2020-01-09, 2019년 귀속) — 의료비 세액공제 대상으로 추가된 산후조리원 비용 자료를 새로 제공, 당시 요건은 총급여 7천만 원 이하 근로자·출산 1회당 200만 원, 계산 사례 2개(총급여 5천만 원 → 7만5천 원, 8천만 원 → 0원)
+- 2027-01-18 MED-2130 [verified] 올해부터 장애인 식사도움·이동지원 비용도 의료비 세액공제 받으세요(국세청 보도참고자료, 2025-01-21, 2024년 귀속) — 노인·장애인 보장용구 구입비 자료를 건보공단·장애인고용공단에서 수집해 간소화 제공, 장애인활동지원급여 본인부담금 의료비 공제, 장애인 의료비는 한도 없이 15%, 장애인전용보장성보험 100만 원, 중증환자 장애인증명서는 의료기관 발급
+- 2027-01-18 MED-2131 [verified] 국세청이 연말정산 혜택을 빠짐없이 알려드립니다(국세청 보도참고자료, 2025-12-17, 2025년 귀속) — 간소화 1.15. 개통·45종 자료, 의료비는 총급여 3% 초과분만 공제되므로 맞벌이는 급여가 적은 쪽이 유리할 수 있음(맞벌이 절세안내), 부양가족을 기본공제받는 사람이 그 의료비도 공제, 조회되지 않는 의료비 신고센터 1.15.~1.17.
+- 2027-01-18 MED-2132 [verified] 금융꿀팁 200선 — 해지환급금이 없거나 적은 보험상품 가입시 유의사항(금융감독원 보도자료, 2019-06-20) — 납입기간 중 해지하면 환급금이 없거나 일반상품보다 30~70% 적음, 종신 1억 원·20년납·40세 남자 예시에서 저해지(50%) 보험료 9.8%·무해지 21.9% 낮음, 보장성이라 저축 목적 부적합, 상품안내장의 일반상품 비교 확인
+- 2027-01-18 MED-2133 [verified] 최근 판매가 급증하는 무·저해지환급금 보험상품에 대해 소비자 경보 발령 등 소비자 보호 조치를 시행합니다(금융위원회·금융감독원 보도자료, 2019-10-24 조간) — 가입 시 "해약환급금이 없거나 적을 수 있음" 자필 기재(12.1. 시행), 해지 신청 시 경과기간별 환급금 안내(2020.1.1.), 미스터리쇼핑·부문검사, 상품설계 제한 TF 구성
+- 2027-01-18 MED-2134 [verified] "계약해지 시 해지환급금이 없거나 적은 보험상품 가입 시 주의하세요!" — 소비자경보 2019-1호(주의)(금융감독원 보도자료, 2019-10-28) — 신계약 2016년 32만 → 2018년 176만 → 2019년 1분기 108만 건, 납입기간 20년 이상이 대부분(생보 58%·손보 71%), 8가지 유의사항(명칭 확인·일반상품 비교·저렴한 보험료만 강조·납입 후 환급률만 강조·종신·치매는 저축 부적합·약관대출 제한·만기 유지가 가장 이익)
+- 2027-01-18 MED-2135 [verified] 무(저)해지환급금 보험의 상품 구조를 개선하고, 보험약관 이해도 평가 대상에 상품설명서를 추가하였습니다 — 보험업감독규정 개정(금융위원회·금융감독원 보도자료, 2020-11-18) — 납입 중 환급금이 없거나 표준형의 50% 미만인 상품은 전 보험기간 환급률을 표준형 이내로 설계(저축성 오인 환급률 제시 금지), 정의를 해지율을 사용한 보험으로 명확화, 변액보험 제외, 2020-11-19 시행
+- 2027-01-18 MED-2136 [verified] 무·저해지보험의 지속가능성 제고를 위해 소비자 보호와 보험사 건전성 유지 측면에서 상품설계를 합리적으로 개선하겠습니다(금융위원회·금융감독원 보도자료, 2021-11-08 조간) — 해지율 산출기준(환급금이 적을수록 해지율 낮게)·민감도 분석기준 모범규준(2022년 시행), 보험개발원 해지율 정보 제공, 해지율 외부검증, 해지환급금을 과도하게 낮추면 보험료가 오히려 비싸지는 구조 방지
+- 2027-01-18 MED-2137 [verified] 보험회사의 건전성 악화 및 소비자 피해 우려가 없도록 불합리한 보험상품 구조를 개선하였습니다(금융감독원 보도자료, 2023-07-20 조간) — 무·저해지 단기납(10년납 미만) 종신보험의 과도한 유지보너스 제한(예: 납입 완료 시점, 7년납 미만은 7년 시점 환급률 100% 이하, 납입 종료 후~10년 장기유지보너스 금지), 같은 기준을 단기납 질병·치매보험에도 적용, 운전자보험 보험기간 최대 20년, 15세 초과 가입 상품의 "어린이보험" 명칭 제한
+- 2027-01-18 MED-2138 [verified] 종신보험은 상담과정에서부터 충분한 설명을 요청하여 듣고, 이해한 후 가입여부를 결정하세요 — 소비자경보 2023-6호(주의)(금융감독원 보도참고자료, 2023-02-27 조간) — 단기납(10년 이하) 종신 비중 2019년 8.4% → 2022년 상반기 41.9%, 불완전판매 민원 중 종신 비중 55.2%, 17개 생보사 미스터리쇼핑 15개사 저조, 해약환급금·지급제한·고지의무·청약철회 설명 누락
+- 2027-01-18 MED-2139 [verified] 최근 일부 보험상품 불완전판매 우려 및 절판마케팅 등 과당경쟁에 대한 소비자 경보 발령 — 소비자경보 2024-11호(주의)(금융감독원 보도참고자료, 2024-03-18 조간) — 상급종합병원·1인실 입원일당 담보는 이용 가능성·실손 가입 여부를 고려(상급종합 47개, 1인실 병상 6% 남짓), 무·저해지는 저축 부적합(저해지 종신 5년 누적 해지율 45.8%, 50% 저해지 7년납 5년 해지 시 표준형보다 1,049만 원 덜 받음), 단기납 종신 "마지막·121% 환급률" 절판마케팅 주의, 승환 시 비교안내 확인
+- 2027-01-18 MED-2140 [verified] 합리적인 계리가정과 단계적 할인율 조정을 통해 보험회계의 신뢰도와 안정성을 높이겠습니다 — 제4차 보험개혁회의(금융위원회 보도자료, 2024-11-07, 별첨2 IFRS17 주요 계리가정 가이드라인) — 무·저해지 상품은 완납 직전까지 높은 해지를 가정하던 관행을 로그-선형 모형(완납시점 수렴점 0.1%)으로, 단기납 종신은 보너스 지급시점 추가해지 최소 30% 반영, 무·저해지 신계약 비중(보장성 초회보험료) 2018년 11.4% → 2024년 상반기 63.8%
+- 2027-01-18 MED-2141 [verified] 보험상품의 엄밀한 계리가정 수립과 관리·감독 체계를 구축하여 공정하고 객관적인 보험부채 평가 관행을 확립하겠습니다 — 「보험업권 계리감독 선진화 방안」(금융위원회 보도자료, 2026-01-21 조간) — 기본원칙(중립성·보수성·비교가능성), 신규담보·비실손 갱신형에 보수적 손해율, 사업비에 물가상승률 반영, 계리가정보고서 도입, 2026년 2분기 시행; 앞선 가이드라인 예로 무·저해지 해지율·단기납 종신 추가해지 제시
+- 2027-01-18 MED-2142 [verified] 종신보험 갈아타기(종신보험 리모델링) 소비자경보 "주의" 발령 — 소비자경보 2021-4호(금융감독원 보도자료, 2021-04-22 조간) — 종신보험 간 리모델링은 보장이 같은데 사업비를 중복 부담, 사례 3건(사망보험금 1천만 원 늘리려고 1,373만 원 추가 부담, 무·저해지로 갈아탐, 예정이율 4.50% → 2.75%로 2,627만 원 손실), 체크 3가지(보험료 총액·가입거절 특약·예정이율), 대안(추가가입·감액완납·보험계약대출), 주의할 권유 표현 6가지
+- 2027-01-18 MED-2143 [verified] 체증형 종신보험 가입시 유의하세요! — 소비자경보 2021-11호(주의)(금융감독원 보도자료, 2021-08-25 석간) — 사망보험금이 늘어나는 만큼 보험료가 비쌈(예: 평준형 월 30만 원 vs 체증형 43만 원), 종신 신계약 중 체증형 비중 2019년 14.5% → 2021년 1분기 22.2%, 주로 무·저해지와 결합 판매, 종신 유지율 13회차 80.9% → 49회차 44.9%, 승환 사례 손실 2,498만 원·1,628만 원
+- 2027-01-18 MED-2144 [verified] 종신보험은 사회초년생의 목돈 마련에 적합하지 않습니다! — 소비자경보 2021-6호(주의, 대상 10~20대)(금융감독원 보도자료, 2021-06-09 조간) — 2020년 하반기 불완전판매 보험 민원 4,695건 중 종신 69.3%(3,255건), 그중 10·20대 36.9%(1,201건), 저축성으로 설명·GA 브리핑 영업·은행 직원 사칭·해피콜 답변 강요 사례, 금융소비자보호법 설명의무
+- 2027-01-18 MED-2145 [verified] 보험계약 이동 시 타사 보험정보도 꼼꼼히 확인하고 계약할 수 있습니다 — 금융당국, 부당 승환계약 방지를 위한 제도개선 시행(금융위원회·금융감독원 보도자료, 2023-10-24 조간) — 신용정보원 비교안내시스템으로 전 보험회사의 유사 기존계약 조회(2023년 12월 말 구축 목표), 유사계약 범위를 3개군에서 시행령 20개군으로 구체화, 비교안내확인서 세분화·불이익 덧쓰기
+- 2027-01-18 MED-2146 [verified] GA 영업질서 확립을 위한 주요 위법행위 및 제재사례 안내 — ② 부당 승환계약(금융감독원 보도자료, 2024-06-25 조간) — 신계약 전후 6개월(손실 자필 확인은 1개월) 안에 소멸한 기존계약이 있으면 중요사항 비교안내 없이는 부당승환으로 간주, 부당승환이면 기존계약 소멸일부터 6개월 안에 부활 청구·신계약 취소 가능(같은 회사일 때), 2020~2023년 GA 10개사 과태료 5.2억 원·설계사 110명 과태료, 위반 1건당 과태료 1천만 원 이하
+- 2027-01-18 MED-2147 [verified] 설계사 정착지원금을 지속 모니터링하고 부당승환에 대해서는 엄정 제재하겠습니다(금융감독원 보도자료, 2025-07-22 조간) — 2025년 1분기 GA 정착지원금 1,003억 원(직전 분기보다 19.7% 증가), 최근 2년(2023.6~2025.6) 7개 대형 GA 검사에서 설계사 408명이 신계약 2,984건 모집 시 6개월 안 소멸 기존계약 3,583건 비교안내 누락, 이직 180일 안 체결이 43.1%, 보험료 대납·작성계약도 함께, 감경 배제·최고 한도 제재 방침
+- 2027-01-18 MED-2148 [verified] 소득세법 시행령 제118조의5 개정 연혁(국가법령정보센터 연혁 원문 대조) — 의료비에서 실손의료보험금을 제외하는 괄호 문구는 2019-02-12 대통령령 제29523호로 처음 들어갔고(같은 개정으로 제225조의3 실손의료보험금 지급자료 제출 대상 신설, 2019년 과세기간 소득분부터), 산후조리원 비용의 "총급여 7천만 원 이하" 요건은 2024-02-29 대통령령 제34265호로 삭제(2024년 지출분부터)
+- 2027-01-18 MED-2149 [verified] 국민건강보험법 제69조~제75조 — 직장가입자 보험료 = 보수월액보험료 + 보수 외 소득월액보험료, 지역가입자 = 소득 + 재산(세대 단위), 직장 보험료율 상한 1천분의 80(심의위원회 의결·대통령령), 국외 업무 직장가입자 50%, 국외 체류 등 면제, 섬·벽지·65세 이상·장애인·휴직자 등 경감(2026-10-08 시행판)
+- 2027-01-18 MED-2150 [verified] 국민건강보험법 시행령 제44조·제32조·제41조 — 2026년 1월분부터 직장·지역 보험료율 1만분의 719(7.19%), 지역 재산보험료부과점수당 211.5원(대통령령 제35931호 부칙), 월 보험료 상한은 전전년도 평균 보수월액보험료의 30배(보수 외 소득·지역은 15배) 고려 고시, 보수 외 소득 연 2천만 원 초과분 부과, 소득자료 1~10월 전전년도·11~12월 전년도
+- 2027-01-18 MED-2151 [verified] 국민건강보험법 시행령 [별표 4] 재산보험료부과점수의 산정방법(2024-05-07 개정, 현행) — 재산세 과세표준 합계와 임차보증금·월세 평가액에서 1억 원과 주택대출 공제액을 뺀 금액을 60등급 점수로 환산(1등급 450만 원 이하 22점 ~ 60등급 77억8,124만 원 초과 2,341점), 자동차 항목(제4호)은 2024-02-13 삭제(2024년 2월분부터), 제42조의2 실거주 주택대출 공제(1주택 최대 5천만 원 등)
+- 2027-01-18 MED-2152 [verified] 국민건강보험법 시행규칙 제2조·[별표 1] 피부양자 부양요건 — 배우자·부모·자녀 등 관계별 동거·비동거 요건, 형제자매는 30세 미만·65세 이상·등록장애인·상이등급 국가유공자·보훈보상대상자만이고 미혼(이혼·사별 포함)이어야 함, 직계비속 배우자·배우자의 직계비속은 비동거 시 불인정, 90일 안에 신고하면 자격 변동일로 소급 취득
+- 2027-01-18 MED-2153 [verified] 국민건강보험법 시행규칙 [별표 1의2] 피부양자 소득·재산요건(2025-04-23 개정, 현행) — 연간 소득 합계 2천만 원 이하, 사업소득 없을 것(사업자등록 없거나 장애인 등은 연 500만 원 이하 인정), 기혼자는 부부 모두 충족, 재산세 과세표준 5억4천만 원 이하이거나 5억4천만~9억 원이면서 소득 1천만 원 이하, 형제자매는 과세표준 1억8천만 원 이하; 2022-09 소득요건 강화로 전환된 지역가입자 경감(80→60→40→20%, 2026년 8월분까지)
+- 2027-01-18 MED-2154 [verified] 국민건강보험법 제110조·시행령 제77조·시행규칙 제62조 임의계속가입(실업자 특례) — 퇴직 전 18개월 중 직장가입 통산 1년 이상이면, 지역보험료 첫 고지 납부기한부터 2개월 안에 신청해 사용관계 종료 다음 날부터 최대 36개월까지 직장가입자 자격 유지, 보수월액은 최근 12개월 평균, 보험료는 본인이 전액 부담(장관 고시로 일부 경감 가능)
+- 2027-01-18 MED-2155 [verified] 노인장기요양보험법 시행령 제4조 — 장기요양보험료율 100만분의 9,448(0.9448%), 대통령령 제35987호(2025-12-30 공포, 2026-01-01 시행) 부칙 제2조로 2026년 1월분 보험료부터 적용
+- 2027-01-18 MED-2156 [verified] 2026년 건강보험료율 7.19%로 결정(보건복지부 보도자료, 2025-08-28, 2025년 제15차 건강보험정책심의위원회) — 2025년 7.09%에서 0.1%p(1.48%) 인상, 지역 점수당 211.5원, 직장가입자 월평균 보험료(본인부담) 15만8,464원 → 16만699원(+2,235원), 지역가입자 월평균 8만8,962원 → 9만242원(+1,280원), 2011~2026 연도별 보험료율 표
+- 2027-01-18 MED-2157 [verified] 2025년도 건강보험료율 2년 연속 동결(보건복지부 보도자료, 2024-09-06, 2024년 제17차 건정심) — 2025년 직장·지역 7.09%로 2024년과 같음, 역대 4번째 동결(2009·2017·2024·2025)이자 첫 2년 연속 동결, 지역 점수당 208.4원(2024년과 같음)
+- 2027-01-18 MED-2158 [verified] 2024년도 건강보험료율 7년 만에 동결(보건복지부 보도자료, 2023-09-26, 2023년 제19차 건정심) — 2024년 7.09% 만장일치 동결, 역대 세 번째(2009·2017·2024), 지역 점수당 208.4원, 2022년 말 준비금 약 23조 9천억 원(급여비 3.4개월분), 물가·금리 부담 고려
+- 2027-01-18 MED-2159 [verified] 2023년 건강보험료율 1.49% 인상 결정(보건복지부 보도자료, 2022-08-30, 2022년 제18차 건정심 8.29) — 직장 6.99% → 7.09%, 지역 점수당 205.3원 → 208.4원, 직장 평균보험료 14만4,643원 → 14만6,712원(+2,069원), 2단계 부과체계 개편으로 2023년 보험료 수입 약 2.3조 원 감소 예상·식대 비과세 한도 20만 원 확대 영향
+- 2027-01-18 MED-2160 [verified] 건강보험료 부과체계 2단계 개편 2022년 9월 시행(보건복지부 보도자료, 2022-08-30) — 지역: 재산 기본공제 500~1,350만 원 → 일괄 5,000만 원, 소득 97등급 점수제 → 정률(6.99%), 차량가액 4천만 원 미만 자동차 부과 제외(179만 → 12만 대), 최저보험료 19,500원 일원화, 연금·근로소득 30% → 50% 반영; 직장: 보수 외 소득 기준 3,400만 → 2,000만 원; 피부양자: 소득 2,000만 원 초과 27.3만 명 지역 전환, 4년 경감(80·60·40·20%)
+- 2027-01-18 MED-2161 [verified] 재산·자동차에 대한 건강보험료 부담 확 줄인다(보건복지부 보도참고자료, 2024-01-05 당정 협의) — 재산보험료 기본공제 5천만 원 → 1억 원, 자동차 보험료 폐지, 지역가입자 333만 세대 평균 월 2만 5천 원 인하·연 9,831억 원 경감 예상, 재산보험료 산식과 예시(시가 5억 → 과표 1.6억 → 465점 × 208.4원 = 96,906원)
+- 2027-01-18 MED-2162 [verified] 지역가입자 약 333만 세대의 건강보험료가 평균 월 2만 5천 원 인하됩니다(보건복지부 보도자료, 2024-02-06 국무회의 의결) — 시행령 별표 4 재산 기본공제 5천만 원 → 1억 원, 제42조·별표 4 자동차 보험료 폐지(1989년 도입 35년 만), 2024년 2월분 보험료부터 적용(2월 22일 이후 고지·3월 10일 납부), 첨부 개정령안·신구조문(차량가액 4천만 원 미만·9년 이상 등 종전 제외 기준)
+- 2027-01-18 MED-2163 [verified] 2026년도 장기요양보험료율 0.9448%(보건복지부 보도자료, 2025-11-04, 2025년 제6차 장기요양위원회) — 소득 대비 0.9182% → 0.9448%, 건강보험료 대비 13.14%(1.47% 인상), 세대당 월평균 17,845원 → 18,362원(+517원), 1·2등급 재가 월 한도액 20만 원 이상 인상·가족휴가제 연 12일
+- 2027-01-18 MED-2164 [verified] 2025년도 장기요양보험료율 동결(보건복지부 보도자료, 2024-10-29, 2024년 제4차 장기요양위원회) — 소득 대비 0.9182%·건보료 대비 12.95% 유지, 2017년 이후 첫 동결, 2019~2025 보험료율 표(소득 대비 0.5497% → 0.9182%), 2025년 수가 평균 3.93% 인상
+- 2027-01-18 MED-2165 [verified] 2024년도 장기요양보험료율 0.9182%(보건복지부 보도자료, 2023-10-31, 2023년 제4차 장기요양위원회) — 2023년 0.9082%에서 1.09% 인상(2018년 이후 최저 인상률), 건보료 대비 12.81% → 12.95%, 세대당 월평균 16,678원 → 16,860원(+182원), 2018~2024 보험료율 표
+- 2027-01-18 MED-2166 [verified] 퇴직 후 건강보험 임의계속가입 문턱 낮아진다(보건복지부 보도자료, 2018-06-29) — 2018-07-01부터 퇴직 전 18개월 안에 여러 사업장 근무 기간을 합산해 통산 1년 이상이면 임의계속가입 가능(종전: 퇴직 직전 한 사업장 1년 이상 연속), 사용관계 종료 후 최대 36개월 직장 보험료 납부
+- 2027-01-18 MED-2167 [verified] 건강보험료 분할 납부 문턱 낮춘다(보건복지부 보도자료, 2026-05-25, 보건의료 분야 소확신 과제) — 2026년 7월부터 연말정산 추가 납부 보험료 분할납부 신청 기준을 개인별 1개월분 초과 → 최저보험료(2026년 20,160원) 초과로 완화, 휴직 등 납부유예 보험료 분할 횟수 최대 10회 → 12회
+- 2027-01-18 MED-2168 [verified] 2026년 기준 중위소득 및 생계·의료급여 선정기준과 최저보장수준(보건복지부 고시 제2025-135호, 2025-08-01 공표, 2026-01-01 시행) — 의료급여 선정기준(기준 중위소득 40%) 1인 1,025,695원·2인 1,679,717원·3인 2,143,614원·4인 2,597,895원(월), 기준 중위소득 4인 6,494,738원, 생계급여 4인 2,078,316원; 국민기초생활 보장법 제12조의3(부양의무자 요건·중위 40% 이상)
+- 2027-01-18 MED-2169 [verified] 기준 중위소득, 생계급여·의료급여의 수급자 선정기준 및 최저보장수준(보건복지부 고시 제2026-157호, 2026-07-29 발령, 2027-01-01 시행) — 2027년 기준 중위소득 1인 2,736,042원·4인 6,929,885원, 의료급여 선정기준 1인 1,094,417원·2인 1,792,258원·3인 2,287,236원·4인 2,771,954원(월), 생계급여 4인 2,217,563원
+- 2027-01-18 MED-2170 [verified] 2026년도 기준 중위소득 6.51% 역대 최대로 인상(보건복지부 보도자료, 2025-07-31, 제77차 중앙생활보장위원회) — 4인 609만7,773원 → 649만4,738원, 1인 239만2,013원 → 256만4,238원(+7.20%), 급여별 선정기준 생계 32%·의료 40%·주거 48%·교육 50% 유지, 의료급여는 연 365회 초과 외래 본인부담 30%·부양비 완화·항정신병 장기지속형 주사제 본인부담 5% → 2%
+- 2027-01-18 MED-2171 [verified] 내년 기준 중위소득 6.70% 역대 최대 인상(보건복지부 보도자료, 2026-07-28, 제80차 중앙생활보장위원회) — 2027년 4인 기준 중위소득 649만4,738원 → 692만9,885원, 새 산정방식(가계금융복지조사 중위소득 최신 3년 평균 증가율 원칙 + 물가·GDP 보정, 3년 적용 후 평가), 의료급여 선정기준 중위 40%·1인 109만4,417원·4인 277만1,954원, 생계 1인 87만5,533원
+- 2027-01-18 MED-2172 [verified] 의료급여법 시행규칙 제8조의3·제19조·[별표 1의2](2026-07-10 개정, 현행) — 연간 외래진료 365회 초과분 급여비용 총액의 30% 본인부담(2026-01-01 이후 외래부터, 부칙 <제1146호>; 아동·임산부·중증장애인·산정특례 중증·희귀·중증난치·결핵 등 제외), 절차 미준수 이용·입원 식대 일부·경증 응급 응급의료관리료 등 100% 본인부담, 상한일수(고시 결핵·희귀난치·중증 365일, 정신·행동장애 등 380일, 그 밖 합산 400일, 초과 시 승인)
+- 2027-01-18 MED-2173 [verified] 의료급여 외래진료 본인부담차등 기준 등에 관한 고시(보건복지부 고시 제2025-248호, 2025-12-30 발령, 2026-01-01 시행) — 연간 외래진료 횟수는 매해 1월 1일~12월 31일 기준, 적용 제외: 심한 장애인·산정특례 등록 중증·희귀·중증난치·결핵 질환자·과다의료이용심의위원회가 불가피하다고 인정한 사람, 심의위원회는 공단에 33명 이내
+- 2027-01-18 MED-2174 [verified] 26년 만에 의료급여 부양비 폐지(보건복지부 보도자료, 2025-12-09, 2025년 제3차 중앙의료급여심의위원회) — 2026년 1월부터 간주 부양비(부양의무자 소득 일부를 수급자 소득으로 보는 제도, 현재 10%) 전면 폐지, 2026년 의료급여 예산 약 9조 8,400억 원(+13.3%), 외래 연 365회 초과 본인부담 30% 차등제 시행(수급자 156만 명 중 약 550명 예상, 180·240·300회 초과 시 안내), 정신과 상담치료 주 2회 → 7회
+- 2027-01-18 MED-2175 [verified] ‘생계가 어려워도 건강을 포기하지 않는 사회’ 의료급여 혁신방안 논의(보건복지부 보도자료, 2026-09-08, 2026년 제3차 중앙의료급여심의위원회) — 제4차 의료급여 기본계획(2027~2029)에 중증장애인 가구 부양의무자 기준 폐지·간병비 지원 등 내년 예산 반영 과제를 담는 방향, 2027년은 의료급여 시행 50주년, 구조혁신 과제는 별도 혁신방안으로 발표 예정
+- 2027-01-18 MED-2176 [verified] 긴급복지지원법(법률 제20929호, 2025-10-23 시행판) 제2조·제7조~제10조와 시행규칙 제1조의2 — 위기상황(주소득자 소득 상실, 중한 질병·부상, 방임·학대, 가정폭력, 화재·재해, 휴·폐업, 실직, 조례 사유, 장관 고시 사유), 구술·서면으로 시·군·구청장에게 요청, 의료기관 종사자 등 신고 노력, 현장 확인 후 우선 지원, 의료지원은 위기 원인 질병·부상의 검사·치료 범위에서 1회(심의 거쳐 총 2회)
+- 2027-01-18 MED-2177 [verified] 긴급복지지원법 시행령 제3조·제7조(대통령령 제32620호, 2022-05-03 시행판) — 의료지원 대상은 중한 질병·부상으로 의료비를 감당하기 곤란한 긴급지원대상자, 의료기관·지방의료원·보건소·약국 등이 서비스를 제공하고 시·군·구가 건강보험·의료급여 본인부담 등을 고려한 고시 금액 범위에서 기관에 지급, 사후조사 소득 기준 중위소득 75% 이하·재산 합계와 금융재산은 고시 금액 이하, 지원 결정일부터 1개월 안 사후조사
+- 2027-01-18 MED-2178 [verified] 긴급지원 지원금액 및 재산의 합계액 기준(보건복지부 고시 제2025-210호, 2025-12-17 발령, 2026년 1월 1일 지급분부터) — 의료지원 한도 300만 원 이내, 생계지원 월 1인 783,000원·4인 1,994,600원, 주거지원 대도시 1~2인 398,900원, 연료비 15만·해산비 70만·장제비 80만·전기요금 50만 원 이내, 재산 기준금액 대도시 2억4,100만·중소도시 1억5,200만·농어촌 1억3,000만 원(주거용 재산 공제 6,900만·4,200만·3,500만 원)
+- 2027-01-18 MED-2179 [verified] 긴급복지지원 금융재산 기준(보건복지부 고시 제2025-211호, 2025-12-17, 2026-01-01 시행) — 금융재산은 가구원 수별 생활준비금(기준 중위소득)에 600만 원을 더한 금액 이하, 주거지원은 200만 원 추가; 2026년 1인 8,564천 원·2인 10,199천 원·3인 11,359천 원·4인 12,494천 원·5인 13,556천 원·6인 14,555천 원(7인 이상 1인당 960천 원 추가)
+- 2027-01-18 MED-2180 [verified] 긴급복지지원 위기사유에 관한 고시(보건복지부 고시 제2026-123호, 2026-06-02 발령·시행) — 법 제2조제9호 위기사유: 주·부소득자 휴·폐업(1년 이상 영업 후, 요청일 기준 12개월 이내), 실직(실업급여 못 받거나 종료, 실직 1개월 경과 12개월 이내, 실직 전 3개월 이상 근로), 이혼으로 소득 현저 감소, 전기요금 체납 단전·예고, 교정시설 출소, 노숙 6개월 미만, 복지사각지대·통합사례관리 추천, 자살고위험군, 범죄피해로 이주
+- 2027-01-18 MED-2181 [verified] 산업재해보상보험법 제36조·제112조·제113조 — 보험급여 8종(요양·휴업·장해·간병·유족·상병보상연금·장례비·직업재활), 수급권자 청구로 지급, 평균임금은 1년 뒤부터 매년 임금 평균액 증감률(60세 이후 소비자물가변동률)로 조정, 평균임금이 상용 5인 이상 사업체 임금 평균액의 1.8배 초과·2분의 1 미만이면 최고·최저 보상기준 금액 적용(휴업급여·상병보상연금은 최저 미적용), 보험급여 청구권 시효 3년(장해·유족·장례비 5년), 최초 청구로 다른 급여 시효도 중단
+- 2027-01-18 MED-2182 [verified] 산업재해보상보험법 제40조~제42조 요양급여 — 업무상 부상·질병에 산재보험 의료기관에서 요양(부득이하면 요양비), 3일 이내 치유되면 지급하지 않음, 범위(진찰·약제·처치·수술·재활·입원·간호·간병·이송 등), 공단에 신청(의료기관 대행 가능), 비급여 해당 여부 확인 요청·과다본인부담금 환급, 공단 결정 전 건강보험·의료급여 우선 적용 후 낸 본인부담금 중 요양급여 해당액은 공단에 청구
+- 2027-01-18 MED-2183 [verified] 산업재해보상보험법 제52조~제56조·[별표 1] 휴업급여 — 요양으로 취업하지 못한 기간 1일 평균임금의 70%(3일 이내면 미지급), 부분휴업급여(평균임금 − 취업 임금)의 80%, 저소득 근로자는 1일 지급액이 최저 보상기준의 80% 이하이면 평균임금 90%(상한 최저 보상기준 80%, 하한 최저임금액), 61세부터 단계 감액(61세 66/70 ~ 65세 이후 50/70), 재요양은 재요양 당시 평균임금 70%
+- 2027-01-18 MED-2184 [verified] 산재보험 간병급여 — 산업재해보상보험법 제61조·시행령 제59조와 「산업재해보상보험법에 따른 간병급여 지급기준」(고용노동부고시 제2025-95호, 2025-12-31, 2026-01-01 시행): 치유 후 상시·수시 간병이 필요해 실제 간병받는 사람에게 실제 간병받은 날 지급, 2026년 1일 상시 전문간병인 53,060원·가족·기타 46,250원, 수시 전문 35,370원·가족·기타 30,830원(수시는 상시의 3분의 2), 실제 지출이 적으면 실제 지출액, 재요양 중 미지급
+- 2027-01-18 MED-2185 [verified] 산재 유족급여·장례비 — 산업재해보상보험법 제62조·[별표 3](유족보상연금 = 급여기초연액(평균임금×365)의 47% + 수급자격자 1인당 5%(최대 20%), 유족보상일시금 평균임금 1,300일분, 연금 수급자가 원하면 일시금 50% + 연금 50% 감액), 제71조 장례비 평균임금 120일분과 「장례비 최고·최저 금액」(고용노동부고시 제2025-85호, 2026년 최고 19,279,760원·최저 13,943,000원)
+- 2027-01-18 MED-2186 [verified] 산업재해보상보험법 제66조~제69조·[별표 4]·[별표 5] 상병보상연금 — 요양 시작 2년이 지난 뒤 치유되지 않았고 중증요양상태등급에 해당하며 취업하지 못하면 휴업급여 대신 지급, 연금액 1급 평균임금 329일분·2급 291일분·3급 257일분, 저소득은 최저임금액의 100/70을 평균임금으로 봄, 61세 이후 별표 5 기준
+- 2027-01-18 MED-2187 [verified] 최고·최저 보상기준 금액(고용노동부고시 제2025-84호)과 전체 근로자의 임금 평균액의 증감률 및 소비자물가변동률(고용노동부고시 제2025-83호) — 2026년(1~12월) 최고 보상기준 1일 268,299원·최저 보상기준 1일 82,560원, 평균임금 증감률 1.0348(3.48%)·60세 이후 적용 소비자물가변동률 1.0194(1.94%)
+- 2027-01-18 MED-2188 [verified] 산업재해보상보험법 제37조와 시행령 제35조·제35조의2 — 업무상 사고(업무 중·시설 결함·행사·휴게 중 지배관리), 업무상 질병(유해요인 노출·업무상 부상 원인·직장 내 괴롭힘·고객 폭언 스트레스), 출퇴근 재해(사업주 제공 교통수단, 통상적 경로·방법), 고의·자해·범죄는 제외(인식능력 저하 예외), 출퇴근 경로 일탈·중단 중 사고는 제외하되 생필품 구입·직업훈련·투표·아동 등하원·진료·가족 돌봄 등 7가지는 예외, 개인택시 등 차고지 보유 직종 적용 제외
+- 2027-01-18 MED-2189 [verified] 산업재해보상보험법 제80조·제87조·제87조의2·제88조와 시행령 제76조·제81조 — 산재 보험급여를 받으면 사업주는 같은 사유의 근로기준법 재해보상 책임 면제·민법 손해배상은 그 금액 한도에서 면제, 같은 사유로 민법 등 배상을 먼저 받으면 그 가액 한도에서 보험급여 미지급, 제3자 재해는 공단이 급여액 한도에서 손해배상청구권 대위, 제3자 배상을 받으면 그만큼 미지급, 자동차보험회사 등과 구상금협의조정기구, 수급계좌 입금액 압류 금지
+- 2027-01-18 MED-2190 [verified] 대법원 2022. 3. 24. 선고 2021다241618 전원합의체 판결(구상금) — 근로복지공단이 제3자 불법행위로 보험급여를 한 뒤 대위할 수 있는 범위는 보험급여 중 제3자의 책임비율 해당액으로 제한, 재해근로자 과실비율 해당 보험급여는 공단이 종국 부담, 재해근로자의 손해배상청구액은 "공제 후 과실상계" 방식(같은 성질의 손해액에서 보험급여를 먼저 빼고 과실상계), 사업주·제3자 공동불법행위와 법 제80조③·제87조②·부당이득 징수 범위에도 같은 법리
+- 2027-01-18 MED-2191 [verified] 대법원 2025. 6. 26. 선고 2023다297141 판결(손해배상(산)) — 산재보험 가입 사업주와 제3자의 공동불법행위를 원인으로 사업주에게 손해배상을 청구할 때 재해근로자 과실이 경합하면 "공제 후 과실상계", 제3자 개입 없이 사업주 불법행위로 산업재해를 입은 경우에도 같다(법 제80조②, 사업주 책임이 보험급여 전액만큼 당연히 면제되지 않음)
+- 2027-01-18 MED-2192 [verified] 대법원 2026. 1. 22. 선고 2022다214040 전원합의체 판결(구상금) — 산재보험법 제87조① 본문의 "제3자"(공단이 대위할 상대방) 여부는 보험료 부담관계가 아니라 같은 사업·사업장에서 업무상 재해 위험을 공유하는지로 판단, 원수급인 등의 지휘·명령 아래 건설기계 운전노무를 제공한 건설기계 임대인 등은 제3자가 아님(종전 2006다32910 등 변경), 별개의견 있음
+- 2027-01-18 MED-2193 [verified] 금융감독원과 근로복지공단은 출퇴근 재해 기획조사를 통해 산재 및 보험금 부정수급이 의심되는 61명을 공동 적발(금융감독원 보도자료, 2023-01-18 조간) — 2018-06 업무협약 이후 공동조사(2018년 6명, 2019년 56명, 2020년 145명), 2022년 출퇴근 재해 테마로 같은 사고 또는 인접 일자 사고를 산재와 민영보험에 각각 다른 내용으로 청구한 61명 적발, 산재·민영보험 지급 정보가 실시간 공유되지 않는 점 악용
+- 2027-01-18 MED-2194 [verified] ‘아프면 쉴 수 있는 사회’ 상병수당 도입 첫걸음(보건복지부 보도자료, 2022-06-15, 코로나19 중앙재난안전대책본부 회의) — 2022-07-04부터 6개 지역 1단계 시범사업, 3개 모형(모형1 부천·포항: 대기 7일·최대 90일 / 모형2 종로·천안: 14일·120일 / 모형3 순천·창원: 입원 시 의료이용일수, 3일·90일), 업무와 관련 없는 질병·부상으로 일할 수 없는 기간 하루 43,960원(2022년)
+- 2027-01-18 MED-2195 [verified] 직장인, 자영업자가 아프면 쉴 수 있도록 상병수당 시범사업 본격 시작(보건복지부 보도자료, 2022-07-03) — 2022-07-04부터 6개 지역 신청, 대상은 지역 거주 국민 중 만 15세 이상 65세 미만 취업자(직장가입자·고용보험 가입자 직전 1개월 이상, 자영업자 직전 3개월 사업자등록 + 전월 매출 191만 원 이상, 특수고용·플랫폼 포함, 공무원 제외), 단순 증상·미용 성형 제외, 하루 43,960원, 3년 시범사업 후 2025년 본제도 도입 목표
+- 2027-01-18 MED-2196 [verified] 상병수당 2단계 시범사업 추진(보건복지부 보도자료, 2023-01-30) — 2023-07부터 4개 지역 추가, 소득 하위 50% 취업자 대상(전액 국비, 2023년 예산 204억 3,300만 원), 1단계 6개월(2022.7.4~12.31) 신청 3,856건·지급 2,928건(평균 18.4일·81.5만 원), 수급자 직장가입자 72.3%·자영업자 18.1%, 주요 질환 손상(S) 32.0%·근골격계(M) 26.6%·암(C) 17.6%, 고용·산재보험·생계급여·긴급복지 등과 중복수급 불가, 유급병가·공무원·교직원·자동차보험 적용자 제외
+- 2027-01-18 MED-2197 [verified] 상병수당 시범사업 시행 1년간 6,005건 지급(보건복지부 보도자료, 2023-07-02) — 1단계 1년 평균 18.6일·83만 7,000원(2023-06-23 기준), 근로활동불가기간 모형 평균 21일 이상·약 97만 원, 의료이용일수 모형 14.9일·약 67만 원, 2023-07-03부터 2단계 4개 지역(안양·용인·대구 달서·익산) 소득 하위 50%, 대기기간 단축·최대 보장기간 연장, 지역 소재 사업장 근로자·장기기증 공여자 대상 확대(2022-10)
+- 2027-01-18 MED-2198 [verified] ‘일하다 아프면 맘 편히 몸 편히’ 상병수당 신청하세요(보건복지부 보도자료, 2024-01-30) — 10개 지역(1단계 6 + 2단계 4) 시행 이후 9,774건 지급(1인 평균 18.5일·84.7만 원), 지급 일 47,560원(2024년), 지역별 대기기간 3~14일 제외 최대 90~120일, 1단계는 15~65세 미만 모든 취업자·2단계는 소득 하위 50%(기준중위소득 120%·재산 7억 원 이하), 자영업자 월매출 206만 원 이상(2024년), 신청서·의료이용내역·참여의료기관 진단서를 공단 지사에 제출
+- 2027-01-18 MED-2199 [verified] 3단계 상병수당 시범사업 시행 지방자치단체 4개 선정(보건복지부 보도자료, 2024-04-15) — 2024-07부터 충북 충주시·충남 홍성군·전북 전주시·강원 원주시, 총 14개 지역, 대상 가구 기준중위소득 120% 이하(소득 하위 50%) 취업자(자영업자 포함), 재택·외래·입원 무관 업무 외 질병·부상으로 일 못 하는 기간 일 47,560원, 대기기간 7일(8일 이상일 때부터 지급), 최대 150일
+- 2027-01-18 MED-2200 [verified] 상병수당 시범사업 4개 지역 추가, 총 14개 지역 시행(보건복지부 보도자료, 2024-06-30) — 2024-07-01부터 3단계(충주·홍성·전주·원주), 2년간 13,105건·평균 18.7일·86만 2,574원(2024-06-21 기준), 3단계 소득 하위 50%·15~65세 미만·일 47,560원(2024년 최저임금 60%), 제도개선: 직장·고용·산재 가입 유지 기준 직전 1개월 → 직전 2개월 중 30일, 2·3단계 재산기준(7억 원) 폐지, 지역별 최대보장일수 30일 연장(1단계 120~150일, 2단계 150일)
+- 2027-01-18 MED-2201 [verified] 상병수당 제도화 방안 마련을 위한 토론회(한국보건사회연구원·보건복지부 공동 주최, 2026-09-11, 행사 안내) — 목적: 상병수당 제도 도입 방향 논의를 위한 전문가·이해관계자 의견수렴, 주제: 시범사업 성과와 제도화 방향, 발표 2건(시범사업 추진현황·성과 / 제도 도입 주요 쟁점과 과제), 노동계·경영계·의료공급자·시민단체 등 패널토론
+- 2027-01-18 MED-2202 [verified] 장애인연금법(법률 제21065호, 2025-10-01 시행판) 제2조·제4조~제8조 — 수급권자는 18세 이상 중증장애인(장애인복지법 등록, 근로능력 상실·현저 감소)으로 본인·배우자 소득인정액이 선정기준액 이하(수급자 70% 수준), 공무원·군인·사학 등 직역연금 수급(자격)자와 배우자 제외, 기초급여(소득 보전, 전년 물가 반영 매년 고시, 부부 모두 받으면 각 20% 감액, 기초연금 수급권자는 미지급)와 부가급여(장애 추가비용 보전), 시·군·구청장에게 신청
+- 2027-01-18 MED-2203 [verified] 장애인연금 수급권자 선정기준액 및 기초급여액에 관한 고시(보건복지부 고시 제2026-3호, 2026-01-08 발령·시행) — 2026년 선정기준액 배우자 없는 중증장애인 가구 월 소득인정액 1,400,000원·배우자 있는 가구 2,240,000원, 2026년 기초급여액 349,700원
+- 2027-01-18 MED-2204 [verified] 2026년 1월부터 장애인연금 월 최대 43만 9,700원 지급(보건복지부 보도자료, 2026-01-05) — 2025년 물가상승률 2.1% 반영 기초급여 34만 2,510원 → 34만 9,700원(+7,190원) + 부가급여 최대 9만 원(소득계층별 3만~9만 원), 선정기준액 단독 140만 원·부부 224만 원(중증장애인 소득 하위 70%), 주민센터·복지로 신청, 경증장애인 수급·차상위 장애수당 월 6만 원, 장애아동수당 월 최대 22만 원, 종전 3급 단일 장애인까지 지급 대상 확대는 국정과제(추진 예정)
+- 2027-01-18 MED-2205 [verified] 말기암 환자에 대해 국민연금 장애연금 조기 지급(보건복지부 보도자료, 2011-07-28) — 「국민연금 장애심사규정」 개정(2011-08-01 시행)으로 악성신생물(고형암) 별도 장애판정기준 신설, 말기암으로 장애 1급이고 호전 가능성이 없으면 초진일부터 6개월 시점에 판정·지급(일반은 1년 6개월), 1급은 모든 항암요법 실패·치료 불가·종일 누워 있을 정도, 2~3급은 종전대로 1년 6개월
+- 2027-01-18 MED-2206 [verified] 장기이식 받은 사람 국민연금 장애연금 조기 지급(보건복지부 보도자료, 2013-02-27) — 「국민연금 장애심사규정」 개정(2013-03-01 시행): 신장에 이어 폐·심장·간 이식자도 이식일부터 6개월 경과일에 장애연금 조기 지급 가능, 장애인복지법 장애진단서를 국민연금 장애심사용 진단서로 활용, 강직성척추염 완전강직 기준 100% → 90% 이상 완화(3급·4급)
+- 2027-01-18 MED-2207 [verified] 올겨울 인플루엔자 국가예방접종, 14세까지 확대해 9월 21일부터 순차 시행(질병관리청 보도참고자료, 2026-08-25) — 2026-2027절기 국가예방접종 기간 2026-09-21~2027-04-30, 무료 대상 생후 6개월~14세(2012.1.1.~2026.8.31. 출생, 기존 13세에서 확대)·임신부·65세 이상(1961.12.31. 이전 출생), 당초 일정(어린이 2회 대상·임신부 9/21, 1회 대상 9/28, 75세 이상 10/12, 70~74세 10/15, 65~69세 10/19 — 이후 9/16 발표로 앞당김), WHO 권장주 3가 백신, 주소지 무관 위탁의료기관 약 2.3만 곳·보건소
+- 2027-01-18 MED-2208 [verified] 이른 인플루엔자 유행에 대응해 어린이와 어르신 국가예방접종 앞당긴다(질병관리청 보도참고자료, 2026-09-16) — 2026-09-11 유행주의보 발령에 따라 생후 6개월~14세 모든 어린이·임신부 9-21, 75세 이상 10-6(화), 70~74세 10-12(월), 65~69세 10-15(목)로 3~6일 앞당김, 면역저하자 등 고위험군은 10-6부터 의료진 상담 후, 요양병원·요양시설은 백신 공급 즉시, 국가접종용 약 1,233만 도즈 확보, 백신주 전면 변경으로 국내 생산·수입 약 400만 도즈 감소·민간 공급 여유 없음
+- 2027-01-18 MED-2209 [verified] 65세 이상 어르신 국가예방접종 다음주부터 순차적 시작(질병관리청 보도참고자료, 2026-10-02) — 인플루엔자 75세 이상 10-6·70~74세 10-12·65~69세 10-15, 코로나19는 70세 이상 10-12·65~69세 10-15(12세 이상 면역저하자·감염취약시설 10-12), 두 백신 보유 기관에서 동시 접종 시 코로나19도 10-6 이후 가능, 어르신용 인플루엔자 889만·코로나19 484만 회분, 10-1 기준 어린이 114.3만 명(23.1%)·임신부 7.6만 명 접종
+- 2027-01-18 MED-2210 [verified] ’26-’27절기 코로나19 국가예방접종 시행계획 발표(질병관리청 보도자료, 2026-09-17) — 임시예방접종에서 필수예방접종으로 전환(전문가 자문 5-22, 예방접종전문위원회 심의 6-17), 대상 65세 이상·12세 이상 면역저하자·감염취약시설(요양병원·요양시설·정신건강증진시설·노숙인·장애인 생활시설) 입원·입소자, 신규 XFG 백신(모더나·화이자) 연 1회(면역저하자 2회), 2026-10-12부터 2027-06-30까지, 조혈모세포 이식환자 이식 후 3~6개월부터 최장 3년 재접종 지원, 입원환자 중 65세 이상 약 63%
+- 2027-01-18 MED-2211 [verified] 65세 어르신, 올해엔 가까운 병·의원에서 폐렴구균 예방접종 맞으세요!(질병관리본부 보도참고자료, 2020-06-19) — 2013년 5월부터 보건소에서 하던 어르신 폐렴구균 접종을 2020-06-22부터 민간 지정의료기관까지 확대, 지원대상 65세 이상 중 23가 다당 백신(PPSV23)을 한 번도 맞지 않은 사람, PPSV23 1회 무료, 65세 이상에서 맞았으면 추가 불필요·65세 미만에 맞았으면 5년 경과 후 65세 이상 시점에 추가, PCV13 접종자는 1년(최소 8주) 간격, 침습성 감염 치명률 60~80%
+- 2027-01-18 MED-2212 [verified] 감염병의 예방 및 관리에 관한 법률 제24조·제71조·제72조와 시행령 제29조~제31조 — 필수예방접종 대상(디프테리아~로타바이러스 17종 + 질병관리청장 지정), 예방접종 피해 국가보상(과실 유무 무관, 질병관리청장 인정, 청구 후 120일 내 결정), 보상 기준: 진료비(건강보험·의료급여 부담분 제외한 잔액)·입원 간병비 1일 5만 원·장애 일시보상금(심한 장애 100%, 심하지 않은 장애 55%, 그 밖 20% 범위)·사망 일시보상금(월 최저임금 × 240)·장제비 30만 원, 신청기한 피해 발생일·장애진단일·사망일부터 5년, 시·군·구청장에게 청구
+- 2027-01-18 MED-2213 [verified] 「예방접종관리법」 국회 본회의 통과(질병관리청 보도참고자료, 2026-10-01) — 감염병예방법에서 독립한 예방접종 법률 제정, 공포 후 1년 경과일 시행, 5년마다 예방접종 기본계획·예방접종위원회, 국가 지원 여부와 관계없이 모든 접종 이력 확인·등록 의무(비급여 접종 포함 증명서 발급), 백신 품질이상 보고, 인과관계 미확인 사례까지 포함하는 "예방접종 후 이상사례" 신고 확대(미신고 벌칙 삭제), 국가·임시예방접종 피해보상 결정에 대한 이의신청 근거 법률 명시
+- 2027-01-18 MED-2214 [verified] 「코로나바이러스감염증-19 예방접종 피해보상 등에 관한 특별법 시행령」 제정안 국무회의 의결(질병관리청 보도참고자료, 2025-10-14) — 특별법(2025-04-22 제정)·시행령 2025-10-23 시행, 대상은 국내에서 2021-02-26~2024-06-30 실시된 코로나19 예방접종, 인과관계 추정을 통한 완화된 판단기준·보상위원회·재심위원회, 진료비·장애일시보상금·사망일시보상금 신청기한 피해발생일·장애진단일·사망일부터 5년, 보상받지 못한 경우 사망위로금·진료비 국가지원, 주민등록상 거주지 보건소에 청구
+- 2027-01-18 MED-2215 [verified] 코로나19 피해보상 ‘특례 이의신청’ 마감 임박(질병관리청 보도자료, 2026-10-19) — 특별법 시행(2025-10-23) 전 감염병예방법으로 보상 여부 결정을 받은 사람은 2026-10-23(금)까지 1회 특례 이의신청 가능(법원 확정판결 받은 경우 제외), 특별법 시행 후 결정은 통지일부터 90일 이내, 피접종자 주소지 관할 보건소에 이의신청서 제출(사망 시 유족 주소지 가능), 재심위원회 심의, 대상 결정 7만 5,792건 중 2,265건(3.0%) 접수(2026-10-11 기준)
+- 2027-01-18 MED-2216 [verified] 국민건강보험공단, 올해 건강검진 대상이라면 지금 챙기세요!(국민건강보험공단 보도자료, 2026-10-08, 건강검진실) — 2026년 일반 국가건강검진은 만 20세 이상 짝수년도 출생자(지역세대주·직장가입자는 연령 무관, 비사무직 매년·사무직 2년마다), 검진기간 2026-12-31까지, 연말 쏠림 예상, 6대 암검진 본인부담 면제 기준 건강보험료 하위 50%(지역 6만 원·직장 12만 7,500원 이하), 상위 50%는 위·유방·간·폐암 10%(대장 분변잠혈·자궁경부 무료), 지난해 대상인데 받지 못했으면 올해 대상자로 12월 31일까지 추가 신청(누리집·앱·1577-1000)
+- 2027-01-18 MED-2217 [verified] 국민건강보험공단, '연말까지 꼭 챙겨야 할 건강보험 혜택' 알려드립니다(국민건강보험공단 보도자료, 2025-09-10, 의료비지원실·건강검진실) — 2025년 국가건강검진은 홀수 해 출생자 대상(지역세대주·직장가입자 연령 무관, 비사무직 매년·사무직 2년마다), 6대 암검진은 일부 본인부담 10%, 만 19세 이상 가입자·피부양자 치석제거 연 1회 건강보험 적용(의원급 본인부담 30%), 올해 안에 이용하지 않으면 그해 혜택 종료
+- 2027-01-18 MED-2218 [verified] 국가건강검진 항목 확대 및 보상 강화(보건복지부 보도자료, 2024-07-03, 2024년 제2차 국가건강검진위원회) — 일반건강검진 C형간염 검사 신규 도입(생애 1회 56세, 2025년부터), 골다공증 검사 54·66세 여성 → 54·60·66세 여성으로 확대(2025년부터), 영유아 검진 상담료·교육상담 수가 인상, 5주기 검진기관 평가 계획, 학생건강검진 제도개선 시범사업 보고
+- 2027-01-18 MED-2219 [verified] 청년층 정신건강검진 확대(보건복지부 보도자료, 2024-10-17, 2024년 제3차 국가건강검진위원회) — 2025년부터 20~34세는 일반건강검진(2년 주기)마다 정신건강검사(우울증 PHQ-9 + 조기정신증 CAPE-15 신규), 기존 우울증검사 10년 주기에서 단축, 확진 필요 시 의료기관 연계·전국민 마음투자 지원사업·정신건강복지센터 안내
+- 2027-01-18 MED-2220 [verified] 국가건강검진 ‘흉부 방사선 검사’ 대상 50세 이상으로 조정(보건복지부 보도자료, 2025-12-31, 2025년 제3차 국가건강검진위원회) — 20세 이상 전 국민 흉부 X선을 결핵 연령별 발병률 등을 고려해 50세 이상으로 조정, 20~49세는 고위험 직업군(한국고용직업분류 70개 직종)만, 1년 준비 후 2027년부터 시행 예정, 2023년 폐결핵 발견율 0.03%·검진비 1,426억 원(전체의 21%), 비용효과성에 따른 첫 검진항목 정비
+- 2027-01-18 MED-2221 [verified] 학생건강검진 처음으로 국가 체계로 통합… '생애 전주기 건강검진' 시대(보건복지부 보도자료, 2026-06-30) — 「제4차 국가건강검진종합계획(2026~2030)」 확정(4대 전략·14대 핵심과제·40개 세부과제): 국가건강검진 원칙 중 '중요한 건강문제'를 필수 충족 원칙으로, 2027년 3월부터 학생건강검진 건보공단 위탁·원하는 기관·시기 수검, 대장암 검진에 대장내시경 도입(2025-11 권고안: 45~74세 10년 간격 내시경 또는 1~2년 간격 분변면역화학검사), 폐암검진 대상 확대, 노인 악력검사 추가, AI 판독 보조, 민간검진 항목 타당성 평가 공개, 장기 미수검자 분석, 2026년 검진 재정 약 2조 6천억 원
+- 2027-01-18 MED-2222 [verified] 암검진 실시기준(보건복지부 고시 제2026-214호, 2026-10-14 일부개정 발령, 2027-01-01 시행) — 개정 이유: 자궁경부세포검사의 국제 표준 베데스다(Bethesda) 분류체계 개정과 후속 조치 필요도를 반영해 자궁경부암 판정구분·판정기준(별표 2)과 검진결과 기록지(별지 제14호서식) 개편, 권고사항 선택 기입
+- 2027-01-18 MED-2223 [verified] 의료사고 피해구제 및 의료분쟁 조정 등에 관한 법률 제2조·제27조~제44조와 시행령 제14조의2 — 한국의료분쟁조정중재원 조정 신청(당사자·대리인), 신청기한 의료행위 종료일부터 10년·손해와 가해자를 안 날부터 3년, 피신청인이 14일 안에 응하지 않으면 각하하되 사망·1개월 이상 의식불명·중증장애(자폐성·정신장애 제외)는 자동 개시, 감정서 60일(+30일), 조정결정 개시일부터 90일(+30일), 결정 송달 후 15일 안에 의사 표시 없으면 동의 간주, 성립 시 재판상 화해 효력, 조정 신청은 시효 중단, 소송은 조정 없이도 가능, 중재판정은 확정판결 효력
+- 2027-01-18 MED-2224 [verified] 의료분쟁조정법 제46조·제46조의2와 시행령 제22조~제24조(2026-08-18 개정) — 보건의료인이 충분한 주의의무를 다했는데도 불가항력으로 발생했다고 의료사고보상심의위원회가 결정한 분만 의료사고 보상사업, 비용은 보건복지부장관 부담, 대상: 신생아 뇌성마비, 산모 사망, 태아·신생아 사망, 산모 중증장애(2026-08-18 추가), 보상금 3억 원 범위에서 고시로 정함, 조정 중 과실 없음 감정이 나오면 고지 후 14일 안에 보상 청구, 지급 결정 시 15일 안에 통지·1개월 안에 지급
+- 2027-01-18 MED-2225 [verified] 불가항력 의료사고 보상금 지급 등에 관한 고시(보건복지부 고시 제2026-172호, 2026-08-18 일부개정·시행) — 보상 대상 정의(신생아: 출생체중 2,000g 이상·재태 32주 이상, 산모: 재태 20주 이상, 신생아 사망은 출생 후 28일 이내 또는 이후라도 분만 직접 관련 인정 시), 보상금 한도: 신생아 중증 뇌성마비 3억 원·경증 1억 5천만 원, 산모 사망 1억 원, 태아 사망 2천만 원, 신생아 사망 3천만 원, 산모 중증장애 1억 5천만 원(다태아·모자 동시 사망은 각각 산정)
+- 2027-01-18 MED-2226 [verified] 의료분쟁조정법 제47조(손해배상금 대불)·제50조(조정비용)와 시행령 제25조~제30조 — 조정 성립·중재판정·조정 중 합의·소비자분쟁 조정조서·국내 확정판결 등으로 받을 배상금을 받지 못하면 미지급금을 조정중재원에 대불 청구, 대불 재원은 보건의료기관개설자 부담(요양급여비용에서 공제 가능), 중재원이 손해배상의무자에게 구상, 조정·중재 수수료와 감정비용은 법원 소송비용 수준을 고려해 원장이 정함
+- 2027-01-18 MED-2227 [verified] 환자·의료진 모두를 위한 의료사고 안전망 구축, 「의료분쟁조정법」 국회 본회의 통과(보건복지부 보도자료, 2026-04-23) — 공포 후 1년 뒤 시행(2027-05-27, MED-2228·2230 표현): 사망·의식불명·중증장애 등 중대 의료사고 시 의료기관이 안 날부터 7일 안에 환자에게 설명(위로·유감 표현은 재판 증거 배제), 환자대변인·옴부즈만 법제화, 조정기일 2회 이상·재감정 신청권, 자동개시에 일반장애·고위험 필수의료행위 사고 추가, 의료기관 책임보험(공제) 의무가입·고위험 필수의료 고액배상보험 국가지원 의무, 손해배상금 대불제도 삭제(시행 전 청구분은 종전대로), 불가항력 보상을 고위험 필수의료행위로 확대, 중과실 없는 고위험 필수의료행위 형사부담 완화·상해 반의사불벌 확대
+- 2027-01-18 MED-2228 [verified] 불가항력 분만사고, 산모 중증장애까지 국가가 보상한다(보건복지부 보도자료, 2026-08-11, 시행령 일부개정령안 국무회의 의결) — 2025년 7월 불가항력 의료사고 보상한도 최대 3천만 원 → 3억 원 상향, 2026년 8월부터 국가책임 대상에 산모 중증장애 추가(기존 신생아 뇌성마비·신생아 사망·산모 사망), 2027-05-27부터 분만에서 고위험 필수의료행위 의료사고로 확대(개정법 제49조)
+- 2027-01-18 MED-2229 [verified] 불가항력 분만 의료사고 보상에 대해 전액 국가 부담(보건복지부 보도자료, 2023-11-28, 시행령 일부개정령안 국무회의 의결) — 의료분쟁조정법 개정(법률 제19458호, 2023-06-13 공포, 12-14 시행)으로 보상사업 비용 전액 국가 부담, 2024년부터 분만 실적이 있는 의료기관 개설자의 분담금 납부 의무 폐지
+- 2027-01-18 MED-2230 [verified] 분만, 소아, 응급 의료사고 피해 국가가 최대 18억 원 배상한다(보건복지부 보도자료, 2026-06-23) — 2026년 「필수의료 고액 배상보험 지원 사업」: 분만 실적 산부인과·모자의료센터·소아외과계열·응급의료기관 전담 전문의 보장한도 17억 → 18억 원, 자기부담 2억 → 1.5억 원, 국가지원 1인당 175만 원(의료기관 부담 없음), 8개 필수의료 전공의 3.3억 원(자기부담 2천만 원·지원 30만 원), 대한의사협회 의료배상공제조합 선정, 2026-06-25~11월 가입 모집, 개정법(2027-05-27 시행)으로 책임보험 의무·고액배상보험 국가지원 의무화
+- 2027-01-18 MED-2231 [verified] 한국의료분쟁조정중재원 「2025년도 의료분쟁 조정·중재 통계연보」 발간(중재원 보도자료, 2026-04-09) — 2025년 상담 62,594건(전년 대비 +19.0%), 의료분쟁 접수 2,605건(최근 5년 최대, +24.7%), 조정·중재 처리 1,391건(최근 5년 7,226건), 조정 합의 945건, 조정성공률 70.6%
+- 2027-01-18 MED-2232 [verified] 대법원 2023. 8. 31. 선고 2022다219427 판결(손해배상(의)) — 진료상 과실로 인한 손해배상책임도 주의의무 위반·인과관계가 필요하지만, 환자 측이 의료수준에 비춘 진료상 과실 행위의 존재와 그 과실이 손해를 발생시킬 개연성을 증명하면 과실과 손해 사이의 인과관계를 추정(증명책임 완화), 개연성은 의학적으로 의심 없을 정도일 필요는 없으나 막연한 가능성으로는 부족, 의료 측은 손해가 과실로 생긴 것이 아님을 증명해 추정을 번복 가능
+- 2027-01-18 MED-2233 [verified] 대법원 2024. 9. 27. 선고 2024다204665 판결(손해배상(의)) — 의사의 주의의무 정도와 판단 기준인 의료수준의 의미·평가 방법을 다루고, 의료상 과실 외 다른 원인을 생각하기 어려운 간접사실을 증명해 과실을 추정할 수 있으나 의사에게 무과실 증명책임을 지울 수는 없음, 척추 수술 후 수술 부위 감염(경막상 농양) 사안에서 감염은 원인이 다양하고 완전 예방이 불가능해 수술 중 감염 사실만으로 감염관리 과실을 추정할 수 없다며 원심 판단에 법리오해가 있다고 한 사례
+- 2027-01-18 MED-2234 [verified] 대법원 2023. 3. 9. 선고 2020다218925 판결(손해배상(의)) — 의사는 응급 등 특별한 사정이 없으면 수술 등 위험한 의료행위 전에 질병 증상, 치료방법의 내용·필요성, 예상되는 위험과 부작용 등 환자의 의사결정에 중요한 사항을 구체적으로 설명해 스스로 결정할 기회를 줄 의무, 의사결정능력 있는 미성년 환자에게도 원칙적으로 설명의무가 있으나 친권자·법정대리인에게 설명해 전달되면 이행한 것으로 볼 수 있음, 미성년자에게 전달되지 않을 것이 명백하거나 미성년자가 적극 거부하는 등 특별한 사정이 있으면 직접 설명해야 함
+- 2027-01-18 MED-2235 [verified] 약사법 제86조~제86조의8 — 의약품 부작용 피해구제사업(식약처, 한국의약품안전관리원 위탁), 제약사 부담금(기본·추가), 피해구제급여 4종(진료비·장애일시보상금·사망일시보상금·장례비), 지급 제외(항암제 등 지정 의약품·예방접종·고의중과실·의료사고·이미 배상받은 경우), 신청 후 90일(+30일) 안에 조사·감정해 심의위원회 심의 요청, 지급 의결 후 30일 안에 지급, 신청기한 진료일 또는 장애·사망일부터 5년, 재결정 요청, 급여권 양도·압류 금지, 공과금 면제
+- 2027-01-18 MED-2236 [verified] 의약품 부작용 피해구제에 관한 규정 시행규칙 제7조·별표(2025-12-31 시행판) — 진료비: 입원 또는 그 이상 상태의 통상 치료비 중 건강보험·의료급여 본인부담(비급여 포함)을 3천만 원 범위에서, 사망일시보상금: 지급 결정 당시 최저임금 월환산액의 5년분(연령 20% 이내·기저질환 20%·경과실 등 10% 공제), 장애일시보상금: 1급 사망일시보상금×1, 2급 ×0.75, 3급 ×0.5, 4급 ×0.25, 장례비: 국가배상법 시행령 평균임금 3개월치, 장애등급 기준표
+- 2027-01-18 MED-2237 [verified] 의약품 부작용 피해구제에 관한 규정 시행규칙 제6조·제8조~제17조 — 추가 지급 제외(전문·일반의약품이 아닌 것, 임상시험용, 약국·조제실제제, 자가치료용, 혈액제제, 식약처 고시 의약품), 신청인(피해자·유족: 배우자(사실혼 포함)·자녀·부모·손자녀·조부모·형제자매 순), 급여 유형별 첨부서류, 서류 보완 30일, 지급 결정 후 30일 이내 일시 지급, 같은 부작용 진료비 재신청·악화 시 추가 신청(장애는 등급 차액), 지급 제외 시 의료분쟁조정법·감염병예방법·제조물책임법 절차 안내
+- 2027-01-18 MED-2238 [verified] 의약품 부작용 피해구제에 관한 규정(대통령령, 2025-12-30 시행판) — 피해구제사업·부담금 업무 안전관리원 위탁, 부담금 연 2회(1월·7월) 부과·30일 납부, 중소기업 분할납부·납부연기, 가산금 연 20%(총 3% 한도), 피해구제급여 재원(부담금·가산금·환수금·기부금·이자·이월금), 부당이득 징수액(부정수급 5배, 과다수급 차액 3배, 의료사고 판명 시 받은 금액), 심의위원회 출석위원 3분의 2 찬성 의결, 단계적 지급(2015 사망→2016 장애·장례→2017 전부)
+- 2027-01-18 MED-2239 [verified] 식품의약품안전처 고시 제2017-62호「의약품 부작용 피해구제급여 지급 제외 대상 의약품의 지정」(2018-01-01 시행) — 암 치료제, 장기·골수 이식 거부반응 예방제, 면역장애 환자 거대세포바이러스 감염 치료제 중 허가 전 임상시험에서 중대한 약물이상반응이 10% 이상 보고됐거나 같은 정도의 부작용을 유발하는 의약품으로 식약처장이 공고한 성분을 포함하는 의약품은 피해구제 제외, 의료용 고압가스(산소·질소·이산화탄소) 등도 제외, 소비자단체·제약사·의약단체의 지정·지정제외 요청 절차
+- 2027-01-18 MED-2240 [verified] 약사법 제68조의8과 의약품 등의 안전에 관한 규칙 제84조·제84조의2 — 제약사·수입자·도매상은 의약품 이상사례를, 약국·의료기관 개설자는 중대한 질병·장애·사망 사례를 한국의약품안전관리원장에게 보고, 이상사례는 인과관계가 밝혀진 사례로 한정하지 않음, 중대한 사례(사망·생명 위협, 입원·입원 연장, 지속적 장애, 선천기형, 그 밖에 의학적으로 중요한 상황), 피해구제 신청 시 약물역학조사관이 인과관계 조사
+- 2027-01-18 MED-2241 [verified] 한국의약품안전관리원 누리집 「부작용 피해구제 — 제도소개·신청방법」 — 주관 식약처(심의위원회), 운영 안전관리원(접수·조사·지급), 보상 4종 산정기준, 진료비는 입원치료비 30만 원 이상이면 신청 가능하고 2024-12-06 신청분부터 3천만 원 한도, 사망일시보상금 공제는 2023-06-29 이후 사망분부터, 제외 범위 10가지, 신청대상 2014-12-19 이후 부작용, 신청기간 5년, 대리인 자격, 상담 1644-6223(14-3330) 후 의약품안전나라 회원가입·온라인 신청 또는 우편 신청
+- 2027-01-18 MED-2242 [verified] 한국의약품안전관리원 누리집 「의약품 이상사례보고 — 오프라인 보고」 — 약 복용 후 부작용 의심 증상이 나타나면 상담전화 1644-6223(또는 14-3330) 등으로 직접 신고 가능, 이메일·팩스, 서식 작성 시 환자·보고자 개인정보 보호(식별 불가 ID로 기입 가능), 필수 기재사항(환자·이상사례·의심 의약품·보고자 정보), 전국 지역의약품안전센터(약사회·공공의료기관·권역별 병원) 운영, 온라인 보고(의약품 이상사례·의약외품) 메뉴
+- 2027-01-18 MED-2243 [verified] 식품의약품안전처 보도자료(2026-01-12) 「의약품 부작용 피해구제, 신청은 간편하게 보상은 두텁게」 — 의약품 부작용 피해구제 제도 발전 5개년 계획(2026~2030) 4대 전략·10대 과제, 진료비 보상을 입원 전·후 외래 진료비까지 확대하고 상한액 3천만 원→5천만 원 상향 추진(시행규칙 개정 후 적용), 동의서 3종→1종·서약서 2종→1종 통합, 200만 원 이하 소액 진료비 서면심의, 상근 자문위원, 다빈도 효능군(항생제 17.8%·진통제 15.9%·항경련제 14.3%·통풍치료제 9.8%), 부담금 연 2회→연 1회(7월), 이중보상 방지 근거, 신청인 재결정 요청 법령 정비 계획
+- 2027-01-18 MED-2244 [verified] 식품의약품안전처 보도참고자료(2026-06-12) 「식약처, 의약품 부작용 피해구제 활성화를 위한 의료현장 홍보 실시」 — 대한의학회 학술대회 세션에서 제도 홍보, 제도 시행(2014-12) 이후 2025년까지 총 1,266건·약 196억 원 보상금 지급, 사망보상금→장애보상금→급여·비급여 진료비로 범위 확대, 2024년 진료비 급여 상한액 3천만 원 상향, 2026년 제도 12주년
+- 2027-01-18 MED-2245 [verified] 식품의약품안전처·한국의약품안전관리원 보도자료(2024-09-03) 「의약품 부작용 피해구제 제도 시행 10주년 기념 심포지엄 개최」 — 별도 소송 없이 국가가 보상하는 제도, 10년간 총 1,035건·약 164억 원 지급, 2023년 사망보상금은 의약품 외 원인을 복합적으로 고려할 수 있도록 지급 대상 확대·긴급사용승인의약품 부작용도 구제 가능, 2024년 진료비 급여 상한 2천만 원→3천만 원 상향 추진
+- 2027-01-18 MED-2246 [verified] 식품의약품안전처 보도참고자료(2023-12-15) 「의약품 부작용 피해구제 진료비 지급액 상향 추진」 — 피해구제급여 단계적 확대 이력(2015 사망 → 2016 사망·장애·장례 → 2017 진료비(급여) → 2019-06 비급여 포함), 2019년 비급여 확대 때 진료비 상한 2,000만 원 규정, 유사 금액 증가 예시(장애 4등급 2019년 20백만 원→2023년 30백만 원, 사망일시보상금 2019년 104백만 원→2023년 120백만 원), 약물 안전카드 전자화 추진
+- 2027-01-18 MED-2247 [verified] 식품의약품안전처·한국의약품안전관리원 보도참고자료(2023-12-29) 「의약품 부작용 피해구제 기본부담금 부과요율 인하」 — 피해구제급여 재원은 사회적 합의에 따라 제약업계가 전액 부담(기본·추가부담금), 기본부담금 = 품목별 생산·수입액 × 품목별 계수(일반의약품 0.1, 전문의약품 1.0 등) × 부과요율, 요율 2021년부터 0.022% → 2024년부터 0.018%, 2024년 징수액 약 55억 원→약 45억 원 예상
+- 2027-01-18 MED-2248 [verified] 식품의약품안전처 보도참고자료(2024-12-24) 「퇴장방지의약품, 의약품부작용 피해구제 부담금 납부대상 한시적 제외」 — 의약품 부작용 피해구제에 관한 규정 개정·공포(2024-12-24), 퇴장방지의약품을 2년간 기본부담금 납부 대상에서 제외(2025년 1월 상반기분부터), 기본부담금 연간 49억 원 규모(2023~2024), 퇴장방지의약품 징수액 연평균 약 2억 원(4%), 2024-12 기준 485품목 지정, 재정은 안정적이라는 식약처 설명
+- 2027-01-18 MED-2249 [verified] 식품의약품안전처 보도참고자료(2022-07-08) 「부작용 피해구제 방법, 의약품 포장에서 확인하세요!」 — 의약품 용기·포장·첨부문서에 부작용 신고와 피해구제 신청 방법을 안내하는 표준 도안 마련·배포(권장 사항), 안내 문구 표시업체 2019년 128개사→2020년 150개사→2021년 239개사, 피해구제급여 4종 정의
+- 2027-01-18 MED-2250 [verified] 의약품 부작용 피해구제와 다른 구제 제도의 관계(약사법·시행규칙 원문 종합) — 감염병예방법 예방접종 피해와 의료분쟁조정법상 의료사고는 의약품 피해구제급여 지급 제외, 의약품부작용 심의위원회와 의료분쟁조정위원회 결과가 상충하면 복지부장관·식약처장이 협의해 중재, 급여를 받은 뒤 의료사고로 판명되어 조정·중재를 받으면 받은 급여 환수, 민법 등으로 이미 상당한 금품을 받으면 제외, 지급 제외 시 의료분쟁조정법·감염병예방법·제조물책임법 절차 안내 가능
+- 2027-01-18 MED-2251 [verified] 응급의료에 관한 법률 제19조~제22조의3 — 응급의료기금 설치(관리 위탁 가능), 기금 재원(과징금 지원금·출연금·정부출연금 등), 기금 용도 1순위 응급환자 진료비 미수금 대지급, 의료기관·구급차 운용자가 응급환자 본인부담 미수금의 대지급을 청구하면 심사해 기금에서 대신 지급, 응급환자 본인·배우자·1촌 직계혈족과 그 배우자·다른 법령상 진료비 부담 의무자에게 구상, 미상환 시 독촉·국세 체납처분의 예로 징수, 상환 불가·시효 완성분 결손처분, 구상권 시효 3년
+- 2027-01-18 MED-2252 [verified] 응급의료에 관한 법률 시행령 제12조~제23조 — 미수금 대지급 업무를 건강보험심사평가원에 위탁, 대지급 대상은 다른 법령으로 응급의료비 전액을 받는 사람과 일부를 받고 나머지 부담능력이 있는 사람을 뺀 응급환자, 범위는 의료기관 응급의료비용과 구급차 이송처치료 중 본인부담분, 의료기관 청구기한 진료·이송 종료일부터 3년, 심평원은 대지급 후 지체 없이 상환의무자에게 전액 청구하고 신청 시 48개월 범위 분할납부, 행방불명·무재산·시효완성 등 결손처분(10만 원 미만은 조사 생략)
+- 2027-01-18 MED-2253 [verified] 응급의료에 관한 법률 시행규칙 제9조·제10조 — 대지급 심사기준(의약학적·비용효과적 적정성, 응급진료비·이송처치료 산출 적정성), 의료기관·구급차 운용자는 미수금 대지급 청구서에 상환의무자의 서명·날인을 받아 진료기록부 사본·응급진료비 산출내역서·진료비계산서 사본(이송은 영수증·출동처치기록지)을 붙여 심사평가원에 제출, 응급진료 중 사망한 무연고자·이탈·도주자·신원불명자·의식 없이 전원된 경우는 서명 대신 확인서
+- 2027-01-18 MED-2254 [verified] 보건복지부 고시 제2021-151호「응급의료비 미수금 대지급청구 심사기준」(2021-06-01) — 대지급청구금은 총비용에서 건강보험·의료급여·다른 법령 부담분을 뺀 금액, 응급증상으로 내원해 진료를 시작한 날부터 응급의료가 끝난 날까지의 비용, 급여·전액본인부담·비급여 포함하되 선택진료비·상급병상 추가 입원료·환자 원에 의한 비급여 식대 제외, 건강보험 급여제한·정지자와 미적용 환자도 같은 기준, 보완요청 10일+7일, 의료기관 이의신청 90일·결정 60일(+30일), 과오지급 환수
+- 2027-01-18 MED-2255 [verified] 건강보험심사평가원 누리집 「제도안내 > 기타제도 > 응급대지급제도」 — 응급환자가 일시적 경제적 어려움으로 의료비를 못 내면 국가가 의료(이송)기관에 대신 지급하고 나중에 상환의무자에게 돌려받는 제도, 응급증상으로 진료받은 경우만 이용(응급실 이용만으로는 불가), 진료비 지불능력이 있으면 이용 불가, 환자·보호자가 병원 비치 청구서를 작성해 병원에 제출, 처리 절차 6단계, 상환은 심평원 고지서로 은행 납부 또는 지정계좌(응급환자 이름으로), 상환의무자는 환자 본인과 같은 의무, 소득·재산이 있는데 안 갚으면 강제징수, 상환의무자용 납부이행각서
+- 2027-01-18 MED-2256 [verified] 건강보험심사평가원 보도자료(보건복지부 누리집 게시, 2016-09-21) 「알아두면 유익한 의료안전망 ‘응급의료비 대지급제도’」 — 최근 5년 이용건수 59.7% 증가, 연도별 이용건수·지급금액(2011년 5,170건·2,278백만 원 → 2015년 8,259건·3,723백만 원), 상환 건수·금액·상환율(2011년 6.3% → 2015년 10.7%), 낮은 상환율 이유는 이용자 대다수의 지불능력 열악, 단순 주취 등 비응급·다른 제도 지원 시 제외, 1995년 도입
+- 2027-01-18 MED-2257 [verified] 범죄피해자 보호법 제3조·제7조·제16조~제32조(2026-10-02 시행판) — 국가·지자체의 의료제공(치료비 지원 포함) 대책 의무, 생명·신체를 해치는 범죄로 사망·장해·중상해를 입고 피해를 배상받지 못하면 국가가 유족구조금·장해구조금·중상해구조금 일시금 지급(분할 가능), 친족 간 범죄·피해자 귀책 시 전부·일부 불지급, 다른 법령 급여·손해배상 받은 범위는 불지급·국가 대위, 구조금액은 월급액·월실수입액·평균임금에 개월 수(유족 24~48개월, 장해·중상해 2~48개월)를 곱함, 지방공소청 범죄피해구조심의회에 범죄피해 발생을 안 날부터 3년·발생일부터 10년 안에 신청, 기각 시 2주 내 재심, 긴급구조금, 권리 2년 시효·압류 금지
+- 2027-01-18 MED-2258 [verified] 범죄피해자 보호법 시행령(2026-10-02 시행판) 제3조·제16조·제22조~제25조·제38조 — 중상해는 주요 장기 손상·신체 절단·1주 이상 입원 등 또는 3일 이상 입원이 필요한 중증 정신질환으로서 치료기간 2개월 이상, 유족구조금 개월 수(배우자·25세 미만 자녀 48개월 등, 24~48개월), 장해구조금 개월 수(1급 48개월~13·14급 3개월), 중상해구조금은 병원급 의료기관 진단서상 치료 개월 수, 긴급구조금 상한은 예상 구조금의 2분의 1, 구조금 분할지급 최대 48개월
+- 2027-01-18 MED-2259 [verified] 공소청 예규「범죄피해자에 대한 경제적 지원 업무처리지침」(2026-10-02 일부개정) — 경제적 지원은 치료비·심리치료비·생계비·학자금·장례비·긴급생활안정비, 대상 범죄와 요건(중대한 귀책 없음, 배상 못 받음, 가해자에게 귀착 우려 없음), 피해와 가해자를 안 날부터 3년·발생일부터 10년, 피해자 신청 또는 경찰·지원센터 추천·직권 개시, 공소청별 경제적 지원 심의위원회(긴급 시 3근무일·장례비 당일), 치료비는 5주 이상 치료가 필요한 신체 피해의 건강보험 적용 후 본인부담액 기준으로 피해 1건당 연 1,500만 원·총 5,000만 원 한도, 범죄일부터 5년 지난 치료 제외(특별결의로 예외), 가해자 합의금 등 받으면 공제·환수
+- 2027-01-18 MED-2260 [verified] 자동차손해배상 보장법 제30조·제41조·제45조와 시행령 제3조·제19조~제21조 — 보유자를 알 수 없는 자동차(뺑소니)·무보험 자동차·보유자 불명 자동차 낙하물로 사망·부상하면 정부가 피해자 청구(또는 직권)로 책임보험 보험금 한도에서 보상, 보상금은 책임보험 약관 지급기준으로 산정, 책임보험금 한도 사망 1억 5천만 원(최저 2천만 원)·부상 별표1·후유장애 별표2, 청구서에 진단서·경찰 사고확인 서류 첨부, 국토교통부장관(위탁기관)이 결정 후 10일 내 지급, 경찰서장의 보상청구 안내 의무, 청구권 시효 3년, 사망자·중증후유장애인 유자녀·피부양가족 생계·학업 지원
+- 2027-01-18 MED-2261 [verified] 국민건강보험법 제51조와 시행규칙 제26조 — 등록 장애인인 가입자·피부양자에게 보조기기(옛 보장구) 보험급여, 판매업자가 위임을 받아 공단에 직접 청구 가능, 일반 보조기기는 지급청구서에 고시 전문과목 전문의 처방전·검수확인서·영수증을 붙여 청구(지팡이·목발 등 일부는 처방·검수 면제), 활동형·틸팅형·리클라이닝형·유모차형 수동휠체어·몸통지지보행차·전동휠체어·의료용 스쿠터·자세보조용구·이동식전동리프트는 공단 사전 승인 후 구입
+- 2027-01-18 MED-2262 [verified] 국민건강보험법 시행규칙 [별표 7](2026-03-25 개정) 보조기기에 대한 보험급여기준 — 의지·보조기는 의지·보조기 기사 제조, 수동휠체어·보청기·전동휠체어 등은 공단 등록 제품(표준코드·바코드)과 등록 판매업소 구입만 급여, 고시 내구연한 안에 1인당 1회(양쪽 장착은 각 1회), 내구연한 전이라도 훼손·성장 등으로 의사가 교체 처방하면 급여, 전지·다리의지 소켓 등 소모품, 장애인 등록 전 6개월 이내 구입분 인정(전동기기 등 제외), 보청기는 제품급여+적합관리급여, 공단은 고시 기준액·제품 고시가·실구입가 중 최저액의 90%(차상위 본인부담 경감 대상자는 100%) 지급
+- 2027-01-18 MED-2263 [verified] 보건복지부 고시 제2026-56호「장애인보조기기 보험급여 기준 등 세부사항」(2026-03-24 발령, 2026-03-25 시행) — 공단 구입 전 확인 사항(장애인 등록·처방 전문의·대상자 기준·중복·내구연한), 보청기 초기·후기 적합관리급여, [별표 5] 내구연한·기준액(수동휠체어 일반형 5년 48만 원·활동형 100만 원·유모차형 150만 원, 전동휠체어 가군 6년 236만 원·나군·다군 380만 원, 의료용 스쿠터 6년 192만 원, 보청기 5년 131만 원(적합관리 40만 원 포함), 이동식전동리프트 250만 원, 욕창예방매트리스 40만 원, 몸통지지보행차 200만 원, 전지 1.5년 19만 원 등), [별표 2] 보청기 대상 기준
+- 2027-01-18 MED-2264 [verified] 의료급여법 시행규칙 제25조·[별표 2](2026-07-10 개정) — 의료급여 수급권자 장애인 보조기기는 시장·군수·구청장에게 처방전과 함께 급여 신청 → 급여 결정 → 검수확인서·세금계산서로 급여비 청구, 유형·기준액·내구연한은 건강보험 시행규칙 별표7을 따름, 의료급여기금이 기준액·고시금액·실구입금액 중 가장 낮은 금액을 부담하고 나머지는 수급권자 부담, 건강보험에서 자격이 바뀐 사람은 내구연한 연계, 장애인복지법으로 교부받은 경우 같은 유형 제한
+- 2027-01-18 MED-2265 [verified] 보건복지부 보도자료(2026-03-25) 「장애아동 이동 지원 보조기기 이용 부담 10%로 감소」 — 18세 이하 정도가 심한 지체·뇌병변 장애아동 대상 아동용 전동휠체어(기준금액 380만 원, 급여 342만 원, 본인 38만 원, 연 약 480명), 장애인용 유모차형 휠체어(150만 원, 본인 15만 원, 약 700명), 몸통지지 보행차(200만 원, 본인 20만 원, 약 380명) 건강보험 급여 신설, 시행일 이후 처방·공단 승인·고시 제품 구매, 문의 공단 1577-1000
+- 2027-01-18 MED-2266 [verified] 장애인·노인 등을 위한 보조기기 지원 및 활용촉진에 관한 법률 제3·7·8·13조와 시행규칙 제2~4조, 장애인복지법 제65조 — 보조기기 정의(장애인·장기요양 노인·국가유공자 등), 국가·지자체의 예산 범위 교부·대여·사후관리·비용지급, 교부는 기초생활수급자·차상위계층 등록 장애인, 대여·사후관리는 등록 장애인, 시장·군수·구청장에게 신청하면 고시 기준으로 결정하고 지역보조기기센터 상담·평가 또는 의료기관 진단 의뢰, 품질관리 대상 품목 교부 원칙, 중앙보조기기센터
+- 2027-01-18 MED-2267 [verified] 보건복지부 보도자료(2026-01-04) 「장애인 보조기기 교부 사업, 온라인으로 편리하게 신청하세요」 — 2026-01-05부터 복지로 온라인 신청 가능(주민센터·시군구청 방문도 가능), 기초생활수급자·차상위계층 등록 장애인에게 보조기기 무료 지원, 2026년 46개 품목, 1인당 연간 총 200만 원 한도에서 최대 3개 품목, 배우자·부모·자녀 등 대리 신청 가능, 지역보조기기센터 대표번호 1670-5529
+- 2027-01-18 MED-2268 [verified] 국민건강보험 요양급여의 기준에 관한 규칙 [별표 1] 요양급여의 적용기준 및 방법 제7호(2026-04-15 시행판) — 가정간호는 진료상 퇴원 후 계속적인 치료와 관리가 필요한 경우 의사 또는 한의사의 진단과 처방에 따라 가정전문간호사가 실시, 시행규칙 서식상 요양기관 현황 신고 항목에 가정간호 실시기관
+- 2027-01-18 MED-2269 [verified] 보건복지부 보도자료(2010-05-18) 「가정간호 범위 확대로 접근성과 선택권 강화」 — 의료기관 가정간호는 암·희귀난치성 중증질환·거동불편 만성질환자 등에게 전문간호사가 의사 처방으로 자택을 방문해 전문간호·입원대체서비스를 제공하는 제도(2000년 도입), 대상자를 "조기 퇴원·재입원 요구 외래·응급실 환자"에서 "의사 처방으로 가정에서 계속 치료·관리가 필요하다고 인정된 경우"로 확대, 서비스 내용(기본간호, 인공호흡기·기관절개관·중심정맥관 등 치료적 간호, 투약·주사, 교육)
+- 2027-01-18 MED-2270 [verified] 보건복지부 보도자료(2026-06-16) 「의료-돌봄 연계 장기요양 재택의료센터 50개소 추가 선정」과 붙임1 시범사업 개요 — 229개 모든 시·군·구 463개 기관, 의사·간호사·사회복지사 팀이 장기요양 재가급여 수급자(1~2등급 우선) 가정 방문(의사 월 1회·간호사 월 2회 이상), 2026년 수가: 건강보험 방문진료료 1회 131,720원(의원급)·140,600원(지방의료원·병원)·108,260원(한의원), 본인부담 30%(장기요양 1·2등급 와상·산소치료·인공호흡기 중증환자 15%), 장기요양 재택의료기본료 월 14만 원·지속관리료 6개월 6만 원(본인부담 없음), 추가간호료 회당 53,770원(본인 15%), 의료기관-보건소 협업형 개선
+- 2027-01-18 MED-2271 [verified] 보건복지부 보도자료(2026-02-13) 「장기요양 재택의료센터, 전국 229개 모든 시·군·구에 설치」 — 2026-01 공모로 90개 의료기관 추가 지정해 전국 229개 시·군·구 422개 기관, 통합돌봄 시행(2026-03) 대비 전 지역 설치 목표 달성, 연도별 확대(2023년 28개 시군구 28개소 → 2024년 71곳 93개소 → 2025년 110곳 189개소 → 2026-02-11 190곳 332개소), 의료취약지 병원급 참여 허용(병원 23개소 신규)
+- 2027-01-18 MED-2272 [verified] 보건복지부 보도자료(2025-10-23) 「이스란 제1차관, 방문진료 의료기관 현장 방문」 — 건강보험 방문진료 수가 시범사업과 장애인 건강주치의 시범사업에 참여해 거동이 불편한 어르신·장애인에게 방문진료를 제공하는 의료기관 현장 방문, 2026년 3월 돌봄통합지원법(의료·요양 등 지역 돌봄의 통합지원에 관한 법률) 시행 대비 방문진료·재택의료센터 활성화 추진
+- 2027-01-18 MED-2273 [verified] 국민건강보험법 시행령 제23조(부가급여, 2026-10-01 시행판) — 부가급여는 임신·출산(유산·사산 포함) 진료비, 대상은 임신·출산한 가입자·피부양자(출산한 사람이 사망하면 2세 미만 영유아의 법정대리인), 공단은 본인과 2세 미만 영유아의 진료비·처방 약제·치료재료 구입비를 결제할 수 있는 이용권(국민행복카드) 발급, 사용기간은 출산·유산·사산일부터 2년, 결제 상한 하나의 태아 100만 원·둘 이상 140만 원(장관 고시로 초과 가능)
+- 2027-01-18 MED-2274 [verified] 보건복지부 고시 제2026-85호「임신·출산 진료비 지급 등에 관한 기준」(2026-04-15 발령, 2026-04-20 시행) — 산부인과 전문의 확인서로 공단·이용권발급기관에 신청, 고위험 임신 등으로 직접 못 하면 가족 대리 신청, 사용기간은 출산 전 신청 시 분만예정일부터 2년·출산 후 신청 시 출산일부터 2년(미사용액 소멸), 다태아는 시행령 140만 원에 60만 원 추가(사실상 200만 원), 셋 이상 태아(20주 이상)는 (태아 수-2)×100만 원 추가, 분만취약지에 30일 이상 주민등록한 임산부는 20만 원 추가
+- 2027-01-18 MED-2275 [verified] 의료급여법 시행규칙 제8조의2(2026-07-10 시행판)와 보건복지부 고시 제2026-149호「임신ㆍ출산 진료비 등의 의료급여기준 및 방법」(2026-07-10) — 임신·출산한 의료급여 수급권자와 2세 미만 자녀의 진료·약제비를 하나의 태아 100만 원·둘 이상 140만 원 지원, 비급여에도 사용 가능, 산부인과 전문의 서류로 시장·군수·구청장에게 신청, 수급권자별 가상계좌 적립, 분만취약지 20만 원·다태아 60만 원+(태아 수-2)×100만 원 추가, 분만예정일·출산일부터 2년, 신청일 전 본인부담금 소급 불가
+- 2027-01-18 MED-2276 [verified] 모자보건법 제10조·제10조의2·제10조의4·제11조·제11조의2·제11조의7(2026-09-10 시행판)과 시행령 제1조의2 — 국가·지자체는 입원진료가 필요한 임산부·영유아·미숙아등에게 진찰·약제·수술·간호·이송 등 의료 지원 가능, 고위험 임산부·신생아 집중치료 시설 지원, 다태아 임산부 지원, 난임극복 지원에 시술비(한방난임치료 포함)·상담·정보 포함, 유산·사산 상담·심리지원, 영구 불임이 예상되는 사람의 생식세포 동결·보존 지원(2024-01-23 신설), 미숙아는 37주 미만 또는 2,500g 미만으로 특별한 의료적 관리가 필요하다고 인정된 영유아, 선천성이상아는 장관이 정한 선천성이상 질환으로 사망 우려·현저한 기능장애·회복 곤란 영유아
+- 2027-01-18 MED-2277 [verified] 국민건강보험법 시행령 [별표 2] 제3호카목(2026-10-01 시행판) — 장관이 고시하는 난임진료(인공수정·체외수정시술 포함)에 대해 장관이 정하는 요양급여를 받으면 요양급여비용 총액의 100분의 30을 본인부담(차상위 경감 대상자 제외)
+- 2027-01-18 MED-2278 [verified] 보건복지부 보도자료(2026-05-14) 「국가와 지방자치단체 난임부부 지원으로 2025년도 48,981명 태어나」와 붙임 2026년 난임부부 시술비 지원사업 개요 — 건강보험으로 출산당 총 25회(인공수정 5회·체외수정 20회) 급여(본인부담 30%), 지자체는 본인부담금과 일부 비급여의 90% 수준 지원, 소득·연령 기준 2024년 전면 폐지·부부당 25회→아이당 25회, 2026년 1회당 지원 상한(신선배아 110만 원·동결배아 50만 원·인공수정 30만 원, 배아동결비 30만 원·착상유도제·유산방지제 각 20만 원), 지원결정통지서 유효기간 6개월로 연장, 2025년 난임지원 출생아 48,981명(전체의 19.2%), 다태아 26%, 미숙아 출산 10.8%
+- 2027-01-18 MED-2279 [verified] 보건복지부 보도자료(2023-12-21) 「정부와 지자체가 협력하여 간절히 아이를 원하시는 난임부부와 동행하겠습니다」 — 2024년부터 전국 17개 시·도 모두 소득수준과 무관하게 난임 시술비 지원(1월 7개 시·도, 4월 강원), 2024년 2월부터 건강보험 체외수정 신선·동결 칸막이 폐지하고 횟수 확대(체외 16→20회, 인공 5회, 총 25회), 2022년 건강보험 난임시술 이용 140,081명, 가임력 검진비 지원(여성 10만 원·남성 5만 원), 냉동난자 이용 시술 회당 100만 원 총 2회
+- 2027-01-18 MED-2280 [verified] 인천광역시 영유아 누리집 「고위험 임산부 의료비 지원」(2026-02-19 최종 업데이트) — 19종 고위험 임신질환(조기진통·분만관련출혈·중증 임신중독증·양막 조기파열·태반조기박리·전치태반·절박유산·양수과다·양수과소·분만전 출혈·자궁경부무력증·고혈압·다태임신·당뇨병·임신과다구토·신질환·심부전·자궁내 성장제한·자궁 및 부속기 질환)으로 진단받고 입원치료한 임산부, 소득기준 2024년 폐지, 입원치료비 중 전액본인부담금과 비급여의 90%를 1인당 300만 원 범위에서 지원, 병실입원료·식대 등 제외, 분만일부터 6개월 안에 보건소 신청
+- 2027-01-18 MED-2281 [verified] 보건복지부 보도자료(2017-12-29) 「고위험 임산부 의료비 지원사업 대상 질환 확대」 — 2018년부터 조기양막파열·태반조기박리 2개 질환 추가, 2017년 7월 이후 분만한 고위험 임산부가 분만일부터 6개월 안에 신청, 당시 신청 기준은 기준 중위소득 180% 이하 가구, 임신 20주 이상부터 분만 관련 입원 퇴원일까지 입원치료비 중 300만 원 범위에서 비급여 본인부담금의 90% 지원, 이후 질환을 단계적으로 확대할 계획
+- 2027-01-18 MED-2282 [verified] 인천광역시 영유아 누리집 「미숙아 및 선천성이상아 의료비 지원」(2026-10-16 최종 업데이트) — 미숙아는 37주 미만 또는 2.5kg 미만 출생아 중 24시간 이내 긴급 수술·치료가 필요해 신생아중환자실에 입원한 경우, 선천성이상아는 출생 후 2년 이내 Q코드 선천성이상으로 진단받고 입원해 수술한 경우(외모개선 목적 제외), 급여 중 전액본인부담금과 비급여를 미숙아 출생체중에 따라 최대 2천만 원·선천성이상아 최대 700만 원 범위에서 지원, 퇴원일부터 6개월 안에 부모가 주소지 보건소에 신청
+- 2027-01-18 MED-2283 [verified] 희귀질환관리법 제2조·제8조·제12조(2025-06-04 시행판)와 시행령 제8조(2026-01-02 시행판) — 희귀질환은 유병인구 2만 명 이하이거나 진단이 어려워 유병인구를 알 수 없는 질환으로 부령 절차에 따라 정한 질환, 질병관리청 희귀질환지원센터, 국가·지자체는 경제적 부담능력을 고려해 예방·진단·치료비를 예산·건강증진기금으로 지원 가능, 대상은 건강보험 가입자·피부양자 또는 의료급여 수급권자인 희귀질환자 중 소득·재산이 질병관리청장이 매년 고시하는 기준 미만인 사람, 관할 보건소장에게 신청
+- 2027-01-18 MED-2284 [verified] 질병관리청 고시 제2024-17호「희귀질환자에 대한 의료비 지원기준 등에 관한 고시」(2025-01-01 시행) — 소득기준 가구원수별 기준 중위소득 140% 미만(재산기준·질환별 특례는 지침), 건강보험 가입자는 요양급여 본인부담금(만성신부전 복막투석 요양비·보조기기·인공호흡기 대여료 포함)·간병비·특수식이 신청, 의료급여·차상위 경감 대상자는 간병비·특수식이만, 간병비 월 30만 원(지체·뇌병변 장애 등), 특수조제분유 연 360만 원·저단백 즉석밥·옥수수전분 연 168만 원, 주민등록지 보건소 신청, 2년마다 소득·재산 재조사, 공단 예탁·지급, 신청일 이후 의료비 소급 청구
+- 2027-01-18 MED-2285 [verified] 질병관리청 보도자료(2025-11-27) 「‘선천성 기능성 단장증후군’ 등 75개 국가관리대상 희귀질환 신규 지정」 — 2018년부터 매년 확대 공고, 희귀질환 헬프라인 누리집에서 신규 지정 신청을 받아 희귀질환관리위원회 심의로 지정, 2025년 75개 추가로 1,314개(2024)에서 1,389개(2025)로 확대, 지정되면 산정특례(본인부담 요양급여비용 총액의 10%)와 희귀질환자 의료비 지원(기준 중위소득 140% 미만 본인부담금 지원)으로 연계, 유전성 희귀질환은 진단지원사업(전장유전체 분석) 대상, 지정기준(유병 2만 명 이하·진단 가능성·치료 가능성·사회경제적 비용)
+- 2027-01-18 MED-2286 [verified] 치매관리법 제12조·제12조의2~4(2024-07-03 시행판)와 시행령 제10조(2023-09-29 시행판) — 국가·지자체는 치매환자의 경제적 부담능력을 고려해 치매 치료·진단 비용을 예산에서 지원 가능, 대상은 건강보험 가입자·피부양자·의료급여 수급권자인 치매환자 중 소득·재산이 장관이 매년 고시하는 기준 이하인 사람, 관할 보건소장에게 신청, 지원한도·기간·절차는 장관 고시, 가족지원·성년후견 이용지원·경도인지장애 진단자 지원사업
+- 2027-01-18 MED-2287 [verified] 보건복지부·국가보훈부 보도자료(2026-07-31) 「8월 1일부터 보훈의료대상자도 치매안심센터에서 치매검사비·치매치료관리비 지원 받는다」와 붙임 사업 개요 — 2026-08-01부터 보훈의료대상자도 대상(보훈병원·위탁병원 이용분 제외), 치매검사비: 만 60세 이상·기준 중위소득 120% 이하, 진단검사 1인당 15만 원·감별검사 의원·병원·종합병원 8만 원·상급종합병원 11만 원 상한(본인부담분), 치매치료관리비: 치매 진단·치매치료제 복용 만 60세 이상, 치매약제비와 처방 당일 진료비 본인부담 월 3만 원 상한(비급여·전액본인부담 제외), 소득기준은 붙임1 "중위 140% 이하 권고(시군구별 상이)"·붙임2 "120% 이하"로 표기 차이, 주소지 보건소(치매안심센터) 신청, 전국 256개 치매안심센터
+- 2027-01-18 MED-2288 [verified] 서울 금천구 보건소 누리집 「안질환·무릎인공관절 의료비 연계 지원」(2026-02-09 최종수정) — 노인 개안수술비(한국실명예방재단 연계): 만 60세 이상 기초생활수급자·차상위계층·한부모가족 지원대상자, 백내장·망막질환·녹내장 등 안과전문의가 수술이 필요하다고 인정한 경우 1안당 수술비 본인부담금 전액, 노인 무릎인공관절 수술비(노인의료나눔재단 연계): 같은 대상, 건강보험 인공관절치환술(슬관절) 인정기준에 준하는 질환, 한쪽 무릎 120만 원 한도 실비(검사비·진료비·수술비 본인부담), 수술 전 보건소·동 주민센터 신청, 통보 후 3개월 안에 수술, 예산 소진 시 조기 마감, 간병비·상급병실료 등 제외
+- 2027-01-18 MED-2289 [verified] 정신건강증진 및 정신질환자 복지서비스 지원에 관한 법률 제11조·제64조·제80조(2026-10-08 시행판)와 시행령 제5조의2·제37조(2026-07-01 시행판) — 국가·지자체는 조기치료가 필요한 정신건강상 문제가 있는 사람에게 예산 범위에서 치료비 지원 가능, 조기치료비는 정신건강의학과 전문의 진단 사람 중 소득·재산이 장관 고시 기준 이하인 사람의 건강보험·의료급여 본인부담금(수급자·차상위·의료급여 수급권자는 비급여 추가), 진단일부터 5년, 행정입원(제44조)·응급입원(제50조) 진단·치료 비용은 국가·지자체가 본인부담금 부담(수급자 등 비급여 추가), 다른 법령 지원분 제외, 외래치료 지원 비용 부담
+- 2027-01-18 MED-2290 [verified] 보건복지부 보도자료(2021-07-01) 「7.1일부터 정신질환자 응급·행정입원 등 치료비 지원 대상 확대로 치료 부담 경감」 — 정신질환자 치료비 지원사업은 행정입원·응급입원·외래치료명령·발병 5년 이내 조기 정신질환 치료비 지원, 2021년부터 행정·응급입원은 소득과 관계없이 본인부담금 전액, 2021-07부터 외래치료명령도 소득 무관, 발병 5년 이내 환자는 중위소득 80% 이하에서 120% 이하로 확대, 대상 질환 조현병 등(F20-F29)·조병(F30)·양극성 정동장애(F31)·재발성 우울장애(F33)·지속성 기분장애(F34), 치료비 발생 180일 이내 주소지 보건소 신청
+- 2027-01-18 MED-2291 [verified] 보건복지부 보도자료(2025-05-12) 「청년층 자살시도자 치료비 지원, 5월부터 더 확대한다」 — 15~34세 청년층 자살시도자(자해·자살시도로 응급실 내원)의 치료비 지원 요건 완화: 2024년 7월 소득요건(기준 중위소득 120% 이하) 폐지, 2025년 5월부터 생명사랑위기대응센터 지정 응급실 요건 폐지로 전국 응급실, 정신건강의학과 치료비·심리검사·상담비·자살시도로 인한 신체 손상 치료비 1인당 연간 100만 원 이내, 그 밖의 연령 자살시도자·유족은 중위소득 120% 이하와 사례관리 동의 조건, 거주지 자살예방센터(정신건강복지센터) 신청
+- 2027-01-18 MED-2292 [verified] 국민건강보험법 시행규칙 [별표 3]·[별표 4](2018-06-29 개정, 2026-09-28 시행판 수록) 65세 이상 외래·약국 본인부담 정액 전체 구간 — 의원·치과의원·보건의료원(한방과 제외): 총액 1만5천 원 이하 1,500원·1만5천~2만 원 10%·2만~2만5천 원 20%, 한의원·의약분업 예외지역 의원·보건의료원 한방과: 투약 처방 시 1만5천 원 이하 1,500원·1만5천~2만5천 원 10%·2만5천~3만 원 20%, 투약 처방이 없으면 1만5천/2만/2만5천 원 구간, 보건소·보건지소·보건진료소 1만2천 원 이하 정액(500~2,200원, 보건진료소 900원), 약국 처방조제 1만 원 이하 1,000원·1만~1만2천 원 20%, 처방전 없는 직접조제 정액
+- 2027-01-18 MED-2293 [verified] 국민건강보험법 시행령 [별표 2](2026-10-01 시행판) 아동 본인부담 특례 세부 — 상급종합병원 1세 미만 영유아 외래 총액의 20%(임신부 40%), 1세 이상 6세 미만은 상급종합병원~의원·한의원 외래와 약국 처방조제에서 본인부담률의 70%, 보건기관은 6세 미만이 정액 기준을 넘으면 70%, 15세 이하 아동 입원 총액의 5%+식대 50%, 18세 이하 치아홈메우기 10%, 조산아는 출생일부터 5년 4개월 범위에서 장관 고시일까지·저체중 출생아는 출생일부터 5년까지 고시 외래진료 5%, 의원 만성질환 관리 1~6세 14%, 정신건강의학과 외래 고시항목은 6세 미만 70%
+- 2027-01-18 MED-2294 [verified] 장기등 이식에 관한 법률 제32조·제32조의2·제42조(2026-10-02 시행판)와 시행규칙 제26조·제26조의2(2026-03-26 시행판) — 국가는 예산 범위에서 장기등기증자·가족·유족·근로자 기증자의 사용자에게 장제비·진료비 등 지급 가능, 근로자 기증자의 검사·적출 입원기간은 병가(공무원)·유급휴가(그 밖의 근로자) 처리 의무, 뇌사 기증으로 이식이 이루어지면 유족에게 장제비·진료비(또는 사회단체 기부), 이식이 안 되면 장제비, 이식대상자를 정하지 않은 생존 기증자는 이식 후 1년 정기검진 진료비·기증 못 한 경우 사전검진 진료비, 사용자에게 유급휴가 보상금, 추모·예우 사업(생명나눔증서·장례지원·서신 교류), 적출·이식 비용은 이식받은 사람이 부담
+- 2027-01-18 MED-2295 [verified] 보건복지부 보도자료(2019-07-15) 「장기기증자 유족에게 지원되는 장제비, 진료비 등 지원금 신청시 서류 간소화 추진」과 참고 지원금표 — 장기등 이식에 관한 법률 시행규칙 개정(2019-07-16 시행)으로 지원금 신청서류를 지급신청서만으로 간소화, 유족 신청 시 지원금 사회단체 기부 근거 법제화, 16세 이상 미성년자는 법정대리인 동의 없이 기증희망 등록, 2019년 지원금표: 뇌사 장기기증 장제비 360만 원·진료비 실비 상한 180만 원(장례지원서비스 상한 540만 원 또는 기부 540만 원 택1), 생존 순수기증 정기검진 진료비 상한 간장 70만 원·신장 등 60만 원, 사전검진 진료비 상한 150만 원(1회), 사용자 유급휴가 보상금(입원 최대 14일, 1일 최대 13만 원)
+- 2027-01-18 MED-2296 [verified] 보건복지부 보도자료(2017-02-01) 「장기 및 인체조직 기증자 위로금 폐지」 — 2017-02-01부터 장기·인체조직 기증자 유가족에게 지급하던 위로금 폐지(장제비·진료비·위로금 → 장제비·진료비), 이스탄불 선언의 금전적 보상 금지원칙 위배 지적 반영, 기증 감소 방지를 위해 장제비·진료비 금액 일부 조정, 장기적으로 금전 보상을 없애고 추모공원·장례지원서비스·자조모임·심리치료 등 예우 사업으로 전환 계획
 
-## PubMed 신규 가이드라인·RCT·메타분석 (2026-12-17 이후)
+## PubMed 신규 가이드라인·RCT·메타분석 (2026-12-18 이후)
 
-**간암**
-- Dynamic skeletal muscle deterioration predicts poorer survival in hepatocellular carcinoma: a systematic review and meta-analysis. (2026 Oct 24) https://pubmed.ncbi.nlm.nih.gov/43199912/
+**전립선암**
+- Getting the Timing Right: Age, Life Expectancy, and Risk in Prostate Cancer Screening. (2026 Dec 18) https://pubmed.ncbi.nlm.nih.gov/43212155/
+**갑상선암**
+- Diagnostic accuracy of droplet digital PCR for BRAF mutation detection in thyroid specimens: a systematic review and meta-analysis. (2026 Sep 26) https://pubmed.ncbi.nlm.nih.gov/43206994/
 
 ## 아직 감시하지 않는 것
 
