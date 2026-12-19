@@ -1,57 +1,6 @@
 {
-"updated": "2026-12-19T11:06+09:00",
+"updated": "2026-12-19T12:06+09:00",
 "items": [
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5SbHBjU3BMa2dLMl82Z1ZsMFFQYW9mRzFHcEVvQUFXSGdsa29aYnkxNGs5aFNHZmxZVHIyeVhlb1FjOW5UVk5TRg?oc=5",
-"t": "2026-12-11T12:06+09:00",
-"tok": [
-"5만7천원",
-"60만원",
-"국민연금",
-"논란",
-"보험료",
-"복지부",
-"실제",
-"알바생"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0yZm9VQmhpMHNQLTZCc1F4bWZ1V0RCdXFLUWtfTXo3alpXODRXU3JHZFZDMW5ESXVVR2lDRW9wN0FEdzdDZnI2elJKOGFHQjNvRmtjWHhqZExLdW5uQUtoMG44dE9fdmM?oc=5",
-"t": "2026-12-11T12:06+09:00",
-"tok": [
-"AI",
-"개편",
-"구조",
-"나선다",
-"반도체",
-"엔비디아",
-"우회",
-"유입",
-"전면",
-"젠슨",
-"중국",
-"차단",
-"판매",
-"해외"
-]
-},
-{
-"kind": "크게",
-"link": "https://www.newsis.com/view/NISX20261211_0003905245",
-"t": "2026-12-11T12:06+09:00",
-"tok": [
-"3900억",
-"구속기소",
-"기술",
-"대표변호사",
-"대형로펌",
-"반도체",
-"유출",
-"혐의"
-]
-},
 {
 "kind": "단독",
 "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9EbUZtbTNyZlVXQnl4bjlmZk5HTlctMWVOcDNsVC1zRXNBRFRNMVludzJ2Ukh3RE42MFBSMTFmSlRKd0xXRkVtbWtNdmNHWlV5MkF6ZHJ2T3VQTVFlcTNQNHM1Z21NenlFRVlGNTFObDTSAXRBVV95cUxNVEF0T0ppRUpYS040OVZOVTdiaXB0TzNGc1FkOUpaNGpobnZNUnMwdjIxbklNNmg4NkRYbXhhVmtLS3pjbnRqYlNsUkxLNktrdFFxVHVwOG1mai1aLXRrXy04Y0NtYzVzVi1kaXotaFA3UG40Wg?oc=5",
@@ -9679,6 +9628,24 @@
 "이대로면",
 "장기요양"
 ]
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBFN2tjOEx4dnZWNm1pR202XzkydFplSFBDSk1EQWlUblVRQTE3U0lDZ0hnNVhmaHk2YU5XcU14OXJFMGZIWU9GMzh5MXA5VkpPYVpYQ3dleXB5bmxfcUVTY2pR?oc=5",
+"t": "2026-12-19T12:06+09:00",
+"tok": [
+"2022년",
+"2배",
+"538조",
+"넘어",
+"무려",
+"비트코인",
+"손실액",
+"약세장의",
+"추정",
+"투자자"
+],
+"g": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBFN2tjOEx4dnZWNm1pR202XzkydFplSFBDSk1EQWlUblVRQTE3U0lDZ0hnNVhmaHk2YU5XcU14OXJFMGZIWU9GMzh5MXA5VkpPYVpYQ3dleXB5bmxfcUVTY2pR?oc=5"
 }
 ]
 }
