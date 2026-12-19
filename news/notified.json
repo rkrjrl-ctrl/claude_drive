@@ -1,58 +1,6 @@
 {
-"updated": "2026-12-20T01:06+09:00",
+"updated": "2026-12-20T02:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE10eGhnYkh0RWU3VVp5QlZVSTNNWHhpcjl0NWlJV010X1F5WXBlanNWTHhkZUxZNUY1bDlHLU56UzRYMVlpNTE0U3lGZWdCYVpNNzgxTkJudjRicVR5X25vVnRYQ2xiLWVq?oc=5",
-"t": "2026-12-12T01:07+09:00",
-"tok": [
-"P500",
-"나스닥",
-"뉴욕증시",
-"다우",
-"미국",
-"상승",
-"약세",
-"혼조세",
-"홀로"
-],
-"m": 1,
-"g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE10eGhnYkh0RWU3VVp5QlZVSTNNWHhpcjl0NWlJV010X1F5WXBlanNWTHhkZUxZNUY1bDlHLU56UzRYMVlpNTE0U3lGZWdCYVpNNzgxTkJudjRicVR5X25vVnRYQ2xiLWVq?oc=5"
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5hc01HMkI4NE0tMERuZ1lrMHNlWERiY292V2ZMTEFmbFd3NHdVNVBlb0ZyejZ6cHhsU1hVUzRMUE5FYU1JTXYzeGdUdWpfdDNmYXkzb21LaHpQYm82LVNsOC1NRGNVMzdN?oc=5",
-"t": "2026-12-12T01:07+09:00",
-"tok": [
-"뉴욕증시",
-"마이크론",
-"미국",
-"브로드컴",
-"상승",
-"엔비디아",
-"테슬라",
-"하락",
-"혼조세"
-],
-"m": 1,
-"g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE10eGhnYkh0RWU3VVp5QlZVSTNNWHhpcjl0NWlJV010X1F5WXBlanNWTHhkZUxZNUY1bDlHLU56UzRYMVlpNTE0U3lGZWdCYVpNNzgxTkJudjRicVR5X25vVnRYQ2xiLWVq?oc=5"
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5HZjV4aEVSSTRYS3dUZWExaTlWQmRIbE1zeWc3aDZ1OFo4NjlJd3M3LUVBaEFtaWFIMFg1UG01V3hEWFZDMWMtUzZWcU9yYjN5dFFNZlQ2cGpZWmp0QWUwQVNvdlZOb3YwQUtINWlCeFc?oc=5",
-"t": "2026-12-12T02:06+09:00",
-"tok": [
-"2조7000억원",
-"36",
-"검은",
-"금요일",
-"또다시",
-"순매도",
-"외국인",
-"코스피",
-"폭락"
-]
-},
 {
 "kind": "속보",
 "link": "https://www.fnnews.com/news/202612120601068623",
@@ -9022,6 +8970,23 @@
 "전남광주통합특별시",
 "최대",
 "혼인지원금"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBVUXZrc1o5eWdvdFVFaXc4eElidlZMWXBQT3hadjdNaTdmT2h4b3VBU21uYlNlbVhnOFdwbmxKMWoydFEyT1E1MHEyTjBGOHdPUVBLZ1NuaEk2cEl0R3FaSDhic3NhV285c0I2T3ZDbGYzMUUxMGxfbXdTMlM?oc=5",
+"t": "2026-12-20T02:06+09:00",
+"tok": [
+"463만원",
+"내려가면",
+"뉴스",
+"두고",
+"수도권",
+"아파트",
+"제도",
+"주택연금",
+"지방",
+"확인하세요"
 ]
 }
 ]
