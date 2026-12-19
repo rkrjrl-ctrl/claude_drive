@@ -1,51 +1,6 @@
 {
-"updated": "2026-12-19T10:12+09:00",
+"updated": "2026-12-19T11:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://www.hankyung.com/article/2026121137637",
-"t": "2026-12-11T11:06+09:00",
-"tok": [
-"10일",
-"12월",
-"377억달러",
-"83",
-"늘어",
-"수출",
-"일평균"
-],
-"g": "https://www.mt.co.kr/economy/2026/12/11/2026121108335195901"
-},
-{
-"kind": "단독",
-"link": "https://view.asiae.co.kr/article/2026120917001858912",
-"t": "2026-12-11T11:06+09:00",
-"tok": [
-"공소장",
-"공소청도",
-"기소",
-"쉬운",
-"이어",
-"이지리드",
-"지적장애인",
-"판결문"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5rdDNrX3huRUg0VXZUczBnUE82QVc1a0tjY0JGdUhUR0cwTk9Dek95d1JLVFFyb1FBOXNhYjR5UDVXZ055WHZLRDU0VDRTR1VjblhMTFF5WFhwcDA2WERvaTV6M09JQVB1WlVxRnJzbmU?oc=5",
-"t": "2026-12-11T11:06+09:00",
-"tok": [
-"감액",
-"국민연금",
-"발의",
-"방지법",
-"산재급여",
-"의원",
-"이수진",
-"확정"
-]
-},
 {
 "kind": "주목",
 "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5SbHBjU3BMa2dLMl82Z1ZsMFFQYW9mRzFHcEVvQUFXSGdsa29aYnkxNGs5aFNHZmxZVHIyeVhlb1FjOW5UVk5TRg?oc=5",
@@ -9691,6 +9646,39 @@
 "한미정상회담"
 ],
 "g": "https://www.mt.co.kr/politics/2026/12/19/2026121906455639539"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5XODZoMk5seGpFeFNJVkZJLVNsLWt4amFLdFlTc0lTSElzYl9INFZ5VDloVENIbE01SEFGS25TYkVxWDZmVngyWFZMREs3ZTVqOWVqNXZiYjFBZVVtUFdZcFFRS0x6R1oz?oc=5",
+"t": "2026-12-19T11:06+09:00",
+"tok": [
+"4만7천달러대",
+"5만",
+"관건",
+"달러",
+"비트코인",
+"여부가",
+"회복"
+],
+"g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5XODZoMk5seGpFeFNJVkZJLVNsLWt4amFLdFlTc0lTSElzYl9INFZ5VDloVENIbE01SEFGS25TYkVxWDZmVngyWFZMREs3ZTVqOWVqNXZiYjFBZVVtUFdZcFFRS0x6R1oz?oc=5"
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMickFVX3lxTE04RG1lVkJBMmE1eHBGankxSjcweHVuc19hdk9FNGNJWDJxcTc0WHFKeWNyd2ZQQUN2MHJqVEpMSXZORFUxam9EdklCaV9WbXlMc3NrV2ltVV9iMVBXcTR4NkNCNHBoSVNIbVkwSVMtc29nQQ?oc=5",
+"t": "2026-12-19T11:06+09:00",
+"tok": [
+"19",
+"2045",
+"2055년",
+"건보",
+"공론화",
+"보험료",
+"소득의",
+"시동",
+"의료혁신",
+"이대로면",
+"장기요양"
+]
 }
 ]
 }
