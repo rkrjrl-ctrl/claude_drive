@@ -1,23 +1,34 @@
 # 자동 감시 결과 (자동 생성 — 직접 수정 금지)
 
-- 실행일: 2026-12-20  /  감시 url 2334개  /  자료 2334건  /  이번에 확인 2080개(연속 실패로 쉼 254개, 시간 초과로 넘김 0개)
+- 실행일: 2026-12-20  /  감시 url 2334개  /  자료 2334건  /  이번에 확인 2071개(연속 실패로 쉼 263개, 시간 초과로 넘김 0개)
 - 이 파일은 **감지만** 한다. 원문 내용 확인·자료 갱신은 Claude Code가 한다.
 
-## 원문 변경 확정 (11건)
+## 원문 변경 확정 (22건)
 
-- MED-0697 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/breast-cancer-screening
-- MED-0698 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/breastfeeding-primary-care-interventions
-- MED-0702 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/colorectal-cancer-screening
-- MED-0717 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/iron-deficiency-anemia-in-pregnant-women-screening-and-supplementation
-- MED-0721 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/lung-cancer-screening
-- MED-0723 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/obesity-in-children-and-adolescents-screening
-- MED-0725 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/oral-health-adults-screening-preventive-interventions
-- MED-0737 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/speech-and-language-delay-and-disorders-in-children-age-5-and-younger-screening
-- MED-1293 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/osteoporosis-screening
-- MED-1296 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/aspirin-to-prevent-cardiovascular-disease-preventive-medication
-- MED-1323 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/syphilis-infection-in-pregnancy-screening
+- MED-1075 — https://pmc.ncbi.nlm.nih.gov/articles/PMC8268158/
+- MED-1230 — https://www.data.go.kr/data/15144293/fileData.do
+- MED-1264 — https://pmc.ncbi.nlm.nih.gov/articles/PMC13430407/
+- MED-1265 — https://pmc.ncbi.nlm.nih.gov/articles/PMC7160350/
+- MED-1266 — https://pmc.ncbi.nlm.nih.gov/articles/PMC10079515/
+- MED-1267 — https://pmc.ncbi.nlm.nih.gov/articles/PMC12620694/
+- MED-1268 — https://pmc.ncbi.nlm.nih.gov/articles/PMC6435847/
+- MED-1269 — https://pmc.ncbi.nlm.nih.gov/articles/PMC11261187/
+- MED-1270 — https://pmc.ncbi.nlm.nih.gov/articles/PMC6901690/
+- MED-1271 — https://pmc.ncbi.nlm.nih.gov/articles/PMC6310769/
+- MED-1272 — https://pmc.ncbi.nlm.nih.gov/articles/PMC11739646/
+- MED-1273 — https://pmc.ncbi.nlm.nih.gov/articles/PMC6960041/
+- MED-1274 — https://pmc.ncbi.nlm.nih.gov/articles/PMC7820646/
+- MED-1275 — https://pmc.ncbi.nlm.nih.gov/articles/PMC8246015/
+- MED-1276 — https://pmc.ncbi.nlm.nih.gov/articles/PMC11458495/
+- MED-1277 — https://pmc.ncbi.nlm.nih.gov/articles/PMC5895837/
+- MED-1278 — https://pmc.ncbi.nlm.nih.gov/articles/PMC12230392/
+- MED-1279 — https://pmc.ncbi.nlm.nih.gov/articles/PMC8918705/
+- MED-1423 — https://pmc.ncbi.nlm.nih.gov/articles/PMC9606436/
+- MED-1449 — https://www.mohw.go.kr/board.es?mid=a10501010100&bid=0003&act=view&list_no=1484804&part=herbal-pilot
+- MED-1608 — https://mods.go.kr/board.es?act=view&bid=246&list_no=437418&mid=a10301010000&part=kcd9-neoplasm-morphology
+- MED-2328 — https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=17400000001&part=safe-inherit
 
-## 접속 3회 이상 연속 실패 (263건)
+## 접속 3회 이상 연속 실패 (269건)
 
 - MED-0010 — 28회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/renewal_popup/poster/20260608_poster_longdesc_1.html
 - MED-0014 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/bbsDummy.do?brdBltNo=45666&brdScnBltNo=4&pgmid=HIRAA030023080000
@@ -119,6 +130,7 @@
 - MED-1348 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20200501&sno=3&mtgMtrRegSno=0007&part=hyaluronate
 - MED-1349 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20210101&sno=15&mtgMtrRegSno=0001&part=zoledronic
 - MED-1358 — 3회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-12-15, 7일마다 재시도) — https://ksn.or.kr/bbs/skin/publication/download.php?code=g_guideline&number=2368
+- MED-1359 — 3회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-12-20, 7일마다 재시도) — https://ksn.or.kr/bbs/skin/publication/download.php?code=g_guideline&number=2289
 - MED-1365 — 22회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/announce/wbhaec11503m01.do
 - MED-1389 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20240730&sno=4&mtgMtrRegSno=0006&part=mri
 - MED-1390 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20230701&sno=1&mtgMtrRegSno=0001&part=ultrasound
@@ -265,23 +277,28 @@
 - MED-2014 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=kmed-chuna-acupharm-4071-4073-4901-4902
 - MED-2016 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020041000100&brdScnBltNo=4&brdBltNo=11129
 - MED-2017 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020041000100&brdScnBltNo=4&brdBltNo=11711
+- MED-2099 — 3회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-20, 7일마다 재시도) — https://www.law.go.kr/precInfoP.do?precSeq=235567&part=prec235567
+- MED-2196 — 3회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-20, 7일마다 재시도) — https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=374772
+- MED-2197 — 3회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-20, 7일마다 재시도) — https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=377012
+- MED-2200 — 3회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-20, 7일마다 재시도) — https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1482132
+- MED-2204 — 3회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-20, 7일마다 재시도) — https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1488505
+- MED-2205 — 3회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-20, 7일마다 재시도) — https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=257923
 - MED-2216 — 19회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaea01600m01.do?mode=view&articleNo=11014123
 - MED-2217 — 19회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaea01600m01.do?mode=view&articleNo=11005254
 - MED-2219 — 3회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-20, 7일마다 재시도) — https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1483375
+- MED-2227 — 3회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-20, 7일마다 재시도) — https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1490272
+- MED-2232 — 3회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-20, 7일마다 재시도) — https://www.law.go.kr/precInfoP.do?precSeq=238639&part=prec238639
 - MED-2255 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/dummy.do?pgmid=HIRAA020020000005
 - MED-2301 — 9회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-15, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaea01000m01.do?mode=view&articleNo=11008009
 - MED-2303 — 6회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-20, 7일마다 재시도) — https://consumer.knia.or.kr/disclosure/item/01.do?part=2026q3
 - MED-2304 — 6회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-20, 7일마다 재시도) — https://consumer.knia.or.kr/disclosure/item/09.do?part=2026q3
 - MED-2334 — 6회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-20, 7일마다 재시도) — https://kpub.knia.or.kr/etcDisc/cardPayment/cardPaymentIdx.do
-- MED-1359 — 3회 — TimeoutError: 총 20초 초과 — https://ksn.or.kr/bbs/skin/publication/download.php?code=g_guideline&number=2289
-- MED-2099 — 3회 — URLError: <urlopen error timed out> — https://www.law.go.kr/precInfoP.do?precSeq=235567&part=prec235567
-- MED-2196 — 3회 — URLError: <urlopen error timed out> — https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=374772
-- MED-2197 — 3회 — URLError: <urlopen error timed out> — https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=377012
-- MED-2200 — 3회 — URLError: <urlopen error timed out> — https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1482132
-- MED-2204 — 3회 — URLError: <urlopen error timed out> — https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1488505
-- MED-2205 — 3회 — URLError: <urlopen error timed out> — https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=257923
-- MED-2227 — 3회 — URLError: <urlopen error timed out> — https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1490272
-- MED-2232 — 3회 — URLError: <urlopen error timed out> — https://www.law.go.kr/precInfoP.do?precSeq=238639&part=prec238639
+- MED-2046 — 3회 — URLError: <urlopen error timed out> — https://www.law.go.kr/precInfoP.do?precSeq=172633&part=prec172633
+- MED-2111 — 3회 — URLError: <urlopen error timed out> — https://www.law.go.kr/precInfoP.do?precSeq=600501&part=prec600501
+- MED-2179 — 3회 — URLError: <urlopen error timed out> — https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000269956
+- MED-2198 — 3회 — RemoteDisconnected: Remote end closed connection without response — https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1480092
+- MED-2263 — 3회 — URLError: <urlopen error timed out> — https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000276312
+- MED-2287 — 3회 — RemoteDisconnected: Remote end closed connection without response — https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1491490
 
 ## 재확인 기한 도래·30일 이내 (985건)
 

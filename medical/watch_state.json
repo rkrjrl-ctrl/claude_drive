@@ -103,7 +103,7 @@
    "fails": 0,
    "hash": "871da77c0389e551",
    "last_try": "2026-12-20",
-   "pending": null,
+   "pending": "56fdbd5c672bcd27",
    "since": "2026-12-20"
   },
   "https://fisis.fss.or.kr/page/fsv101.jsp?PART_DIV=H&part=SDSH025V": {
@@ -156,176 +156,176 @@
    "pending": null
   },
   "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=1102": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "49589a88d3c96a4b",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-05"
   },
   "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=1746": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "8fdc0c65aa0620e6",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-05"
   },
   "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=2607": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "95535cf0dfbbea85",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-05"
   },
   "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=3828": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "1b7764eea4c59994",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-07"
   },
   "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=5305": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "22a5ba5ed53eaaf1",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-05"
   },
   "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=5457": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "6b460339dc08f90d",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-05"
   },
   "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=5495": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "8572b8430959fc4e",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-07"
   },
   "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=5809": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "411258042ba79452",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-05"
   },
   "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=5856": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "64762229d5e53b5f",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-05"
   },
   "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6474": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "3a5a227a89ebd90b",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-12-04"
   },
   "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6536": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "97820961cfa17ddd",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-05"
   },
   "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6560": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "908982d654349ab2",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-06"
   },
   "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6561": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "b1319765773738fd",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-05"
   },
   "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6566": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "3dc16330de1e534d",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-05"
   },
   "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6567": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "0f12b0e1aa1898af",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-05"
   },
   "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6713": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "5d0053861a9c6ff5",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-05"
   },
   "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6715": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "41c43cb272c47e6f",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-05"
   },
   "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6765": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "c03e56f530f53b05",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-05"
   },
   "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6770": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "d4be8e21773d11b0",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-05"
   },
   "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6771": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "b0286de58b6c9eb6",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-05"
   },
   "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6784": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "5fa94e48fd8b411e",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-05"
   },
   "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6858": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "f111f9aa1ca5802e",
    "last_try": "2026-12-20",
    "pending": null,
@@ -367,8 +367,8 @@
    "pending": null
   },
   "https://immigration.go.kr/immigration/1522/subview.do": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "24214e1365710c1b",
    "last_try": "2026-12-20",
    "pending": null
@@ -421,49 +421,49 @@
    "fails": 0,
    "hash": "2377c2d6aa0e7332",
    "last_try": "2026-12-20",
-   "pending": "760b90d64075a48a"
+   "pending": "0e07c5dc5b071da3"
   },
   "https://jkma.org/journal/view.php?number=3484": {
    "err": null,
    "fails": 0,
    "hash": "7a526e9d71562dd0",
    "last_try": "2026-12-20",
-   "pending": "89b99f872964ece6"
+   "pending": "bd7b6aa8517d21f6"
   },
   "https://jkma.org/journal/view.php?number=3519": {
    "err": null,
    "fails": 0,
    "hash": "6f92b0aefe4258ea",
    "last_try": "2026-12-20",
-   "pending": "57c4f81314cbda19"
+   "pending": "4b62055db587b672"
   },
   "https://jkma.org/journal/view.php?number=3520": {
    "err": null,
    "fails": 0,
    "hash": "26522583ac596d12",
    "last_try": "2026-12-20",
-   "pending": "43102d70a571f35a"
+   "pending": "1ebdcf8b631dfd53"
   },
   "https://jkma.org/journal/view.php?number=3521": {
    "err": null,
    "fails": 0,
    "hash": "927552687c57095c",
    "last_try": "2026-12-20",
-   "pending": "aecef1866c47daf8"
+   "pending": "3733bdf79a4ed578"
   },
   "https://jkma.org/journal/view.php?number=3522": {
    "err": null,
    "fails": 0,
    "hash": "92bf8b1060072339",
    "last_try": "2026-12-20",
-   "pending": "00fb9a4d53e0597f"
+   "pending": "7f9164723cd32fb2"
   },
   "https://jkma.org/journal/view.php?number=3523": {
    "err": null,
    "fails": 0,
    "hash": "b17f05b6d62d3b83",
    "last_try": "2026-12-20",
-   "pending": "59a582f7056fc578"
+   "pending": "2fc37216b4a73094"
   },
   "https://kcdcode.kr/mobile/index/33?type=list&code=C78&firstLevel=0&flag=0": {
    "err": null,
@@ -597,23 +597,23 @@
    "pending": null
   },
   "https://ksn.or.kr/bbs/skin/publication/download.php?code=g_guideline&number=1781": {
-   "err": "TimeoutError: 총 20초 초과",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "4fdff6a9b6296be7",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-10-17"
   },
   "https://ksn.or.kr/bbs/skin/publication/download.php?code=g_guideline&number=2200": {
-   "err": "TimeoutError: 총 20초 초과",
-   "fails": 1,
+   "err": null,
+   "fails": 0,
    "hash": "e5a49c1313f44f72",
    "last_try": "2026-12-20",
    "pending": null
   },
   "https://ksn.or.kr/bbs/skin/publication/download.php?code=g_guideline&number=2245": {
-   "err": "TimeoutError: 총 20초 초과",
-   "fails": 1,
+   "err": null,
+   "fails": 0,
    "hash": "858d0a548adf246f",
    "last_try": "2026-12-20",
    "pending": null
@@ -648,99 +648,99 @@
    "since": "2026-10-17"
   },
   "https://ksn.or.kr/bbs/skin/publication/download.php?code=report&number=2381": {
-   "err": "TimeoutError: 총 20초 초과",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "2cf8ae2529de0c20",
    "last_try": "2026-12-20",
    "pending": null
   },
   "https://kssc.mods.go.kr:8443/ksscNew_web/kssc/common/CommonBoardView.do?strCategoryNameCode=004&strBbsId=kcdtnr&nttId=1317&part=nttId1317-circulatory": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "199e0c31fb49bc62",
    "last_try": "2026-12-20",
    "pending": null
   },
   "https://kssc.mods.go.kr:8443/ksscNew_web/kssc/common/CommonBoardView.do?strCategoryNameCode=004&strBbsId=kcdtnr&nttId=1317&part=nttId1317-neoplasm": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "199e0c31fb49bc62",
    "last_try": "2026-12-20",
    "pending": null
   },
   "https://kssc.mods.go.kr:8443/ksscNew_web/kssc/common/CommonBoardView.do?strCategoryNameCode=004&strBbsId=kcdtnr&nttId=1318&part=nttId1318": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "1afb941a4aa403ad",
    "last_try": "2026-12-20",
    "pending": null
   },
   "https://kssc.mods.go.kr:8443/ksscNew_web/kssc/common/CommonBoardView.do?strCategoryNameCode=004&strBbsId=kcdtnr&nttId=1354&part=nttId1354": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "107f7970931c0a82",
    "last_try": "2026-12-20",
    "pending": null
   },
   "https://kssc.mods.go.kr:8443/ksscNew_web/kssc/common/CommonBoardView.do?strCategoryNameCode=004&strBbsId=kcdtnr&nttId=1416&part=nttId1416": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "2b8e5007a4da3659",
    "last_try": "2026-12-20",
    "pending": null
   },
   "https://kssc.mods.go.kr:8443/ksscNew_web/kssc/common/CommonBoardView.do?strCategoryNameCode=004&strBbsId=kcdtnr&nttId=1416&part=nttId1416-general": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "2b8e5007a4da3659",
    "last_try": "2026-12-20",
    "pending": null
   },
   "https://kssc.mods.go.kr:8443/ksscNew_web/kssc/common/CommonBoardView.do?strCategoryNameCode=004&strBbsId=kcdtnr&nttId=1416&part=nttId1416-injury-external": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "2b8e5007a4da3659",
    "last_try": "2026-12-20",
    "pending": null
   },
   "https://kssc.mods.go.kr:8443/ksscNew_web/kssc/common/CommonBoardView.do?strCategoryNameCode=004&strBbsId=kcdtnr&nttId=1417&part=nttId1417-circulatory": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "2da615ba89ecc101",
    "last_try": "2026-12-20",
    "pending": null
   },
   "https://kssc.mods.go.kr:8443/ksscNew_web/kssc/common/CommonBoardView.do?strCategoryNameCode=004&strBbsId=kcdtnr&nttId=1417&part=nttId1417-diabetes": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "2da615ba89ecc101",
    "last_try": "2026-12-20",
    "pending": null
   },
   "https://kssc.mods.go.kr:8443/ksscNew_web/kssc/common/CommonBoardView.do?strCategoryNameCode=004&strBbsId=kcdtnr&nttId=1417&part=nttId1417-injury": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "2da615ba89ecc101",
    "last_try": "2026-12-20",
    "pending": null
   },
   "https://kssc.mods.go.kr:8443/ksscNew_web/kssc/common/CommonBoardView.do?strCategoryNameCode=004&strBbsId=kcdtnr&nttId=1417&part=nttId1417-neoplasm-morphology": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "2da615ba89ecc101",
    "last_try": "2026-12-20",
    "pending": null
   },
   "https://kssc.mods.go.kr:8443/ksscNew_web/kssc/common/CommonBoardView.do?strCategoryNameCode=004&strBbsId=kcdtnr&nttId=1417&part=nttId1417-neoplasm-primary-meta": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "2da615ba89ecc101",
    "last_try": "2026-12-20",
    "pending": null
   },
   "https://kssc.mods.go.kr:8443/ksscNew_web/kssc/common/CommonBoardView.do?strCategoryNameCode=004&strBbsId=kcdtnr&nttId=1417&part=nttId1417-poisoning-msk-z": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "2da615ba89ecc101",
    "last_try": "2026-12-20",
    "pending": null
@@ -766,7 +766,7 @@
    "fails": 0,
    "hash": "7138837ea4a0bcec",
    "last_try": "2026-12-20",
-   "pending": "9bbe285645b69aef"
+   "pending": "2071eed1d6504ddb"
   },
   "https://medlineplus.gov/acuteflaccidmyelitis.html": {
    "err": null,
@@ -2559,24 +2559,24 @@
    "since": "2026-12-16"
   },
   "https://mods.go.kr/board.es?act=view&bid=246&list_no=437418&mid=a10301010000&part=kcd9-neoplasm-morphology": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
-   "hash": "b24b9045d8e5604b",
+   "err": null,
+   "fails": 0,
+   "hash": "a6c6a211a78d262c",
    "last_try": "2026-12-20",
-   "pending": "a6c6a211a78d262c",
-   "since": "2026-12-13"
+   "pending": null,
+   "since": "2026-12-20"
   },
   "https://mods.go.kr/board.es?act=view&bid=246&list_no=437418&mid=a10301010000&part=kcd9-overview": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "b24b9045d8e5604b",
    "last_try": "2026-12-20",
-   "pending": "a6c6a211a78d262c",
+   "pending": "32b3ac8400eb82fd",
    "since": "2026-12-12"
   },
   "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201501485": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "08e6458ef3d3915f",
    "last_try": "2026-12-20",
    "pending": null,
@@ -2808,10 +2808,10 @@
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10079515/": {
    "err": null,
    "fails": 0,
-   "hash": "cb964f02fa2de332",
+   "hash": "03c517d95de47711",
    "last_try": "2026-12-20",
-   "pending": "03c517d95de47711",
-   "since": "2026-12-14"
+   "pending": null,
+   "since": "2026-12-20"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10088549/": {
    "err": null,
@@ -2933,7 +2933,7 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-20",
-   "pending": null,
+   "pending": "cbc1326556eb7270",
    "since": "2026-12-06"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10400366/": {
@@ -2941,7 +2941,7 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-20",
-   "pending": "450a673363f13637"
+   "pending": null
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10404807/": {
    "err": null,
@@ -2956,7 +2956,7 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-20",
-   "pending": null,
+   "pending": "8b7902ae451b0943",
    "since": "2026-11-01"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10406556/": {
@@ -2999,7 +2999,7 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-20",
-   "pending": "5ba91aacd4f385e5"
+   "pending": null
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10493447/": {
    "err": null,
@@ -3078,7 +3078,7 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-20",
-   "pending": null,
+   "pending": "bacd8d166a6e9870",
    "since": "2026-11-01"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10774551/": {
@@ -3116,7 +3116,7 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-20",
-   "pending": null,
+   "pending": "6d124cf905270202",
    "since": "2026-10-27"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10846995/": {
@@ -3124,7 +3124,7 @@
    "fails": 0,
    "hash": "17aa7ff7f693fea9",
    "last_try": "2026-12-20",
-   "pending": null,
+   "pending": "03c517d95de47711",
    "since": "2026-12-17"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10861305/": {
@@ -3184,7 +3184,7 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-20",
-   "pending": null,
+   "pending": "7492fda71c71d627",
    "since": "2026-11-01"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11016685/": {
@@ -3199,7 +3199,7 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-20",
-   "pending": null,
+   "pending": "901dd65cb8b1e123",
    "since": "2026-11-01"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11103071/": {
@@ -3241,10 +3241,10 @@
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11261187/": {
    "err": null,
    "fails": 0,
-   "hash": "f01e5a154c8d6f16",
+   "hash": "03c517d95de47711",
    "last_try": "2026-12-20",
-   "pending": "03c517d95de47711",
-   "since": "2026-12-14"
+   "pending": null,
+   "since": "2026-12-20"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11291096/": {
    "err": null,
@@ -3285,10 +3285,10 @@
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11458495/": {
    "err": null,
    "fails": 0,
-   "hash": "6f89daca38c73a4f",
+   "hash": "03c517d95de47711",
    "last_try": "2026-12-20",
-   "pending": "03c517d95de47711",
-   "since": "2026-12-14"
+   "pending": null,
+   "since": "2026-12-20"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11467358/": {
    "err": null,
@@ -3334,7 +3334,7 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-20",
-   "pending": "550381c29258ab42"
+   "pending": null
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11538855/": {
    "err": null,
@@ -3414,10 +3414,10 @@
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11739646/": {
    "err": null,
    "fails": 0,
-   "hash": "9d42b29afcee7aa2",
+   "hash": "03c517d95de47711",
    "last_try": "2026-12-20",
-   "pending": "03c517d95de47711",
-   "since": "2026-12-14"
+   "pending": null,
+   "since": "2026-12-20"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11739648/": {
    "err": null,
@@ -3505,7 +3505,7 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-20",
-   "pending": null,
+   "pending": "1dfccb84c7f6de7e",
    "since": "2026-11-01"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11864819/": {
@@ -3587,7 +3587,7 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-20",
-   "pending": null,
+   "pending": "5c4e54a57cf4b80f",
    "since": "2026-11-01"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12146613/": {
@@ -3595,7 +3595,7 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-20",
-   "pending": "b76966552911f646",
+   "pending": null,
    "since": "2026-12-18"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12170300/": {
@@ -3633,16 +3633,16 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-20",
-   "pending": "727cb9fef757073b",
+   "pending": null,
    "since": "2026-12-18"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12230392/": {
    "err": null,
    "fails": 0,
-   "hash": "41c48d60dde036e2",
+   "hash": "03c517d95de47711",
    "last_try": "2026-12-20",
-   "pending": "03c517d95de47711",
-   "since": "2026-12-14"
+   "pending": null,
+   "since": "2026-12-20"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12235292/": {
    "err": null,
@@ -3696,7 +3696,7 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-20",
-   "pending": "e72cb5b28770767a",
+   "pending": null,
    "since": "2026-12-17"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12285778/": {
@@ -3704,7 +3704,7 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-20",
-   "pending": null,
+   "pending": "fafb410dca223867",
    "since": "2026-12-06"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12286448/": {
@@ -3712,7 +3712,7 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-20",
-   "pending": null,
+   "pending": "f797f237f50cf0f7",
    "since": "2026-11-01"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12303679/": {
@@ -3741,7 +3741,7 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-20",
-   "pending": "f4b1bf932dc99457"
+   "pending": null
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12377998/": {
    "err": null,
@@ -3793,7 +3793,7 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-20",
-   "pending": "ee615006f5ed6737",
+   "pending": null,
    "since": "2026-12-17"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12457795/": {
@@ -3869,7 +3869,7 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-20",
-   "pending": null,
+   "pending": "467079e9213ef9e6",
    "since": "2026-12-06"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12580935/": {
@@ -3884,7 +3884,7 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-20",
-   "pending": "5380003a3c521464",
+   "pending": null,
    "since": "2026-12-17"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12611611/": {
@@ -3905,10 +3905,10 @@
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12620694/": {
    "err": null,
    "fails": 0,
-   "hash": "042331d666357760",
+   "hash": "03c517d95de47711",
    "last_try": "2026-12-20",
-   "pending": "03c517d95de47711",
-   "since": "2026-12-14"
+   "pending": null,
+   "since": "2026-12-20"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12660044/": {
    "err": null,
@@ -3959,7 +3959,7 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-20",
-   "pending": "91550f81a3479983"
+   "pending": null
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12790912/": {
    "err": null,
@@ -4025,7 +4025,7 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-20",
-   "pending": null,
+   "pending": "8a000a95cab46f4b",
    "since": "2026-10-27"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12971177/": {
@@ -4114,7 +4114,7 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-20",
-   "pending": "f536581577858764",
+   "pending": null,
    "since": "2026-12-17"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC13256478/": {
@@ -4129,7 +4129,7 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-20",
-   "pending": null,
+   "pending": "9519a5226d805f43",
    "since": "2026-10-27"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC13277410/": {
@@ -4137,7 +4137,7 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-20",
-   "pending": "76ccba6b4aa3f81e",
+   "pending": null,
    "since": "2026-12-18"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC13277411/": {
@@ -4160,7 +4160,7 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-20",
-   "pending": "ff1e9730a47c3339",
+   "pending": null,
    "since": "2026-12-17"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC13277414/": {
@@ -4176,7 +4176,7 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-20",
-   "pending": "033e274f317210a7",
+   "pending": null,
    "since": "2026-12-17"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC13277416/": {
@@ -4184,7 +4184,7 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-20",
-   "pending": null,
+   "pending": "11ed66ea691ccb22",
    "since": "2026-10-27"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC13277417/": {
@@ -4208,7 +4208,7 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-20",
-   "pending": "8f095d8d293e3adf",
+   "pending": null,
    "since": "2026-12-17"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC13341177/": {
@@ -4281,10 +4281,10 @@
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC13430407/": {
    "err": null,
    "fails": 0,
-   "hash": "1c4c0bab49a5a20e",
+   "hash": "03c517d95de47711",
    "last_try": "2026-12-20",
-   "pending": "03c517d95de47711",
-   "since": "2026-12-14"
+   "pending": null,
+   "since": "2026-12-20"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC13439306/": {
    "err": null,
@@ -4335,7 +4335,7 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-20",
-   "pending": "eecfefc250e17dee",
+   "pending": null,
    "since": "2026-12-17"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC13587171/": {
@@ -4387,7 +4387,7 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-20",
-   "pending": "078dd9d239b3131b",
+   "pending": null,
    "since": "2026-12-17"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC13655289/": {
@@ -4432,7 +4432,7 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-20",
-   "pending": "08e4a5fcfb09b96c"
+   "pending": null
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4384679/": {
    "err": null,
@@ -4460,7 +4460,7 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-20",
-   "pending": "6c36e2bc63507882"
+   "pending": null
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4541680/": {
    "err": null,
@@ -4489,7 +4489,7 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-20",
-   "pending": "7464f07a3e6a966f"
+   "pending": null
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4691590/": {
    "err": null,
@@ -4518,7 +4518,7 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-20",
-   "pending": "0cb959430a54c2b8"
+   "pending": null
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4999392/": {
    "err": null,
@@ -4546,7 +4546,7 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-20",
-   "pending": "2cfb98ab525f86a0"
+   "pending": null
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5620396/": {
    "err": null,
@@ -4659,17 +4659,17 @@
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5895837/": {
    "err": null,
    "fails": 0,
-   "hash": "fcf7011dc8427584",
+   "hash": "03c517d95de47711",
    "last_try": "2026-12-20",
-   "pending": "03c517d95de47711",
-   "since": "2026-12-14"
+   "pending": null,
+   "since": "2026-12-20"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5900408/": {
    "err": null,
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-20",
-   "pending": "3b0643d873bcd336"
+   "pending": null
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5946455/": {
    "err": null,
@@ -4711,21 +4711,21 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-20",
-   "pending": "4760f83c9f54213d"
+   "pending": null
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6137013/": {
    "err": null,
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-20",
-   "pending": "7fcec573550491e7"
+   "pending": null
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6192922/": {
    "err": null,
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-20",
-   "pending": "b21332b30a61e850"
+   "pending": null
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6211432/": {
    "err": null,
@@ -4744,10 +4744,10 @@
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6310769/": {
    "err": null,
    "fails": 0,
-   "hash": "2d9930576b8e9d06",
+   "hash": "03c517d95de47711",
    "last_try": "2026-12-20",
-   "pending": "03c517d95de47711",
-   "since": "2026-12-14"
+   "pending": null,
+   "since": "2026-12-20"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6333581/": {
    "err": null,
@@ -4783,10 +4783,10 @@
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6435847/": {
    "err": null,
    "fails": 0,
-   "hash": "b33a2b777eff62cc",
+   "hash": "03c517d95de47711",
    "last_try": "2026-12-20",
-   "pending": "03c517d95de47711",
-   "since": "2026-12-14"
+   "pending": null,
+   "since": "2026-12-20"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6504754/": {
    "err": null,
@@ -4815,7 +4815,7 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-20",
-   "pending": "db2fe7114ed3eb9a",
+   "pending": null,
    "since": "2026-12-17"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6669389/": {
@@ -4823,14 +4823,14 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-20",
-   "pending": "6e7e518a73ffc271"
+   "pending": null
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6670135/": {
    "err": null,
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-20",
-   "pending": null,
+   "pending": "4c4cb12d82a0a3ca",
    "since": "2026-12-06"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6670160/": {
@@ -4838,7 +4838,7 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-20",
-   "pending": null,
+   "pending": "d5b5dc1103e53b93",
    "since": "2026-12-06"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6670210/": {
@@ -4846,7 +4846,7 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-20",
-   "pending": null,
+   "pending": "a6268902346599bc",
    "since": "2026-12-06"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6736502/": {
@@ -4874,10 +4874,10 @@
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6901690/": {
    "err": null,
    "fails": 0,
-   "hash": "a8db257915b72caa",
+   "hash": "03c517d95de47711",
    "last_try": "2026-12-20",
-   "pending": "03c517d95de47711",
-   "since": "2026-12-15"
+   "pending": null,
+   "since": "2026-12-20"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6901695/": {
    "err": null,
@@ -4912,10 +4912,10 @@
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6960041/": {
    "err": null,
    "fails": 0,
-   "hash": "31476a60cf9a4635",
+   "hash": "03c517d95de47711",
    "last_try": "2026-12-20",
-   "pending": "03c517d95de47711",
-   "since": "2026-12-14"
+   "pending": null,
+   "since": "2026-12-20"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6960050/": {
    "err": null,
@@ -4953,15 +4953,15 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-20",
-   "pending": "7f5b91fa1cd41d48"
+   "pending": null
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7160350/": {
    "err": null,
    "fails": 0,
-   "hash": "3e7b4d3100782173",
+   "hash": "03c517d95de47711",
    "last_try": "2026-12-20",
-   "pending": "03c517d95de47711",
-   "since": "2026-12-14"
+   "pending": null,
+   "since": "2026-12-20"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7176504/": {
    "err": null,
@@ -4982,7 +4982,7 @@
    "fails": 0,
    "hash": "24f1858487f468bf",
    "last_try": "2026-12-20",
-   "pending": null,
+   "pending": "03c517d95de47711",
    "since": "2026-12-12"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7332334/": {
@@ -5020,7 +5020,7 @@
    "fails": 0,
    "hash": "bbd75eea9cecd2a1",
    "last_try": "2026-12-20",
-   "pending": null,
+   "pending": "03c517d95de47711",
    "since": "2026-12-12"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7386113/": {
@@ -5035,7 +5035,7 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-20",
-   "pending": "8e6e15ae7fc5c457"
+   "pending": null
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7387625/": {
    "err": null,
@@ -5107,7 +5107,7 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-20",
-   "pending": null,
+   "pending": "22cb06c1a3a4c959",
    "since": "2026-10-27"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7788349/": {
@@ -5127,10 +5127,10 @@
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7820646/": {
    "err": null,
    "fails": 0,
-   "hash": "6fbef4c43f530b9e",
+   "hash": "03c517d95de47711",
    "last_try": "2026-12-20",
-   "pending": "03c517d95de47711",
-   "since": "2026-12-14"
+   "pending": null,
+   "since": "2026-12-20"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7834900/": {
    "err": null,
@@ -5239,25 +5239,25 @@
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8246015/": {
    "err": null,
    "fails": 0,
-   "hash": "69f199b1bc162e8d",
+   "hash": "03c517d95de47711",
    "last_try": "2026-12-20",
-   "pending": "03c517d95de47711",
-   "since": "2026-12-14"
+   "pending": null,
+   "since": "2026-12-20"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8268158/": {
    "err": null,
    "fails": 0,
-   "hash": "1310cc9482acf903",
+   "hash": "03c517d95de47711",
    "last_try": "2026-12-20",
-   "pending": "03c517d95de47711",
-   "since": "2026-11-06"
+   "pending": null,
+   "since": "2026-12-20"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8273026/": {
    "err": null,
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-20",
-   "pending": null
+   "pending": "e3322c3fe8f58497"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8273322/": {
    "err": null,
@@ -5392,7 +5392,7 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-20",
-   "pending": null,
+   "pending": "1d46bab06bb88116",
    "since": "2026-10-27"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8829490/": {
@@ -5433,10 +5433,10 @@
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8918705/": {
    "err": null,
    "fails": 0,
-   "hash": "f36c37889d8df0c1",
+   "hash": "03c517d95de47711",
    "last_try": "2026-12-20",
-   "pending": "03c517d95de47711",
-   "since": "2026-12-15"
+   "pending": null,
+   "since": "2026-12-20"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8958378/": {
    "err": null,
@@ -5535,10 +5535,10 @@
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9606436/": {
    "err": null,
    "fails": 0,
-   "hash": "fab2757a0472c753",
+   "hash": "03c517d95de47711",
    "last_try": "2026-12-20",
-   "pending": "03c517d95de47711",
-   "since": "2026-12-12"
+   "pending": null,
+   "since": "2026-12-20"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9666265/": {
    "err": null,
@@ -5718,7 +5718,7 @@
    "fails": 0,
    "hash": "0583ce47782b9bc1",
    "last_try": "2026-12-20",
-   "pending": null,
+   "pending": "97f9415c21eaa356",
    "since": "2026-12-09"
   },
   "https://synapse.koreamed.org/upload/SynapseXML/1186ijt/pdf/ijt-17-1-208.pdf": {
@@ -6246,8 +6246,8 @@
    "since": "2026-12-16"
   },
   "https://www.cancer.go.kr/lay1/program/S1T211C217/cancer/view.do?cancer_seq=4757&menu_seq=4768": {
-   "err": null,
-   "fails": 0,
+   "err": "URLError: <urlopen error timed out>",
+   "fails": 1,
    "hash": "219ae20333e67774",
    "last_try": "2026-12-20",
    "pending": null,
@@ -6494,8 +6494,8 @@
    "since": "2026-12-03"
   },
   "https://www.cancer.go.kr/lay1/program/S1T211C220/cancer/view.do?cancer_seq=3773&menu_seq=3785": {
-   "err": null,
-   "fails": 0,
+   "err": "URLError: <urlopen error timed out>",
+   "fails": 1,
    "hash": "7e9f509674bba8d1",
    "last_try": "2026-12-20",
    "pending": null,
@@ -6654,16 +6654,16 @@
    "since": "2026-11-20"
   },
   "https://www.cancer.go.kr/lay1/program/S1T211C223/cancer/view.do?cancer_seq=4517&menu_seq=4521": {
-   "err": null,
-   "fails": 0,
+   "err": "URLError: <urlopen error timed out>",
+   "fails": 1,
    "hash": "9d1ab8fef489480e",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-20"
   },
   "https://www.cancer.go.kr/lay1/program/S1T211C223/cancer/view.do?cancer_seq=5285&menu_seq=5290": {
-   "err": null,
-   "fails": 0,
+   "err": "URLError: <urlopen error timed out>",
+   "fails": 1,
    "hash": "ee3c93f9dd85dbc6",
    "last_try": "2026-12-20",
    "pending": null,
@@ -6810,7 +6810,7 @@
    "fails": 0,
    "hash": "d8a486a9c44cd460",
    "last_try": "2026-12-20",
-   "pending": "7e6ef47a91b2d72a",
+   "pending": null,
    "since": "2026-10-21"
   },
   "https://www.cancer.gov/about-cancer/treatment/side-effects/pain": {
@@ -7094,8 +7094,8 @@
    "since": "2026-10-17"
   },
   "https://www.circulation.or.kr/bbs/skin/guideline/download.php?code=guide&number=2442": {
-   "err": "TimeoutError: 총 45초 초과",
-   "fails": 1,
+   "err": null,
+   "fails": 0,
    "hash": "325e59965d489ab2",
    "last_try": "2026-12-20",
    "pending": null,
@@ -7116,24 +7116,24 @@
    "pending": null
   },
   "https://www.circulation.or.kr/bbs/skin/guideline/download.php?code=guide&number=2636": {
-   "err": "TimeoutError: 총 45초 초과",
-   "fails": 1,
+   "err": null,
+   "fails": 0,
    "hash": "f1c7d5f9bfc69c98",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-10-17"
   },
   "https://www.circulation.or.kr/bbs/skin/guideline/download.php?code=guide&number=2961": {
-   "err": "TimeoutError: 총 45초 초과",
-   "fails": 1,
+   "err": null,
+   "fails": 0,
    "hash": "5c82b7549979758a",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-10-17"
   },
   "https://www.circulation.or.kr/bbs/skin/guideline/download.php?code=guide&number=2962": {
-   "err": "TimeoutError: 총 45초 초과",
-   "fails": 1,
+   "err": null,
+   "fails": 0,
    "hash": "f43f0fbf7f9d19e2",
    "last_try": "2026-12-20",
    "pending": null,
@@ -7232,75 +7232,75 @@
    "pending": null
   },
   "https://www.data.go.kr/data/15067467/fileData.do": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "1d7769232e0cc65f",
    "last_try": "2026-12-20",
-   "pending": "2fa0333d88eda00f",
+   "pending": "4c2898317e47373f",
    "since": "2026-12-18"
   },
   "https://www.data.go.kr/data/15074889/fileData.do": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "47272e18cb70834d",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-12-18"
   },
   "https://www.data.go.kr/data/15101151/fileData.do": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "d68309e8f4554674",
    "last_try": "2026-12-20",
-   "pending": null,
+   "pending": "eded74e625bc8fa7",
    "since": "2026-12-18"
   },
   "https://www.data.go.kr/data/15104692/fileData.do": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "87d6f4cb8f4a2ef2",
    "last_try": "2026-12-20",
-   "pending": null,
+   "pending": "7f08fb304ec28d00",
    "since": "2026-12-18"
   },
   "https://www.data.go.kr/data/15117426/fileData.do": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "1eb8e8863d735818",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-12-18"
   },
   "https://www.data.go.kr/data/15117753/fileData.do": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "f8e355ee58db0ade",
    "last_try": "2026-12-20",
-   "pending": "dc5978d82aa9e67a",
+   "pending": "8aab208b0e284877",
    "since": "2026-12-18"
   },
   "https://www.data.go.kr/data/15144293/fileData.do": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
-   "hash": "afd4dbe087b3526a",
+   "err": null,
+   "fails": 0,
+   "hash": "56d6c57e62da0435",
    "last_try": "2026-12-20",
-   "pending": "56d6c57e62da0435",
-   "since": "2026-12-12"
+   "pending": null,
+   "since": "2026-12-20"
   },
   "https://www.data.go.kr/data/15159616/fileData.do": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "a201917de2e84ce9",
    "last_try": "2026-12-20",
-   "pending": "78c6aca79d5362de",
+   "pending": "5468959e5317377e",
    "since": "2026-12-18"
   },
   "https://www.data.go.kr/data/3051778/fileData.do": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "dbe5af32effd6bbf",
    "last_try": "2026-12-20",
-   "pending": "18199490c8943985",
+   "pending": "3f2581d723a25a7a",
    "since": "2026-12-18"
   },
   "https://www.drugsafe.or.kr/iwt/ds/ko/damagerelief/EgovDamageRelief.do": {
@@ -7322,42 +7322,42 @@
    "fails": 0,
    "hash": "29a39a7dd7af0606",
    "last_try": "2026-12-20",
-   "pending": "2376a6cc64937147"
+   "pending": "b0c81f25629b881f"
   },
   "https://www.e-cmh.org/journal/view.php?doi=10.3350%2Fcmh.2025.0045": {
    "err": null,
    "fails": 0,
    "hash": "6a3a57dddc7ff874",
    "last_try": "2026-12-20",
-   "pending": "3725b0e5a2e1d9f4"
+   "pending": "fa77d664d4c3bad9"
   },
   "https://www.e-cmh.org/journal/view.php?doi=10.3350%2Fcmh.2025.0777": {
    "err": null,
    "fails": 0,
    "hash": "722763b7d0207ab3",
    "last_try": "2026-12-20",
-   "pending": "e78b88ee17dce554"
+   "pending": "dd5ecf43960f1f4f"
   },
   "https://www.e-cmh.org/journal/view.php?doi=10.3350%2Fcmh.2026.0281": {
    "err": null,
    "fails": 0,
    "hash": "26328119124d63df",
    "last_try": "2026-12-20",
-   "pending": "3bd9b52d53e7d703"
+   "pending": "3e9d19e15f203a8c"
   },
   "https://www.e-cmh.org/journal/view.php?number=1670": {
    "err": null,
    "fails": 0,
    "hash": "e165046c11daafd7",
    "last_try": "2026-12-20",
-   "pending": "2aeb50810b663888"
+   "pending": "41bbfe47fd6f1a6f"
   },
   "https://www.e-cmh.org/journal/view.php?number=1817": {
    "err": null,
    "fails": 0,
    "hash": "378a2dedc6f65ef5",
    "last_try": "2026-12-20",
-   "pending": "53edecb932b7f510"
+   "pending": "eba7164f1a590e8e"
   },
   "https://www.e-enm.org/upload/pdf/enm-2023-1789.pdf": {
    "err": null,
@@ -7374,136 +7374,136 @@
    "pending": null
   },
   "https://www.fsc.go.kr/no010101/71166": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "e35dc1b02fb18ebc",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-12-12"
   },
   "https://www.fsc.go.kr/no010101/73088": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "dc474585b8f7ad57",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-12-12"
   },
   "https://www.fsc.go.kr/no010101/73428": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "92642b4e8098aae8",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-12-12"
   },
   "https://www.fsc.go.kr/no010101/73753": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "a06da74a3bbbe9a0",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-12-12"
   },
   "https://www.fsc.go.kr/no010101/76157": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "71c1d1809d2663be",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-12-12"
   },
   "https://www.fsc.go.kr/no010101/76503": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "40e8cdb5e02a00cc",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-12-12"
   },
   "https://www.fsc.go.kr/no010101/79680": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "d67362d4e4e19d06",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-12-12"
   },
   "https://www.fsc.go.kr/no010101/82452": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "0c92bf264594ded0",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-12-12"
   },
   "https://www.fsc.go.kr/no010101/83985": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "08f2d9302de318b0",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-12-12"
   },
   "https://www.fsc.go.kr/no010101/84272": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "043ad1619bf40add",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-12-12"
   },
   "https://www.fsc.go.kr/no010101/85456": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "b9352ec58839a703",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-12-12"
   },
   "https://www.fsc.go.kr/no010101/86709": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "203e3e79a74332ca",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-12-12"
   },
   "https://www.fsc.go.kr/no010101/86831": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "b570377b3995432a",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-12-12"
   },
   "https://www.fsc.go.kr/no010101/86831?part=consumer-protection": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "b570377b3995432a",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-12-12"
   },
   "https://www.fsc.go.kr/no010101/87270": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "e70216b2bb1e19ff",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-12-12"
   },
   "https://www.fsc.go.kr/po020201/75644": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "4742d3355211c77d",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-12-12"
   },
   "https://www.fsc.go.kr/po020201/84273": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "5fc8ce926c7f7526",
    "last_try": "2026-12-20",
    "pending": null,
@@ -10554,7 +10554,7 @@
    "fails": 0,
    "hash": "ab893810ba4fafe2",
    "last_try": "2026-12-20",
-   "pending": null,
+   "pending": "43f53e9c7ff71eeb",
    "since": "2026-12-20"
   },
   "https://www.gastrokorea.org/bbs2/index.php?code=guide2&number=2006&mode=view": {
@@ -10562,7 +10562,7 @@
    "fails": 0,
    "hash": "d58451aea32c327a",
    "last_try": "2026-12-20",
-   "pending": null,
+   "pending": "93e83cd785db406d",
    "since": "2026-12-19"
   },
   "https://www.gastrokorea.org/bbs2/index.php?code=guide2&number=2012&mode=view": {
@@ -10570,7 +10570,7 @@
    "fails": 0,
    "hash": "69a300472a38b2a1",
    "last_try": "2026-12-20",
-   "pending": null,
+   "pending": "dda62bb848dd64cf",
    "since": "2026-12-20"
   },
   "https://www.gastrokorea.org/bbs2/index.php?code=guide2&number=2016&mode=view": {
@@ -10578,7 +10578,7 @@
    "fails": 0,
    "hash": "45465f40fd2be597",
    "last_try": "2026-12-20",
-   "pending": null,
+   "pending": "0aecfd881340c635",
    "since": "2026-12-19"
   },
   "https://www.gastrokorea.org/bbs2/index.php?code=guide2&number=2018&mode=view": {
@@ -10586,7 +10586,7 @@
    "fails": 0,
    "hash": "7d5594aad0b35424",
    "last_try": "2026-12-20",
-   "pending": null,
+   "pending": "f5fcb686ce9a6f60",
    "since": "2026-12-19"
   },
   "https://www.gastrokorea.org/bbs2/index.php?code=guide2&number=2019&mode=view": {
@@ -10594,7 +10594,7 @@
    "fails": 0,
    "hash": "4b9bb503e14c435f",
    "last_try": "2026-12-20",
-   "pending": null,
+   "pending": "4cb7d744fb13ba56",
    "since": "2026-12-20"
   },
   "https://www.gastrokorea.org/bbs2/index.php?code=guide2&number=2205&mode=view": {
@@ -10602,7 +10602,7 @@
    "fails": 0,
    "hash": "93395f5634270557",
    "last_try": "2026-12-20",
-   "pending": null,
+   "pending": "5e3cf3f939670380",
    "since": "2026-12-20"
   },
   "https://www.gastrokorea.org/bbs2/index.php?code=guide2&number=2297&mode=view": {
@@ -10610,7 +10610,7 @@
    "fails": 0,
    "hash": "da93ffeeaae5a41d",
    "last_try": "2026-12-20",
-   "pending": null,
+   "pending": "829fd2d9ff566038",
    "since": "2026-12-19"
   },
   "https://www.gastrokorea.org/bbs2/index.php?code=guide2&number=2395&mode=view": {
@@ -10618,7 +10618,7 @@
    "fails": 0,
    "hash": "c100a7dc6eedcc0d",
    "last_try": "2026-12-20",
-   "pending": null,
+   "pending": "43f9da2545c12206",
    "since": "2026-12-20"
   },
   "https://www.geumcheon.go.kr/health/contents.do?key=4523": {
@@ -10630,12 +10630,12 @@
    "since": "2026-11-19"
   },
   "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=17400000001&part=safe-inherit": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
-   "hash": "494fcd2175bac59a",
+   "err": null,
+   "fails": 0,
+   "hash": "a587fefd3b7d051f",
    "last_try": "2026-12-20",
-   "pending": "a587fefd3b7d051f",
-   "since": "2026-12-01"
+   "pending": null,
+   "since": "2026-12-20"
   },
   "https://www.guideline.or.kr/func/download_chronic.php?number=701": {
    "err": "TimeoutError: 총 20초 초과",
@@ -11699,19 +11699,19 @@
    "fails": 0,
    "hash": "86d4a4d3b42e0003",
    "last_try": "2026-12-20",
-   "pending": "8d3b3f9a1b0f8c87",
+   "pending": null,
    "since": "2026-12-19"
   },
   "https://www.incheon.go.kr/earlychild/EC010203": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "608c27b5b5694074",
    "last_try": "2026-12-20",
    "pending": null
   },
   "https://www.incheon.go.kr/earlychild/EC050101": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "7e3f432d65d4f0a7",
    "last_try": "2026-12-20",
    "pending": null
@@ -11725,71 +11725,71 @@
    "since": "2026-10-29"
   },
   "https://www.kdca.go.kr/bbs/kdca/42/211807/artclView.do": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "b59ddf727c7860b4",
    "last_try": "2026-12-20",
    "pending": null
   },
   "https://www.kdca.go.kr/bbs/kdca/42/215431/artclView.do": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "93bd0e33c38e9bca",
    "last_try": "2026-12-20",
    "pending": null
   },
   "https://www.kdca.go.kr/bbs/kdca/42/215489/artclView.do": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "2673eea27932a27e",
    "last_try": "2026-12-20",
    "pending": null
   },
   "https://www.kdca.go.kr/bbs/kdca/42/309493/artclView.do": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "1ad4f6bac05a2cf4",
    "last_try": "2026-12-20",
    "pending": null
   },
   "https://www.kdca.go.kr/bbs/kdca/42/312308/artclView.do": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "9abe925d7f55801e",
    "last_try": "2026-12-20",
    "pending": null
   },
   "https://www.kdca.go.kr/bbs/kdca/42/312642/artclView.do": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "32bb9a1509536cbe",
    "last_try": "2026-12-20",
    "pending": null
   },
   "https://www.kdca.go.kr/bbs/kdca/42/312644/artclView.do": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "5e1225cc0775666e",
    "last_try": "2026-12-20",
    "pending": null
   },
   "https://www.kdca.go.kr/bbs/kdca/42/312828/artclView.do": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "d85880710cbbab4f",
    "last_try": "2026-12-20",
    "pending": null
   },
   "https://www.kdca.go.kr/bbs/kdca/42/312835/artclView.do": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "e883faa1c8375651",
    "last_try": "2026-12-20",
    "pending": null
   },
   "https://www.kdca.go.kr/bbs/kdca/42/312976/artclView.do": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "3fac5efd7cb45384",
    "last_try": "2026-12-20",
    "pending": null
@@ -11869,21 +11869,21 @@
    "fails": 0,
    "hash": "a0523c25992bd4ad",
    "last_try": "2026-12-20",
-   "pending": "06564912b12426c3"
+   "pending": "b43dc90eacce9ba9"
   },
   "https://www.kjpbt.org/journal/view.php?doi=10.15279/kpba.2024.29.4.128": {
    "err": null,
    "fails": 0,
    "hash": "0a6830f016a492e9",
    "last_try": "2026-12-20",
-   "pending": "553ec05c61eb1e4a"
+   "pending": "e46a0c3353196465"
   },
   "https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=10&idx=0": {
    "err": null,
    "fails": 0,
    "hash": "86d4a4d3b42e0003",
    "last_try": "2026-12-20",
-   "pending": "3ca806500e24f4b7",
+   "pending": null,
    "since": "2026-12-19"
   },
   "https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=11&idx=0": {
@@ -11891,7 +11891,7 @@
    "fails": 0,
    "hash": "86d4a4d3b42e0003",
    "last_try": "2026-12-20",
-   "pending": "1c34ce4c0a77ba99",
+   "pending": null,
    "since": "2026-12-19"
   },
   "https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=12&idx=0": {
@@ -11899,7 +11899,7 @@
    "fails": 0,
    "hash": "86d4a4d3b42e0003",
    "last_try": "2026-12-20",
-   "pending": "14ecaf041530a311",
+   "pending": null,
    "since": "2026-12-19"
   },
   "https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=13&idx=0": {
@@ -11907,7 +11907,7 @@
    "fails": 0,
    "hash": "86d4a4d3b42e0003",
    "last_try": "2026-12-20",
-   "pending": "e40c48542492f917",
+   "pending": null,
    "since": "2026-12-19"
   },
   "https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=14&idx=0": {
@@ -11915,7 +11915,7 @@
    "fails": 0,
    "hash": "86d4a4d3b42e0003",
    "last_try": "2026-12-20",
-   "pending": "038d2f6539feff37",
+   "pending": null,
    "since": "2026-12-19"
   },
   "https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=15&idx=0": {
@@ -11923,7 +11923,7 @@
    "fails": 0,
    "hash": "86d4a4d3b42e0003",
    "last_try": "2026-12-20",
-   "pending": "5a8415e737da756b",
+   "pending": null,
    "since": "2026-12-19"
   },
   "https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=16&idx=0": {
@@ -11931,7 +11931,7 @@
    "fails": 0,
    "hash": "86d4a4d3b42e0003",
    "last_try": "2026-12-20",
-   "pending": "4b459ddbe6999899",
+   "pending": null,
    "since": "2026-12-19"
   },
   "https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=2&idx=0": {
@@ -11939,7 +11939,7 @@
    "fails": 0,
    "hash": "86d4a4d3b42e0003",
    "last_try": "2026-12-20",
-   "pending": "d075bb7d22573a3b",
+   "pending": null,
    "since": "2026-12-19"
   },
   "https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=26&idx=0": {
@@ -11947,7 +11947,7 @@
    "fails": 0,
    "hash": "86d4a4d3b42e0003",
    "last_try": "2026-12-20",
-   "pending": "9c292a8b2bfca37c",
+   "pending": null,
    "since": "2026-12-19"
   },
   "https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=4&idx=0": {
@@ -11955,7 +11955,7 @@
    "fails": 0,
    "hash": "86d4a4d3b42e0003",
    "last_try": "2026-12-20",
-   "pending": "a2a8671fc8c03e2a",
+   "pending": null,
    "since": "2026-12-19"
   },
   "https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=6&idx=0": {
@@ -11963,7 +11963,7 @@
    "fails": 0,
    "hash": "86d4a4d3b42e0003",
    "last_try": "2026-12-20",
-   "pending": "af208489ef38f90a",
+   "pending": null,
    "since": "2026-12-19"
   },
   "https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=7&idx=0": {
@@ -11971,7 +11971,7 @@
    "fails": 0,
    "hash": "86d4a4d3b42e0003",
    "last_try": "2026-12-20",
-   "pending": "50e8bbd7ceaaea1a",
+   "pending": null,
    "since": "2026-12-19"
   },
   "https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=8&idx=0": {
@@ -11979,15 +11979,15 @@
    "fails": 0,
    "hash": "86d4a4d3b42e0003",
    "last_try": "2026-12-20",
-   "pending": "02041d7b71dd627b",
+   "pending": null,
    "since": "2026-12-19"
   },
   "https://www.korea.kr/news/policyNewsView.do?newsId=148787559": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "0421f4077adaafc8",
    "last_try": "2026-12-20",
-   "pending": "acc2e3ecc2add740"
+   "pending": "9819bc305808809f"
   },
   "https://www.ksn.or.kr/bbs/skin/publication/download.php?code=g_guideline&number=2143": {
    "err": null,
@@ -12175,211 +12175,211 @@
    "pending": null
   },
   "https://www.law.go.kr/DRF/lawService.do?OC=test&target=admrul&ID=2100000229326&type=HTML": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "bee297388506fa30",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-10-31"
   },
   "https://www.law.go.kr/DRF/lawService.do?OC=test&target=law&MST=207800&type=HTML&part=hist118-5": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "bee297388506fa30",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-10-31"
   },
   "https://www.law.go.kr/DRF/lawService.do?OC=test&target=law&MST=268077&type=HTML&part=art3-4": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "bee297388506fa30",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-10-31"
   },
   "https://www.law.go.kr/DRF/lawService.do?OC=test&target=law&MST=273629&type=HTML&part=art657-662": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "bee297388506fa30",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-10-31"
   },
   "https://www.law.go.kr/DRF/lawService.do?OC=test&target=law&MST=273629&type=HTML&part=art733-734": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "bee297388506fa30",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-10-31"
   },
   "https://www.law.go.kr/DRF/lawService.do?OC=test&target=law&MST=280405&type=HTML&part=art59-4": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "bee297388506fa30",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-10-31"
   },
   "https://www.law.go.kr/DRF/lawService.do?OC=test&target=law&MST=283025&type=HTML&part=art6": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "bee297388506fa30",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-10-31"
   },
   "https://www.law.go.kr/DRF/lawService.do?OC=test&target=law&MST=290667&type=HTML&part=art47-3": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "bee297388506fa30",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-10-31"
   },
   "https://www.law.go.kr/DRF/lawService.do?OC=test&target=law&MST=290841&type=HTML&part=art118-5": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "bee297388506fa30",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-10-31"
   },
   "https://www.law.go.kr/DRF/lawService.do?OC=test&target=law&MST=290841&type=HTML&part=art118-5-216-3": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "bee297388506fa30",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-10-31"
   },
   "https://www.law.go.kr/LSW//flDownload.do?gubun=&flSeq=150839779&bylClsCd=110201": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "ad0d9b1ccc68044f",
    "last_try": "2026-12-20",
    "pending": null
   },
   "https://www.law.go.kr/LSW//flDownload.do?gubun=&flSeq=159606609&bylClsCd=110201": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "8080f8c7241dd02a",
    "last_try": "2026-12-20",
    "pending": null
   },
   "https://www.law.go.kr/LSW//flDownload.do?gubun=&flSeq=160831059&bylClsCd=110201": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "9a98c6218afa4a70",
    "last_try": "2026-12-20",
    "pending": null
   },
   "https://www.law.go.kr/LSW//flDownload.do?gubun=&flSeq=166142737&bylClsCd=110201": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "0dcfbbf3352c5a66",
    "last_try": "2026-12-20",
    "pending": null
   },
   "https://www.law.go.kr/LSW//flDownload.do?gubun=&flSeq=166142845&bylClsCd=110201": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "c80674007f580320",
    "last_try": "2026-12-20",
    "pending": null
   },
   "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000093192": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "568e1d8fd3e4bc4d",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-25"
   },
   "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000143049": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "deead0c70ce58414",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-25"
   },
   "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000197953": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "cc2607e02dba2adc",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-25"
   },
   "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000201381": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "ec986954021f8d8c",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-26"
   },
   "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000206468": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "f47ddd79422bbe74",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-25"
   },
   "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000230772": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "71fbe02fbd50dab9",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-25"
   },
   "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000243466": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "65685e91d8faa303",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-25"
   },
   "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000251944": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "4f25561958dd3ad2",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-25"
   },
   "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000258096": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "d8e122efc331886e",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-25"
   },
   "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000260878": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "ff6bca336a262730",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-25"
   },
   "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000262584": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "e6d311ed4737802e",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-20"
   },
   "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000269954": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "aca4f3d6dfd497aa",
    "last_try": "2026-12-20",
    "pending": null,
@@ -12387,79 +12387,79 @@
   },
   "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000269956": {
    "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "fails": 3,
    "hash": "1f0ef2d2ccefd549",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-20"
   },
   "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000270432&chrClsCd=010201": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "a96a44f9c45667e0",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-25"
   },
   "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000271088": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "9042f30ec6b88434",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-25"
   },
   "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000271124": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "921e0cb383bbce64",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-25"
   },
   "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000271404": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "274619e7acf167bc",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-20"
   },
   "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000271480": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "ddf46c43c203ed22",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-20"
   },
   "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000271500": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "3fa8288763b04c91",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-21"
   },
   "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000272272": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "97163039387bc2a9",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-25"
   },
   "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000274952": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "851f3e59417d584e",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-25"
   },
   "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000275360&chrClsCd=010201": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "2563393a4c8b5cdd",
    "last_try": "2026-12-20",
    "pending": null,
@@ -12467,1048 +12467,1048 @@
   },
   "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000276312": {
    "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "fails": 3,
    "hash": "da6edda47a5a2fe4",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-25"
   },
   "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000277296": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "51434e2343a6f927",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-20"
   },
   "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000277954": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "93334e026ba40bcc",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-25"
   },
   "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000279112&part=chap9-adjust": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "35aca5e3e356eaa1",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-25"
   },
   "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000280438": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "aa0d03a0f290c172",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-25"
   },
   "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000283320&part=byul6-pharmacy": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "a9baf7e849d6c780",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-12-03"
   },
   "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000283464": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "2b36ddcc38642817",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-25"
   },
   "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000284060": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "4b4b3124611212ae",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-25"
   },
   "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000285724": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "7182695d282659c2",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-12-03"
   },
   "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000286276": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "2708eab736eabfbc",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-25"
   },
   "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000286736": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "7a7e021e337eee44",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-12-16"
   },
   "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000286910": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "8c1f8b907fa59247",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-25"
   },
   "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000287566": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "a94e71d0b668ecec",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-25"
   },
   "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulId=63412&efYd=0": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "b255dda29fe73ca8",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-25"
   },
   "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000279112": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "ee5b9b53207ace27",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-25"
   },
   "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000283320": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "455a19492c09e54c",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-12-03"
   },
   "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000283320&part=byl4-2-dialysis": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "455a19492c09e54c",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-12-03"
   },
   "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000283320&part=byl4-2-epilepsy": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "455a19492c09e54c",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-12-03"
   },
   "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000283320&part=byl4-2-psychosis": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "455a19492c09e54c",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-12-03"
   },
   "https://www.law.go.kr/LSW/flDownload.do?flSeq=126947229": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "691f0beaaf2f2cc4",
    "last_try": "2026-12-20",
    "pending": null
   },
   "https://www.law.go.kr/LSW/flDownload.do?flSeq=155723601": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "0cb178aec81fdd2d",
    "last_try": "2026-12-20",
    "pending": null
   },
   "https://www.law.go.kr/LSW/flDownload.do?flSeq=158265603": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "a5dd926df7625bbb",
    "last_try": "2026-12-20",
    "pending": null
   },
   "https://www.law.go.kr/LSW/flDownload.do?flSeq=158957061": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "659ed8865dac6555",
    "last_try": "2026-12-20",
    "pending": null
   },
   "https://www.law.go.kr/LSW/flDownload.do?flSeq=159255731": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "51d96fd2d6c6e1c2",
    "last_try": "2026-12-20",
    "pending": null
   },
   "https://www.law.go.kr/LSW/flDownload.do?flSeq=160143991": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "cced5c2c33fb345d",
    "last_try": "2026-12-20",
    "pending": null
   },
   "https://www.law.go.kr/LSW/flDownload.do?flSeq=160753133": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "5c89aa461d3e8eb0",
    "last_try": "2026-12-20",
    "pending": null
   },
   "https://www.law.go.kr/LSW/flDownload.do?flSeq=160753137": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "41f2683f697dd0b0",
    "last_try": "2026-12-20",
    "pending": null
   },
   "https://www.law.go.kr/LSW/flDownload.do?flSeq=160935601": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "1d0b2f9d8c9ce569",
    "last_try": "2026-12-20",
    "pending": null
   },
   "https://www.law.go.kr/LSW/flDownload.do?flSeq=161327363": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "d91e75e901d3501f",
    "last_try": "2026-12-20",
    "pending": null
   },
   "https://www.law.go.kr/LSW/flDownload.do?flSeq=161327363&part=byul5-other": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "d91e75e901d3501f",
    "last_try": "2026-12-20",
    "pending": null
   },
   "https://www.law.go.kr/LSW/flDownload.do?flSeq=164018753": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "4385d7a94d3bd1b3",
    "last_try": "2026-12-20",
    "pending": null
   },
   "https://www.law.go.kr/LSW/flDownload.do?flSeq=166142775": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "76a3cb2ae4b00a04",
    "last_try": "2026-12-20",
    "pending": null
   },
   "https://www.law.go.kr/LSW/flDownload.do?flSeq=167660563": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "b816760a61ef3f11",
    "last_try": "2026-12-20",
    "pending": null
   },
   "https://www.law.go.kr/LSW/flDownload.do?flSeq=167660569": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "2bdd1c944eb6cae5",
    "last_try": "2026-12-20",
    "pending": null
   },
   "https://www.law.go.kr/LSW/flDownload.do?flSeq=168884157&part=silson-suspend": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "44dc6b8184087516",
    "last_try": "2026-12-20",
    "pending": null
   },
   "https://www.law.go.kr/LSW/flDownload.do?flSeq=168884315&part=claim-procedure": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "39b948f433dceeb1",
    "last_try": "2026-12-20",
    "pending": null
   },
   "https://www.law.go.kr/LSW/flDownload.do?flSeq=168884315&part=disability-table": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "39b948f433dceeb1",
    "last_try": "2026-12-20",
    "pending": null
   },
   "https://www.law.go.kr/LSW/flDownload.do?flSeq=168884315&part=life-cancel": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "39b948f433dceeb1",
    "last_try": "2026-12-20",
    "pending": null
   },
   "https://www.law.go.kr/LSW/flDownload.do?flSeq=168884315&part=life-keep": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "39b948f433dceeb1",
    "last_try": "2026-12-20",
    "pending": null
   },
   "https://www.law.go.kr/LSW/flDownload.do?flSeq=168884315&part=silson-basic": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "39b948f433dceeb1",
    "last_try": "2026-12-20",
    "pending": null
   },
   "https://www.law.go.kr/LSW/flDownload.do?flSeq=168884315&part=silson-dental-kmed": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "39b948f433dceeb1",
    "last_try": "2026-12-20",
    "pending": null
   },
   "https://www.law.go.kr/LSW/flDownload.do?flSeq=168884315&part=silson-fetus": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "39b948f433dceeb1",
    "last_try": "2026-12-20",
    "pending": null
   },
   "https://www.law.go.kr/LSW/flDownload.do?flSeq=168884315&part=silson-overseas-multi": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "39b948f433dceeb1",
    "last_try": "2026-12-20",
    "pending": null
   },
   "https://www.law.go.kr/LSW/flDownload.do?flSeq=168884315&part=silson-rider1": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "39b948f433dceeb1",
    "last_try": "2026-12-20",
    "pending": null
   },
   "https://www.law.go.kr/LSW/flDownload.do?flSeq=168884315&part=silson-rider2": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "39b948f433dceeb1",
    "last_try": "2026-12-20",
    "pending": null
   },
   "https://www.law.go.kr/LSW/flDownload.do?flSeq=168884315&part=travel-silson": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "39b948f433dceeb1",
    "last_try": "2026-12-20",
    "pending": null
   },
   "https://www.law.go.kr/LSW/flDownload.do?flSeq=169128695": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "281ed23a8c552a25",
    "last_try": "2026-12-20",
    "pending": null
   },
   "https://www.law.go.kr/LSW/flDownload.do?flSeq=169130893": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "ecff1ca49cbc1962",
    "last_try": "2026-12-20",
    "pending": null
   },
   "https://www.law.go.kr/LSW/flDownload.do?flSeq=169768497": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "afe151e7142ba2c8",
    "last_try": "2026-12-20",
    "pending": null
   },
   "https://www.law.go.kr/LSW/flDownload.do?flSeq=169768501": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "ee5832c5b9c6a67a",
    "last_try": "2026-12-20",
    "pending": null
   },
   "https://www.law.go.kr/LSW/lsInfoP.do?lsId=012492": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "172180bce884c863",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-18"
   },
   "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=242023&part=jo3-7": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "77aab06dea490719",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-18"
   },
   "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=249317&efYd=20230929&ancYnChk=0": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "a2b7b070f7f573f6",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-18"
   },
   "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=253647": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "e84146aa18d3b23d",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-18"
   },
   "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=257869&part=jo12": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "8f7d8b45fb575b2d",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-18"
   },
   "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=265389&part=art185-189": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "741ef57da7f174cc",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-18"
   },
   "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=265389&part=art97": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "741ef57da7f174cc",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-18"
   },
   "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=265473&part=jo27-44": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "c5dcfee0d28af26f",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-18"
   },
   "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=265473&part=jo46": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "c5dcfee0d28af26f",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-18"
   },
   "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=265473&part=jo47-50": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "c5dcfee0d28af26f",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-18"
   },
   "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=265917&part=jo7-8": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "cebd4992ed869124",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-18"
   },
   "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=266647&part=jo2-12": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "b4f318e331f8d8e7",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-18"
   },
   "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=270789&part=jo2-10": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "5c08de0ba6ff9f34",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-18"
   },
   "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=271009&efYd=20250719&ancYnChk=0": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "9a99f95df9065fa3",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-18"
   },
   "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=276683": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "7bd88868d8e1a607",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-18"
   },
   "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=277247&part=art46": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "8fb78c815d967f12",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-18"
   },
   "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=277247&part=art47": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "8fb78c815d967f12",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-18"
   },
   "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279731": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "b58129f1116ee30d",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-18"
   },
   "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=280315": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "53f63e032c8c66af",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-18"
   },
   "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=280429&part=jo19-22": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "0cdcb454f058f3a6",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-18"
   },
   "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=280447": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "a7b5270ed3f76f66",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-18"
   },
   "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=280763&part=jo2-19": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "ad649f770b6951a1",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-18"
   },
   "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=282415&part=byeol": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "848163cc3986a8f7",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-18"
   },
   "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=282415&part=jo6-17": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "848163cc3986a8f7",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-18"
   },
   "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=283459&part=jo36-112": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "b781ad088ef4354a",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-18"
   },
   "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=283459&part=jo37": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "b781ad088ef4354a",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-18"
   },
   "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=283459&part=jo40-42": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "b781ad088ef4354a",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-18"
   },
   "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=283459&part=jo52-56": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "b781ad088ef4354a",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-18"
   },
   "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=283459&part=jo66-69": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "b781ad088ef4354a",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-18"
   },
   "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=283459&part=jo80-87": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "b781ad088ef4354a",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-18"
   },
   "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=285273": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "262311b37013ba3a",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-18"
   },
   "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=285273&part=art109": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "262311b37013ba3a",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-18"
   },
   "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=285273&part=jo110-voluntary": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "262311b37013ba3a",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-18"
   },
   "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=285273&part=jo69-75": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "262311b37013ba3a",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-18"
   },
   "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=285325&part=jo24-71": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "010dd501a84cd638",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-18"
   },
   "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=285341&part=jo68-8": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "fdbca1bba2cccfc9",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-18"
   },
   "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=285341&part=jo86": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "fdbca1bba2cccfc9",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-18"
   },
   "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=285341&part=relation": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "fdbca1bba2cccfc9",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-18"
   },
   "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=285345&part=jo11-80": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "70f7c6dd5cfb8037",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-18"
   },
   "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=285513&part=byeol1-7": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "a13abf604a1c0207",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-18"
   },
   "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=285699": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "fe3673441f7ec816",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-18"
   },
   "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=286011": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "16f6384929aa035e",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-18"
   },
   "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=286011&part=jo4-rate2026": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "16f6384929aa035e",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-18"
   },
   "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=286213": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "7d055b306c83cc40",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-27"
   },
   "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=286217&part=amend21690": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "a6906dd06a1311aa",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-27"
   },
   "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=286719": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "88b4b48020de3156",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-18"
   },
   "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=286727&part=jo10-11": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "67bdb9baf6ba5f4a",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-18"
   },
   "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=286963&part=art13-3": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "1ce88d928765db29",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-18"
   },
   "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=288079&part=byul1-2": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "f13ab1baa80f46d2",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-18"
   },
   "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=288079&part=jo25-byeol2": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "f13ab1baa80f46d2",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-18"
   },
   "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=288079&part=jo8-2": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "f13ab1baa80f46d2",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-18"
   },
   "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=288097&part=jo9-10": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "423cfc16e72fa6a8",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-25"
   },
   "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=289409": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "d89d6d1aff1f96d6",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-18"
   },
   "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=289431&part=jo12-23": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "8ee95090f6686780",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-18"
   },
   "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=289701&part=art76": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "9d9407a24a25b6fd",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-18"
   },
   "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=289701&part=byeol2-3ka": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "9d9407a24a25b6fd",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-18"
   },
   "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=289701&part=byeol2-child": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "9d9407a24a25b6fd",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-18"
   },
   "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=289701&part=byul4-property": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "9d9407a24a25b6fd",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-18"
   },
   "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=289701&part=jo23": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "9d9407a24a25b6fd",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-18"
   },
   "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=289701&part=jo44-rate2026": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "9d9407a24a25b6fd",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-18"
   },
   "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=290243&part=art39-45": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "b47ae154425d01c6",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-18"
   },
   "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=290407&part=jo22-24": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "2746becd186e9e44",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-18"
   },
   "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=290427&part=art96-3": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "24232c8f8a63ac0e",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-18"
   },
   "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=290599": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "a90d43cde18cd10c",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-18"
   },
   "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=290599&part=art61-2": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "a90d43cde18cd10c",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-18"
   },
   "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=290599&part=byeol3-4": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "a90d43cde18cd10c",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-18"
   },
   "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=290599&part=byeol7": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "a90d43cde18cd10c",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-18"
   },
   "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=290599&part=byul1-2": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "a90d43cde18cd10c",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-18"
   },
   "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=290599&part=byul6-emergency": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "a90d43cde18cd10c",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-18"
   },
   "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=290599&part=jo2-byul1": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "a90d43cde18cd10c",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-18"
   },
   "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=290599&part=jo26": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "a90d43cde18cd10c",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-18"
   },
   "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=290657&part=jo32": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "9c0a8829b28d6f06",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-18"
   },
   "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=290659&part=jo30": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "188698e4ac0fc9c7",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-18"
   },
   "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=290667": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "d37238eea8a38ff6",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-18"
   },
   "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=290667&part=art17-21": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "d37238eea8a38ff6",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-18"
   },
   "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=290793&part=jo16-32": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "47bfb912d5c7b049",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-18"
   },
   "https://www.law.go.kr/precInfoP.do?precSeq=135786&part=prec135786": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "8f177bb9108c06fa",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-16"
   },
   "https://www.law.go.kr/precInfoP.do?precSeq=144228&part=prec144228": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "060ca948f6cfc5fd",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-16"
   },
   "https://www.law.go.kr/precInfoP.do?precSeq=145257&part=prec145257": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "167145e2886129b5",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-16"
   },
   "https://www.law.go.kr/precInfoP.do?precSeq=145377&part=prec145377": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "ccbef358117de2d2",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-16"
   },
   "https://www.law.go.kr/precInfoP.do?precSeq=147411&part=prec147411": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "7695de7ad1d3b891",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-16"
   },
   "https://www.law.go.kr/precInfoP.do?precSeq=150034&part=prec150034": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "9e60b1527c7710bf",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-16"
   },
   "https://www.law.go.kr/precInfoP.do?precSeq=157232&part=prec157232": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "0ebde5c213bbc0dd",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-16"
   },
   "https://www.law.go.kr/precInfoP.do?precSeq=165161&part=prec165161": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "72de2c0cb49bed41",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-16"
   },
   "https://www.law.go.kr/precInfoP.do?precSeq=167253&part=prec167253": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "536907e3531d42fb",
    "last_try": "2026-12-20",
    "pending": null,
@@ -13516,223 +13516,223 @@
   },
   "https://www.law.go.kr/precInfoP.do?precSeq=172633&part=prec172633": {
    "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "fails": 3,
    "hash": "a5aa786921a95103",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-12-11"
   },
   "https://www.law.go.kr/precInfoP.do?precSeq=175136&part=prec175136": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "dc2a0957267fd685",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-16"
   },
   "https://www.law.go.kr/precInfoP.do?precSeq=177908&part=prec177908": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "1db2d910591982e0",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-16"
   },
   "https://www.law.go.kr/precInfoP.do?precSeq=179723&part=prec179723": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "c74ce3e3a7fd29dd",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-16"
   },
   "https://www.law.go.kr/precInfoP.do?precSeq=183594&part=prec183594": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "f6da66e0f004d167",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-16"
   },
   "https://www.law.go.kr/precInfoP.do?precSeq=192963&part=prec192963": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "48560fbfa59eb17d",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-12-12"
   },
   "https://www.law.go.kr/precInfoP.do?precSeq=195511&part=prec195511": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "79cfe86bdaf286b9",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-16"
   },
   "https://www.law.go.kr/precInfoP.do?precSeq=199737&part=prec199737": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "39ad3b143a8dfef8",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-16"
   },
   "https://www.law.go.kr/precInfoP.do?precSeq=199851&part=prec199851": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "fc808b4b2bd07cb9",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-12-12"
   },
   "https://www.law.go.kr/precInfoP.do?precSeq=204231&part=prec204231": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "60fcb8a604b8558d",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-12-18"
   },
   "https://www.law.go.kr/precInfoP.do?precSeq=204878&part=prec204878": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "abe1619f2569a6b0",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-16"
   },
   "https://www.law.go.kr/precInfoP.do?precSeq=204888&part=prec204888": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "fa6205de18545625",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-16"
   },
   "https://www.law.go.kr/precInfoP.do?precSeq=206290&part=prec206290": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "0b362e7b05cb35a9",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-16"
   },
   "https://www.law.go.kr/precInfoP.do?precSeq=209911&part=prec209911": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "0a86f8e378c22a6f",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-16"
   },
   "https://www.law.go.kr/precInfoP.do?precSeq=210421&part=prec210421": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "f91ed0ce0e52a7d9",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-16"
   },
   "https://www.law.go.kr/precInfoP.do?precSeq=210793&part=prec210793": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "83a95aa767471116",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-12-12"
   },
   "https://www.law.go.kr/precInfoP.do?precSeq=212363&part=prec212363": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "04aa3cb9656622a9",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-16"
   },
   "https://www.law.go.kr/precInfoP.do?precSeq=213145&part=prec213145": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "999e63c83d8191ad",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-16"
   },
   "https://www.law.go.kr/precInfoP.do?precSeq=222621&part=prec222621": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "b4d0bb13471e65b7",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-12-12"
   },
   "https://www.law.go.kr/precInfoP.do?precSeq=226781&part=prec226781": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "d1c1a3f635299359",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-12-12"
   },
   "https://www.law.go.kr/precInfoP.do?precSeq=228553&part=prec228553": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "e68a9fc21c236a2d",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-12-12"
   },
   "https://www.law.go.kr/precInfoP.do?precSeq=231575&part=prec231575": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "0ccec6eed138a4aa",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-16"
   },
   "https://www.law.go.kr/precInfoP.do?precSeq=233009&part=prec233009": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "713a13fba5a664d9",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-16"
   },
   "https://www.law.go.kr/precInfoP.do?precSeq=233945&part=prec233945": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "c931258316efb874",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-12-12"
   },
   "https://www.law.go.kr/precInfoP.do?precSeq=234339&part=prec234339": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "091c44afef83b7cc",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-12-12"
   },
   "https://www.law.go.kr/precInfoP.do?precSeq=234637&part=prec234637": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "a8df1d5e08fa853d",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-16"
   },
   "https://www.law.go.kr/precInfoP.do?precSeq=234873&part=prec234873": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "09815a99663372de",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-16"
   },
   "https://www.law.go.kr/precInfoP.do?precSeq=235329&part=prec235329": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "ad49e22a6c88ec87",
    "last_try": "2026-12-20",
    "pending": null,
@@ -13747,16 +13747,16 @@
    "since": "2026-12-12"
   },
   "https://www.law.go.kr/precInfoP.do?precSeq=237881&part=prec237881": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "5779b53546ea61e2",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-16"
   },
   "https://www.law.go.kr/precInfoP.do?precSeq=238453&part=prec238453": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "5048b26ac9ec2f91",
    "last_try": "2026-12-20",
    "pending": null,
@@ -13771,96 +13771,96 @@
    "since": "2026-11-16"
   },
   "https://www.law.go.kr/precInfoP.do?precSeq=239649&part=prec239649": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "c0a7fd2668bc8f71",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-16"
   },
   "https://www.law.go.kr/precInfoP.do?precSeq=240283&part=prec240283": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "71c0c1250fe882c6",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-12-12"
   },
   "https://www.law.go.kr/precInfoP.do?precSeq=240575&part=prec240575": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "e8fe7199afd184d4",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-16"
   },
   "https://www.law.go.kr/precInfoP.do?precSeq=240827&part=prec240827": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "17de9ef0369e341e",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-16"
   },
   "https://www.law.go.kr/precInfoP.do?precSeq=240965&part=prec240965": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "4ef32ae3aaf7231f",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-12-12"
   },
   "https://www.law.go.kr/precInfoP.do?precSeq=241059&part=prec241059": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "2a755b9148d66f63",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-16"
   },
   "https://www.law.go.kr/precInfoP.do?precSeq=241153&part=prec241153": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "22451cc0f386dc66",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-16"
   },
   "https://www.law.go.kr/precInfoP.do?precSeq=241519&part=prec241519": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "abfb8400ca2b0235",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-16"
   },
   "https://www.law.go.kr/precInfoP.do?precSeq=241671&part=prec241671": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "d4f08b5b45b31a78",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-16"
   },
   "https://www.law.go.kr/precInfoP.do?precSeq=241861&part=prec241861": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "29d672714fc0cea6",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-16"
   },
   "https://www.law.go.kr/precInfoP.do?precSeq=600295&part=prec600295": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "a6ef769ff1027e7b",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-16"
   },
   "https://www.law.go.kr/precInfoP.do?precSeq=600421&part=prec600421": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "0506b8f9f07cabe7",
    "last_try": "2026-12-20",
    "pending": null,
@@ -13868,175 +13868,175 @@
   },
   "https://www.law.go.kr/precInfoP.do?precSeq=600501&part=prec600501": {
    "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "fails": 3,
    "hash": "5bdc6086cad887d2",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-16"
   },
   "https://www.law.go.kr/precInfoP.do?precSeq=604041&part=prec604041": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "e408b50fb600220f",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-12-12"
   },
   "https://www.law.go.kr/precInfoP.do?precSeq=605061&part=prec605061": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "ed5a80cfd005f442",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-16"
   },
   "https://www.law.go.kr/precInfoP.do?precSeq=605759&part=prec605759": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "22130161ad68e212",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-16"
   },
   "https://www.law.go.kr/precInfoP.do?precSeq=606103&part=prec606103": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "31cb108cbbef8a69",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-16"
   },
   "https://www.law.go.kr/precInfoP.do?precSeq=606493&part=prec606493": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "849b8d9017462e0e",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-12-18"
   },
   "https://www.law.go.kr/precInfoP.do?precSeq=607205&part=prec607205": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "eff6859a39649a62",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-12-12"
   },
   "https://www.law.go.kr/precInfoP.do?precSeq=613007&part=prec613007": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "fc52c99b8503e208",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-16"
   },
   "https://www.law.go.kr/precInfoP.do?precSeq=613099&part=prec613099": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "f8f39a543f894fa8",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-16"
   },
   "https://www.law.go.kr/precInfoP.do?precSeq=613211&part=prec613211": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "f27af7c394eb9694",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-16"
   },
   "https://www.law.go.kr/precInfoP.do?precSeq=614529&part=prec614529": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "da2f1cc24b0779e2",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-16"
   },
   "https://www.law.go.kr/precInfoP.do?precSeq=616499&part=prec616499": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "d49dabac889de825",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-12-12"
   },
   "https://www.law.go.kr/precInfoP.do?precSeq=618695&part=prec618695": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "3f40eaa98ef72940",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-16"
   },
   "https://www.law.go.kr/precInfoP.do?precSeq=624501&part=prec624501": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "febb6192384b8c27",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-16"
   },
   "https://www.law.go.kr/precInfoP.do?precSeq=624503&part=prec624503": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "6b159f6b2380080e",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-16"
   },
   "https://www.law.go.kr/precInfoP.do?precSeq=68589&part=prec68589": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "4f61812e50455be4",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-16"
   },
   "https://www.law.go.kr/precInfoP.do?precSeq=69548&part=prec69548": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "c30b78315961d587",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-16"
   },
   "https://www.law.go.kr/precInfoP.do?precSeq=81989&part=prec81989": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "1a0259b495c4729e",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-12-11"
   },
   "https://www.law.go.kr/precInfoP.do?precSeq=82945&part=prec82945": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "6189c1d27326e46c",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-16"
   },
   "https://www.law.go.kr/precInfoP.do?precSeq=84103&part=prec84103": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "4092e2ec004e5bb2",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-16"
   },
   "https://www.law.go.kr/precInfoP.do?precSeq=84256&part=prec84256": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "48c708bbb1914b0f",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-11-16"
   },
   "https://www.law.go.kr/precInfoP.do?precSeq=85474&part=prec85474": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "1e1b61a2c74befe8",
    "last_try": "2026-12-20",
    "pending": null,
@@ -14075,8 +14075,8 @@
    "since": "2026-10-17"
   },
   "https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=14697": {
-   "err": "TimeoutError: 총 20초 초과",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "705b862ba3fb61f4",
    "last_try": "2026-12-20",
    "pending": null,
@@ -14171,153 +14171,153 @@
    "since": "2026-10-17"
   },
   "https://www.mfds.go.kr/brd/m_99/view.do?seq=46516&part=seq46516": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "0371abea65921328",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-12-05"
   },
   "https://www.mfds.go.kr/brd/m_99/view.do?seq=47887&part=seq47887": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "a31705983ac5a2d3",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-12-05"
   },
   "https://www.mfds.go.kr/brd/m_99/view.do?seq=47939&part=seq47939": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "034c5172316b3f92",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-12-05"
   },
   "https://www.mfds.go.kr/brd/m_99/view.do?seq=48525&part=seq48525": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "ae1fc363bad89c1f",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-12-05"
   },
   "https://www.mfds.go.kr/brd/m_99/view.do?seq=48774&part=seq48774": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "be74d15c8a35b0ff",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-12-05"
   },
   "https://www.mfds.go.kr/brd/m_99/view.do?seq=49623&part=seq49623": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "9c687f9b58747f51",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-12-05"
   },
   "https://www.mfds.go.kr/brd/m_99/view.do?seq=50077&part=seq50077": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "5f46a2b1b2da269b",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-12-05"
   },
   "https://www.mohw.go.kr/board.es?mid=a10501010100&bid=0003&act=view&list_no=1484804&part=herbal-pilot": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
-   "hash": "f215c922c7ae151d",
+   "err": null,
+   "fails": 0,
+   "hash": "bb8050faee3480f5",
    "last_try": "2026-12-20",
-   "pending": "bb8050faee3480f5",
-   "since": "2026-12-12"
+   "pending": null,
+   "since": "2026-12-20"
   },
   "https://www.mohw.go.kr/board.es?mid=a10501010100&bid=0003&act=view&list_no=1492381&part=remote-care": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "775d5d9550845570",
    "last_try": "2026-12-20",
-   "pending": "4eed8182899b3b97",
+   "pending": "9f1f905ed5c71453",
    "since": "2026-11-16"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1478747": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "af4f465b3661a3f2",
    "last_try": "2026-12-20",
-   "pending": "c6b7074605b5f533"
+   "pending": "76fa55c5b2927315"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1478997": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "e28b0755ea5370ef",
    "last_try": "2026-12-20",
-   "pending": "fdf99257359db141"
+   "pending": "4f915cae6eeb4fc0"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1479428": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "f7a75445e316acea",
    "last_try": "2026-12-20",
-   "pending": "aa587028c6202ac5"
+   "pending": "d3f11587fc670a72"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1479432": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "31c3d4ebdc4be76e",
    "last_try": "2026-12-20",
-   "pending": "032c16b7b83e3a94"
+   "pending": "42fc20f90f55ac9a"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1479676": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "cea5fed202b8ab5a",
    "last_try": "2026-12-20",
-   "pending": "5564dd23d05d46c1"
+   "pending": "1b6f8fde3555684d"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1479678": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "f785a4d681f3ba37",
    "last_try": "2026-12-20",
-   "pending": "46160b39d1e53210"
+   "pending": "f28a82dd33470ab6"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1480092": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "fails": 3,
    "hash": "ef881fc8696df3c6",
    "last_try": "2026-12-20",
    "pending": "f67119c5e777721f"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1480180": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "cc4e5663e4faf741",
    "last_try": "2026-12-20",
-   "pending": "d348b7e9072e48e5"
+   "pending": "0c51eed9b301f9a5"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1480370": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "800fab5a917d0fdb",
    "last_try": "2026-12-20",
-   "pending": "8757f19f0277afe5"
+   "pending": "1143382253dc6384"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1480898": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "081bfcfc7ea917c6",
    "last_try": "2026-12-20",
-   "pending": "3a3b9e9afdcf475a"
+   "pending": "9c72b4f9ece9a957"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1481056": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "cc17af1e94ec07f9",
    "last_try": "2026-12-20",
-   "pending": "ef56abbca3b30116"
+   "pending": "6345bc4fe773c56d"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1482132": {
    "err": "URLError: <urlopen error timed out>",
@@ -14327,18 +14327,18 @@
    "pending": "4cdca012a60b085b"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1482170": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "43098d7cc8dfba4b",
    "last_try": "2026-12-20",
-   "pending": "432dfd3feee260e7"
+   "pending": "b7683f45a1825877"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1483034": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "8f88b5533b4fb55a",
    "last_try": "2026-12-20",
-   "pending": "b20ecee82101e68f"
+   "pending": "4375777a7cc03bf5"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1483375": {
    "err": "URLError: <urlopen error timed out>",
@@ -14348,130 +14348,130 @@
    "pending": "234b8ae96a71edfe"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1483484": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "cc74ac43bff671c0",
    "last_try": "2026-12-20",
-   "pending": "3ab71db97a5ab8f3"
+   "pending": "82d10488df619a52"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1484268&part=listNo1484268": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "b70ffd45712055dd",
    "last_try": "2026-12-20",
-   "pending": "8a1dc7e9b93a10e0"
+   "pending": "44b4c8e74135fde9"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1484751": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "55922920b91eaa51",
    "last_try": "2026-12-20",
-   "pending": "a3d0d21ce833569c"
+   "pending": "20fda37c3b1d8d57"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1485027&part=listNo1485027": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "958b2d2b0783291e",
    "last_try": "2026-12-20",
-   "pending": "b85eeb66e11e38a5"
+   "pending": "6456c66646819904"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1485898": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "0577b23863938f55",
    "last_try": "2026-12-20",
-   "pending": "70b100482fb0993d"
+   "pending": "1783861924df66fa"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1486056&part=listNo1486056": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "fbea2c5de548546d",
    "last_try": "2026-12-20",
-   "pending": "45735313ee2c4a04"
+   "pending": "0cd270cd9db6c539"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1487098": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "77ede8778291cee8",
    "last_try": "2026-12-20",
-   "pending": "9fd7bc0bf7b6ed0c"
+   "pending": "754208e0ccd35cc5"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1487279": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "43b2f5ee763d224d",
    "last_try": "2026-12-20",
-   "pending": "d3b5dfc6656bf2cc"
+   "pending": "11b58583bbae5627"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1487329&part=listNo1487329": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "d23daba151197294",
    "last_try": "2026-12-20",
-   "pending": "0da4846e0237d8bd"
+   "pending": "881a00cb726d8898"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1487329&part=listNo1487329-eye": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "d685fc77b38b3bd3",
    "last_try": "2026-12-20",
-   "pending": "df99db9ae015b82b"
+   "pending": "881a00cb726d8898"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1487465": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "35c4c35234790a8b",
    "last_try": "2026-12-20",
-   "pending": "75ad8475f0499aca"
+   "pending": "4d7121216b6e44e7"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1487678": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "e1e841aef60a369c",
    "last_try": "2026-12-20",
-   "pending": "492057ef1ed153ed"
+   "pending": "4ff5dcd2dea8d3fd"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1487817": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "850bd73072a30f84",
    "last_try": "2026-12-20",
-   "pending": "9a67c1b9d155c0ec"
+   "pending": "6f63c1e6b4302213"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1487882": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "377a6a50f82491ef",
    "last_try": "2026-12-20",
-   "pending": "9b3cd3c40553b3da"
+   "pending": "a8b85cb234a1558b"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1488167&part=listNo1488167": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "95d02781365ca10c",
    "last_try": "2026-12-20",
-   "pending": "f41a4f94c0948329"
+   "pending": "44d9822ca4fdcaea"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1488173": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "99375909a12d178a",
    "last_try": "2026-12-20",
-   "pending": "e5651f18130d45c0"
+   "pending": "5b1acb0f338b2bd6"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1488455": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "b160a8a92d711526",
    "last_try": "2026-12-20",
-   "pending": "4461d7a191aa7d43"
+   "pending": "502bac61c009d905"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1488495": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "30a394a9d0bb72d5",
    "last_try": "2026-12-20",
-   "pending": "d8d992aef7d006e5"
+   "pending": "0481c4c42e260aea"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1488505": {
    "err": "URLError: <urlopen error timed out>",
@@ -14481,53 +14481,53 @@
    "pending": "f15dcfdbf6cebaad"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1488742&tag=&nPage=1": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "7e55fde896229a77",
    "last_try": "2026-12-20",
-   "pending": "3cd7903ed0b330c9"
+   "pending": "f645745d80c9abd5"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1488880&part=listNo1488880": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "56c0ec325bbbdb1b",
    "last_try": "2026-12-20",
-   "pending": "587c73d2c6d298c8"
+   "pending": "7d8937c9d196dba0"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1489116": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "a488591cc9a49380",
    "last_try": "2026-12-20",
-   "pending": "de6e20eaeea9a7f8"
+   "pending": "779ad3cd3e7b6637"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1489136&part=listNo1489136": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "be269a85fd7b1554",
    "last_try": "2026-12-20",
-   "pending": "a45b1f820d037906"
+   "pending": "ae25550cc714771f"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1489307&part=listNo1489307": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "e5e58eab3a13e380",
    "last_try": "2026-12-20",
-   "pending": "ec1dfaec9374ac6a"
+   "pending": "73e7c7934a05cd17"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1489775": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "8a0f955c6559677e",
    "last_try": "2026-12-20",
-   "pending": "a0aa7c754ba87210"
+   "pending": "5f7560695819058b"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1490266": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "697e232eac15eb42",
    "last_try": "2026-12-20",
-   "pending": "493b05fb8a34bc41"
+   "pending": "b2938eeed3420857"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1490272": {
    "err": "URLError: <urlopen error timed out>",
@@ -14537,151 +14537,151 @@
    "pending": "6b87fff41b514f74"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1490515": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "8ea96f790acb6515",
    "last_try": "2026-12-20",
-   "pending": "e367772a46c0068f"
+   "pending": "5bedffef5defe03c"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1490613": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "2a3307b0562c25e8",
    "last_try": "2026-12-20",
-   "pending": "5ba0ea17090f9390"
+   "pending": "6076df8bb66d5ad7"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1490867": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "e533660c5676584f",
    "last_try": "2026-12-20",
-   "pending": "df04e515ba629e82"
+   "pending": "4db324be8aa10fa9"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1490869": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "a1313f5482d24f19",
    "last_try": "2026-12-20",
-   "pending": "76308296e3e86750"
+   "pending": "3df8f4fe5b32aa72"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1490900&part=listNo1490900": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "58cae8ffb40aa9ad",
    "last_try": "2026-12-20",
-   "pending": "9fda85f1fa4b8173"
+   "pending": "d85146a2abf31663"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1490981": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "70693a9c4b52a1cd",
    "last_try": "2026-12-20",
-   "pending": "8c15789b9e686eeb"
+   "pending": "fc331fa55d5d0295"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1491083": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "449de30976f69684",
    "last_try": "2026-12-20",
-   "pending": "096d032857ecdaf6"
+   "pending": "ebfea528011b4502"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1491109&part=listNo1491109": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "154242eeaf5243a9",
    "last_try": "2026-12-20",
-   "pending": "77b17172cdf3c905"
+   "pending": "752ef5701b4ce091"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1491444": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "200755c32771e52f",
    "last_try": "2026-12-20",
-   "pending": "21d37b51fc93ec82"
+   "pending": "8e24cae0103120c9"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1491453": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "c3f0127de907e668",
    "last_try": "2026-12-20",
-   "pending": "79794eb15373c1fb"
+   "pending": "d416743e7a8c6d10"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1491490": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "fails": 3,
    "hash": "b78dd7e6020b7347",
    "last_try": "2026-12-20",
    "pending": "416d98c3f2d5dcd4"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1491572": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "8d9a079422e7541a",
    "last_try": "2026-12-20",
-   "pending": "4c20c26348513b88"
+   "pending": "75d97cdfd84a997c"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1491593": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "c98105da92bc90e4",
    "last_try": "2026-12-20",
-   "pending": "d9403390acbcdf8b"
+   "pending": "d4c4571a7947f0e1"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1491789&part=listNo1491789": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "a8c17f98c1779527",
    "last_try": "2026-12-20",
-   "pending": "7523d4361500052e"
+   "pending": "229661c69b5fa6ff"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1491789&part=listNo1491789-implant": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "dcb73db7772da105",
    "last_try": "2026-12-20",
-   "pending": "7a42f1a6285d2531"
+   "pending": "229661c69b5fa6ff"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1491789&part=listNo1491789-msk": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "d61f7f97b3ac375f",
    "last_try": "2026-12-20",
-   "pending": "7a42f1a6285d2531"
+   "pending": "229661c69b5fa6ff"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1491827": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "8d8c20def9b92989",
    "last_try": "2026-12-20",
-   "pending": "b32676686d2a18bf"
+   "pending": "6c0e6f32c14f04d0"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1491934&part=listNo1491934": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "5d349610e3d68b7c",
    "last_try": "2026-12-20",
-   "pending": "489a53fbbe38c8f2"
+   "pending": "d4d413206fbcc1b0"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492006": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "b4bed0387165c9b4",
    "last_try": "2026-12-20",
-   "pending": "2834bd9e301ebb42"
+   "pending": "83e37f1326e8dd0f"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492094": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "ba93882910abcb79",
    "last_try": "2026-12-20",
-   "pending": "26c48ec3cf847b5f"
+   "pending": "619d7747b324b8f3"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=237175": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "627d98ff44bce689",
    "last_try": "2026-12-20",
-   "pending": "dd6d5aeb5e38b8cb"
+   "pending": "a403df0cdd94464f"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=257923": {
    "err": "URLError: <urlopen error timed out>",
@@ -14691,81 +14691,81 @@
    "pending": "91fe0cfdd06fb5a5"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=282648": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "dc101952f734b1c8",
    "last_try": "2026-12-20",
-   "pending": "d85925919688f929"
+   "pending": "7441e306cf2a91ae"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=334286": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "5de66459ae31189c",
    "last_try": "2026-12-20",
-   "pending": "768e2c3956efbbea"
+   "pending": "9104faac4ba98450"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=338297": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "6a20bee1b93ee428",
    "last_try": "2026-12-20",
-   "pending": "ccf55b8a6896bca7"
+   "pending": "f82a727bfef33517"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=343378": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "f6af4787381d431f",
    "last_try": "2026-12-20",
-   "pending": "5e3f82592ac79efb"
+   "pending": "d7d6bb55f6bc0a23"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=345260": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "b7c86b925f3541e7",
    "last_try": "2026-12-20",
-   "pending": "076d8d8b0b7674cd"
+   "pending": "b722dee5a69e0823"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=350164": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "7603af340afe6b19",
    "last_try": "2026-12-20",
-   "pending": "b1ae4e8ae54c4c2a"
+   "pending": "f919ec6682d7b310"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=366283": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "4219b407f697421d",
    "last_try": "2026-12-20",
-   "pending": "c02e399ad8077173"
+   "pending": "9443bc08f52184fd"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=371780": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "86aaa97cebc51ffc",
    "last_try": "2026-12-20",
-   "pending": "8076774aa188441c"
+   "pending": "591f1b0d1c272e2d"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=372015": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "a95b83109019c0b8",
    "last_try": "2026-12-20",
-   "pending": "97296283e13165f0"
+   "pending": "946aa254db7ffd22"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=372723": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "5a3c3165528a8970",
    "last_try": "2026-12-20",
-   "pending": "cb1d7332768c979f"
+   "pending": "e51524f6bf9639fe"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=372730": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "aaea14e05cd66823",
    "last_try": "2026-12-20",
-   "pending": "0381df3850cda273"
+   "pending": "b71fec908b83a7ef"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=374772": {
    "err": "URLError: <urlopen error timed out>",
@@ -14782,15 +14782,15 @@
    "pending": "69d9155916edd824"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=378386": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "98fed4d025c1e23b",
    "last_try": "2026-12-20",
-   "pending": "9134ba3840c3c941"
+   "pending": "f7ddab2384e9f2a7"
   },
   "https://www.mohw.go.kr/menu.es?mid=a10706050100": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "5531231bd2350a5b",
    "last_try": "2026-12-20",
    "pending": null,
@@ -14801,7 +14801,7 @@
    "fails": 0,
    "hash": "1310cc9482acf903",
    "last_try": "2026-12-20",
-   "pending": "03c517d95de47711",
+   "pending": null,
    "since": "2026-11-27"
   },
   "https://www.ncc.re.kr/downloadByFileUrl.ncc?path=files%2Finfo%2F%ED%95%9C%EA%B5%AD+%EC%B7%8C%EC%9E%A5%EC%95%94+%EC%A7%84%EB%A3%8C+%EA%B0%80%EC%9D%B4%EB%93%9C%EB%9D%BC%EC%9D%B8.pdf": {
@@ -15456,7 +15456,7 @@
    "fails": 0,
    "hash": "4ecbf7f288f235fb",
    "last_try": "2026-12-20",
-   "pending": "d377847a44d19be9",
+   "pending": null,
    "since": "2026-11-25"
   },
   "https://www.nice.org.uk/guidance/ng107": {
@@ -15577,7 +15577,7 @@
    "fails": 0,
    "hash": "ed93b97d40a70d0e",
    "last_try": "2026-12-20",
-   "pending": "eababe8d1b6ee006",
+   "pending": null,
    "since": "2026-11-27"
   },
   "https://www.nice.org.uk/guidance/ng134": {
@@ -15630,7 +15630,7 @@
    "fails": 0,
    "hash": "6858b2e975b282d8",
    "last_try": "2026-12-20",
-   "pending": null
+   "pending": "b26d23226c774f74"
   },
   "https://www.nice.org.uk/guidance/ng148": {
    "err": null,
@@ -15690,7 +15690,7 @@
    "fails": 0,
    "hash": "df6941a55a7c5998",
    "last_try": "2026-12-20",
-   "pending": null,
+   "pending": "a3dd7adaf5554326",
    "since": "2026-12-06"
   },
   "https://www.nice.org.uk/guidance/ng18": {
@@ -15721,7 +15721,7 @@
    "fails": 0,
    "hash": "14257d7002d4699c",
    "last_try": "2026-12-20",
-   "pending": "4573b82111f6e3d2",
+   "pending": null,
    "since": "2026-12-17"
   },
   "https://www.nice.org.uk/guidance/ng192": {
@@ -15737,7 +15737,7 @@
    "fails": 0,
    "hash": "db8e5859634b5dc5",
    "last_try": "2026-12-20",
-   "pending": null
+   "pending": "7dfa1c294545cfbd"
   },
   "https://www.nice.org.uk/guidance/ng196": {
    "err": null,
@@ -15783,7 +15783,7 @@
    "fails": 0,
    "hash": "b78eff3699e14b6e",
    "last_try": "2026-12-20",
-   "pending": null,
+   "pending": "6686a91da82d7f58",
    "since": "2026-11-15"
   },
   "https://www.nice.org.uk/guidance/ng202": {
@@ -15850,7 +15850,7 @@
    "fails": 0,
    "hash": "140f184273d97f1d",
    "last_try": "2026-12-20",
-   "pending": null,
+   "pending": "a3dfb0b73c899256",
    "since": "2026-11-10"
   },
   "https://www.nice.org.uk/guidance/ng219": {
@@ -16050,7 +16050,7 @@
    "fails": 0,
    "hash": "3a39baba52610456",
    "last_try": "2026-12-20",
-   "pending": null
+   "pending": "718dfa0dc9c20e97"
   },
   "https://www.nice.org.uk/guidance/ng254": {
    "err": null,
@@ -16270,7 +16270,7 @@
    "fails": 0,
    "hash": "44b210dc59ded1f1",
    "last_try": "2026-12-20",
-   "pending": null,
+   "pending": "0bb2af408028b69d",
    "since": "2026-12-06"
   },
   "https://www.nice.org.uk/guidance/ng77": {
@@ -16302,7 +16302,7 @@
    "fails": 0,
    "hash": "99c29fda565a83a5",
    "last_try": "2026-12-20",
-   "pending": null
+   "pending": "dd9a6523460d7d0e"
   },
   "https://www.nice.org.uk/guidance/ng82": {
    "err": null,
@@ -16324,7 +16324,7 @@
    "fails": 0,
    "hash": "36cabcbc8bb61582",
    "last_try": "2026-12-20",
-   "pending": "3a3ad1ca99e25aed"
+   "pending": null
   },
   "https://www.nice.org.uk/guidance/ng85": {
    "err": null,
@@ -16377,7 +16377,7 @@
    "fails": 0,
    "hash": "48b4c0f439a788ff",
    "last_try": "2026-12-20",
-   "pending": "9c2a2afcbe32a2bf",
+   "pending": null,
    "since": "2026-11-25"
   },
   "https://www.nice.org.uk/guidance/ng97": {
@@ -16419,56 +16419,56 @@
    "since": "2026-10-17"
   },
   "https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=2201&bbsId=1028&nttSn=1292244&part=nttSn1292244": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "1dde210d13273d6e",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-12-17"
   },
   "https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=2201&bbsId=1028&nttSn=1339801&part=nttSn1339801": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "5ff18e8ac60c045e",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-12-17"
   },
   "https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=2201&bbsId=1028&nttSn=1347332&part=nttSn1347332": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "c4b5600b4214cd57",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-12-17"
   },
   "https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=2201&bbsId=1028&nttSn=1347979&part=nttSn1347979": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "dd3b4c544c568cd8",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-12-17"
   },
   "https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=2201&bbsId=1028&nttSn=1348212&part=nttSn1348212": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "b1259cff0598ca82",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-12-17"
   },
   "https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=2201&bbsId=1028&nttSn=1351098&part=nttSn1351098": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "3e759d584b2d5d74",
    "last_try": "2026-12-20",
    "pending": null,
    "since": "2026-12-17"
   },
   "https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=2201&bbsId=1028&nttSn=93959&part=nttSn93959": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "a6ac80697274ee00",
    "last_try": "2026-12-20",
    "pending": null,
@@ -16565,7 +16565,7 @@
    "fails": 0,
    "hash": "7f96a49c25f0289a",
    "last_try": "2026-12-20",
-   "pending": null,
+   "pending": "c64cadf4b436373c",
    "since": "2026-12-20"
   },
   "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/asymptomatic-bacteriuria-in-adults-screening": {
@@ -16621,7 +16621,7 @@
    "fails": 0,
    "hash": "a387b58e7a251397",
    "last_try": "2026-12-20",
-   "pending": null,
+   "pending": "dfa752c1b98d5a1f",
    "since": "2026-12-20"
   },
   "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/breastfeeding-primary-care-interventions": {
@@ -16629,7 +16629,7 @@
    "fails": 0,
    "hash": "9df5347186f428af",
    "last_try": "2026-12-20",
-   "pending": null,
+   "pending": "79672b49eeed1c7a",
    "since": "2026-12-20"
   },
   "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/cardiovascular-disease-risk-screening-with-electrocardiography": {
@@ -16701,7 +16701,7 @@
    "fails": 0,
    "hash": "e5e8426633c904f1",
    "last_try": "2026-12-20",
-   "pending": null,
+   "pending": "a5a7eac82d3beb0b",
    "since": "2026-12-20"
   },
   "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/drug-use-illicit-screening": {
@@ -16837,7 +16837,7 @@
    "fails": 0,
    "hash": "8ec57aa4815a491e",
    "last_try": "2026-12-20",
-   "pending": null,
+   "pending": "c01d71845ebb6410",
    "since": "2026-12-20"
   },
   "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/latent-tuberculosis-infection-screening": {
@@ -16869,7 +16869,7 @@
    "fails": 0,
    "hash": "eae2e3a968867c82",
    "last_try": "2026-12-20",
-   "pending": null,
+   "pending": "a548de4623ca3fb2",
    "since": "2026-12-20"
   },
   "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/menopausal-hormone-therapy-preventive-medication": {
@@ -16893,7 +16893,7 @@
    "fails": 0,
    "hash": "1c86b81c8486bdfc",
    "last_try": "2026-12-20",
-   "pending": null,
+   "pending": "06ac7416e02d74f1",
    "since": "2026-12-20"
   },
   "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/obstructive-sleep-apnea-in-adults-screening": {
@@ -16925,7 +16925,7 @@
    "fails": 0,
    "hash": "1d295759621677bf",
    "last_try": "2026-12-20",
-   "pending": null,
+   "pending": "0879ff61490b038a",
    "since": "2026-12-20"
   },
   "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/oral-health-children-adolescents-screening-preventive-interventions": {
@@ -16941,7 +16941,7 @@
    "fails": 0,
    "hash": "33528d76e51918ed",
    "last_try": "2026-12-20",
-   "pending": null,
+   "pending": "8892318f626022d3",
    "since": "2026-12-20"
   },
   "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/ovarian-cancer-screening": {
@@ -17077,7 +17077,7 @@
    "fails": 0,
    "hash": "15a2f3d5ba94ca21",
    "last_try": "2026-12-20",
-   "pending": null,
+   "pending": "249d0dd92aeff306",
    "since": "2026-12-20"
   },
   "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/statin-use-in-adults-preventive-medication": {
@@ -17093,7 +17093,7 @@
    "fails": 0,
    "hash": "b4bcad0ba5614664",
    "last_try": "2026-12-20",
-   "pending": null,
+   "pending": "7d386f99a95bc63e",
    "since": "2026-12-20"
   },
   "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/syphilis-infection-nonpregnant-adults-adolescents-screening": {
@@ -17277,7 +17277,7 @@
    "fails": 0,
    "hash": "65ee5db73e3cc292",
    "last_try": "2026-12-20",
-   "pending": null,
+   "pending": "75edecd41dbd018c",
    "since": "2026-12-20"
   },
   "https://www.who.int/news-room/fact-sheets/detail/cancer": {
