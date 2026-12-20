@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20T23:13+09:00",
+"updated": "2026-12-21T00:06+09:00",
 "items": [
 {
 "kind": "주목",
@@ -9323,6 +9323,59 @@
 "탄핵"
 ],
 "g": "https://www.fnnews.com/news/202612202211544021"
+},
+{
+"kind": "속보",
+"link": "https://www.fnnews.com/news/202612202215373695",
+"t": "2026-12-21T00:06+09:00",
+"tok": [
+"23일",
+"대법원장",
+"반대",
+"신촌에서",
+"전국대학",
+"초유의",
+"총궐기",
+"총학생회",
+"탄핵",
+"탄핵소추"
+],
+"g": "https://www.fnnews.com/news/202612202211544021"
+},
+{
+"kind": "단독",
+"link": "https://www.fnnews.com/news/202612202235251320",
+"t": "2026-12-21T00:06+09:00",
+"tok": [
+"논의",
+"대법원장",
+"독립",
+"사법부",
+"삼권분립",
+"숙명여대도",
+"조희대",
+"초유의",
+"추진",
+"탄핵",
+"학생총회"
+]
+},
+{
+"kind": "단독",
+"link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1jRTVmZmktOTRlT0FORGlhNDFyVVY3enN1b2VBelZxUHhNaTlXeGtwVWI1ak9vYXBCVzR0NFpvYlZnTk9Pa0JqTHlTYlI3Vktqdk51M2hZN1FvWVI3N0E?oc=5",
+"t": "2026-12-21T00:06+09:00",
+"tok": [
+"AI",
+"뇌졸중",
+"도입",
+"울진군의료원",
+"의료영상",
+"조기",
+"지원",
+"진단",
+"판독",
+"폐암"
+]
 }
 ]
 }
