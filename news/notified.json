@@ -1,36 +1,6 @@
 {
-"updated": "2026-12-20T19:06+09:00",
+"updated": "2026-12-20T20:06+09:00",
 "items": [
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1lUkt6RE9Pb2JzUXkxWHQ4RUF2SC1pYzZPaUFLbkpKcWVfSkp5YV9SNVR3V3V1MXZ4SktOWnM0Y05jNnBUVFg3NXVEa2wyT3duTzY3dC1R?oc=5",
-"t": "2026-12-12T20:06+09:00",
-"tok": [
-"300만원",
-"국민연금",
-"내나",
-"내달",
-"보험료",
-"얼마",
-"오른다",
-"직장인"
-]
-},
-{
-"kind": "크게",
-"link": "https://www.donga.com/news/Society/article/all/20261212/135188387/1",
-"t": "2026-12-12T20:06+09:00",
-"tok": [
-"57만명",
-"개인정보",
-"고객",
-"공동현관",
-"비밀번호까지",
-"유출",
-"털려",
-"풀무원"
-]
-},
 {
 "kind": "주목",
 "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE41a2xpMzdWUWxmalJfc216eEJjcmc2dUVxbmlGMVBkLXhrQlFKTXhDbGp5SEVBWlJkdDRDeGtHV0U4SnUtQWc0Sm9Sc1VrQXNLU1BIaEM5SDhkWWliNndOVkJXTTJ0XzZWc3FaamxkOE13N0U?oc=5",
@@ -9137,6 +9107,147 @@
 "이상",
 "종부세법"
 ]
+},
+{
+"kind": "속보",
+"link": "https://www.fnnews.com/news/202612201857530646",
+"t": "2026-12-20T20:06+09:00",
+"tok": [
+"내년",
+"당정",
+"성장",
+"수출",
+"지속할",
+"투자"
+],
+"g": "https://www.fnnews.com/news/202612201857530646"
+},
+{
+"kind": "속보",
+"link": "https://www.newsis.com/view/NISX20261220_0003916570",
+"t": "2026-12-20T20:06+09:00",
+"tok": [
+"강구",
+"공공",
+"당정",
+"민간임대",
+"시장",
+"안정",
+"전월세",
+"정책",
+"활성화"
+],
+"g": "https://www.fnnews.com/news/202612201857530646"
+},
+{
+"kind": "속보",
+"link": "https://www.mt.co.kr/politics/2026/12/20/2026122019054632433",
+"t": "2026-12-20T20:06+09:00",
+"tok": [
+"고령층",
+"고용",
+"당정",
+"마련키로",
+"방향",
+"상생",
+"정년연장",
+"지원",
+"청년"
+],
+"g": "https://www.fnnews.com/news/202612201857530646"
+},
+{
+"kind": "속보",
+"link": "https://www.yna.co.kr/view/AKR20261220049200001",
+"t": "2026-12-20T20:06+09:00",
+"tok": [
+"고용추진단서",
+"당정",
+"마련",
+"상생",
+"상생지원책",
+"정년연장",
+"정부"
+],
+"g": "https://www.fnnews.com/news/202612201857530646"
+},
+{
+"kind": "속보",
+"link": "https://www.fnnews.com/news/202612201854096064",
+"t": "2026-12-20T20:06+09:00",
+"tok": [
+"구성해",
+"논의",
+"마련",
+"상생고용추진단",
+"상생지원대책",
+"정년연장",
+"정부"
+],
+"g": "https://www.fnnews.com/news/202612201857530646"
+},
+{
+"kind": "속보",
+"link": "https://www.mt.co.kr/politics/2026/12/20/2026122019073652263",
+"t": "2026-12-20T20:06+09:00",
+"tok": [
+"단장",
+"부총리가",
+"상생고용추진단",
+"이형일",
+"정년연장",
+"정부",
+"출범키로"
+],
+"g": "https://www.fnnews.com/news/202612201857530646"
+},
+{
+"kind": "속보",
+"link": "https://www.newsis.com/view/NISX20261220_0003916573",
+"t": "2026-12-20T20:06+09:00",
+"tok": [
+"가칭",
+"고용추진단",
+"당정",
+"대책",
+"마련",
+"상생",
+"상생지원",
+"정년연장",
+"정부"
+],
+"g": "https://www.fnnews.com/news/202612201857530646"
+},
+{
+"kind": "속보",
+"link": "https://view.asiae.co.kr/article/2026122019164038464",
+"t": "2026-12-20T20:06+09:00",
+"tok": [
+"고용추진단",
+"당정",
+"마련",
+"상생",
+"상생지원책",
+"정년연장"
+],
+"g": "https://www.fnnews.com/news/202612201857530646"
+},
+{
+"kind": "속보",
+"link": "https://www.fnnews.com/news/202612201918327660",
+"t": "2026-12-20T20:06+09:00",
+"tok": [
+"강구",
+"공공",
+"당정",
+"대책",
+"민간임대",
+"시장",
+"안정",
+"전월세",
+"활성화"
+],
+"g": "https://www.fnnews.com/news/202612201857530646"
 }
 ]
 }
