@@ -1,40 +1,6 @@
 {
-"updated": "2026-12-20T15:07+09:00",
+"updated": "2026-12-20T16:06+09:00",
 "items": [
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SUS1NTUlHaWxxOFdpd1NDSldycHYwSFNNYVdQWGVtSmxodmV5OHhWcG1EMHZJM3FvaUNoUUhkOW5OeXYxTkhrNU54V3ZORGNwWk9BT1hxR3dmWXliQTNLX3lHM2VpZw?oc=5",
-"t": "2026-12-12T16:06+09:00",
-"tok": [
-"10조",
-"35만",
-"79만원",
-"가족이",
-"간병",
-"간병비",
-"건보가",
-"급여",
-"나눈다",
-"떠안던",
-"요양병원"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1sOUw5WVNLNkhTT1RKajJhcUNoT1RGU21IZWFtUnE3UDdNQWtxREVOWjk5STBiZGc4aWo1akdZWW0zNEh6dVpPUEFTQ3NRWkNoREx1TFcyNkFFaHpLYV9YSjZ2MnUzeGc?oc=5",
-"t": "2026-12-12T16:06+09:00",
-"tok": [
-"간병비",
-"간병인",
-"개선",
-"건보",
-"병행해야",
-"요양병원",
-"적용",
-"처우",
-"환영"
-]
-},
 {
 "kind": "주목",
 "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8zdlZFNjkwQkxabGc5bU1pZWQ2Z0U0Y1ZzVGVScWFJb3I4bmtkSDUzSTdtMU1FZTBiVEI5cEJTandVY1JTTVl3SFRsNjRPTlNIZ0FZS2RiNWJ6MlFsR2Nhelo5TVF5QQ?oc=5",
@@ -9052,6 +9018,20 @@
 "조희대",
 "탄핵",
 "한동수"
+]
+},
+{
+"kind": "크게",
+"link": "http://www.fins.co.kr/news/articleView.html?idxno=111040",
+"t": "2026-12-20T16:06+09:00",
+"tok": [
+"간편해진다",
+"동물병원",
+"영수증",
+"청구",
+"추진",
+"펫보험",
+"표준화"
 ]
 }
 ]
