@@ -1,41 +1,6 @@
 {
-"updated": "2026-12-20T17:06+09:00",
+"updated": "2026-12-20T18:06+09:00",
 "items": [
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8zdlZFNjkwQkxabGc5bU1pZWQ2Z0U0Y1ZzVGVScWFJb3I4bmtkSDUzSTdtMU1FZTBiVEI5cEJTandVY1JTTVl3SFRsNjRPTlNIZ0FZS2RiNWJ6MlFsR2Nhelo5TVF5QQ?oc=5",
-"t": "2026-12-12T18:06+09:00",
-"tok": [
-"8억",
-"감춰진",
-"그것이",
-"넘어져",
-"뒤에",
-"보험금",
-"숯불에",
-"실명",
-"싶다",
-"알고",
-"죽음"
-]
-},
-{
-"kind": "크게",
-"link": "https://news.jtbc.co.kr/article/NB12332682",
-"t": "2026-12-12T18:06+09:00",
-"tok": [
-"2년",
-"계엄",
-"규탄했던",
-"대법원장",
-"대학생들",
-"반대",
-"삼권분립",
-"이번엔",
-"지켜야",
-"탄핵"
-]
-},
 {
 "kind": "주목",
 "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1lUkt6RE9Pb2JzUXkxWHQ4RUF2SC1pYzZPaUFLbkpKcWVfSkp5YV9SNVR3V3V1MXZ4SktOWnM0Y05jNnBUVFg3NXVEa2wyT3duTzY3dC1R?oc=5",
@@ -9081,6 +9046,48 @@
 "전전긍긍",
 "정치권",
 "탄핵"
+]
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1MNVZpWWUyYWhhWl9wdVhQenRaVWdKWHRJZTZ2a04tUm92QWFtR1Z6NnFNOHJON1A0ZV9mZFNVRXg0R2pfcUxXZ19CNi1mN0tvX0VyWGxkc3ZKaDlpdngzN3VhZ2JTNjDSAVhBVV95cUxNU2VYY1JmbGRNanZmaVlfcnlYUExVU3NuWDgzclNrYkdqNWJNN0ktQ0tVRXNLc3llUkU1a1M4VGhiejlodHo2dkpQLWd0V2Q4TDNQQVZVbVFH?oc=5",
+"t": "2026-12-20T18:06+09:00",
+"tok": [
+"내년",
+"실손보험료",
+"오를",
+"인상",
+"자동차보험"
+],
+"g": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1MNVZpWWUyYWhhWl9wdVhQenRaVWdKWHRJZTZ2a04tUm92QWFtR1Z6NnFNOHJON1A0ZV9mZFNVRXg0R2pfcUxXZ19CNi1mN0tvX0VyWGxkc3ZKaDlpdngzN3VhZ2JTNjDSAVhBVV95cUxNU2VYY1JmbGRNanZmaVlfcnlYUExVU3NuWDgzclNrYkdqNWJNN0ktQ0tVRXNLc3llUkU1a1M4VGhiejlodHo2dkpQLWd0V2Q4TDNQQVZVbVFH?oc=5"
+},
+{
+"kind": "단독",
+"link": "https://www.hankyung.com/article/202612201143i",
+"t": "2026-12-20T18:06+09:00",
+"tok": [
+"LG전자",
+"가전",
+"넘어",
+"만든다",
+"메타",
+"반도체로",
+"인스타"
+]
+},
+{
+"kind": "크게",
+"link": "https://www.mt.co.kr/stock/2026/12/20/2026121921380188764",
+"t": "2026-12-20T18:06+09:00",
+"tok": [
+"MTS서",
+"가이드라인",
+"금감원",
+"된다",
+"마련",
+"유도",
+"증권사",
+"추종매매"
 ]
 }
 ]
