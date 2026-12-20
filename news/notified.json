@@ -1,51 +1,6 @@
 {
-"updated": "2026-12-20T11:07+09:00",
+"updated": "2026-12-20T12:07+09:00",
 "items": [
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5od2pRTXJRenR6bzFWdDM3c1BWRFFvUVNMaW45T2FUQ19KV3ViVENJLUJDaHBVWGRtUkprM3lzZkdYT1RsVHZyMUw2S3otc2pQVE50bTZUdHRnYXFDUkdiT2NB?oc=5",
-"t": "2026-12-12T12:06+09:00",
-"tok": [
-"10",
-"국민연금",
-"보험료율",
-"새해",
-"인상",
-"자영업자",
-"지원책",
-"청년",
-"확대"
-]
-},
-{
-"kind": "주목",
-"link": "https://www.chosun.com/economy/economy_general/2026/12/12/5Z7XBWW4T5GVDI2VDQDPST2C4Y/",
-"t": "2026-12-12T12:06+09:00",
-"tok": [
-"53조원",
-"ETF에",
-"반도체",
-"야간거래",
-"증시",
-"집중"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54RmdPQTc5dXJwTWxuekJ1UGI5eEZSNlhCSWd3bENlTGpFNHUwcU9ITGpSQ0xuVkVkYVloc2RlbzFmUklnX3V4RWdXNDZZSEtkQ3JRSDN6bTF1Sl9ReXlVdzNoTXd5MVBTMFRITnBlONIBc0FVX3lxTE9DUV8xbmVtb1ZIS0FtbVd2bjRuZGF2MF96RGxZVnk3SVZWeWNJMi02RXdMb3JlVE85VjhLX0tpV0F1X2tLZ25WeFRuNkZlUl9mRG9WMUF3ZldXLWhTV0wzNk9kcW5rNVlsOU5OSGNCNlZkNkU?oc=5",
-"t": "2026-12-12T12:06+09:00",
-"tok": [
-"30주째",
-"60원",
-"가격",
-"석유",
-"오늘부터",
-"인하",
-"최고가",
-"하락",
-"휘발유"
-]
-},
 {
 "kind": "주목",
 "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SUS1NTUlHaWxxOFdpd1NDSldycHYwSFNNYVdQWGVtSmxodmV5OHhWcG1EMHZJM3FvaUNoUUhkOW5OeXYxTkhrNU54V3ZORGNwWk9BT1hxR3dmWXliQTNLX3lHM2VpZw?oc=5",
@@ -8933,6 +8888,87 @@
 "수익률",
 "퇴직연금",
 "평가서"
+]
+},
+{
+"kind": "속보",
+"link": "https://www.mt.co.kr/politics/2026/12/20/2026122011122154481",
+"t": "2026-12-20T12:07+09:00",
+"tok": [
+"김민석",
+"내란에",
+"당당했나",
+"대법원장",
+"독재",
+"민주주의",
+"사법부",
+"성장통",
+"탄핵은"
+],
+"g": "https://www.mt.co.kr/politics/2026/12/20/2026122011122154481"
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPVmZSYlNTejMxUDIxQUlSRDZUYTJmQ2xydUhEM2ZSd2dHVG5OOXFrcEV1QmM1UFpNbmFKTUxETEtwMnRGYURWbkNHZ1pzRTdMbS1oSWp5UzF6YW95VHhZaUF5akh0UHpzYmt2cDdaRmpRZTVLUUdzX0FMNGk1dml5SjhpdW00QzdoYlhwSU02U3BObUM4aTZmbUQ1T1RFcVlwT0NmWmZST2t6THN5QmsyZ1FPTE90VEJhSnFyZ0tXR3A4SzB4bDVtcjZ6THc2bWQtay1QVEFab2JLbXhIWFp2clZMbFRoc0tDOVlzNVJMcHNuSnJzR3RtR1RheXFBaUk4Z3BLV1dqSTFDSk0wRm10cTdjS2RJTGZyT2VuX2tFZm9fQXNnUFRpRWxmQmdvUQ?oc=5",
+"t": "2026-12-20T12:07+09:00",
+"tok": [
+"실손보험료",
+"압박",
+"오른다고",
+"인상",
+"자동차보험도"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA0WF8wZ3VFM2N2RVBXRnZaNlhvTXVOQ2R0YmNVQVJYeFdCSE5GQnlnZFRCcWVlSkFib204NkVOWGVERUFsVUhaTDJVZFhmdjVBalM3djdkVW52bWtmOW5na3FScDg?oc=5",
+"t": "2026-12-20T12:07+09:00",
+"tok": [
+"2주",
+"38",
+"건수",
+"고물가",
+"만에",
+"여파에",
+"이마트24",
+"이용",
+"증가",
+"초저가",
+"택배"
+]
+},
+{
+"kind": "크게",
+"link": "https://news.jtbc.co.kr/article/NB12333879",
+"t": "2026-12-20T12:07+09:00",
+"tok": [
+"1명",
+"대피",
+"부상",
+"서대문구",
+"서울",
+"아파트서",
+"주민"
+]
+},
+{
+"kind": "크게",
+"link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTDh0Mk1KSmM2T0dpbHFlOWZNRExCWDd1aUgwanNEbmM2MW11YVdXR0R4SDFZNWd3ZnQxZnhTcWtRel9jMkxFNFNpMXU3cHpaSlAwR1FPTHdOZFNDLTBpRks3YXdXZk5aRGtUMURDcFJVLTBpeTBzZmhhOWdJUUpQeXNB0gGWAUFVX3lxTE5Ic1BweDNzSWhXZW1rWE9PVWxucVhQTlBnZmFKWkw1WWYtdzVFY0VtMS1aUmVEaDVCbmh0TjQ4akpyNGo2SnRRMWpTbWZVaFF6MmVVVkZwNG5rT1c0OUlNQzlMQkpuMkFJd0VxcmFrRTFTMmNfUUVxbVEzWThhU3RWZ1o1VGpuSUxRUUdSWFlNenlZcDRtZw?oc=5",
+"t": "2026-12-20T12:07+09:00",
+"tok": [
+"1조달러",
+"32",
+"41",
+"D램",
+"가격",
+"규모",
+"내년",
+"돌파",
+"상승률",
+"상향",
+"시장",
+"옴디아",
+"전망"
 ]
 }
 ]
