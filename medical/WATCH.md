@@ -1,116 +1,23 @@
 # 자동 감시 결과 (자동 생성 — 직접 수정 금지)
 
-- 실행일: 2026-12-20  /  감시 url 2334개  /  자료 2334건  /  이번에 확인 2100개(연속 실패로 쉼 234개, 시간 초과로 넘김 0개)
+- 실행일: 2026-12-20  /  감시 url 2334개  /  자료 2334건  /  이번에 확인 2080개(연속 실패로 쉼 254개, 시간 초과로 넘김 0개)
 - 이 파일은 **감지만** 한다. 원문 내용 확인·자료 갱신은 Claude Code가 한다.
 
-## 원문 변경 확정 (104건)
+## 원문 변경 확정 (11건)
 
-- MED-0252 — https://www.gastrokorea.org/bbs2/index.php?code=guide2&number=2205&mode=view
-- MED-0253 — https://www.gastrokorea.org/bbs2/index.php?code=guide2&number=2012&mode=view
-- MED-0258 — https://www.gastrokorea.org/bbs2/index.php?code=guide2&number=2005&mode=view
-- MED-0476 — https://www.gastrokorea.org/bbs2/index.php?code=guide2&number=2395&mode=view
-- MED-0482 — https://www.gastrokorea.org/bbs2/index.php?code=guide2&number=2019&mode=view
-- MED-0578 — https://www.who.int/news-room/fact-sheets/detail/burns
-- MED-0590 — https://www.who.int/news-room/fact-sheets/detail/endometriosis
-- MED-0613 — https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight
-- MED-0620 — https://www.who.int/news-room/fact-sheets/detail/physical-activity
-- MED-0756 — https://www.nice.org.uk/guidance/ng69
-- MED-0805 — https://medlineplus.gov/acutelymphocyticleukemia.html
-- MED-0809 — https://medlineplus.gov/alzheimerscaregivers.html
-- MED-0810 — https://medlineplus.gov/alzheimersdisease.html
-- MED-0813 — https://medlineplus.gov/ankylosingspondylitis.html
-- MED-0814 — https://medlineplus.gov/antidepressants.html
-- MED-0823 — https://medlineplus.gov/atherosclerosis.html
-- MED-0824 — https://medlineplus.gov/atrialfibrillation.html
-- MED-0826 — https://medlineplus.gov/bipolardisorder.html
-- MED-0827 — https://medlineplus.gov/birdflu.html
-- MED-0828 — https://medlineplus.gov/bloodclots.html
-- MED-0831 — https://medlineplus.gov/bloodthinners.html
-- MED-0835 — https://medlineplus.gov/cdiffinfections.html
-- MED-0837 — https://medlineplus.gov/cancer.html
-- MED-0839 — https://medlineplus.gov/cancerimmunotherapy.html
-- MED-0840 — https://medlineplus.gov/cancerlivingwithcancer.html
-- MED-0841 — https://medlineplus.gov/carpaltunnelsyndrome.html
-- MED-0852 — https://medlineplus.gov/chroniclymphocyticleukemia.html
-- MED-0854 — https://medlineplus.gov/chronicpain.html
-- MED-0856 — https://medlineplus.gov/colorectalcancer.html
-- MED-0857 — https://medlineplus.gov/concussion.html
-- MED-0859 — https://medlineplus.gov/copd.html
-- MED-0861 — https://medlineplus.gov/coronaryarterydisease.html
-- MED-0867 — https://medlineplus.gov/dementia.html
-- MED-0868 — https://medlineplus.gov/depression.html
-- MED-0869 — https://medlineplus.gov/developmentaldisabilities.html
-- MED-0871 — https://medlineplus.gov/diabetesandpregnancy.html
-- MED-0872 — https://medlineplus.gov/diabetescomplications.html
-- MED-0873 — https://medlineplus.gov/diabetesmedicines.html
-- MED-0874 — https://medlineplus.gov/diabetestype1.html
-- MED-0875 — https://medlineplus.gov/diabetestype2.html
-- MED-0880 — https://medlineplus.gov/diagnosticimaging.html
-- MED-0883 — https://medlineplus.gov/diverticulosisanddiverticulitis.html
-- MED-0886 — https://medlineplus.gov/emphysema.html
-- MED-0887 — https://medlineplus.gov/encephalitis.html
-- MED-0892 — https://medlineplus.gov/flu.html
-- MED-0896 — https://medlineplus.gov/gerd.html
-- MED-0897 — https://medlineplus.gov/gout.html
-- MED-0903 — https://medlineplus.gov/heartdiseaseinwomen.html
-- MED-0904 — https://medlineplus.gov/heartdiseases.html
-- MED-0905 — https://medlineplus.gov/heartfailure.html
-- MED-0910 — https://medlineplus.gov/hemorrhagicstroke.html
-- MED-0911 — https://medlineplus.gov/hemorrhoids.html
-- MED-0914 — https://medlineplus.gov/hepatitisb.html
-- MED-0915 — https://medlineplus.gov/hepatitisc.html
-- MED-0916 — https://medlineplus.gov/highbloodpressure.html
-- MED-0917 — https://medlineplus.gov/highcholesterolinchildrenandteens.html
-- MED-0918 — https://medlineplus.gov/hodgkinlymphoma.html
-- MED-0921 — https://medlineplus.gov/howtolowercholesterol.html
-- MED-0923 — https://medlineplus.gov/howtopreventdiabetes.html
-- MED-0924 — https://medlineplus.gov/howtopreventheartdisease.html
-- MED-0925 — https://medlineplus.gov/howtopreventhighbloodpressure.html
-- MED-0928 — https://medlineplus.gov/hypoglycemia.html
-- MED-0929 — https://medlineplus.gov/hypothyroidism.html
-- MED-0930 — https://medlineplus.gov/insomnia.html
-- MED-0931 — https://medlineplus.gov/ischemicstroke.html
-- MED-0932 — https://medlineplus.gov/isletcelltransplantation.html
-- MED-0934 — https://medlineplus.gov/juvenilearthritis.html
-- MED-0936 — https://medlineplus.gov/kawasakidisease.html
-- MED-0937 — https://medlineplus.gov/kneereplacement.html
-- MED-0938 — https://medlineplus.gov/ldlthebadcholesterol.html
-- MED-0943 — https://medlineplus.gov/lewybodydementia.html
-- MED-0944 — https://medlineplus.gov/lungcancer.html
-- MED-0946 — https://medlineplus.gov/menstruation.html
-- MED-0948 — https://medlineplus.gov/mentalhealth.html
-- MED-0952 — https://medlineplus.gov/mriscans.html
-- MED-0959 — https://medlineplus.gov/neuroblastoma.html
-- MED-0966 — https://medlineplus.gov/osteoporosis.html
-- MED-0973 — https://medlineplus.gov/personalitydisorders.html
-- MED-0977 — https://medlineplus.gov/polycysticovarysyndrome.html
-- MED-0983 — https://medlineplus.gov/progressivesupranuclearpalsy.html
-- MED-0988 — https://medlineplus.gov/pulmonaryrehabilitation.html
-- MED-0996 — https://medlineplus.gov/rheumatoidarthritis.html
-- MED-0998 — https://medlineplus.gov/sarcoidosis.html
-- MED-1000 — https://medlineplus.gov/shingles.html
-- MED-1005 — https://medlineplus.gov/spinalmuscularatrophy.html
-- MED-1007 — https://medlineplus.gov/stress.html
-- MED-1008 — https://medlineplus.gov/stroke.html
-- MED-1009 — https://medlineplus.gov/strokerehabilitation.html
-- MED-1013 — https://medlineplus.gov/teendepression.html
-- MED-1014 — https://medlineplus.gov/testicularcancer.html
-- MED-1016 — https://medlineplus.gov/traumaticbraininjury.html
-- MED-1021 — https://medlineplus.gov/urinaryincontinence.html
-- MED-1023 — https://medlineplus.gov/vasculardiseases.html
-- MED-1026 — https://medlineplus.gov/whoopingcough.html
-- MED-1280 — https://pmc.ncbi.nlm.nih.gov/articles/PMC9879460/
-- MED-1350 — https://pmc.ncbi.nlm.nih.gov/articles/PMC8811204/
-- MED-1351 — https://pmc.ncbi.nlm.nih.gov/articles/PMC11513862/
-- MED-1352 — https://pmc.ncbi.nlm.nih.gov/articles/PMC8650817/
-- MED-1353 — https://pmc.ncbi.nlm.nih.gov/articles/PMC10982054/
-- MED-1354 — https://pmc.ncbi.nlm.nih.gov/articles/PMC7354982/
-- MED-1355 — https://pmc.ncbi.nlm.nih.gov/articles/PMC7541973/
-- MED-1356 — https://pmc.ncbi.nlm.nih.gov/articles/PMC7840311/
-- MED-1357 — https://pmc.ncbi.nlm.nih.gov/articles/PMC7542002/
-- MED-2327 — https://fine.fss.or.kr/fine/main/contents.do?menuNo=900209&part=inherit-guide
+- MED-0697 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/breast-cancer-screening
+- MED-0698 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/breastfeeding-primary-care-interventions
+- MED-0702 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/colorectal-cancer-screening
+- MED-0717 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/iron-deficiency-anemia-in-pregnant-women-screening-and-supplementation
+- MED-0721 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/lung-cancer-screening
+- MED-0723 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/obesity-in-children-and-adolescents-screening
+- MED-0725 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/oral-health-adults-screening-preventive-interventions
+- MED-0737 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/speech-and-language-delay-and-disorders-in-children-age-5-and-younger-screening
+- MED-1293 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/osteoporosis-screening
+- MED-1296 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/aspirin-to-prevent-cardiovascular-disease-preventive-medication
+- MED-1323 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/syphilis-infection-in-pregnancy-screening
 
-## 접속 3회 이상 연속 실패 (254건)
+## 접속 3회 이상 연속 실패 (263건)
 
 - MED-0010 — 28회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/renewal_popup/poster/20260608_poster_longdesc_1.html
 - MED-0014 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/bbsDummy.do?brdBltNo=45666&brdScnBltNo=4&pgmid=HIRAA030023080000
@@ -118,12 +25,14 @@
 - MED-0017 — 28회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/lm/lmxsrv/law/lawFullContent.do?SEQ=477&SEQ_HISTORY=
 - MED-0029 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/bbsDummy.do?brdBltNo=45661&brdScnBltNo=4&pgmid=HIRAA030023010000
 - MED-0030 — 28회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/nhis/minwon/wbhapa01000m01.do?mode=view&articleNo=10946900
+- MED-0080 — 3회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-20, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C219/cancer/view.do?cancer_seq=3749&menu_seq=3753
 - MED-0081 — 4회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-17, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C219/cancer/view.do?cancer_seq=3749&menu_seq=3754
 - MED-0082 — 3회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-19, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C219/cancer/view.do?cancer_seq=3749&menu_seq=3760
 - MED-0083 — 3회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-19, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C219/cancer/view.do?cancer_seq=3749&menu_seq=3761
 - MED-0084 — 3회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-19, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C219/cancer/view.do?cancer_seq=3749&menu_seq=3762
 - MED-0085 — 3회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-19, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C219/cancer/view.do?cancer_seq=3749&menu_seq=3765
 - MED-0087 — 4회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-15, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C219/cancer/view.do?cancer_seq=3749&menu_seq=3767
+- MED-0090 — 3회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-20, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C220/cancer/view.do?cancer_seq=3773&menu_seq=3789
 - MED-0092 — 4회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-18, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C220/cancer/view.do?cancer_seq=3773&menu_seq=3791
 - MED-0093 — 3회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-19, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C213/cancer/view.do?cancer_seq=4661&menu_seq=4672
 - MED-0094 — 9회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-15, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C214/cancer/view.do?cancer_seq=3797&menu_seq=3808
@@ -150,6 +59,9 @@
 - MED-0172 — 4회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-12-19, 7일마다 재시도) — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=18579
 - MED-0174 — 6회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-12-17, 7일마다 재시도) — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=10288
 - MED-0175 — 4회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-12-19, 7일마다 재시도) — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=10597
+- MED-0176 — 3회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-12-20, 7일마다 재시도) — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=18575
+- MED-0185 — 3회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-12-20, 7일마다 재시도) — https://ksn.or.kr/bbs/skin/publication/download.php?code=guideline_k&number=2303
+- MED-0232 — 6회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-12-20, 7일마다 재시도) — https://www.guideline.or.kr/func/download_chronic.php?number=701
 - MED-1028 — 23회 — UnicodeEncodeError: 'ascii' codec can't encode characters in position 16-18: ordinal not in range(12 (마지막 시도 2026-12-14, 7일마다 재시도) — https://ilsan.m.chamc.co.kr/asset/file/유방암_진료권고안(2023).pdf?chapter=1
 - MED-1029 — 23회 — UnicodeEncodeError: 'ascii' codec can't encode characters in position 16-18: ordinal not in range(12 (마지막 시도 2026-12-14, 7일마다 재시도) — https://ilsan.m.chamc.co.kr/asset/file/유방암_진료권고안(2023).pdf?chapter=2
 - MED-1030 — 23회 — UnicodeEncodeError: 'ascii' codec can't encode characters in position 16-18: ordinal not in range(12 (마지막 시도 2026-12-14, 7일마다 재시도) — https://ilsan.m.chamc.co.kr/asset/file/유방암_진료권고안(2023).pdf?chapter=3
@@ -228,6 +140,12 @@
 - MED-1446 — 5회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-17, 7일마다 재시도) — https://www.hira.or.kr/ebooksc/2026/02/BZ202602273023260.pdf?part=ward-fee
 - MED-1450 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20180628&sno=1&mtgMtrRegSno=0001&part=ward-history
 - MED-1461 — 22회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec07200m01.do?mode=view&articleNo=11012134
+- MED-1524 — 6회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-20, 7일마다 재시도) — https://kpub.knia.or.kr/etcDisc/inCompSale/longTermLossInsurance.do?part=nonlife-pay-summary
+- MED-1525 — 6회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-20, 7일마다 재시도) — https://kpub.knia.or.kr/etcDisc/inCompSale/longTermLossInsurance.do?part=nonlife-unpaid-reason
+- MED-1526 — 6회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-20, 7일마다 재시도) — https://kpub.knia.or.kr/etcDisc/medical/mdlcCnsut.do
+- MED-1527 — 6회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-20, 7일마다 재시도) — https://kpub.knia.or.kr/etcDisc/suit/insuranceClaimPay.do
+- MED-1528 — 6회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-20, 7일마다 재시도) — https://consumer.knia.or.kr/disclosure/item/01.do
+- MED-1529 — 6회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-20, 7일마다 재시도) — https://consumer.knia.or.kr/disclosure/item/09.do
 - MED-1538 — 22회 — HTTPError: HTTP Error 400: Bad Request (마지막 시도 2026-12-14, 7일마다 재시도) — https://incos.kidi.or.kr:5443/insLife/selStattbleDetail.do?part=stattbl10150
 - MED-1539 — 22회 — HTTPError: HTTP Error 400: Bad Request (마지막 시도 2026-12-14, 7일마다 재시도) — https://incos.kidi.or.kr:5443/insLife/selStattbleDetail.do?part=stattbl10160
 - MED-1540 — 22회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaea01600m01.do?mode=view&articleNo=11008085
@@ -281,9 +199,11 @@
 - MED-1601 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=us-EB414-421-423-441-442-455-EZ987
 - MED-1602 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=robot-QZ966
 - MED-1603 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=iol-BI0208EB-0209EB-0207LN-0208LN
+- MED-1651 — 6회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-20, 7일마다 재시도) — https://kpub.knia.or.kr/etcDisc/inCompSale/carInsurance.do?part=nonlife-car
 - MED-1653 — 21회 — HTTPError: HTTP Error 400: Bad Request (마지막 시도 2026-12-14, 7일마다 재시도) — https://incos.kidi.or.kr:5443/insLife/selStattbleDetail.do?part=stattbl10170
 - MED-1654 — 21회 — HTTPError: HTTP Error 400: Bad Request (마지막 시도 2026-12-14, 7일마다 재시도) — https://incos.kidi.or.kr:5443/insLife/selStattbleDetail.do?part=stattbl10080
 - MED-1655 — 21회 — HTTPError: HTTP Error 400: Bad Request (마지막 시도 2026-12-14, 7일마다 재시도) — https://incos.kidi.or.kr:5443/insLife/selStattbleDetail.do?part=stattbl10140
+- MED-1660 — 6회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-20, 7일마다 재시도) — https://kpub.knia.or.kr/etcDisc/inCompSale/compDiscInsSale.do?part=nonlife-missell
 - MED-1661 — 21회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=hemorrhage
 - MED-1662 — 21회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=angina
 - MED-1663 — 21회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=heartfailure
@@ -320,6 +240,9 @@
 - MED-1743 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=C64
 - MED-1744 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=C53
 - MED-1745 — 5회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-17, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=N18
+- MED-1780 — 6회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-20, 7일마다 재시도) — https://kpub.knia.or.kr/productDisc/lostHealth/lostHealthIncreaseRate.do?part=standard
+- MED-1781 — 6회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-20, 7일마다 재시도) — https://kpub.knia.or.kr/productDisc/lostHealth/lostHealthIncreaseRate.do?part=retire
+- MED-1782 — 6회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-20, 7일마다 재시도) — https://kpub.knia.or.kr/productDisc/lostHealth/lostHealthIncreaseRate.do?part=preexisting
 - MED-1786 — 21회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=age-cost
 - MED-1830 — 7회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-15, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olapDiagBhvInfoTab1.do?part=O7020
 - MED-1831 — 10회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olapDiagBhvInfoTab1.do?part=SZ084-R3505
@@ -344,28 +267,21 @@
 - MED-2017 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020041000100&brdScnBltNo=4&brdBltNo=11711
 - MED-2216 — 19회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaea01600m01.do?mode=view&articleNo=11014123
 - MED-2217 — 19회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaea01600m01.do?mode=view&articleNo=11005254
+- MED-2219 — 3회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-20, 7일마다 재시도) — https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1483375
 - MED-2255 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-14, 7일마다 재시도) — https://www.hira.or.kr/dummy.do?pgmid=HIRAA020020000005
 - MED-2301 — 9회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-15, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaea01000m01.do?mode=view&articleNo=11008009
-- MED-0080 — 3회 — URLError: <urlopen error timed out> — https://www.cancer.go.kr/lay1/program/S1T211C219/cancer/view.do?cancer_seq=3749&menu_seq=3753
-- MED-0090 — 3회 — URLError: <urlopen error timed out> — https://www.cancer.go.kr/lay1/program/S1T211C220/cancer/view.do?cancer_seq=3773&menu_seq=3789
-- MED-0176 — 3회 — TimeoutError: 총 20초 초과 — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=18575
-- MED-0185 — 3회 — TimeoutError: 총 20초 초과 — https://ksn.or.kr/bbs/skin/publication/download.php?code=guideline_k&number=2303
-- MED-0232 — 6회 — TimeoutError: 총 20초 초과 — https://www.guideline.or.kr/func/download_chronic.php?number=701
-- MED-1524 — 6회 — URLError: <urlopen error timed out> — https://kpub.knia.or.kr/etcDisc/inCompSale/longTermLossInsurance.do?part=nonlife-pay-summary
-- MED-1525 — 6회 — URLError: <urlopen error timed out> — https://kpub.knia.or.kr/etcDisc/inCompSale/longTermLossInsurance.do?part=nonlife-unpaid-reason
-- MED-1526 — 6회 — URLError: <urlopen error timed out> — https://kpub.knia.or.kr/etcDisc/medical/mdlcCnsut.do
-- MED-1527 — 6회 — URLError: <urlopen error timed out> — https://kpub.knia.or.kr/etcDisc/suit/insuranceClaimPay.do
-- MED-1528 — 6회 — URLError: <urlopen error timed out> — https://consumer.knia.or.kr/disclosure/item/01.do
-- MED-1529 — 6회 — URLError: <urlopen error timed out> — https://consumer.knia.or.kr/disclosure/item/09.do
-- MED-1651 — 6회 — URLError: <urlopen error timed out> — https://kpub.knia.or.kr/etcDisc/inCompSale/carInsurance.do?part=nonlife-car
-- MED-1660 — 6회 — URLError: <urlopen error timed out> — https://kpub.knia.or.kr/etcDisc/inCompSale/compDiscInsSale.do?part=nonlife-missell
-- MED-1780 — 6회 — URLError: <urlopen error timed out> — https://kpub.knia.or.kr/productDisc/lostHealth/lostHealthIncreaseRate.do?part=standard
-- MED-1781 — 6회 — URLError: <urlopen error timed out> — https://kpub.knia.or.kr/productDisc/lostHealth/lostHealthIncreaseRate.do?part=retire
-- MED-1782 — 6회 — URLError: <urlopen error timed out> — https://kpub.knia.or.kr/productDisc/lostHealth/lostHealthIncreaseRate.do?part=preexisting
-- MED-2219 — 3회 — URLError: <urlopen error timed out> — https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1483375
-- MED-2303 — 6회 — URLError: <urlopen error timed out> — https://consumer.knia.or.kr/disclosure/item/01.do?part=2026q3
-- MED-2304 — 6회 — URLError: <urlopen error timed out> — https://consumer.knia.or.kr/disclosure/item/09.do?part=2026q3
-- MED-2334 — 6회 — URLError: <urlopen error timed out> — https://kpub.knia.or.kr/etcDisc/cardPayment/cardPaymentIdx.do
+- MED-2303 — 6회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-20, 7일마다 재시도) — https://consumer.knia.or.kr/disclosure/item/01.do?part=2026q3
+- MED-2304 — 6회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-20, 7일마다 재시도) — https://consumer.knia.or.kr/disclosure/item/09.do?part=2026q3
+- MED-2334 — 6회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-20, 7일마다 재시도) — https://kpub.knia.or.kr/etcDisc/cardPayment/cardPaymentIdx.do
+- MED-1359 — 3회 — TimeoutError: 총 20초 초과 — https://ksn.or.kr/bbs/skin/publication/download.php?code=g_guideline&number=2289
+- MED-2099 — 3회 — URLError: <urlopen error timed out> — https://www.law.go.kr/precInfoP.do?precSeq=235567&part=prec235567
+- MED-2196 — 3회 — URLError: <urlopen error timed out> — https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=374772
+- MED-2197 — 3회 — URLError: <urlopen error timed out> — https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=377012
+- MED-2200 — 3회 — URLError: <urlopen error timed out> — https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1482132
+- MED-2204 — 3회 — URLError: <urlopen error timed out> — https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1488505
+- MED-2205 — 3회 — URLError: <urlopen error timed out> — https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=257923
+- MED-2227 — 3회 — URLError: <urlopen error timed out> — https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1490272
+- MED-2232 — 3회 — URLError: <urlopen error timed out> — https://www.law.go.kr/precInfoP.do?precSeq=238639&part=prec238639
 
 ## 재확인 기한 도래·30일 이내 (985건)
 
@@ -1355,7 +1271,7 @@
 - 2027-01-18 MED-2295 [verified] 보건복지부 보도자료(2019-07-15) 「장기기증자 유족에게 지원되는 장제비, 진료비 등 지원금 신청시 서류 간소화 추진」과 참고 지원금표 — 장기등 이식에 관한 법률 시행규칙 개정(2019-07-16 시행)으로 지원금 신청서류를 지급신청서만으로 간소화, 유족 신청 시 지원금 사회단체 기부 근거 법제화, 16세 이상 미성년자는 법정대리인 동의 없이 기증희망 등록, 2019년 지원금표: 뇌사 장기기증 장제비 360만 원·진료비 실비 상한 180만 원(장례지원서비스 상한 540만 원 또는 기부 540만 원 택1), 생존 순수기증 정기검진 진료비 상한 간장 70만 원·신장 등 60만 원, 사전검진 진료비 상한 150만 원(1회), 사용자 유급휴가 보상금(입원 최대 14일, 1일 최대 13만 원)
 - 2027-01-18 MED-2296 [verified] 보건복지부 보도자료(2017-02-01) 「장기 및 인체조직 기증자 위로금 폐지」 — 2017-02-01부터 장기·인체조직 기증자 유가족에게 지급하던 위로금 폐지(장제비·진료비·위로금 → 장제비·진료비), 이스탄불 선언의 금전적 보상 금지원칙 위배 지적 반영, 기증 감소 방지를 위해 장제비·진료비 금액 일부 조정, 장기적으로 금전 보상을 없애고 추모공원·장례지원서비스·자조모임·심리치료 등 예우 사업으로 전환 계획
 
-## PubMed 신규 가이드라인·RCT·메타분석 (2026-12-19 이후)
+## PubMed 신규 가이드라인·RCT·메타분석 (2026-12-20 이후)
 
 - 없음
 
