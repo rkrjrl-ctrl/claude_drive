@@ -1,23 +1,6 @@
 {
-"updated": "2026-12-21T06:07+09:00",
+"updated": "2026-12-21T07:06+09:00",
 "items": [
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBMM3M3RjhmUDE3SWc3eGdVZlR4Y1hmME5PNzlzd0czZTREMkp1SXZBaDZpX0N5NTBhTGN2d29LU0lYU1Q0NXAzeDNXeWhvM1NXYXBuVWZNN0JsVHRUTzVNNTFoYkNMUm5s?oc=5",
-"t": "2026-12-13T07:06+09:00",
-"tok": [
-"과오",
-"국민연금공단",
-"몽골과",
-"부정",
-"수급권",
-"연금",
-"예방",
-"지급",
-"협력",
-"확인"
-]
-},
 {
 "kind": "속보",
 "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9wc1Jselc5elZuQmJCVXpxQ1JVdmlHdGM1QmVtcFp5VGpHaUZhWHphOXo5X2tVRlFnUV8xR2stcVctS1VoRm9FQnl0TWdTM3ROVVZ2dWt4aXRIcThpNTlNc3A2WUhTdzJrb0ZvZdIBWEFVX3lxTE5uX25BQlMzVUN3NFlHTTdsTjRFdWtpVnJBNFZIS3E1V09PaFJ3YlJpb28taTZGQmxDeEx4Uk9JX1luS3hVYk51SW9UNTFWY05CVjFOMU5pWEw?oc=5",
@@ -9410,6 +9393,22 @@
 "중단",
 "협상",
 "환율"
+]
+},
+{
+"kind": "크게",
+"link": "http://www.edaily.co.kr/news/newspath.asp?newsid=01246406645680816",
+"t": "2026-12-21T07:06+09:00",
+"tok": [
+"AI칩",
+"강화",
+"반도체",
+"부과",
+"상원",
+"수출통제",
+"의무도",
+"첨단",
+"추적"
 ]
 }
 ]
