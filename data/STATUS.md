@@ -1,6 +1,6 @@
 # 자동 수집 상태 (매 실행마다 덮어씀)
 
-최근 실행: 2026-12-20T06:05:57+09:00 (KST)
+최근 실행: 2026-12-21T06:05:50+09:00 (KST)
 
 | 필드 | 상태 |
 |---|---|
@@ -56,28 +56,28 @@
 
 ## 경고
 
-- HTTP fetch failed: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2&cosd=2026-08-22 (HTTP Error 403: Forbidden)
-- HTTP fetch failed: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2&cosd=2026-11-20 (HTTP Error 403: Forbidden)
+- HTTP fetch failed: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2&cosd=2026-08-23 (HTTP Error 403: Forbidden)
+- HTTP fetch failed: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2&cosd=2026-11-21 (HTTP Error 403: Forbidden)
 - FRED DGS2: no data in lookback window
-- HTTP fetch failed: https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCSL&cosd=2025-09-11 (HTTP Error 403: Forbidden)
+- HTTP fetch failed: https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCSL&cosd=2025-09-12 (HTTP Error 403: Forbidden)
 - FRED CPIAUCSL: not enough history for YoY calc
-- HTTP fetch failed: https://fred.stlouisfed.org/graph/fredgraph.csv?id=M2SL&cosd=2026-08-22 (HTTP Error 403: Forbidden)
+- HTTP fetch failed: https://fred.stlouisfed.org/graph/fredgraph.csv?id=M2SL&cosd=2026-08-23 (HTTP Error 403: Forbidden)
 - FRED M2SL: no data in lookback window
-- HTTP fetch failed: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARU&cosd=2026-08-22 (HTTP Error 403: Forbidden)
+- HTTP fetch failed: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARU&cosd=2026-08-23 (HTTP Error 403: Forbidden)
 - FRED DFEDTARU: no data in lookback window
-- HTTP fetch failed: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARL&cosd=2026-08-22 (HTTP Error 403: Forbidden)
+- HTTP fetch failed: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARL&cosd=2026-08-23 (HTTP Error 403: Forbidden)
 - FRED DFEDTARL: no data in lookback window
-- HTTP fetch failed: https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&cosd=2026-08-22 (HTTP Error 403: Forbidden)
+- HTTP fetch failed: https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&cosd=2026-08-23 (HTTP Error 403: Forbidden)
 - FRED UNRATE: no data in lookback window
-- HTTP fetch failed: https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2&cosd=2026-08-22 (HTTP Error 403: Forbidden)
-- HTTP fetch failed: https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2&cosd=2026-11-20 (HTTP Error 403: Forbidden)
+- HTTP fetch failed: https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2&cosd=2026-08-23 (HTTP Error 403: Forbidden)
+- HTTP fetch failed: https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2&cosd=2026-11-21 (HTTP Error 403: Forbidden)
 - FRED BAMLH0A0HYM2: no data in lookback window
-- HTTP fetch failed: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2026-08-22 (HTTP Error 403: Forbidden)
-- HTTP fetch failed: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO&cosd=2026-08-22 (HTTP Error 403: Forbidden)
-- HTTP fetch failed: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS&cosd=2026-08-22 (HTTP Error 403: Forbidden)
-- HTTP fetch failed: https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCSL&cosd=2024-06-03 (HTTP Error 403: Forbidden)
-- HTTP fetch failed: https://fred.stlouisfed.org/graph/fredgraph.csv?id=M2SL&cosd=2024-06-03 (HTTP Error 403: Forbidden)
-- HTTP fetch failed: https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&cosd=2024-06-03 (HTTP Error 403: Forbidden)
+- HTTP fetch failed: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2026-08-23 (HTTP Error 403: Forbidden)
+- HTTP fetch failed: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO&cosd=2026-08-23 (HTTP Error 403: Forbidden)
+- HTTP fetch failed: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS&cosd=2026-08-23 (HTTP Error 403: Forbidden)
+- HTTP fetch failed: https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCSL&cosd=2024-06-04 (HTTP Error 403: Forbidden)
+- HTTP fetch failed: https://fred.stlouisfed.org/graph/fredgraph.csv?id=M2SL&cosd=2024-06-04 (HTTP Error 403: Forbidden)
+- HTTP fetch failed: https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&cosd=2024-06-04 (HTTP Error 403: Forbidden)
 - long_term us_cpi: 받은 시계열 없음, 갱신 보류
 - long_term us_m2: 받은 시계열 없음, 갱신 보류
 - long_term us_unemployment: 받은 시계열 없음, 갱신 보류
