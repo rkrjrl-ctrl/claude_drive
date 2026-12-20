@@ -1,24 +1,6 @@
 {
-"updated": "2026-12-20T22:07+09:00",
+"updated": "2026-12-20T23:13+09:00",
 "items": [
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1HaDNpMkwtU29aVnFmWWhLSG5wWGdEQkdCY2FJUm5TcGtnOXNPenE2UkVIcU9FMl9xTE5jSEtPd0FtTVVoZU55RUh3MDVJbWd4RURiMjJGck9vcUxDNEk4aWtOQnlQczZTVUpCOEluN2tKTUlpM0UxR3JmUlo?oc=5",
-"t": "2026-12-12T23:06+09:00",
-"tok": [
-"10",
-"2027년",
-"4대보험과",
-"700원",
-"개편",
-"고용보험",
-"국민연금",
-"인상",
-"총정리",
-"최저임금",
-"확정"
-]
-},
 {
 "kind": "주목",
 "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1zTTRFUnY1QU9RWHFULWM1MTlEemRXR2JUS1hJYjdfNkhWLTZUNkxOR0dvZTQxUVR3NlN2Y3VQY1BnT0k4dE8yZWtjUnhrc0hORzFjRA?oc=5",
@@ -9309,6 +9291,38 @@
 "지원",
 "착한가격업소에"
 ]
+},
+{
+"kind": "속보",
+"link": "https://www.fnnews.com/news/202612202211544021",
+"t": "2026-12-20T23:13+09:00",
+"tok": [
+"공동행동",
+"대법원장",
+"보복",
+"정치",
+"총학",
+"탄핵소추"
+],
+"g": "https://www.fnnews.com/news/202612202211544021"
+},
+{
+"kind": "속보",
+"link": "https://www.fnnews.com/news/202612202240282448",
+"t": "2026-12-20T23:13+09:00",
+"tok": [
+"87",
+"94",
+"간주",
+"대법원장",
+"대학생",
+"보복",
+"전국대학",
+"정치",
+"총학생회",
+"탄핵"
+],
+"g": "https://www.fnnews.com/news/202612202211544021"
 }
 ]
 }
