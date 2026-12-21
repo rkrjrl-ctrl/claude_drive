@@ -1,1 +1,7 @@
-{}
+{
+ "구글뉴스:보험 해지 환급금": {
+  "count": 1,
+  "since": "2026-12-22T04:05+09:00",
+  "reason": "HTTPError: HTTP Error 429: Too Many Requests"
+ }
+}
