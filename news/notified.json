@@ -1,21 +1,6 @@
 {
-"updated": "2026-12-21T20:07+09:00",
+"updated": "2026-12-21T21:06+09:00",
 "items": [
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9KT1BZQXpoOFYwODczQVpSa1hDR2ZVSTRlcUZxMkFtX1hUN3JhYzlzOGZ5TVd1c2ZEU28zTTdSZmVYVTA3UTc5QUxsV0lPekVzZkVXcy1kUDdKM2NfYm1hT0ZROFFzejdIUUE?oc=5",
-"t": "2026-12-13T21:06+09:00",
-"tok": [
-"10",
-"15만원",
-"300만원",
-"국민연금",
-"낸다",
-"사상",
-"월급",
-"직장인"
-]
-},
 {
 "kind": "주목",
 "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1fczJFRHo3OUhTamJJeVh5VmlVOWwtbmlYMmVUdzJ2Y0VITkd0TkJYR2o4V01udVhKR3BVQWthLTFSQWVVdjh4SVRYOGJUcTcxaWU2eXhLZlRSZUI5aC1OWjQxal9CbGNKX3c?oc=5",
@@ -10744,6 +10729,38 @@
 "탄핵소추"
 ],
 "g": "https://www.yna.co.kr/view/AKR20261221159700004"
+},
+{
+"kind": "속보",
+"link": "https://www.newsis.com/view/NISX20261221_0003918306",
+"t": "2026-12-21T21:06+09:00",
+"tok": [
+"개의",
+"규탄",
+"넘어",
+"대법원장",
+"정족수",
+"중앙대",
+"탄핵",
+"학생총회"
+],
+"g": "https://www.newsis.com/view/NISX20261221_0003918306"
+},
+{
+"kind": "주목",
+"link": "https://www.edaily.co.kr/News/Read?newsId=04185286645680816",
+"t": "2026-12-21T21:06+09:00",
+"tok": [
+"AI",
+"ARC",
+"NIA",
+"PRO",
+"RAN",
+"국내",
+"도입",
+"실증",
+"엔비디아"
+]
 }
 ]
 }
