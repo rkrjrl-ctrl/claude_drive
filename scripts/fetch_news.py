@@ -17,6 +17,9 @@ if os.environ.get("WATCH_INSECURE"):  # 로컬 프록시 인증서 문제 우회
 ROOT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "news")
 DIGEST = os.path.join(ROOT, "DIGEST.md")
 LEGACY = os.path.join(ROOT, "news.csv")
+HEALTH = os.path.join(ROOT, "source_health.json")  # 소스별 연속 실패 기록(12/21)
+FAIL_SHOW = 4   # 이만큼 연속 실패해야 요약·보드에 띄운다. 깃허브 서버 주소에 따라 1~3번 막혔다 풀리는 일이 잦다(12/13~21 기록)
+RETIRED_HINTS = {"rss:토큰포스트": "INV"}  # 뺀 소스의 옛 기사도 전과 같은 분야로 분류한다
 KST = datetime.timezone(datetime.timedelta(hours=9))
 NOW = datetime.datetime.now(KST)
 UA = {"User-Agent": "Mozilla/5.0"}  # 일부 매체는 낯선 UA를 막는다
@@ -52,7 +55,7 @@ FEEDS = [
     ("조선비즈", "https://biz.chosun.com/arc/outboundfeeds/rss/?outputType=xml", "scored", "INV"),
     ("SBS 국제", "https://news.sbs.co.kr/news/SectionRssFeed.do?sectionId=07&plink=RSSREADER", "scored", "INV"),
     ("구글뉴스 세계", "https://news.google.com/rss/headlines/section/topic/WORLD?hl=ko&gl=KR&ceid=KR:ko", "scored", "INV"),
-    ("토큰포스트", "https://www.tokenpost.kr/rss", "scored", "INV"),
+    # 토큰포스트 RSS는 뺐다(12/21): 깃허브 서버에서만 막혀 12월 내내 0건. 이 매체 기사는 구글뉴스 검색으로 하루 수십 건 들어온다
     ("한국은행 보도자료", "https://www.bok.or.kr/portal/bbs/B0000501/news.rss?menuNo=200691", "gov", "INV"),
     ("한국은행 통화정책", "https://www.bok.or.kr/portal/bbs/P0000559/news.rss?menuNo=200690", "gov", "INV"),
     ("한국은행 통계", "https://www.bok.or.kr/portal/bbs/B0000169/news.rss?menuNo=200692", "gov", "INV"),
@@ -179,13 +182,17 @@ CHECK_CAP = 6_000_000
 COLS = ["date", "source", "title", "link", "score", "tags", "via", "track"]
 
 
+FETCH_ERR = {}  # 주소별 마지막 실패 이유(로그용)
+
+
 def get(url, headers=None, tries=2):
     for _ in range(tries):
         try:
             req = urllib.request.Request(url, headers={**UA, **(headers or {})})
             with urllib.request.urlopen(req, timeout=20) as r:
                 return r.read(CHECK_CAP)
-        except Exception:
+        except Exception as e:
+            FETCH_ERR[url] = f"{type(e).__name__}: {e}"[:120]
             time.sleep(2)
     return None
 
@@ -608,10 +615,27 @@ def write_board(ordered, failed):
         json.dump(out, f, ensure_ascii=False, separators=(",", ":"))
 
 
+def update_health(failed, reasons):
+    """연속 실패 횟수를 이어 적고, FAIL_SHOW번 이상 이어진 소스 이름만 돌려준다."""
+    try:
+        with open(HEALTH, encoding="utf-8") as f:
+            old = json.load(f)
+    except (OSError, ValueError):
+        old = {}
+    now, new = NOW.isoformat(timespec="minutes"), {}
+    for n in sorted(set(failed)):
+        p = old.get(n, {})
+        new[n] = {"count": p.get("count", 0) + 1, "since": p.get("since", now), "reason": reasons.get(n, "")}
+    with open(HEALTH, "w", encoding="utf-8") as f:   # 다시 성공한 소스는 빠진다
+        json.dump(new, f, ensure_ascii=False, indent=1)
+    return [n for n, v in new.items() if v["count"] >= FAIL_SHOW]
+
+
 def main():
     os.makedirs(ROOT, exist_ok=True)
     hint_by_via = {f"rss:{n}": h for n, _u, _k, h in FEEDS}
     hint_by_via.update({f"google:구글뉴스:{q}": h for q, h in QUERIES})
+    hint_by_via.update(RETIRED_HINTS)
     rows = {}
     pool = read_csv(LEGACY)  # 옛 단일 파일이 있으면 월별 파일로 옮긴다
     for mf in month_files():
@@ -641,10 +665,11 @@ def main():
     if os.environ.get("NAVER_CLIENT_ID"):
         res += [((f"네이버:{q}", "", "scored", "naver", h), naver(q)) for q, h in QUERIES]
 
-    failed = []
+    failed, reasons = [], {}
     for (n, _u, kind, via, hint), items in res:
         if items is None or (not items and via in ("rss", "fss")):
             failed.append(n)
+            reasons[n] = FETCH_ERR.get(_u, "받았지만 글이 0건") if items is None else "받았지만 글이 0건"
             continue
         for x in items:
             sc, tags, tr = classify(x["title"], hint)
@@ -656,6 +681,10 @@ def main():
                 v = kind if kind in ("gov", "intl") else f"{via}:{n}"
                 rows[k] = {"date": x["date"].isoformat(timespec="minutes"), "source": x["source"], "title": x["title"],
                            "link": x["link"], "score": sc, "tags": "|".join(tags), "via": v, "track": "ETC" if etc else (tr or hint or "INV")}
+
+    stuck = update_health(failed, reasons)
+    for n, why in reasons.items():
+        print(f"실패 {n}: {why}")
 
     by_month = {}
     for r in rows.values():
@@ -686,7 +715,7 @@ def main():
          f"- 소스 {len(FEEDS)}곳 + 구글뉴스 키워드 {len(QUERIES)}개(보험·의료 {len(QUERIES_INS)} · 투자·경제 {len(QUERIES_INV)} · 생활 {len(QUERIES_LIFE)})  /  네이버 {'사용' if os.environ.get('NAVER_CLIENT_ID') else '미사용'}",
          "- 제목·링크만 저장한다. **소재 후보**이며 근거 자료가 아니다. 영상에 쓰기 전 1차 출처로 확인한다.",
          "- 같은 소식은 표현이 달라도 한 줄로 묶고, **다룬 매체 수 순**으로 보인다. 대표 기사는 주요 매체의 직접 주소를 먼저 고른다. 홍보성 기사·행사 보도자료는 뺀다.",
-         f"- 수집 실패 소스: {', '.join(failed) if failed else '없음'}\n"]
+         f"- 수집 실패 소스: {', '.join(stuck) if stuck else '없음'} ({FAIL_SHOW}번 이상 연속 실패만. 이번에 한때 막힌 곳 {len(set(failed) - set(stuck))}곳)\n"]
     day = (NOW - datetime.timedelta(hours=24)).isoformat(timespec="minutes")
     today = [r for r in news if r["date"] >= day]
     top = [e for e in events(today) if not is_pr(e["rep"]["title"])]
@@ -735,8 +764,8 @@ def main():
     L.append("\n## 언론사별 건수 상위 15\n")
     L.append(", ".join(f"{s} {c}" for s, c in srcs.most_common(15)))
     open(DIGEST, "w", encoding="utf-8").write("\n".join(L) + "\n")
-    write_board(ordered, failed)
-    print(f"신규 {new_n} / 최근7일 보험의료 {cnt['INS']} 투자경제 {cnt['INV']} 생활사회 {cnt['LIFE']} / 실패 {failed}")
+    write_board(ordered, stuck)
+    print(f"신규 {new_n} / 최근7일 보험의료 {cnt['INS']} 투자경제 {cnt['INV']} 생활사회 {cnt['LIFE']} / 실패 {sorted(set(failed))} / 연속 실패 {stuck}")
 
 
 if __name__ == "__main__":
