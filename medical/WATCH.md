@@ -1,32 +1,47 @@
 # 자동 감시 결과 (자동 생성 — 직접 수정 금지)
 
-- 실행일: 2026-12-21  /  감시 url 2334개  /  자료 2334건  /  이번에 확인 2069개(연속 실패로 쉼 265개, 시간 초과로 넘김 0개)
+- 실행일: 2026-12-21  /  감시 url 2334개  /  자료 2334건  /  이번에 확인 2068개(연속 실패로 쉼 266개, 시간 초과로 넘김 0개)
 - 이 파일은 **감지만** 한다. 원문 내용 확인·자료 갱신은 Claude Code가 한다.
 
-## 원문 변경 확정 (20건)
+## 원문 변경 확정 (35건)
 
-- MED-0272 — https://pmc.ncbi.nlm.nih.gov/articles/PMC12270580/
-- MED-0273 — https://pmc.ncbi.nlm.nih.gov/articles/PMC13197191/
-- MED-0274 — https://pmc.ncbi.nlm.nih.gov/articles/PMC13646841/
-- MED-0278 — https://pmc.ncbi.nlm.nih.gov/articles/PMC13277415/
-- MED-0279 — https://pmc.ncbi.nlm.nih.gov/articles/PMC13277413/
-- MED-0280 — https://pmc.ncbi.nlm.nih.gov/articles/PMC13285305/
-- MED-0281 — https://pmc.ncbi.nlm.nih.gov/articles/PMC13277410/
-- MED-0282 — https://pmc.ncbi.nlm.nih.gov/articles/PMC12230268/
-- MED-0283 — https://pmc.ncbi.nlm.nih.gov/articles/PMC12146613/
-- MED-0284 — https://pmc.ncbi.nlm.nih.gov/articles/PMC12766015/
-- MED-0285 — https://pmc.ncbi.nlm.nih.gov/articles/PMC11794900/
-- MED-0286 — https://pmc.ncbi.nlm.nih.gov/articles/PMC11790997/
-- MED-0287 — https://pmc.ncbi.nlm.nih.gov/articles/PMC11790984/
-- MED-0288 — https://pmc.ncbi.nlm.nih.gov/articles/PMC13009686/
-- MED-0289 — https://pmc.ncbi.nlm.nih.gov/articles/PMC13009690/
-- MED-0290 — https://pmc.ncbi.nlm.nih.gov/articles/PMC12971177/
-- MED-1399 — https://pmc.ncbi.nlm.nih.gov/articles/PMC6609748/
-- MED-1423 — https://pmc.ncbi.nlm.nih.gov/articles/PMC9606436/
-- MED-1449 — https://www.mohw.go.kr/board.es?mid=a10501010100&bid=0003&act=view&list_no=1484804&part=herbal-pilot
-- MED-2231 — https://www.k-medi.or.kr/web/lay1/bbs/S1T13C24/A/2/view.do?article_seq=14426
+- MED-0120 — https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=7&idx=0
+- MED-0121 — https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=8&idx=0
+- MED-0122 — https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=2&idx=0
+- MED-0123 — https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=6&idx=0
+- MED-0141 — https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=26&idx=0
+- MED-0160 — https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=12&idx=0
+- MED-0161 — https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=4&idx=0
+- MED-0162 — https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=11&idx=0
+- MED-0163 — https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=15&idx=0
+- MED-0164 — https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=14&idx=0
+- MED-0165 — https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=10&idx=0
+- MED-0275 — https://pmc.ncbi.nlm.nih.gov/articles/PMC12438153/
+- MED-0276 — https://pmc.ncbi.nlm.nih.gov/articles/PMC12583794/
+- MED-0277 — https://pmc.ncbi.nlm.nih.gov/articles/PMC13555224/
+- MED-0547 — https://pmc.ncbi.nlm.nih.gov/articles/PMC13277409/
+- MED-0548 — https://pmc.ncbi.nlm.nih.gov/articles/PMC13277416/
+- MED-0549 — https://pmc.ncbi.nlm.nih.gov/articles/PMC12910989/
+- MED-0550 — https://pmc.ncbi.nlm.nih.gov/articles/PMC7711116/
+- MED-0551 — https://pmc.ncbi.nlm.nih.gov/articles/PMC8813311/
+- MED-0552 — https://pmc.ncbi.nlm.nih.gov/articles/PMC12285778/
+- MED-0553 — https://pmc.ncbi.nlm.nih.gov/articles/PMC10351367/
+- MED-0554 — https://pmc.ncbi.nlm.nih.gov/articles/PMC6670210/
+- MED-0555 — https://pmc.ncbi.nlm.nih.gov/articles/PMC6670135/
+- MED-0557 — https://pmc.ncbi.nlm.nih.gov/articles/PMC12547687/
+- MED-1075 — https://pmc.ncbi.nlm.nih.gov/articles/PMC8268158/
+- MED-1350 — https://pmc.ncbi.nlm.nih.gov/articles/PMC8811204/
+- MED-1351 — https://pmc.ncbi.nlm.nih.gov/articles/PMC11513862/
+- MED-1352 — https://pmc.ncbi.nlm.nih.gov/articles/PMC8650817/
+- MED-1353 — https://pmc.ncbi.nlm.nih.gov/articles/PMC10982054/
+- MED-1354 — https://pmc.ncbi.nlm.nih.gov/articles/PMC7354982/
+- MED-1355 — https://pmc.ncbi.nlm.nih.gov/articles/PMC7541973/
+- MED-1356 — https://pmc.ncbi.nlm.nih.gov/articles/PMC7840311/
+- MED-1357 — https://pmc.ncbi.nlm.nih.gov/articles/PMC7542002/
+- MED-1465 — https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=13&idx=0
+- MED-1466 — https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=16&idx=0
 
-## 접속 3회 이상 연속 실패 (266건)
+## 접속 3회 이상 연속 실패 (273건)
 
 - MED-0010 — 29회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.nhis.or.kr/renewal_popup/poster/20260608_poster_longdesc_1.html
 - MED-0014 — 13회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.hira.or.kr/bbsDummy.do?brdBltNo=45666&brdScnBltNo=4&pgmid=HIRAA030023080000
@@ -45,6 +60,7 @@
 - MED-0092 — 4회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-18, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C220/cancer/view.do?cancer_seq=3773&menu_seq=3791
 - MED-0093 — 3회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-19, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C213/cancer/view.do?cancer_seq=4661&menu_seq=4672
 - MED-0094 — 9회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-15, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C214/cancer/view.do?cancer_seq=3797&menu_seq=3808
+- MED-0096 — 3회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C217/cancer/view.do?cancer_seq=4757&menu_seq=4768
 - MED-0101 — 4회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-18, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C220/cancer/view.do?cancer_seq=3773&menu_seq=3784
 - MED-0102 — 5회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-15, 7일마다 재시도) — https://www.cancer.go.kr/lay1/S1T261C262/contents.do
 - MED-0108 — 3회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-19, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C213/cancer/view.do?cancer_seq=4661&menu_seq=4666
@@ -293,7 +309,13 @@
 - MED-2303 — 6회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-20, 7일마다 재시도) — https://consumer.knia.or.kr/disclosure/item/01.do?part=2026q3
 - MED-2304 — 6회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-20, 7일마다 재시도) — https://consumer.knia.or.kr/disclosure/item/09.do?part=2026q3
 - MED-2334 — 6회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-20, 7일마다 재시도) — https://kpub.knia.or.kr/etcDisc/cardPayment/cardPaymentIdx.do
-- MED-0096 — 3회 — URLError: <urlopen error timed out> — https://www.cancer.go.kr/lay1/program/S1T211C217/cancer/view.do?cancer_seq=4757&menu_seq=4768
+- MED-0089 — 3회 — URLError: <urlopen error timed out> — https://www.cancer.go.kr/lay1/program/S1T211C220/cancer/view.do?cancer_seq=3773&menu_seq=3786
+- MED-0091 — 3회 — URLError: <urlopen error timed out> — https://www.cancer.go.kr/lay1/program/S1T211C220/cancer/view.do?cancer_seq=3773&menu_seq=3790
+- MED-0097 — 3회 — URLError: <urlopen error timed out> — https://www.cancer.go.kr/lay1/program/S1T211C216/cancer/view.do?cancer_seq=3317&menu_seq=3328
+- MED-0098 — 3회 — URLError: <urlopen error timed out> — https://www.cancer.go.kr/lay1/program/S1T211C218/cancer/view.do?cancer_seq=4949&menu_seq=4960
+- MED-0100 — 3회 — URLError: <urlopen error timed out> — https://www.cancer.go.kr/lay1/program/S1T211C221/cancer/view.do?cancer_seq=5117&menu_seq=5128
+- MED-1784 — 3회 — TimeoutError: 총 20초 초과 — https://ksn.or.kr/bbs/skin/publication/download.php?code=report&number=2381
+- MED-1785 — 3회 — TimeoutError: 총 20초 초과 — https://ksn.or.kr/bbs/skin/publication/download.php?code=Factsheet&number=2175
 
 ## 재확인 기한 도래·30일 이내 (985건)
 
@@ -1285,7 +1307,9 @@
 
 ## PubMed 신규 가이드라인·RCT·메타분석 (2026-12-21 이후)
 
-- 없음
+**폐암**
+- Efficacy and Safety of Immune Checkpoint Inhibitors Combined With Chemoradiotherapy in Limited-Stage Small Cell Lung Cancer. (2026 Oct 21) https://pubmed.ncbi.nlm.nih.gov/43221995/
+- Effect of multimodal prehabilitation with wearable device monitoring in lung cancer patients after neoadjuvant therapy: a randomized controlled trial. (2026 Aug 27) https://pubmed.ncbi.nlm.nih.gov/43218742/
 
 ## 아직 감시하지 않는 것
 
