@@ -1,22 +1,6 @@
 {
-"updated": "2026-12-22T06:06+09:00",
+"updated": "2026-12-22T07:07+09:00",
 "items": [
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBEb1BUTXJ3eGNVSzV4NEg1MkFNNS1jZ25lSWFmME5wdExIdi0zalhNRlA2MU5NdTdFUkcyQmRfdFlHVDJMMEltRXF4OGdtWmdGdURNb2VTLVkzN1kycURSaWlEV3dSMVMz?oc=5",
-"t": "2026-12-14T07:06+09:00",
-"tok": [
-"133조원",
-"6곳",
-"국고채",
-"긴장",
-"대형",
-"연금사업",
-"이어",
-"증권사",
-"퇴직연금까지"
-]
-},
 {
 "kind": "주목",
 "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5rWFJ2QVM1SlRzY3hPWXhBR3p2MTNDMkw3Z1NQbVF6dzR0aVJkYWJhVDVoOXdvckt1blIzR1B1WGZjYVNhakI2blRGVWVEaGFxOXVEZzBfWUNvOE0?oc=5",
@@ -10985,6 +10969,135 @@
 "압력",
 "여전",
 "하락",
+"한은"
+]
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE03a2l6RlVadmVZSUU2UFF5TndoeEplbXJUWWVBNmYxX2pnWE50S25ueGxSOUR4RThnMmlLbUhuaXUzZllSalNFeWIyMlFlUjNzU3hhag?oc=5",
+"t": "2026-12-22T07:07+09:00",
+"tok": [
+"85",
+"WTI",
+"국제유가",
+"상승"
+],
+"g": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE03a2l6RlVadmVZSUU2UFF5TndoeEplbXJUWWVBNmYxX2pnWE50S25ueGxSOUR4RThnMmlLbUhuaXUzZllSalNFeWIyMlFlUjNzU3hhag?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://www.newsis.com/view/NISX20261222_0003918430",
+"t": "2026-12-22T07:07+09:00",
+"tok": [
+"52",
+"66",
+"P500",
+"나스닥",
+"뉴욕증시",
+"마감",
+"상승"
+],
+"m": 1,
+"g": "https://www.newsis.com/view/NISX20261222_0003918430"
+},
+{
+"kind": "속보",
+"link": "http://www.edaily.co.kr/news/newspath.asp?newsid=01876166645681144",
+"t": "2026-12-22T07:07+09:00",
+"tok": [
+"4일째",
+"반도체",
+"빅테크",
+"상승",
+"오르고",
+"주춤",
+"증시"
+],
+"g": "http://www.edaily.co.kr/news/newspath.asp?newsid=01876166645681144"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1oRm1rMG9BQXpYMnc1Y0M4ZG04eFVZbFVBY0xpLXRRSDZQSHppRmJNOTh0QTlKR2JzUWVxVnFVVlNaUlZxSDNWUnR2MWtfVHFtUXBn0gFYQVVfeXFMTlEyRXFTbmFkcEdiYUhyOGtNekRiNnRmaGRDenJvRDdCdmU3RFlOYUZmeXcxckFfb0VtREM3UXVtd1BncWZUaHpqSlBSOUZHazFabjFSMmRhaA?oc=5",
+"t": "2026-12-22T07:07+09:00",
+"tok": [
+"45",
+"52",
+"66",
+"P500",
+"나스닥",
+"다우",
+"마감",
+"상승",
+"증시"
+],
+"m": 1,
+"g": "https://www.newsis.com/view/NISX20261222_0003918430"
+},
+{
+"kind": "속보",
+"link": "https://www.newsis.com/view/NISX20261222_0003918443",
+"t": "2026-12-22T07:07+09:00",
+"tok": [
+"강화법안",
+"규제",
+"동맹국도",
+"반도체",
+"수출통제",
+"의회",
+"처리"
+],
+"g": "https://www.newsis.com/view/NISX20261222_0003918443"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9KWFFBeE4tTldhYXRNT3IyWVFCTkJSMGtpdEI5X2ZUUXVYNWo5TzlSQTN0RndVelFtc1FMX1lyMmo3ejNfVXhqVWgxTkQtRWJPaGNSQlZhdw?oc=5",
+"t": "2026-12-22T07:07+09:00",
+"tok": [
+"52",
+"기대",
+"나스닥",
+"뉴욕증시",
+"빅테크",
+"산타랠리",
+"질주에"
+],
+"m": 1,
+"g": "https://www.newsis.com/view/NISX20261222_0003918430"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBtNnBEdFlTRm1zM0dlWUgxdm5JYVJUTGNqVko1MXhjUk53aWNPRl9aOUhoNmJ6Z3p2am82SDdEOVhCdlZSM2NmQlNMQWR6Y0FWZ0wwaC1CZHh0MTByMWk2MTZzTnNSQVk?oc=5",
+"t": "2026-12-22T07:07+09:00",
+"tok": [
+"다른",
+"마이크론",
+"상승",
+"알파벳",
+"애플",
+"앤트로픽",
+"엔비디아",
+"테슬라는",
+"행보"
+],
+"g": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBtNnBEdFlTRm1zM0dlWUgxdm5JYVJUTGNqVko1MXhjUk53aWNPRl9aOUhoNmJ6Z3p2am82SDdEOVhCdlZSM2NmQlNMQWR6Y0FWZ0wwaC1CZHh0MTByMWk2MTZzTnNSQVk?oc=5"
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5DdVFFRnlraXdjYzBGYU5qcFd3MEJjeDM5SVNCTkEwQUtHUnJWcXR5MnYtZUg2VUt1Znl6c0pEa3hoUFJMREpXenNzcm5sMkg3a00xX3RsNTVxTW9F?oc=5",
+"t": "2026-12-22T07:07+09:00",
+"tok": [
+"AI",
+"견인",
+"기간",
+"내년",
+"둔화되나",
+"목표",
+"물가",
+"상당",
+"상회",
+"성장은",
+"연준",
+"투자가",
 "한은"
 ]
 }
