@@ -1,32 +1,17 @@
 {
- "경향 경제": {
+ "서울경제 경제": {
   "count": 1,
-  "since": "2026-12-22T00:05+09:00",
-  "reason": "받았지만 글이 0건"
+  "since": "2026-12-22T01:06+09:00",
+  "reason": "HTTPError: HTTP Error 403: Forbidden"
  },
- "경향 사회": {
+ "서울경제 금융": {
   "count": 1,
-  "since": "2026-12-22T00:05+09:00",
-  "reason": "받았지만 글이 0건"
+  "since": "2026-12-22T01:06+09:00",
+  "reason": "HTTPError: HTTP Error 403: Forbidden"
  },
- "구글뉴스:가계부채 DSR": {
+ "서울경제 부동산": {
   "count": 1,
-  "since": "2026-12-22T00:05+09:00",
-  "reason": "HTTPError: HTTP Error 429: Too Many Requests"
- },
- "구글뉴스:연준 금리 인하": {
-  "count": 1,
-  "since": "2026-12-22T00:05+09:00",
-  "reason": "HTTPError: HTTP Error 429: Too Many Requests"
- },
- "구글뉴스:외국인 순매도": {
-  "count": 1,
-  "since": "2026-12-22T00:05+09:00",
-  "reason": "HTTPError: HTTP Error 429: Too Many Requests"
- },
- "구글뉴스:퇴직연금 수익률": {
-  "count": 1,
-  "since": "2026-12-22T00:05+09:00",
-  "reason": "HTTPError: HTTP Error 429: Too Many Requests"
+  "since": "2026-12-22T01:06+09:00",
+  "reason": "HTTPError: HTTP Error 403: Forbidden"
  }
 }

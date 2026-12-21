@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T00:06+09:00",
+"updated": "2026-12-22T01:06+09:00",
 "items": [
 {
 "kind": "주목",
@@ -10860,6 +10860,60 @@
 ],
 "m": 1,
 "g": "https://www.newsis.com/view/NISX20261221_0003918395"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5DUGdjT3hUM1hTWHB6QWlnZHJUQVpuNXFQMDRaaHNqbDNWMk84MmczRWhSVXl1WGNHT1RPa1JXUXBnNEx6cWg3TXpxalVDdE00bXRXcERNLUI2aUVKN0hPdjVvVQ?oc=5",
+"t": "2026-12-22T01:06+09:00",
+"tok": [
+"179",
+"33달러",
+"91",
+"데이마켓",
+"독립조사",
+"스파이",
+"엔비디아",
+"의혹에",
+"이사회",
+"젠슨",
+"하락"
+],
+"g": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5DUGdjT3hUM1hTWHB6QWlnZHJUQVpuNXFQMDRaaHNqbDNWMk84MmczRWhSVXl1WGNHT1RPa1JXUXBnNEx6cWg3TXpxalVDdE00bXRXcERNLUI2aUVKN0hPdjVvVQ?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://www.newsis.com/view/NISX20261221_0003918346",
+"t": "2026-12-22T01:06+09:00",
+"tok": [
+"가결",
+"결의안",
+"규탄",
+"대법원장",
+"모교",
+"중앙대",
+"탄핵",
+"학생총회서"
+],
+"g": "https://www.yna.co.kr/view/AKR20261221170600004"
+},
+{
+"kind": "속보",
+"link": "https://www.fnnews.com/news/202612220042432520",
+"t": "2026-12-22T01:06+09:00",
+"tok": [
+"2710명",
+"개의",
+"규탄",
+"대법원장",
+"연세대",
+"정족수",
+"조희대",
+"초유의",
+"충족",
+"탄핵",
+"학생총회"
+],
+"g": "https://www.yna.co.kr/view/AKR20261221170600004"
 }
 ]
 }
