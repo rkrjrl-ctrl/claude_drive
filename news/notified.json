@@ -1,19 +1,6 @@
 {
-"updated": "2026-12-21T18:06+09:00",
+"updated": "2026-12-21T19:07+09:00",
 "items": [
-{
-"kind": "단독",
-"link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5kT3pZbmlzOHNpR2VMb0xfRUZrQW1HREpDdjlCWWx2czFZbFJiVzRya2ZWVEpDQmdkMFd0THd3MXFZS3dfQVE?oc=5",
-"t": "2026-12-13T19:06+09:00",
-"tok": [
-"ETF",
-"급팽창에",
-"순환매도",
-"시장",
-"실종",
-"업종별"
-]
-},
 {
 "kind": "주목",
 "link": "https://www.khan.co.kr/article/202612131954001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
@@ -10682,6 +10669,81 @@
 "서해",
 "수사",
 "피격"
+]
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5aejJNNUNlcmMyOHlQT0VLem93a0lNbTQ3bzg4V2tfSzIySnNvRnJfLUE5NEgyb3VQRVZPRUtBdWRrSzQ1WGNQUTVkWWhRMEFPQUJOc1JPYlVmenfSAWBBVV95cUxQU2lHOHRRRURLUnUxM1FqOVFUbUpxMXFNNW5KZmJaTDlwY243bktXVmpVeG5GN3dLdC02MHFJZ2FTakQ4REpuRk9NRnNERkdYV0VTRmFPamdPQVAwVjhPVVE?oc=5",
+"t": "2026-12-21T19:07+09:00",
+"tok": [
+"가능",
+"권한대행",
+"대법",
+"대법원장",
+"심리",
+"전원합의체",
+"진행"
+],
+"g": "https://www.newsis.com/view/NISX20261221_0003918043"
+},
+{
+"kind": "단독",
+"link": "https://www.chosun.com/economy/economy_general/2026/12/21/PTPYRIYEJ5EOPMG45HJZROEIIY/",
+"t": "2026-12-21T19:07+09:00",
+"tok": [
+"내년",
+"보험료",
+"실손보험은",
+"인상",
+"인하",
+"평균"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE95bFBweEstMWoxM1psZ1NPNWhSQXlOaDJFUjU1R3RFejExMWUydFY0MkVzWTBIQWdSeEk2alNrQkM0b1hKa1dXY2dRXzMtWDE5d0lfbzZUNlNEWGlsM1gzZWpxMWZER1Vz?oc=5",
+"t": "2026-12-21T19:07+09:00",
+"tok": [
+"2026",
+"91",
+"발표",
+"수요실태조사",
+"인지도",
+"주택금융공사",
+"주택연금"
+]
+},
+{
+"kind": "주목",
+"link": "https://view.asiae.co.kr/article/2026122118413402450",
+"t": "2026-12-21T19:07+09:00",
+"tok": [
+"가격인상도",
+"공급",
+"단속에도",
+"스시자로",
+"열풍",
+"이어져",
+"일본",
+"정부",
+"제한에"
+]
+},
+{
+"kind": "크게",
+"link": "https://www.newsis.com/view/NISX20261221_0003918270",
+"t": "2026-12-21T19:07+09:00",
+"tok": [
+"2년",
+"기각",
+"당원",
+"민주당",
+"윤리심판원",
+"자격",
+"재심",
+"정지",
+"최민희",
+"확정"
 ]
 }
 ]
