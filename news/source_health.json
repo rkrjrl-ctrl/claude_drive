@@ -1,7 +1,17 @@
 {
- "구글뉴스:보험 해지 환급금": {
+ "금융위원회": {
   "count": 1,
-  "since": "2026-12-22T04:05+09:00",
-  "reason": "HTTPError: HTTP Error 429: Too Many Requests"
+  "since": "2026-12-22T05:05+09:00",
+  "reason": "URLError: <urlopen error timed out>"
+ },
+ "보건복지부": {
+  "count": 1,
+  "since": "2026-12-22T05:05+09:00",
+  "reason": "URLError: <urlopen error timed out>"
+ },
+ "정책브리핑": {
+  "count": 1,
+  "since": "2026-12-22T05:05+09:00",
+  "reason": "URLError: <urlopen error timed out>"
  }
 }
