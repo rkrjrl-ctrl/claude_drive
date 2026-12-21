@@ -92,7 +92,7 @@
   },
   "https://diabetes.or.kr/bbs/download.php?code=guide&number=1522": {
    "err": "TimeoutError: 총 45초 초과",
-   "fails": 1,
+   "fails": 2,
    "hash": "05d8c5252ce0c2d8",
    "last_try": "2026-12-21",
    "pending": null,
@@ -421,49 +421,49 @@
    "fails": 0,
    "hash": "2377c2d6aa0e7332",
    "last_try": "2026-12-21",
-   "pending": "acf24909cf2f4c84"
+   "pending": "afe4713908ccf744"
   },
   "https://jkma.org/journal/view.php?number=3484": {
    "err": null,
    "fails": 0,
    "hash": "7a526e9d71562dd0",
    "last_try": "2026-12-21",
-   "pending": "9a4d675b5439b94c"
+   "pending": "392f058a5338a83f"
   },
   "https://jkma.org/journal/view.php?number=3519": {
    "err": null,
    "fails": 0,
    "hash": "6f92b0aefe4258ea",
    "last_try": "2026-12-21",
-   "pending": "67560d6844fe3c7b"
+   "pending": "8cedd88b5d45b3b5"
   },
   "https://jkma.org/journal/view.php?number=3520": {
    "err": null,
    "fails": 0,
    "hash": "26522583ac596d12",
    "last_try": "2026-12-21",
-   "pending": "e38ae9b52d126778"
+   "pending": "d9af0a4c7d8ad142"
   },
   "https://jkma.org/journal/view.php?number=3521": {
    "err": null,
    "fails": 0,
    "hash": "927552687c57095c",
    "last_try": "2026-12-21",
-   "pending": "0ed887d13f5f0c15"
+   "pending": "ff8dd0822ef77625"
   },
   "https://jkma.org/journal/view.php?number=3522": {
    "err": null,
    "fails": 0,
    "hash": "92bf8b1060072339",
    "last_try": "2026-12-21",
-   "pending": "3dafb9076646c4bd"
+   "pending": "2496d839bd5a5972"
   },
   "https://jkma.org/journal/view.php?number=3523": {
    "err": null,
    "fails": 0,
    "hash": "b17f05b6d62d3b83",
    "last_try": "2026-12-21",
-   "pending": "31b80d615cadcbf2"
+   "pending": "b1dc905a70af9809"
   },
   "https://kcdcode.kr/mobile/index/33?type=list&code=C78&firstLevel=0&flag=0": {
    "err": null,
@@ -591,29 +591,29 @@
   },
   "https://ksn.or.kr/bbs/skin/publication/download.php?code=Factsheet&number=2175": {
    "err": "TimeoutError: 총 20초 초과",
-   "fails": 1,
+   "fails": 2,
    "hash": "2e369cdeba8ceb55",
    "last_try": "2026-12-21",
    "pending": null
   },
   "https://ksn.or.kr/bbs/skin/publication/download.php?code=g_guideline&number=1781": {
-   "err": "TimeoutError: 총 20초 초과",
-   "fails": 1,
+   "err": null,
+   "fails": 0,
    "hash": "4fdff6a9b6296be7",
    "last_try": "2026-12-21",
    "pending": null,
    "since": "2026-10-17"
   },
   "https://ksn.or.kr/bbs/skin/publication/download.php?code=g_guideline&number=2200": {
-   "err": "TimeoutError: 총 20초 초과",
-   "fails": 1,
+   "err": null,
+   "fails": 0,
    "hash": "e5a49c1313f44f72",
    "last_try": "2026-12-21",
    "pending": null
   },
   "https://ksn.or.kr/bbs/skin/publication/download.php?code=g_guideline&number=2245": {
-   "err": null,
-   "fails": 0,
+   "err": "TimeoutError: 총 20초 초과",
+   "fails": 1,
    "hash": "858d0a548adf246f",
    "last_try": "2026-12-21",
    "pending": null
@@ -649,7 +649,7 @@
   },
   "https://ksn.or.kr/bbs/skin/publication/download.php?code=report&number=2381": {
    "err": "TimeoutError: 총 20초 초과",
-   "fails": 1,
+   "fails": 2,
    "hash": "2cf8ae2529de0c20",
    "last_try": "2026-12-21",
    "pending": null
@@ -746,16 +746,16 @@
    "pending": null
   },
   "https://m.circulation.or.kr/bbs/download.php?code=guide&number=2522": {
-   "err": null,
-   "fails": 0,
+   "err": "URLError: <urlopen error timed out>",
+   "fails": 1,
    "hash": "9c039582eff582b5",
    "last_try": "2026-12-21",
    "pending": null,
    "since": "2026-10-17"
   },
   "https://m.circulation.or.kr/bbs/download.php?code=guide&number=2685": {
-   "err": "TimeoutError: 총 45초 초과",
-   "fails": 1,
+   "err": null,
+   "fails": 0,
    "hash": "20a046bef8348efd",
    "last_try": "2026-12-21",
    "pending": null,
@@ -766,7 +766,7 @@
    "fails": 0,
    "hash": "7138837ea4a0bcec",
    "last_try": "2026-12-21",
-   "pending": "22ece7177fe03592"
+   "pending": "8119c74501d997f3"
   },
   "https://medlineplus.gov/acuteflaccidmyelitis.html": {
    "err": null,
@@ -2563,7 +2563,7 @@
    "fails": 0,
    "hash": "a6c6a211a78d262c",
    "last_try": "2026-12-21",
-   "pending": "49fffc9677989124",
+   "pending": "32b3ac8400eb82fd",
    "since": "2026-12-20"
   },
   "https://mods.go.kr/board.es?act=view&bid=246&list_no=437418&mid=a10301010000&part=kcd9-overview": {
@@ -2571,7 +2571,7 @@
    "fails": 0,
    "hash": "b24b9045d8e5604b",
    "last_try": "2026-12-21",
-   "pending": "49fffc9677989124",
+   "pending": "a6c6a211a78d262c",
    "since": "2026-12-12"
   },
   "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201501485": {
@@ -2897,7 +2897,7 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-21",
-   "pending": "bcbab2b8ded5e53e",
+   "pending": null,
    "since": "2026-12-17"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10327686/": {
@@ -2912,14 +2912,14 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-21",
-   "pending": null
+   "pending": "0582ff3213ebd449"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10335910/": {
    "err": null,
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-21",
-   "pending": null
+   "pending": "6a987022eae56457"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10345999/": {
    "err": null,
@@ -2933,7 +2933,7 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-21",
-   "pending": null,
+   "pending": "cbc1326556eb7270",
    "since": "2026-12-06"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10400366/": {
@@ -2956,7 +2956,7 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-21",
-   "pending": null,
+   "pending": "8b7902ae451b0943",
    "since": "2026-11-01"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10406556/": {
@@ -2999,7 +2999,7 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-21",
-   "pending": null
+   "pending": "5ba91aacd4f385e5"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10493447/": {
    "err": null,
@@ -3078,7 +3078,7 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-21",
-   "pending": null,
+   "pending": "bacd8d166a6e9870",
    "since": "2026-11-01"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10774551/": {
@@ -3116,7 +3116,7 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-21",
-   "pending": null,
+   "pending": "6d124cf905270202",
    "since": "2026-10-27"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10846995/": {
@@ -3147,7 +3147,7 @@
    "fails": 0,
    "hash": "529bb9fb01b6d16f",
    "last_try": "2026-12-21",
-   "pending": null,
+   "pending": "03c517d95de47711",
    "since": "2026-12-20"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10985489/": {
@@ -3184,7 +3184,7 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-21",
-   "pending": null,
+   "pending": "7492fda71c71d627",
    "since": "2026-11-01"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11016685/": {
@@ -3199,7 +3199,7 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-21",
-   "pending": null,
+   "pending": "901dd65cb8b1e123",
    "since": "2026-11-01"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11103071/": {
@@ -3310,7 +3310,7 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-21",
-   "pending": "8464358aa8d7de03",
+   "pending": null,
    "since": "2026-12-18"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11513862/": {
@@ -3318,7 +3318,7 @@
    "fails": 0,
    "hash": "51d151a52c80e00c",
    "last_try": "2026-12-21",
-   "pending": null,
+   "pending": "03c517d95de47711",
    "since": "2026-12-20"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11524690/": {
@@ -3334,7 +3334,7 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-21",
-   "pending": null
+   "pending": "550381c29258ab42"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11538855/": {
    "err": null,
@@ -3362,7 +3362,7 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-21",
-   "pending": "5d6d8b51f4847501",
+   "pending": null,
    "since": "2026-12-18"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11685345/": {
@@ -3408,7 +3408,7 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-21",
-   "pending": "736689948cf1a1c0",
+   "pending": null,
    "since": "2026-12-18"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11739646/": {
@@ -3443,10 +3443,10 @@
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11790984/": {
    "err": null,
    "fails": 0,
-   "hash": "03c517d95de47711",
+   "hash": "62a50078669cc67e",
    "last_try": "2026-12-21",
-   "pending": "62a50078669cc67e",
-   "since": "2026-12-18"
+   "pending": null,
+   "since": "2026-12-21"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11790995/": {
    "err": null,
@@ -3458,10 +3458,10 @@
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11790997/": {
    "err": null,
    "fails": 0,
-   "hash": "03c517d95de47711",
+   "hash": "b54166ded87c869a",
    "last_try": "2026-12-21",
-   "pending": "b54166ded87c869a",
-   "since": "2026-12-18"
+   "pending": null,
+   "since": "2026-12-21"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11791022/": {
    "err": null,
@@ -3475,16 +3475,16 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-21",
-   "pending": "c9fdbdb47ee97499",
+   "pending": null,
    "since": "2026-12-18"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11794900/": {
    "err": null,
    "fails": 0,
-   "hash": "03c517d95de47711",
+   "hash": "28b4b7a6843548b5",
    "last_try": "2026-12-21",
-   "pending": "28b4b7a6843548b5",
-   "since": "2026-12-18"
+   "pending": null,
+   "since": "2026-12-21"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11813556/": {
    "err": null,
@@ -3505,7 +3505,7 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-21",
-   "pending": null,
+   "pending": "1dfccb84c7f6de7e",
    "since": "2026-11-01"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11864819/": {
@@ -3587,16 +3587,16 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-21",
-   "pending": null,
+   "pending": "5c4e54a57cf4b80f",
    "since": "2026-11-01"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12146613/": {
    "err": null,
    "fails": 0,
-   "hash": "03c517d95de47711",
+   "hash": "b76966552911f646",
    "last_try": "2026-12-21",
-   "pending": "b76966552911f646",
-   "since": "2026-12-18"
+   "pending": null,
+   "since": "2026-12-21"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12170300/": {
    "err": null,
@@ -3625,16 +3625,16 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-21",
-   "pending": "ced56bbce02fc4ec",
+   "pending": null,
    "since": "2026-12-18"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12230268/": {
    "err": null,
    "fails": 0,
-   "hash": "03c517d95de47711",
+   "hash": "727cb9fef757073b",
    "last_try": "2026-12-21",
-   "pending": "727cb9fef757073b",
-   "since": "2026-12-18"
+   "pending": null,
+   "since": "2026-12-21"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12230392/": {
    "err": null,
@@ -3694,17 +3694,17 @@
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12270580/": {
    "err": null,
    "fails": 0,
-   "hash": "03c517d95de47711",
+   "hash": "e72cb5b28770767a",
    "last_try": "2026-12-21",
-   "pending": "e72cb5b28770767a",
-   "since": "2026-12-17"
+   "pending": null,
+   "since": "2026-12-21"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12285778/": {
    "err": null,
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-21",
-   "pending": null,
+   "pending": "fafb410dca223867",
    "since": "2026-12-06"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12286448/": {
@@ -3712,7 +3712,7 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-21",
-   "pending": null,
+   "pending": "f797f237f50cf0f7",
    "since": "2026-11-01"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12303679/": {
@@ -3720,7 +3720,7 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-21",
-   "pending": null
+   "pending": "95e61deabf216a2a"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12318779/": {
    "err": null,
@@ -3741,7 +3741,7 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-21",
-   "pending": null
+   "pending": "f4b1bf932dc99457"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12377998/": {
    "err": null,
@@ -3793,7 +3793,7 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-21",
-   "pending": null,
+   "pending": "ee615006f5ed6737",
    "since": "2026-12-17"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12457795/": {
@@ -3855,7 +3855,7 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-21",
-   "pending": null
+   "pending": "c887083f9c721794"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12518755/": {
    "err": null,
@@ -3869,7 +3869,7 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-21",
-   "pending": null,
+   "pending": "467079e9213ef9e6",
    "since": "2026-12-06"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12580935/": {
@@ -3884,7 +3884,7 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-21",
-   "pending": null,
+   "pending": "5380003a3c521464",
    "since": "2026-12-17"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12611611/": {
@@ -3935,10 +3935,10 @@
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12766015/": {
    "err": null,
    "fails": 0,
-   "hash": "03c517d95de47711",
+   "hash": "b8953bdab570069a",
    "last_try": "2026-12-21",
-   "pending": "b8953bdab570069a",
-   "since": "2026-12-18"
+   "pending": null,
+   "since": "2026-12-21"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12775968/": {
    "err": null,
@@ -4004,7 +4004,7 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-21",
-   "pending": null
+   "pending": "58d2a2f50831f1f7"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12854112/": {
    "err": null,
@@ -4025,16 +4025,16 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-21",
-   "pending": null,
+   "pending": "8a000a95cab46f4b",
    "since": "2026-10-27"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12971177/": {
    "err": null,
    "fails": 0,
-   "hash": "03c517d95de47711",
+   "hash": "8429bf9fb7a1c351",
    "last_try": "2026-12-21",
-   "pending": "8429bf9fb7a1c351",
-   "since": "2026-12-13"
+   "pending": null,
+   "since": "2026-12-21"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12973497/": {
    "err": null,
@@ -4046,32 +4046,32 @@
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC13009686/": {
    "err": null,
    "fails": 0,
-   "hash": "03c517d95de47711",
+   "hash": "0b09d90c343ef06d",
    "last_try": "2026-12-21",
-   "pending": "0b09d90c343ef06d",
-   "since": "2026-12-18"
+   "pending": null,
+   "since": "2026-12-21"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC13009690/": {
    "err": null,
    "fails": 0,
-   "hash": "03c517d95de47711",
+   "hash": "5d98b77d6d22f10b",
    "last_try": "2026-12-21",
-   "pending": "5d98b77d6d22f10b",
-   "since": "2026-12-13"
+   "pending": null,
+   "since": "2026-12-21"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC13061597/": {
    "err": null,
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-21",
-   "pending": "ec0acab63e37ad53"
+   "pending": null
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC13064971/": {
    "err": null,
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-21",
-   "pending": "6e5a6a4f40810696"
+   "pending": null
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC13065394/": {
    "err": null,
@@ -4112,10 +4112,10 @@
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC13197191/": {
    "err": null,
    "fails": 0,
-   "hash": "03c517d95de47711",
+   "hash": "f536581577858764",
    "last_try": "2026-12-21",
-   "pending": "f536581577858764",
-   "since": "2026-12-17"
+   "pending": null,
+   "since": "2026-12-21"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC13256478/": {
    "err": null,
@@ -4129,16 +4129,16 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-21",
-   "pending": null,
+   "pending": "9519a5226d805f43",
    "since": "2026-10-27"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC13277410/": {
    "err": null,
    "fails": 0,
-   "hash": "03c517d95de47711",
+   "hash": "76ccba6b4aa3f81e",
    "last_try": "2026-12-21",
-   "pending": "76ccba6b4aa3f81e",
-   "since": "2026-12-18"
+   "pending": null,
+   "since": "2026-12-21"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC13277411/": {
    "err": null,
@@ -4158,10 +4158,10 @@
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC13277413/": {
    "err": null,
    "fails": 0,
-   "hash": "03c517d95de47711",
+   "hash": "ff1e9730a47c3339",
    "last_try": "2026-12-21",
-   "pending": "ff1e9730a47c3339",
-   "since": "2026-12-17"
+   "pending": null,
+   "since": "2026-12-21"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC13277414/": {
    "err": null,
@@ -4174,17 +4174,17 @@
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC13277415/": {
    "err": null,
    "fails": 0,
-   "hash": "03c517d95de47711",
+   "hash": "033e274f317210a7",
    "last_try": "2026-12-21",
-   "pending": "033e274f317210a7",
-   "since": "2026-12-17"
+   "pending": null,
+   "since": "2026-12-21"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC13277416/": {
    "err": null,
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-21",
-   "pending": null,
+   "pending": "11ed66ea691ccb22",
    "since": "2026-10-27"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC13277417/": {
@@ -4206,10 +4206,10 @@
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC13285305/": {
    "err": null,
    "fails": 0,
-   "hash": "03c517d95de47711",
+   "hash": "8f095d8d293e3adf",
    "last_try": "2026-12-21",
-   "pending": "8f095d8d293e3adf",
-   "since": "2026-12-17"
+   "pending": null,
+   "since": "2026-12-21"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC13341177/": {
    "err": null,
@@ -4260,7 +4260,7 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-21",
-   "pending": "935031a31d88bb98",
+   "pending": null,
    "since": "2026-11-09"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC13427683/": {
@@ -4283,7 +4283,7 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-21",
-   "pending": "1c4c0bab49a5a20e",
+   "pending": null,
    "since": "2026-12-20"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC13439306/": {
@@ -4291,7 +4291,7 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-21",
-   "pending": "5b194557ddbcb8a6",
+   "pending": null,
    "since": "2026-11-09"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC13443321/": {
@@ -4306,7 +4306,7 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-21",
-   "pending": "1c8c8fae0b0917fb"
+   "pending": null
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC13455233/": {
    "err": null,
@@ -4335,7 +4335,7 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-21",
-   "pending": null,
+   "pending": "eecfefc250e17dee",
    "since": "2026-12-17"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC13587171/": {
@@ -4385,10 +4385,10 @@
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC13646841/": {
    "err": null,
    "fails": 0,
-   "hash": "03c517d95de47711",
+   "hash": "078dd9d239b3131b",
    "last_try": "2026-12-21",
-   "pending": "078dd9d239b3131b",
-   "since": "2026-12-17"
+   "pending": null,
+   "since": "2026-12-21"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC13655289/": {
    "err": null,
@@ -4439,7 +4439,7 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-21",
-   "pending": null
+   "pending": "934ab774df68588c"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4479733/": {
    "err": null,
@@ -4474,7 +4474,7 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-21",
-   "pending": null
+   "pending": "2101ef89636da2f3"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4572036/": {
    "err": null,
@@ -4489,7 +4489,7 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-21",
-   "pending": null
+   "pending": "7464f07a3e6a966f"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4691590/": {
    "err": null,
@@ -4532,7 +4532,7 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-21",
-   "pending": null
+   "pending": "c07befc49d388744"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5395546/": {
    "err": null,
@@ -4704,7 +4704,7 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-21",
-   "pending": null
+   "pending": "671838fc8d0af2b9"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6089624/": {
    "err": null,
@@ -4725,7 +4725,7 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-21",
-   "pending": null
+   "pending": "b21332b30a61e850"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6211432/": {
    "err": null,
@@ -4769,7 +4769,7 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-21",
-   "pending": "af1291f525437ec8",
+   "pending": null,
    "since": "2026-12-17"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6424836/": {
@@ -4793,7 +4793,7 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-21",
-   "pending": null
+   "pending": "8abd8c79908a2cae"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6527939/": {
    "err": null,
@@ -4813,24 +4813,24 @@
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6609748/": {
    "err": null,
    "fails": 0,
-   "hash": "03c517d95de47711",
+   "hash": "db2fe7114ed3eb9a",
    "last_try": "2026-12-21",
-   "pending": "db2fe7114ed3eb9a",
-   "since": "2026-12-17"
+   "pending": null,
+   "since": "2026-12-21"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6669389/": {
    "err": null,
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-21",
-   "pending": null
+   "pending": "6e7e518a73ffc271"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6670135/": {
    "err": null,
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-21",
-   "pending": null,
+   "pending": "4c4cb12d82a0a3ca",
    "since": "2026-12-06"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6670160/": {
@@ -4846,7 +4846,7 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-21",
-   "pending": null,
+   "pending": "a6268902346599bc",
    "since": "2026-12-06"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6736502/": {
@@ -4922,7 +4922,7 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-21",
-   "pending": null
+   "pending": "24fca27a4f6200d8"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6986975/": {
    "err": null,
@@ -4960,7 +4960,7 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-21",
-   "pending": "3e7b4d3100782173",
+   "pending": null,
    "since": "2026-12-20"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7176504/": {
@@ -5012,7 +5012,7 @@
    "fails": 0,
    "hash": "ebc3cb47e535efd9",
    "last_try": "2026-12-21",
-   "pending": null,
+   "pending": "03c517d95de47711",
    "since": "2026-12-20"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7383009/": {
@@ -5042,7 +5042,7 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-21",
-   "pending": null
+   "pending": "65d0d99614d9d214"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7515666/": {
    "err": null,
@@ -5070,7 +5070,7 @@
    "fails": 0,
    "hash": "6ae28205a252b783",
    "last_try": "2026-12-21",
-   "pending": null,
+   "pending": "03c517d95de47711",
    "since": "2026-12-20"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7542002/": {
@@ -5078,7 +5078,7 @@
    "fails": 0,
    "hash": "ef973e39c5be385c",
    "last_try": "2026-12-21",
-   "pending": null,
+   "pending": "03c517d95de47711",
    "since": "2026-12-20"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7669309/": {
@@ -5107,7 +5107,7 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-21",
-   "pending": null,
+   "pending": "22cb06c1a3a4c959",
    "since": "2026-10-27"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7788349/": {
@@ -5145,7 +5145,7 @@
    "fails": 0,
    "hash": "8483055a79040316",
    "last_try": "2026-12-21",
-   "pending": null,
+   "pending": "03c517d95de47711",
    "since": "2026-12-20"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7943281/": {
@@ -5249,7 +5249,7 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-21",
-   "pending": null,
+   "pending": "1310cc9482acf903",
    "since": "2026-12-20"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8273026/": {
@@ -5279,7 +5279,7 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-21",
-   "pending": "affc90ccc990004e",
+   "pending": null,
    "since": "2026-12-18"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8419616/": {
@@ -5338,7 +5338,7 @@
    "fails": 0,
    "hash": "1e99758a801c3783",
    "last_try": "2026-12-21",
-   "pending": null,
+   "pending": "03c517d95de47711",
    "since": "2026-12-20"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8671025/": {
@@ -5384,7 +5384,7 @@
    "fails": 0,
    "hash": "cd85645f6bd90608",
    "last_try": "2026-12-21",
-   "pending": null,
+   "pending": "03c517d95de47711",
    "since": "2026-12-20"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8813311/": {
@@ -5392,7 +5392,7 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-21",
-   "pending": null,
+   "pending": "1d46bab06bb88116",
    "since": "2026-10-27"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8829490/": {
@@ -5407,7 +5407,7 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-21",
-   "pending": null
+   "pending": "c3cc7a2a7d0fbbd6"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8901942/": {
    "err": null,
@@ -5515,7 +5515,7 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-21",
-   "pending": "ebbe9cdac0bda1a6",
+   "pending": null,
    "since": "2026-12-17"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9526300/": {
@@ -5535,10 +5535,10 @@
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9606436/": {
    "err": null,
    "fails": 0,
-   "hash": "03c517d95de47711",
+   "hash": "fab2757a0472c753",
    "last_try": "2026-12-21",
-   "pending": "fab2757a0472c753",
-   "since": "2026-12-20"
+   "pending": null,
+   "since": "2026-12-21"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9666265/": {
    "err": null,
@@ -5618,7 +5618,7 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-21",
-   "pending": null
+   "pending": "6d05dfcd9eb153af"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9911265/": {
    "err": null,
@@ -5646,7 +5646,7 @@
    "fails": 0,
    "hash": "03c517d95de47711",
    "last_try": "2026-12-21",
-   "pending": "af6f97a6ed647885",
+   "pending": null,
    "since": "2026-12-17"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9930285/": {
@@ -5737,8 +5737,8 @@
    "since": "2026-11-21"
   },
   "https://www.cancer.go.kr/lay1/S1T289C848/contents.do": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 1,
+   "err": null,
+   "fails": 0,
    "hash": "27788d968db2b374",
    "last_try": "2026-12-21",
    "pending": null,
@@ -5800,8 +5800,8 @@
    "since": "2026-12-16"
   },
   "https://www.cancer.go.kr/lay1/program/S1T211C212/cancer/view.do?cancer_seq=3341&menu_seq=3352": {
-   "err": null,
-   "fails": 0,
+   "err": "URLError: <urlopen error timed out>",
+   "fails": 1,
    "hash": "49bed7a1fd30f1e4",
    "last_try": "2026-12-21",
    "pending": null,
@@ -5816,8 +5816,8 @@
    "since": "2026-11-20"
   },
   "https://www.cancer.go.kr/lay1/program/S1T211C212/cancer/view.do?cancer_seq=3341&menu_seq=3354": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 1,
+   "err": null,
+   "fails": 0,
    "hash": "006992f05057f6ee",
    "last_try": "2026-12-21",
    "pending": null,
@@ -5872,8 +5872,8 @@
    "since": "2026-11-21"
   },
   "https://www.cancer.go.kr/lay1/program/S1T211C213/cancer/view.do?cancer_seq=4661&menu_seq=4665": {
-   "err": null,
-   "fails": 0,
+   "err": "URLError: <urlopen error [Errno 104] Connection reset by peer>",
+   "fails": 1,
    "hash": "02a346891d64c6d6",
    "last_try": "2026-12-21",
    "pending": null,
@@ -6070,8 +6070,8 @@
    "since": "2026-12-16"
   },
   "https://www.cancer.go.kr/lay1/program/S1T211C215/cancer/view.do?cancer_seq=5237&menu_seq=5248": {
-   "err": null,
-   "fails": 0,
+   "err": "URLError: <urlopen error timed out>",
+   "fails": 1,
    "hash": "b9e9c4aa5b4f34c1",
    "last_try": "2026-12-21",
    "pending": null,
@@ -6159,7 +6159,7 @@
   },
   "https://www.cancer.go.kr/lay1/program/S1T211C216/cancer/view.do?cancer_seq=3317&menu_seq=3328": {
    "err": "URLError: <urlopen error timed out>",
-   "fails": 1,
+   "fails": 2,
    "hash": "0bea124c8accb055",
    "last_try": "2026-12-21",
    "pending": null,
@@ -6247,7 +6247,7 @@
   },
   "https://www.cancer.go.kr/lay1/program/S1T211C217/cancer/view.do?cancer_seq=4757&menu_seq=4768": {
    "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "fails": 3,
    "hash": "219ae20333e67774",
    "last_try": "2026-12-21",
    "pending": null,
@@ -6335,7 +6335,7 @@
   },
   "https://www.cancer.go.kr/lay1/program/S1T211C218/cancer/view.do?cancer_seq=4949&menu_seq=4960": {
    "err": "URLError: <urlopen error timed out>",
-   "fails": 1,
+   "fails": 2,
    "hash": "bde037ad1751f7c1",
    "last_try": "2026-12-21",
    "pending": null,
@@ -6462,8 +6462,8 @@
    "since": "2026-11-22"
   },
   "https://www.cancer.go.kr/lay1/program/S1T211C219/cancer/view.do?cancer_seq=3749&menu_seq=3768": {
-   "err": null,
-   "fails": 0,
+   "err": "URLError: <urlopen error [Errno 104] Connection reset by peer>",
+   "fails": 1,
    "hash": "239e0137e8334821",
    "last_try": "2026-12-21",
    "pending": null,
@@ -6494,8 +6494,8 @@
    "since": "2026-12-03"
   },
   "https://www.cancer.go.kr/lay1/program/S1T211C220/cancer/view.do?cancer_seq=3773&menu_seq=3785": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 2,
+   "err": null,
+   "fails": 0,
    "hash": "7e9f509674bba8d1",
    "last_try": "2026-12-21",
    "pending": null,
@@ -6503,7 +6503,7 @@
   },
   "https://www.cancer.go.kr/lay1/program/S1T211C220/cancer/view.do?cancer_seq=3773&menu_seq=3786": {
    "err": "URLError: <urlopen error timed out>",
-   "fails": 1,
+   "fails": 2,
    "hash": "eae9b58b2af54fae",
    "last_try": "2026-12-21",
    "pending": null,
@@ -6519,7 +6519,7 @@
   },
   "https://www.cancer.go.kr/lay1/program/S1T211C220/cancer/view.do?cancer_seq=3773&menu_seq=3790": {
    "err": "URLError: <urlopen error timed out>",
-   "fails": 1,
+   "fails": 2,
    "hash": "769b7157c024cbbd",
    "last_try": "2026-12-21",
    "pending": null,
@@ -6567,7 +6567,7 @@
   },
   "https://www.cancer.go.kr/lay1/program/S1T211C221/cancer/view.do?cancer_seq=5117&menu_seq=5128": {
    "err": "URLError: <urlopen error timed out>",
-   "fails": 1,
+   "fails": 2,
    "hash": "53926e8cc95800ff",
    "last_try": "2026-12-21",
    "pending": null,
@@ -6598,8 +6598,8 @@
    "since": "2026-11-29"
   },
   "https://www.cancer.go.kr/lay1/program/S1T211C221/cancer/view.do?cancer_seq=5117&menu_seq=5135": {
-   "err": null,
-   "fails": 0,
+   "err": "URLError: <urlopen error timed out>",
+   "fails": 1,
    "hash": "930092c734b6fefa",
    "last_try": "2026-12-21",
    "pending": null,
@@ -6614,8 +6614,8 @@
    "since": "2026-11-20"
   },
   "https://www.cancer.go.kr/lay1/program/S1T211C221/cancer/view.do?cancer_seq=5117&menu_seq=8723310": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 1,
+   "err": null,
+   "fails": 0,
    "hash": "8abe9ace5ea655dc",
    "last_try": "2026-12-21",
    "pending": null,
@@ -7095,7 +7095,7 @@
   },
   "https://www.circulation.or.kr/bbs/skin/guideline/download.php?code=guide&number=2442": {
    "err": "TimeoutError: 총 45초 초과",
-   "fails": 1,
+   "fails": 2,
    "hash": "325e59965d489ab2",
    "last_try": "2026-12-21",
    "pending": null,
@@ -7117,7 +7117,7 @@
   },
   "https://www.circulation.or.kr/bbs/skin/guideline/download.php?code=guide&number=2636": {
    "err": "TimeoutError: 총 45초 초과",
-   "fails": 1,
+   "fails": 2,
    "hash": "f1c7d5f9bfc69c98",
    "last_try": "2026-12-21",
    "pending": null,
@@ -7125,7 +7125,7 @@
   },
   "https://www.circulation.or.kr/bbs/skin/guideline/download.php?code=guide&number=2961": {
    "err": "TimeoutError: 총 45초 초과",
-   "fails": 1,
+   "fails": 2,
    "hash": "5c82b7549979758a",
    "last_try": "2026-12-21",
    "pending": null,
@@ -7133,7 +7133,7 @@
   },
   "https://www.circulation.or.kr/bbs/skin/guideline/download.php?code=guide&number=2962": {
    "err": "TimeoutError: 총 45초 초과",
-   "fails": 1,
+   "fails": 2,
    "hash": "f43f0fbf7f9d19e2",
    "last_try": "2026-12-21",
    "pending": null,
@@ -7141,7 +7141,7 @@
   },
   "https://www.circulation.or.kr/bbs/skin/guideline/download.php?code=guide&number=3067": {
    "err": "TimeoutError: 총 45초 초과",
-   "fails": 1,
+   "fails": 2,
    "hash": "085a1fc5bdf0e0c4",
    "last_try": "2026-12-21",
    "pending": null,
@@ -7236,7 +7236,7 @@
    "fails": 0,
    "hash": "4c2898317e47373f",
    "last_try": "2026-12-21",
-   "pending": null,
+   "pending": "963a58eb472d9606",
    "since": "2026-12-21"
   },
   "https://www.data.go.kr/data/15074889/fileData.do": {
@@ -7322,42 +7322,42 @@
    "fails": 0,
    "hash": "29a39a7dd7af0606",
    "last_try": "2026-12-21",
-   "pending": "ceb5125c87b69b2f"
+   "pending": "911a30de68ac49a5"
   },
   "https://www.e-cmh.org/journal/view.php?doi=10.3350%2Fcmh.2025.0045": {
    "err": null,
    "fails": 0,
    "hash": "6a3a57dddc7ff874",
    "last_try": "2026-12-21",
-   "pending": "0acd7989fab842d9"
+   "pending": "fa3df9fe58d8971b"
   },
   "https://www.e-cmh.org/journal/view.php?doi=10.3350%2Fcmh.2025.0777": {
    "err": null,
    "fails": 0,
    "hash": "722763b7d0207ab3",
    "last_try": "2026-12-21",
-   "pending": "58e47b006b3cf47d"
+   "pending": "79179d8a7dc6aa58"
   },
   "https://www.e-cmh.org/journal/view.php?doi=10.3350%2Fcmh.2026.0281": {
    "err": null,
    "fails": 0,
    "hash": "26328119124d63df",
    "last_try": "2026-12-21",
-   "pending": "69c96df3cedaeab3"
+   "pending": "28f5a657a973bf3a"
   },
   "https://www.e-cmh.org/journal/view.php?number=1670": {
    "err": null,
    "fails": 0,
    "hash": "e165046c11daafd7",
    "last_try": "2026-12-21",
-   "pending": "4f512ea642bb428d"
+   "pending": "4468e669da3beed5"
   },
   "https://www.e-cmh.org/journal/view.php?number=1817": {
    "err": null,
    "fails": 0,
    "hash": "378a2dedc6f65ef5",
    "last_try": "2026-12-21",
-   "pending": "46ed0469c2f7ee06"
+   "pending": "cc37414b86d3003f"
   },
   "https://www.e-enm.org/upload/pdf/enm-2023-1789.pdf": {
    "err": null,
@@ -10586,7 +10586,7 @@
    "fails": 0,
    "hash": "f5fcb686ce9a6f60",
    "last_try": "2026-12-21",
-   "pending": null,
+   "pending": "69b668b6cd78fef5",
    "since": "2026-12-21"
   },
   "https://www.gastrokorea.org/bbs2/index.php?code=guide2&number=2019&mode=view": {
@@ -11420,8 +11420,8 @@
    "pending": null
   },
   "https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=robot-QZ966": {
-   "err": null,
-   "fails": 0,
+   "err": "TimeoutError: The read operation timed out",
+   "fails": 1,
    "hash": "24f0a8fb44e42779",
    "last_try": "2026-12-21",
    "pending": "b3b130b344c28e52",
@@ -11548,15 +11548,15 @@
    "pending": null
   },
   "https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20230701&sno=5&mtgMtrRegSno=0004&part=sacubitril": {
-   "err": null,
-   "fails": 0,
+   "err": "TimeoutError: The read operation timed out",
+   "fails": 1,
    "hash": "dccdbcefc83d0bb7",
    "last_try": "2026-12-21",
    "pending": null
   },
   "https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20231201&sno=7&mtgMtrRegSno=0001&part=ngs": {
-   "err": null,
-   "fails": 0,
+   "err": "TimeoutError: The read operation timed out",
+   "fails": 1,
    "hash": "efca87b81ef7cb8b",
    "last_try": "2026-12-21",
    "pending": null
@@ -11695,8 +11695,8 @@
    "pending": null
   },
   "https://www.ijthyroid.org/journal/view.html?doi=10.11106/ijt.2024.17.1.1": {
-   "err": null,
-   "fails": 0,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "fails": 1,
    "hash": "86d4a4d3b42e0003",
    "last_try": "2026-12-21",
    "pending": null,
@@ -11719,10 +11719,10 @@
   "https://www.k-medi.or.kr/web/lay1/bbs/S1T13C24/A/2/view.do?article_seq=14426": {
    "err": null,
    "fails": 0,
-   "hash": "6387081f44618cd0",
+   "hash": "4ee82f3481d8cc20",
    "last_try": "2026-12-21",
-   "pending": "4ee82f3481d8cc20",
-   "since": "2026-10-29"
+   "pending": null,
+   "since": "2026-12-21"
   },
   "https://www.kdca.go.kr/bbs/kdca/42/211807/artclView.do": {
    "err": null,
@@ -11795,8 +11795,8 @@
    "pending": null
   },
   "https://www.kgca-i.or.kr/modules/setting/subPageManager/user/core/view/254/guide_2024/inc/data/guideline_2024_kor.pdf": {
-   "err": "URLError: <urlopen error [Errno -5] No address associated with hostname>",
-   "fails": 1,
+   "err": null,
+   "fails": 0,
    "hash": "74f6a8ffa96acc1d",
    "last_try": "2026-12-21",
    "pending": null,
@@ -11854,7 +11854,7 @@
    "fails": 0,
    "hash": "0f7fa7d95d8424c0",
    "last_try": "2026-12-21",
-   "pending": "c1c036ad49915437",
+   "pending": null,
    "since": "2026-12-18"
   },
   "https://www.kiri.or.kr/report/downloadFile.do?docId=5226": {
@@ -11869,21 +11869,21 @@
    "fails": 0,
    "hash": "a0523c25992bd4ad",
    "last_try": "2026-12-21",
-   "pending": "62114ef710c0b9a9"
+   "pending": "f1b626ee8f4a7808"
   },
   "https://www.kjpbt.org/journal/view.php?doi=10.15279/kpba.2024.29.4.128": {
    "err": null,
    "fails": 0,
    "hash": "0a6830f016a492e9",
    "last_try": "2026-12-21",
-   "pending": "7a79dff421c61e42"
+   "pending": "538868012ee9ba0a"
   },
   "https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=10&idx=0": {
    "err": null,
    "fails": 0,
    "hash": "86d4a4d3b42e0003",
    "last_try": "2026-12-21",
-   "pending": null,
+   "pending": "3ca806500e24f4b7",
    "since": "2026-12-19"
   },
   "https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=11&idx=0": {
@@ -11891,7 +11891,7 @@
    "fails": 0,
    "hash": "86d4a4d3b42e0003",
    "last_try": "2026-12-21",
-   "pending": null,
+   "pending": "1c34ce4c0a77ba99",
    "since": "2026-12-19"
   },
   "https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=12&idx=0": {
@@ -11899,7 +11899,7 @@
    "fails": 0,
    "hash": "86d4a4d3b42e0003",
    "last_try": "2026-12-21",
-   "pending": null,
+   "pending": "14ecaf041530a311",
    "since": "2026-12-19"
   },
   "https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=13&idx=0": {
@@ -11907,7 +11907,7 @@
    "fails": 0,
    "hash": "86d4a4d3b42e0003",
    "last_try": "2026-12-21",
-   "pending": null,
+   "pending": "e40c48542492f917",
    "since": "2026-12-19"
   },
   "https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=14&idx=0": {
@@ -11915,7 +11915,7 @@
    "fails": 0,
    "hash": "86d4a4d3b42e0003",
    "last_try": "2026-12-21",
-   "pending": null,
+   "pending": "038d2f6539feff37",
    "since": "2026-12-19"
   },
   "https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=15&idx=0": {
@@ -11923,7 +11923,7 @@
    "fails": 0,
    "hash": "86d4a4d3b42e0003",
    "last_try": "2026-12-21",
-   "pending": null,
+   "pending": "5a8415e737da756b",
    "since": "2026-12-19"
   },
   "https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=16&idx=0": {
@@ -11931,7 +11931,7 @@
    "fails": 0,
    "hash": "86d4a4d3b42e0003",
    "last_try": "2026-12-21",
-   "pending": null,
+   "pending": "4b459ddbe6999899",
    "since": "2026-12-19"
   },
   "https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=2&idx=0": {
@@ -11939,7 +11939,7 @@
    "fails": 0,
    "hash": "86d4a4d3b42e0003",
    "last_try": "2026-12-21",
-   "pending": null,
+   "pending": "d075bb7d22573a3b",
    "since": "2026-12-19"
   },
   "https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=26&idx=0": {
@@ -11947,7 +11947,7 @@
    "fails": 0,
    "hash": "86d4a4d3b42e0003",
    "last_try": "2026-12-21",
-   "pending": null,
+   "pending": "9c292a8b2bfca37c",
    "since": "2026-12-19"
   },
   "https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=4&idx=0": {
@@ -11955,7 +11955,7 @@
    "fails": 0,
    "hash": "86d4a4d3b42e0003",
    "last_try": "2026-12-21",
-   "pending": null,
+   "pending": "a2a8671fc8c03e2a",
    "since": "2026-12-19"
   },
   "https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=6&idx=0": {
@@ -11963,7 +11963,7 @@
    "fails": 0,
    "hash": "86d4a4d3b42e0003",
    "last_try": "2026-12-21",
-   "pending": null,
+   "pending": "af208489ef38f90a",
    "since": "2026-12-19"
   },
   "https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=7&idx=0": {
@@ -11971,7 +11971,7 @@
    "fails": 0,
    "hash": "86d4a4d3b42e0003",
    "last_try": "2026-12-21",
-   "pending": null,
+   "pending": "50e8bbd7ceaaea1a",
    "since": "2026-12-19"
   },
   "https://www.ko-amguide.com/include/lib/download_guide_line_file.php?id=8&idx=0": {
@@ -11979,7 +11979,7 @@
    "fails": 0,
    "hash": "86d4a4d3b42e0003",
    "last_try": "2026-12-21",
-   "pending": null,
+   "pending": "02041d7b71dd627b",
    "since": "2026-12-19"
   },
   "https://www.korea.kr/news/policyNewsView.do?newsId=148787559": {
@@ -11987,7 +11987,7 @@
    "fails": 0,
    "hash": "0421f4077adaafc8",
    "last_try": "2026-12-21",
-   "pending": "c7b296d7d3f9a6cf"
+   "pending": "86794ef4f4c7f5eb"
   },
   "https://www.ksn.or.kr/bbs/skin/publication/download.php?code=g_guideline&number=2143": {
    "err": null,
@@ -13147,8 +13147,8 @@
    "since": "2026-11-18"
   },
   "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=285513&part=byeol1-7": {
-   "err": null,
-   "fails": 0,
+   "err": "URLError: <urlopen error timed out>",
+   "fails": 1,
    "hash": "a13abf604a1c0207",
    "last_try": "2026-12-21",
    "pending": null,
@@ -13307,8 +13307,8 @@
    "since": "2026-11-18"
   },
   "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=289701&part=jo44-rate2026": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 1,
+   "err": null,
+   "fails": 0,
    "hash": "9d9407a24a25b6fd",
    "last_try": "2026-12-21",
    "pending": null,
@@ -13907,8 +13907,8 @@
    "since": "2026-11-16"
   },
   "https://www.law.go.kr/precInfoP.do?precSeq=606493&part=prec606493": {
-   "err": "URLError: <urlopen error timed out>",
-   "fails": 1,
+   "err": null,
+   "fails": 0,
    "hash": "849b8d9017462e0e",
    "last_try": "2026-12-21",
    "pending": null,
@@ -14075,16 +14075,16 @@
    "since": "2026-10-17"
   },
   "https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=14697": {
-   "err": "TimeoutError: 총 20초 초과",
-   "fails": 1,
+   "err": "URLError: <urlopen error timed out>",
+   "fails": 2,
    "hash": "705b862ba3fb61f4",
    "last_try": "2026-12-21",
    "pending": null,
    "since": "2026-10-17"
   },
   "https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=14791": {
-   "err": "TimeoutError: 총 20초 초과",
-   "fails": 1,
+   "err": null,
+   "fails": 0,
    "hash": "a965f2f158710acf",
    "last_try": "2026-12-21",
    "pending": null,
@@ -14229,17 +14229,17 @@
   "https://www.mohw.go.kr/board.es?mid=a10501010100&bid=0003&act=view&list_no=1484804&part=herbal-pilot": {
    "err": null,
    "fails": 0,
-   "hash": "bb8050faee3480f5",
+   "hash": "f05200ec4e79b562",
    "last_try": "2026-12-21",
-   "pending": "f05200ec4e79b562",
-   "since": "2026-12-20"
+   "pending": null,
+   "since": "2026-12-21"
   },
   "https://www.mohw.go.kr/board.es?mid=a10501010100&bid=0003&act=view&list_no=1492381&part=remote-care": {
    "err": null,
    "fails": 0,
    "hash": "9f1f905ed5c71453",
    "last_try": "2026-12-21",
-   "pending": null,
+   "pending": "df0598d585192eaa",
    "since": "2026-12-21"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1478747": {
@@ -14247,42 +14247,42 @@
    "fails": 0,
    "hash": "af4f465b3661a3f2",
    "last_try": "2026-12-21",
-   "pending": "487d56fd7f2cae59"
+   "pending": "52182082abd6d1f7"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1478997": {
    "err": null,
    "fails": 0,
    "hash": "e28b0755ea5370ef",
    "last_try": "2026-12-21",
-   "pending": "72968a38ffc169e2"
+   "pending": "119bab387166379a"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1479428": {
    "err": null,
    "fails": 0,
    "hash": "f7a75445e316acea",
    "last_try": "2026-12-21",
-   "pending": "e8196702a8bfb7ca"
+   "pending": "142bcddf4d1f2b56"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1479432": {
    "err": null,
    "fails": 0,
    "hash": "31c3d4ebdc4be76e",
    "last_try": "2026-12-21",
-   "pending": "2923364b5b26f350"
+   "pending": "3a9242a7444c3cdb"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1479676": {
    "err": null,
    "fails": 0,
    "hash": "cea5fed202b8ab5a",
    "last_try": "2026-12-21",
-   "pending": "bec880eac5f82af7"
+   "pending": "4dbe9be6f0ad6a3d"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1479678": {
    "err": null,
    "fails": 0,
    "hash": "f785a4d681f3ba37",
    "last_try": "2026-12-21",
-   "pending": "3fc9d1b51863c5c8"
+   "pending": "829ec11e5050bedb"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1480092": {
    "err": "RemoteDisconnected: Remote end closed connection without response",
@@ -14296,28 +14296,28 @@
    "fails": 0,
    "hash": "cc4e5663e4faf741",
    "last_try": "2026-12-21",
-   "pending": "9a491247878aff4c"
+   "pending": "216a83d711dbb78f"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1480370": {
    "err": null,
    "fails": 0,
    "hash": "800fab5a917d0fdb",
    "last_try": "2026-12-21",
-   "pending": "8113476c49151ba3"
+   "pending": "169268f58a98277b"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1480898": {
    "err": null,
    "fails": 0,
    "hash": "081bfcfc7ea917c6",
    "last_try": "2026-12-21",
-   "pending": "5f73409fb44dac87"
+   "pending": "e771f4692451da36"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1481056": {
    "err": null,
    "fails": 0,
    "hash": "cc17af1e94ec07f9",
    "last_try": "2026-12-21",
-   "pending": "3ad27f791c868bab"
+   "pending": "5371c43e57765dca"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1482132": {
    "err": "URLError: <urlopen error timed out>",
@@ -14327,8 +14327,8 @@
    "pending": "4cdca012a60b085b"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1482170": {
-   "err": null,
-   "fails": 0,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "fails": 1,
    "hash": "43098d7cc8dfba4b",
    "last_try": "2026-12-21",
    "pending": "4aabb50ef6643fa0"
@@ -14338,7 +14338,7 @@
    "fails": 0,
    "hash": "8f88b5533b4fb55a",
    "last_try": "2026-12-21",
-   "pending": "8ae95a5f25e39dad"
+   "pending": "59a1ec4253e59bff"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1483375": {
    "err": "URLError: <urlopen error timed out>",
@@ -14352,126 +14352,126 @@
    "fails": 0,
    "hash": "cc74ac43bff671c0",
    "last_try": "2026-12-21",
-   "pending": "ec9bb3b48947dbb5"
+   "pending": "5cd2fd4dc02a8a6c"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1484268&part=listNo1484268": {
    "err": null,
    "fails": 0,
    "hash": "b70ffd45712055dd",
    "last_try": "2026-12-21",
-   "pending": "8feac6b5256cd639"
+   "pending": "4fec4366d1329e46"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1484751": {
    "err": null,
    "fails": 0,
    "hash": "55922920b91eaa51",
    "last_try": "2026-12-21",
-   "pending": "912d17609ee04743"
+   "pending": "b4c39fe4d0df3dd8"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1485027&part=listNo1485027": {
    "err": null,
    "fails": 0,
    "hash": "958b2d2b0783291e",
    "last_try": "2026-12-21",
-   "pending": "b692a70a1a556396"
+   "pending": "e5f36bfe4681b8d3"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1485898": {
    "err": null,
    "fails": 0,
    "hash": "0577b23863938f55",
    "last_try": "2026-12-21",
-   "pending": "2d3212fec341ef51"
+   "pending": "838c0a61868d82b6"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1486056&part=listNo1486056": {
    "err": null,
    "fails": 0,
    "hash": "fbea2c5de548546d",
    "last_try": "2026-12-21",
-   "pending": "4cb1169589795bbc"
+   "pending": "8b76c89cb1272a72"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1487098": {
    "err": null,
    "fails": 0,
    "hash": "77ede8778291cee8",
    "last_try": "2026-12-21",
-   "pending": "544fa978fa15d807"
+   "pending": "825f36d5a5365bf0"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1487279": {
    "err": null,
    "fails": 0,
    "hash": "43b2f5ee763d224d",
    "last_try": "2026-12-21",
-   "pending": "0f5630945198b900"
+   "pending": "305a3373a7eee505"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1487329&part=listNo1487329": {
    "err": null,
    "fails": 0,
    "hash": "d23daba151197294",
    "last_try": "2026-12-21",
-   "pending": "b6e42e498a9fd7a3"
+   "pending": "2ed44972d36722e1"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1487329&part=listNo1487329-eye": {
    "err": null,
    "fails": 0,
    "hash": "d685fc77b38b3bd3",
    "last_try": "2026-12-21",
-   "pending": "b6e42e498a9fd7a3"
+   "pending": "01404349c2571e14"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1487465": {
    "err": null,
    "fails": 0,
    "hash": "35c4c35234790a8b",
    "last_try": "2026-12-21",
-   "pending": "e968fca95f4a41d0"
+   "pending": "3508c6409e302f1a"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1487678": {
    "err": null,
    "fails": 0,
    "hash": "e1e841aef60a369c",
    "last_try": "2026-12-21",
-   "pending": "1f29b7f41b8376a1"
+   "pending": "1a6811fb6ebb8bf8"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1487817": {
    "err": null,
    "fails": 0,
    "hash": "850bd73072a30f84",
    "last_try": "2026-12-21",
-   "pending": "5b80f94a6f3c116b"
+   "pending": "f360a48b4a50a019"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1487882": {
    "err": null,
    "fails": 0,
    "hash": "377a6a50f82491ef",
    "last_try": "2026-12-21",
-   "pending": "895b2cd06e60881c"
+   "pending": "68c526cb2b31ba7d"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1488167&part=listNo1488167": {
    "err": null,
    "fails": 0,
    "hash": "95d02781365ca10c",
    "last_try": "2026-12-21",
-   "pending": "ef5c60f4be0887fa"
+   "pending": "b81e662fd60367e8"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1488173": {
    "err": null,
    "fails": 0,
    "hash": "99375909a12d178a",
    "last_try": "2026-12-21",
-   "pending": "018058c090bcca7a"
+   "pending": "b9a1da99fdfd074a"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1488455": {
    "err": null,
    "fails": 0,
    "hash": "b160a8a92d711526",
    "last_try": "2026-12-21",
-   "pending": "89b20a5e9aa103fd"
+   "pending": "51692b74eec563f4"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1488495": {
    "err": null,
    "fails": 0,
    "hash": "30a394a9d0bb72d5",
    "last_try": "2026-12-21",
-   "pending": "be17e7f340182b00"
+   "pending": "abba91ccdcb55b59"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1488505": {
    "err": "URLError: <urlopen error timed out>",
@@ -14485,49 +14485,49 @@
    "fails": 0,
    "hash": "7e55fde896229a77",
    "last_try": "2026-12-21",
-   "pending": "efc4ff7a769dbe72"
+   "pending": "3b607a3d5f6e9e0b"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1488880&part=listNo1488880": {
    "err": null,
    "fails": 0,
    "hash": "56c0ec325bbbdb1b",
    "last_try": "2026-12-21",
-   "pending": "b86a1815af204850"
+   "pending": "65c2ff3dc8eaf842"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1489116": {
    "err": null,
    "fails": 0,
    "hash": "a488591cc9a49380",
    "last_try": "2026-12-21",
-   "pending": "a0e9a5fa31fb9a8b"
+   "pending": "d01b7805f1cdcedc"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1489136&part=listNo1489136": {
    "err": null,
    "fails": 0,
    "hash": "be269a85fd7b1554",
    "last_try": "2026-12-21",
-   "pending": "de75e8ef554a8483"
+   "pending": "23b93e8ad887184e"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1489307&part=listNo1489307": {
    "err": null,
    "fails": 0,
    "hash": "e5e58eab3a13e380",
    "last_try": "2026-12-21",
-   "pending": "dddcb8ed4a68650f"
+   "pending": "88fe0e7e011183c5"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1489775": {
    "err": null,
    "fails": 0,
    "hash": "8a0f955c6559677e",
    "last_try": "2026-12-21",
-   "pending": "6211d173522dedbd"
+   "pending": "304a1bdbb6cd218a"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1490266": {
    "err": null,
    "fails": 0,
    "hash": "697e232eac15eb42",
    "last_try": "2026-12-21",
-   "pending": "d75c85ab754ad135"
+   "pending": "e24fd0c58e1fbcd3"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1490272": {
    "err": "URLError: <urlopen error timed out>",
@@ -14541,25 +14541,25 @@
    "fails": 0,
    "hash": "8ea96f790acb6515",
    "last_try": "2026-12-21",
-   "pending": "c011a21e79e01cc4"
+   "pending": "39ba71e466f96341"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1490613": {
    "err": null,
    "fails": 0,
    "hash": "2a3307b0562c25e8",
    "last_try": "2026-12-21",
-   "pending": "912bdb269fb09660"
+   "pending": "41c09d7a3a7184d3"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1490867": {
    "err": null,
    "fails": 0,
    "hash": "e533660c5676584f",
    "last_try": "2026-12-21",
-   "pending": "03de500557a8af9c"
+   "pending": "67404dda73efc3a9"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1490869": {
-   "err": null,
-   "fails": 0,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "fails": 1,
    "hash": "a1313f5482d24f19",
    "last_try": "2026-12-21",
    "pending": "cea5c7718b371de9"
@@ -14569,11 +14569,11 @@
    "fails": 0,
    "hash": "58cae8ffb40aa9ad",
    "last_try": "2026-12-21",
-   "pending": "8754f355155ea577"
+   "pending": "c48d5d1145e971ea"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1490981": {
-   "err": null,
-   "fails": 0,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "fails": 1,
    "hash": "70693a9c4b52a1cd",
    "last_try": "2026-12-21",
    "pending": "0aedcb1b81697129"
@@ -14583,28 +14583,28 @@
    "fails": 0,
    "hash": "449de30976f69684",
    "last_try": "2026-12-21",
-   "pending": "cd446528c5429f54"
+   "pending": "6aad32d690cecd57"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1491109&part=listNo1491109": {
    "err": null,
    "fails": 0,
    "hash": "154242eeaf5243a9",
    "last_try": "2026-12-21",
-   "pending": "2834971c05936e81"
+   "pending": "bb9d508faf3a36e6"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1491444": {
    "err": null,
    "fails": 0,
    "hash": "200755c32771e52f",
    "last_try": "2026-12-21",
-   "pending": "ae2923ffd47ecea9"
+   "pending": "6bf921ee4e4355c2"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1491453": {
    "err": null,
    "fails": 0,
    "hash": "c3f0127de907e668",
    "last_try": "2026-12-21",
-   "pending": "e3ecb9d92b2e29e5"
+   "pending": "3454d750cabfb2f2"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1491490": {
    "err": "RemoteDisconnected: Remote end closed connection without response",
@@ -14618,67 +14618,67 @@
    "fails": 0,
    "hash": "8d9a079422e7541a",
    "last_try": "2026-12-21",
-   "pending": "e110d5a55b906624"
+   "pending": "b363ac8e22db7e90"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1491593": {
    "err": null,
    "fails": 0,
    "hash": "c98105da92bc90e4",
    "last_try": "2026-12-21",
-   "pending": "e72cf8ac5ec1099d"
+   "pending": "a2bffe8d6362cce4"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1491789&part=listNo1491789": {
    "err": null,
    "fails": 0,
    "hash": "a8c17f98c1779527",
    "last_try": "2026-12-21",
-   "pending": "f3e206a0cd5cd731"
+   "pending": "ba95d1a0cd4ac95c"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1491789&part=listNo1491789-implant": {
    "err": null,
    "fails": 0,
    "hash": "dcb73db7772da105",
    "last_try": "2026-12-21",
-   "pending": "b643fe7d838d845c"
+   "pending": "5996f6f3a1ac47cf"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1491789&part=listNo1491789-msk": {
    "err": null,
    "fails": 0,
    "hash": "d61f7f97b3ac375f",
    "last_try": "2026-12-21",
-   "pending": "f3e206a0cd5cd731"
+   "pending": "ba95d1a0cd4ac95c"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1491827": {
    "err": null,
    "fails": 0,
    "hash": "8d8c20def9b92989",
    "last_try": "2026-12-21",
-   "pending": "30e8592c3d607b14"
+   "pending": "ff5b272bc7164040"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1491934&part=listNo1491934": {
    "err": null,
    "fails": 0,
    "hash": "5d349610e3d68b7c",
    "last_try": "2026-12-21",
-   "pending": "afbd6a8bba60de01"
+   "pending": "4ab4a68e02d0b67f"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492006": {
    "err": null,
    "fails": 0,
    "hash": "b4bed0387165c9b4",
    "last_try": "2026-12-21",
-   "pending": "91db19d5e4705914"
+   "pending": "7ebf100ec458ba6f"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492094": {
    "err": null,
    "fails": 0,
    "hash": "ba93882910abcb79",
    "last_try": "2026-12-21",
-   "pending": "7ef72cdeb88e8f94"
+   "pending": "298e65cba701567f"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=237175": {
-   "err": null,
-   "fails": 0,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "fails": 1,
    "hash": "627d98ff44bce689",
    "last_try": "2026-12-21",
    "pending": "db54d08faf645ac5"
@@ -14695,77 +14695,77 @@
    "fails": 0,
    "hash": "dc101952f734b1c8",
    "last_try": "2026-12-21",
-   "pending": "33d80b3e46559827"
+   "pending": "c08ded4d9dfee0dd"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=334286": {
    "err": null,
    "fails": 0,
    "hash": "5de66459ae31189c",
    "last_try": "2026-12-21",
-   "pending": "8b130e6f95aa808f"
+   "pending": "3fb4d0b47dbf83d4"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=338297": {
    "err": null,
    "fails": 0,
    "hash": "6a20bee1b93ee428",
    "last_try": "2026-12-21",
-   "pending": "6769cb97daba21d7"
+   "pending": "f6bf752770f0d508"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=343378": {
    "err": null,
    "fails": 0,
    "hash": "f6af4787381d431f",
    "last_try": "2026-12-21",
-   "pending": "5581783075e2de87"
+   "pending": "542a3ac7aa44f32a"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=345260": {
    "err": null,
    "fails": 0,
    "hash": "b7c86b925f3541e7",
    "last_try": "2026-12-21",
-   "pending": "3982f635884cb5ba"
+   "pending": "a8550e8818feced1"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=350164": {
-   "err": "RemoteDisconnected: Remote end closed connection without response",
-   "fails": 1,
+   "err": null,
+   "fails": 0,
    "hash": "7603af340afe6b19",
    "last_try": "2026-12-21",
-   "pending": "f919ec6682d7b310"
+   "pending": "d617637b770822a8"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=366283": {
    "err": null,
    "fails": 0,
    "hash": "4219b407f697421d",
    "last_try": "2026-12-21",
-   "pending": "4905ec70ccf6e97e"
+   "pending": "0b21a194da7a26e4"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=371780": {
    "err": null,
    "fails": 0,
    "hash": "86aaa97cebc51ffc",
    "last_try": "2026-12-21",
-   "pending": "a2ac4ac92574bbde"
+   "pending": "746687c77fc5b955"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=372015": {
    "err": null,
    "fails": 0,
    "hash": "a95b83109019c0b8",
    "last_try": "2026-12-21",
-   "pending": "781b5170fcb1ce4b"
+   "pending": "0ec91f52a45120da"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=372723": {
    "err": null,
    "fails": 0,
    "hash": "5a3c3165528a8970",
    "last_try": "2026-12-21",
-   "pending": "e658ca329407c779"
+   "pending": "e1341eafb4b36813"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=372730": {
    "err": null,
    "fails": 0,
    "hash": "aaea14e05cd66823",
    "last_try": "2026-12-21",
-   "pending": "cff70ebd1717f26d"
+   "pending": "d186adea17ce7475"
   },
   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=374772": {
    "err": "URLError: <urlopen error timed out>",
@@ -14786,7 +14786,7 @@
    "fails": 0,
    "hash": "98fed4d025c1e23b",
    "last_try": "2026-12-21",
-   "pending": "b28a151ce455fdb9"
+   "pending": "48dd59450b3e32c1"
   },
   "https://www.mohw.go.kr/menu.es?mid=a10706050100": {
    "err": null,
@@ -15865,7 +15865,7 @@
    "fails": 0,
    "hash": "d6e5c376a200aa96",
    "last_try": "2026-12-21",
-   "pending": null
+   "pending": "2da399b26a50c4fb"
   },
   "https://www.nice.org.uk/guidance/ng222": {
    "err": null,
@@ -15983,7 +15983,7 @@
    "fails": 0,
    "hash": "d8c091f9d57fb756",
    "last_try": "2026-12-21",
-   "pending": null
+   "pending": "55b050ecb5d607f6"
   },
   "https://www.nice.org.uk/guidance/ng241": {
    "err": null,
@@ -16057,7 +16057,7 @@
    "fails": 0,
    "hash": "02f6383dba08a81f",
    "last_try": "2026-12-21",
-   "pending": "d153722f29cf430c"
+   "pending": null
   },
   "https://www.nice.org.uk/guidance/ng255": {
    "err": null,
