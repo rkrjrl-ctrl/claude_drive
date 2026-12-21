@@ -1,83 +1,6 @@
 {
-"updated": "2026-12-21T16:06+09:00",
+"updated": "2026-12-21T17:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9rUVF2dk00Zlp1Qmk0V2QzTVJKS09weUJtandqUDFJejViUmxSMEYzUHFKQjYyd3Nab3RsR09PMnU2WHk2NWhyWVo3ZmtzUEMzWnZWOHk4TXhkd1g5cXZVNnpNMG9qcmNkWVpzYw?oc=5",
-"t": "2026-12-13T17:06+09:00",
-"tok": [
-"HBM",
-"SK하이닉스",
-"껑충",
-"맹추격",
-"삼성전자",
-"점유율"
-],
-"g": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9rUVF2dk00Zlp1Qmk0V2QzTVJKS09weUJtandqUDFJejViUmxSMEYzUHFKQjYyd3Nab3RsR09PMnU2WHk2NWhyWVo3ZmtzUEMzWnZWOHk4TXhkd1g5cXZVNnpNMG9qcmNkWVpzYw?oc=5"
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE83Y0w0d09BcEJaSWkwZ2trOTR6TXVxSE5YelpDZFE0ZVRZcW95WlJlb2RuckNRZEd4Zm9NYlhJbnJMREVLYmR0bWxtbFYxTDd6LXJkUFlvN20wcTUtdks1dEQybGlQNVlzcldYbg?oc=5",
-"t": "2026-12-13T17:06+09:00",
-"tok": [
-"고3",
-"교육",
-"대상",
-"대전",
-"동구",
-"부동산",
-"예방",
-"전세사기",
-"피해",
-"학생"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE84UEQ4MnJmY3F6TS1mWkRHY1BnMWtwaEFaTkE4VFdrQU92WEpobHNRTUstVE5hRm4zSmNRRkhNbXVwaEJIUHFFQzIzd3htRVQ3WmtobU9ocklzZlp2WnVZZlNEWERUVEJDZUFz?oc=5",
-"t": "2026-12-13T17:06+09:00",
-"tok": [
-"7억원",
-"골드센터수성점",
-"막아",
-"보이스피싱",
-"유안타증권",
-"직원",
-"피해"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE53YTh1emVCZXBYanB6clo5WkdTTkJ3ZUl6NUIwWEtfVmFEeDZjQ3dvS1oxSkdldWdMVlFEYld0NmFjeUp5Q3RQamJmNHlYQXYtSVpEVXhiTGsySHJ0TURDNnJEa3BiaFpvcGc?oc=5",
-"t": "2026-12-13T17:06+09:00",
-"tok": [
-"교통범칙금",
-"금감원",
-"발령",
-"사칭",
-"소비자경보",
-"스미싱",
-"잇따라",
-"택배비"
-]
-},
-{
-"kind": "크게",
-"link": "https://www.hani.co.kr/arti/society/society_general/1291783.html",
-"t": "2026-12-13T17:06+09:00",
-"tok": [
-"2명",
-"60대",
-"구속",
-"도망할",
-"돌진",
-"사고",
-"사망",
-"약수역",
-"염려",
-"운전자"
-]
-},
 {
 "kind": "크게",
 "link": "https://www.newsis.com/view/NISX20261213_0003906804",
@@ -10461,6 +10384,196 @@
 "절반이",
 "최대",
 "취업자"
+]
+},
+{
+"kind": "속보",
+"link": "https://www.yna.co.kr/view/AKR20261221133600063",
+"t": "2026-12-21T17:06+09:00",
+"tok": [
+"깊은",
+"대법원장",
+"대전고법",
+"유감",
+"탄핵소추",
+"판사들"
+],
+"g": "https://www.newsis.com/view/NISX20261221_0003917747"
+},
+{
+"kind": "단독",
+"link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE44d3V1VTlSMVZiNzBxU1NhYzd1Z18yV3Q2cV9CWGNDWHlWeVBqTzVOcWF1VEp1YXhVMDNzcXRXYkY2RUp3eEhRZFRrUQ?oc=5",
+"t": "2026-12-21T17:06+09:00",
+"tok": [
+"10곳",
+"2026",
+"8곳",
+"IPO",
+"공모주",
+"마이너스",
+"성적표",
+"지뢰밭"
+]
+},
+{
+"kind": "속보",
+"link": "https://www.newsis.com/view/NISX20261221_0003918043",
+"t": "2026-12-21T17:06+09:00",
+"tok": [
+"2월",
+"대법원장",
+"대행",
+"법관",
+"심리",
+"인사",
+"전원합의체",
+"진행하기로"
+],
+"g": "https://www.newsis.com/view/NISX20261221_0003918043"
+},
+{
+"kind": "속보",
+"link": "https://www.yna.co.kr/view/AKR20261221139900004",
+"t": "2026-12-21T17:06+09:00",
+"tok": [
+"결정",
+"대법",
+"대법원장",
+"대행",
+"사법행정",
+"신중사안은",
+"유보"
+],
+"g": "https://www.newsis.com/view/NISX20261221_0003918043"
+},
+{
+"kind": "속보",
+"link": "https://www.mt.co.kr/society/2026/12/21/2026122116444270775",
+"t": "2026-12-21T17:06+09:00",
+"tok": [
+"대법원장",
+"대행",
+"법관",
+"법원장은",
+"보류",
+"인사",
+"정기",
+"진행",
+"천대엽"
+],
+"g": "https://www.newsis.com/view/NISX20261221_0003918043"
+},
+{
+"kind": "속보",
+"link": "https://biz.chosun.com/topics/law_firm/2026/12/21/6PB4N7LGGNGOVKZ5EZ7IZVPK7E/",
+"t": "2026-12-21T17:06+09:00",
+"tok": [
+"가능",
+"권한대행",
+"대법",
+"대법원장",
+"심리",
+"전원합의체",
+"진행"
+],
+"g": "https://www.newsis.com/view/NISX20261221_0003918043"
+},
+{
+"kind": "속보",
+"link": "https://www.khan.co.kr/article/202612211654001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+"t": "2026-12-21T17:06+09:00",
+"tok": [
+"권한대행",
+"대법원장",
+"법원장",
+"보류",
+"심리",
+"인사는",
+"전원합의체",
+"진행한다",
+"천대엽"
+],
+"g": "https://www.newsis.com/view/NISX20261221_0003918043"
+},
+{
+"kind": "주목",
+"link": "https://www.mt.co.kr/stock/2026/12/21/2026122116421021083",
+"t": "2026-12-21T17:06+09:00",
+"tok": [
+"MP랩",
+"개인연금",
+"굴려준다",
+"알아서",
+"연금저축계좌",
+"출시",
+"한국투자"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9BVDdTZ0hMNlBYbF94QTByQ1hwZkJOaGs3Y0F6WVVZOVh5SXhfd01rMHpDNWpGVGRVYXBWMUlOUzhUQkw3b2diOThmalpqRG5Qekx1ODdIYkdydGNwZ1RlSlNDYktRdkJPaFJF0gFuQVVfeXFMT3RkTmlwVGpPVzFsM21xLS0wVXdiczRaT09tZU1jYXBlOFE4RGhDbDhVUy02RWFmNVJ3WmI0NVBWeGw1ajFxRTFqLVV1aWZqdTdPWGhLSzVxU1JWSzBCRVB6OGxTaXhTQ3F1XzI1bHc?oc=5",
+"t": "2026-12-21T17:06+09:00",
+"tok": [
+"박종문",
+"삼성증권",
+"선정",
+"순항",
+"신뢰의",
+"우수사업자",
+"퇴직연금"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9JYldpUmpCQnBXb0tPVWg2SDRkU1pSbFZPZ1lCTTZBT0QxZmxnYnozZmpnTjc1aF9mbm5OUEJNY1daRVA1MmhVRXlDbGJHYWNWLTBCc3FZdU9HUEtibUtfRA?oc=5",
+"t": "2026-12-21T17:06+09:00",
+"tok": [
+"ETF",
+"단일종목",
+"도입",
+"레버리지",
+"수익도",
+"수준",
+"이찬진",
+"제로",
+"후회"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBZSlM3OUZFRV9SNEpwWW5wemYtM2dtNEY4STVnVGhPSFVVSVJsWWxhNTZtUkJLdUN4STNJa3l3Nm96YXlVdVNZbVRoS2JoeTdCQm04SmR2QzUwcFh5R3NucFNrbm9HVnVvM2RIdXpSY0tKOXJBaVF0MmVmRl8?oc=5",
+"t": "2026-12-21T17:06+09:00",
+"tok": [
+"10만",
+"1인당",
+"2027년",
+"30만원",
+"뉴스",
+"민생지원금",
+"신청",
+"일정",
+"지급",
+"지역과",
+"확인하세요"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1hcGFGd2lCQmJUZEw2aHFGMS1ESVllY1lkTnZIaXF3NVlRUm9xcWUwNERKa3hKOWNNM29kSlo2UzhzV0pOOUVta2x1ZHB1eTlYVmg3dk54QnZ2VVJDbUlGRUp0bDVmRDhYM0piNXg3QQ?oc=5",
+"t": "2026-12-21T17:06+09:00",
+"tok": [
+"41",
+"D램",
+"가격",
+"내년",
+"높여",
+"반대",
+"상승률",
+"약세와",
+"옴디아",
+"전망",
+"현물가",
+"흐름"
 ]
 }
 ]
