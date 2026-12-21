@@ -1,38 +1,6 @@
 {
-"updated": "2026-12-21T10:46+09:00",
+"updated": "2026-12-21T12:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5kTHNqREJCb0gyWVJKTmxzX0Y5MkJZZWRsaVFCOUdwdm1kb3c2dllyWXNjMjdlT0R5V2dGc2lNdDJYR0hzc1pQdklhMWlkVmU1V1JwYUVRV2FwcWk2YUs3X0JPV1JrQ2Z3cEZz0gFUQVVfeXFMTldNcXBySks0S1F2RjMyWnFXX2tfOTBZZjZNYVp5cGlvSHhheDhUY0NwNFBqLWVTc0VrTkhBV21hWE9kOFRwTjZXT2RlWVBoYzBQRmM0?oc=5",
-"t": "2026-12-13T11:06+09:00",
-"tok": [
-"대통령",
-"부동산",
-"불법",
-"설치",
-"이상",
-"이익",
-"전담기구",
-"투기",
-"환수"
-],
-"g": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9wc1Jselc5elZuQmJCVXpxQ1JVdmlHdGM1QmVtcFp5VGpHaUZhWHphOXo5X2tVRlFnUV8xR2stcVctS1VoRm9FQnl0TWdTM3ROVVZ2dWt4aXRIcThpNTlNc3A2WUhTdzJrb0ZvZdIBWEFVX3lxTE5uX25BQlMzVUN3NFlHTTdsTjRFdWtpVnJBNFZIS3E1V09PaFJ3YlJpb28taTZGQmxDeEx4Uk9JX1luS3hVYk51SW9UNTFWY05CVjFOMU5pWEw?oc=5"
-},
-{
-"kind": "주목",
-"link": "https://biz.chosun.com/topics/topics_social/2026/12/13/CSE7LZILKNHVNFA2D5VTIT7674/",
-"t": "2026-12-13T12:01+09:00",
-"tok": [
-"15만원",
-"300만원이면",
-"국민연금",
-"매달",
-"보험료",
-"새해부터",
-"오른다",
-"월급"
-]
-},
 {
 "kind": "gov",
 "link": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250479&menuNo=200218&pageIndex=1",
@@ -9900,6 +9868,165 @@
 "자동차보험료",
 "추진",
 "현대해상"
+]
+},
+{
+"kind": "gov",
+"link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794699",
+"t": "2026-12-21T12:06+09:00",
+"tok": [
+"미지급",
+"선불식",
+"제재",
+"할부거래업자",
+"해약환급금"
+]
+},
+{
+"kind": "gov",
+"link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794677",
+"t": "2026-12-21T12:06+09:00",
+"tok": [
+"2027년",
+"넓혀",
+"농식품",
+"늘리고",
+"든든한",
+"먹거리",
+"바우처",
+"지원금",
+"지원한다",
+"품목"
+]
+},
+{
+"kind": "단독",
+"link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1mRGlPZDFzQURFLWs2NUdOd2JZZ29XLWg2eU9SVHFjR1VxaUdNNFZFSndpLWhSTnBpeUloeTZHWmFkVElCdmQ1bmdXOXgtbTd6TGFONDNB?oc=5",
+"t": "2026-12-21T12:06+09:00",
+"tok": [
+"36건",
+"가처분",
+"급증",
+"상폐",
+"쏟아졌다",
+"코스닥"
+]
+},
+{
+"kind": "단독",
+"link": "https://www.edaily.co.kr/News/Read?newsId=02240246645680816",
+"t": "2026-12-21T12:06+09:00",
+"tok": [
+"2027",
+"CES",
+"로봇손",
+"삼성전자",
+"최고혁신상"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1GbWpldmdiNml4YlBjMVFISHdtNGhCR29oMUZ6VHBKelZRcWMyVkdvNjNJT0xWT2dRbU0zaHcxM2NEMy1zQkd3M3VUUDcxWlNPV1VRTHZLc3lCbXNYeUFn?oc=5",
+"t": "2026-12-21T12:06+09:00",
+"tok": [
+"225억",
+"7만5333명에",
+"기초연금",
+"복지부",
+"부평구",
+"선정",
+"어르신",
+"우수",
+"지급",
+"지자체"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE91VVdrT0g4d2wya1U4QjNKanlCX1o5bnhPLUZrd1o2MXoxaTB2RXoxM1lvOURKb1QtRjhJeldjLVJ5SUo0dWVuTGVOV0h1RzM4UE5SMg?oc=5",
+"t": "2026-12-21T12:06+09:00",
+"tok": [
+"2027년",
+"21일부터",
+"25",
+"경남",
+"농식품바우처",
+"사천시",
+"수산물",
+"신청",
+"인상",
+"지원금",
+"추가",
+"품목"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBIbGdEazBmRnYyV1h6a0RtY0Jpc1RCZzhXc1kzVXd2cnVxbEFRUkhmeUVTRUFGVE45dDVWYlhldXIzdWRnV2ZHeEs4XzVGdw?oc=5",
+"t": "2026-12-21T12:06+09:00",
+"tok": [
+"25",
+"구매",
+"내년부터",
+"농식품",
+"바우처",
+"수산물도",
+"인상",
+"지원금"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBLNmROZ1BoMmowdjNDcmJTUnVYTjc4VG9XeDBDV2NHTmRWUTBNYk1oRmZzd3k5MUJGdXVFNWFpaUFmUm5ORnhhVHQzcVBWYXM?oc=5",
+"t": "2026-12-21T12:06+09:00",
+"tok": [
+"1만700원",
+"2027년",
+"대처법",
+"미달",
+"월급",
+"최저임금"
+]
+},
+{
+"kind": "주목",
+"link": "https://www.yna.co.kr/view/AKR20261221076100002",
+"t": "2026-12-21T12:06+09:00",
+"tok": [
+"500만원",
+"공정위",
+"과태료",
+"상조업체",
+"조흥에",
+"해약환급금"
+]
+},
+{
+"kind": "크게",
+"link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1ZMlhDa1ZSbVE3bFlkVlJwM011OEp0OF9zN1puVTVYdGYxcXZ2UHV2VWlSVDdLS21MZExFYnF5X1A2Q1NaSFNXUVZ6cFhoSzZGVkt6VkQ2WHExY3JiUDhieEpTSDVYeW9PZmtaTHdCNzEyTGdqWTVHZtIBeEFVX3lxTE12TEJQVHYyWmlEV2dGWkd0aER5dnB0UkxOTm9sNHFDZWU5a2VWcVIyTndlSVNFMmFFdXJ0Vl83dXRvVkR2X1RHbmRVQTJtT3JmclJmckRrU3h0akdaUkM0QVVacDZOdVcxXzdwclVCaVdENG9XRHhJYg?oc=5",
+"t": "2026-12-21T12:06+09:00",
+"tok": [
+"1천억",
+"미세먼지",
+"사전",
+"연간",
+"예보",
+"응급의료비",
+"절감",
+"효과"
+]
+},
+{
+"kind": "크게",
+"link": "https://view.asiae.co.kr/article/2026122111382212795",
+"t": "2026-12-21T12:06+09:00",
+"tok": [
+"463종",
+"건자재",
+"공구",
+"몽골",
+"수출",
+"유진홈센터"
 ]
 }
 ]

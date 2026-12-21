@@ -1,1 +1,12 @@
-{}
+{
+ "구글뉴스:증시 폭락": {
+  "count": 1,
+  "since": "2026-12-21T12:05+09:00",
+  "reason": "HTTPError: HTTP Error 429: Too Many Requests"
+ },
+ "구글뉴스:필수의료": {
+  "count": 1,
+  "since": "2026-12-21T12:05+09:00",
+  "reason": "HTTPError: HTTP Error 429: Too Many Requests"
+ }
+}
