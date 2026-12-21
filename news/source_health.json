@@ -1,12 +1,1 @@
-{
- "구글뉴스:ETF 순자산": {
-  "count": 1,
-  "since": "2026-12-21T17:05+09:00",
-  "reason": "HTTPError: HTTP Error 429: Too Many Requests"
- },
- "구글뉴스:미국 국채금리": {
-  "count": 1,
-  "since": "2026-12-21T17:05+09:00",
-  "reason": "HTTPError: HTTP Error 429: Too Many Requests"
- }
-}
+{}
