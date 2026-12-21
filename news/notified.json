@@ -1,22 +1,6 @@
 {
-"updated": "2026-12-21T19:07+09:00",
+"updated": "2026-12-21T20:07+09:00",
 "items": [
-{
-"kind": "주목",
-"link": "https://www.khan.co.kr/article/202612131954001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
-"t": "2026-12-13T20:06+09:00",
-"tok": [
-"가능",
-"교통카드로",
-"내년부터",
-"무료",
-"시내버스",
-"요금",
-"창원시",
-"초등생",
-"탑승"
-]
-},
 {
 "kind": "주목",
 "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9KT1BZQXpoOFYwODczQVpSa1hDR2ZVSTRlcUZxMkFtX1hUN3JhYzlzOGZ5TVd1c2ZEU28zTTdSZmVYVTA3UTc5QUxsV0lPekVzZkVXcy1kUDdKM2NfYm1hT0ZROFFzejdIUUE?oc=5",
@@ -10745,6 +10729,21 @@
 "최민희",
 "확정"
 ]
+},
+{
+"kind": "속보",
+"link": "https://www.yna.co.kr/view/AKR20261221159700004",
+"t": "2026-12-21T20:07+09:00",
+"tok": [
+"단호히",
+"대법원장",
+"반대",
+"서울행정법원",
+"이유로",
+"재판",
+"탄핵소추"
+],
+"g": "https://www.yna.co.kr/view/AKR20261221159700004"
 }
 ]
 }
