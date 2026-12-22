@@ -204,6 +204,12 @@ def odcloud_all(key, path, cond=None, per_page=500):
         page += 1
 
 
+def has_since(path, since):
+    """가진 파일에 since(YYYY-MM-DD) 뒤 공고가 있나. 날짜는 2026-12-21·20261221 두 꼴이 섞여 있어 숫자만 견준다."""
+    d = since.replace("-", "")
+    return any(str(r.get("RCRIT_PBLANC_DE") or "").replace("-", "") >= d for r in load(path))
+
+
 def collect_applyhome(key):
     """공고 목록을 받고, 하위 자료(주택형 등)를 받을 공고 번호를 종류별로 돌려준다.
     하위 파일이 아직 없으면 목록 파일의 모든 공고, 있으면 이번에 받은 기간의 공고만."""
@@ -213,6 +219,14 @@ def collect_applyhome(key):
         since = (TODAY - timedelta(days=WINDOW_DAYS)).isoformat() if path.exists() else BACKFILL_FROM
         try:
             rows = odcloud_all(key, APPLYHOME + ep, {"RCRIT_PBLANC_DE::GTE": since})
+            # 2026-12-22: 새벽에 청약홈이 오류 없이 「0건」을 준 날이 있었다(전날 82건). 가진 파일에 같은 기간 공고가 있으면 빈 답으로 보고 다시 받는다
+            for wait in (30, 60):
+                if rows or not has_since(path, since):
+                    break
+                time.sleep(wait)
+                rows = odcloud_all(key, APPLYHOME + ep, {"RCRIT_PBLANC_DE::GTE": since})
+            if not rows and has_since(path, since):
+                raise RuntimeError("0건으로 답함(가진 파일에는 같은 기간 공고가 있음)")
         except Exception as e:
             failures.append(f"청약홈 {label}: {e}")
             log(f"[실패] 청약홈 {label}: {e}")
