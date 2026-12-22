@@ -1,69 +1,6 @@
 {
-"updated": "2026-12-22T19:06+09:00",
+"updated": "2026-12-22T20:07+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOczJxWGkzaVZnRmpRQTJNdlBTN29Hdll5dVFHYVRqVXhLdEZDbVY0a1hLZ1NET1Mzcl9jVWdlbUJQNkRwV01wZXRMT3FvYVBla1JJeUlmSGl3VnVkLTVYcEpWY0phRks2T2pac0tQVEc1ZjB3S1hhaEpNaHg2MG1fOU1wNDVLelE?oc=5",
-"t": "2026-12-14T20:06+09:00",
-"tok": [
-"단호히",
-"대법원장",
-"반대",
-"사법권",
-"서울가정법원",
-"침해하는",
-"탄핵",
-"판사들"
-],
-"g": "https://view.asiae.co.kr/article/2026121417393468257"
-},
-{
-"kind": "속보",
-"link": "https://www.fnnews.com/news/202612141910102352",
-"t": "2026-12-14T20:06+09:00",
-"tok": [
-"깊은",
-"대법원장",
-"부장판사들",
-"서울북부지법",
-"유감",
-"조희대",
-"초유의",
-"탄핵",
-"탄핵소추"
-],
-"g": "https://view.asiae.co.kr/article/2026121417393468257"
-},
-{
-"kind": "속보",
-"link": "https://www.newsis.com/view/NISX20261214_0003908624",
-"t": "2026-12-14T20:06+09:00",
-"tok": [
-"1만2000명",
-"법무부",
-"신청",
-"여행허가",
-"외국인",
-"유출",
-"정보",
-"홈페이지서"
-],
-"g": "https://www.newsis.com/view/NISX20261214_0003908624"
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5EZ2c4UmNXVjA1MFBrdFMwYzFqdVJGVU1BMDExOFcyNGVPX2RjRU9xTUFESlFTNU9HVnhZWFc4WEM1b1ZXbDRVNm9QUQ?oc=5",
-"t": "2026-12-14T20:06+09:00",
-"tok": [
-"10만명",
-"넘어",
-"복지부",
-"신청",
-"연금보험료",
-"집계",
-"청년"
-]
-},
 {
 "kind": "단독",
 "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5VSzlrOXFiZFhrd3hPdzlUWVFnTi1PckhSbmlVTU9maTFzM2JlbEx0aWx4SkM1VkhhT2RNaVY5UktING52bEMxMmx3NzJjRXJDcGRQcQ?oc=5",
@@ -10819,6 +10756,21 @@
 "우려와",
 "인상",
 "전망에도"
+]
+},
+{
+"kind": "주목",
+"link": "https://www.insnews.co.kr/news/articleView.html?idxno=94597",
+"t": "2026-12-22T20:07+09:00",
+"tok": [
+"5세대",
+"부담된다면",
+"선택형",
+"실손보험료",
+"전환",
+"특약",
+"할인",
+"활용"
 ]
 }
 ]
