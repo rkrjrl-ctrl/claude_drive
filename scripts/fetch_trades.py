@@ -6,7 +6,7 @@ data/trades/apt_trade/YYYY-MM.csv, data/trades/apt_rent/YYYY-MM.csv 에 저장�
 - 실거래 신고는 계약 후 30일 안에 하므로 최근 3개월은 매일 다시 받아 통째로 바꾼다.
 - 처음엔 TRADES_BACKFILL_FROM(기본 2026-01)부터 거슬러 받는다.
 - 시군구 코드는 행정안전부 법정동코드 API에서 받아 data/ref/lawd_sgg.csv 에 두고 30일마다 새로 받는다.
-- 한 달치에서 실패한 시군구가 있으면 그 달 파일은 덮어쓰지 않는다 (빠진 채로 저장되는 것을 막음).
+- 실패한 시군구는 두 번 더 받아 보고, 그래도 안 되면 그곳만 전에 받은 줄을 그대로 쓴다. 열에 하나 넘게 실패하면 그 달 파일은 덮어쓰지 않는다.
 
 키: DATA_GO_KR_API_KEY (공공데이터포털)
 """
@@ -173,6 +173,15 @@ def write_month(path, rows, cols):
     return True
 
 
+def to_row(it, spec, code, names):
+    r = {c: str(it.get(c, "") or "").strip() for c in spec["cols"]}
+    for m in spec["money"]:
+        r[m] = clean_money(r[m])
+    r["sggCd"] = r["sggCd"] or code
+    r["지역"] = names.get(code, "")
+    return r
+
+
 def collect(key, kind, sgg, failures):
     spec = KINDS[kind]
     folder = ROOT / "trades" / kind
@@ -187,12 +196,7 @@ def collect(key, kind, sgg, failures):
                 code = futs[f]
                 try:
                     for it in f.result():
-                        r = {c: str(it.get(c, "") or "").strip() for c in spec["cols"]}
-                        for m in spec["money"]:
-                            r[m] = clean_money(r[m])
-                        r["sggCd"] = r["sggCd"] or code
-                        r["지역"] = names.get(code, "")
-                        rows.append(r)
+                        rows.append(to_row(it, spec, code, names))
                 except Stop as e:
                     failures.append(f"{spec['label']}: {e}")
                     log(f"[멈춤] {e}")
@@ -201,13 +205,41 @@ def collect(key, kind, sgg, failures):
                 except Exception as e:
                     errs.append(f"{code}: {e}")
         label = f"{ym[:4]}-{ym[4:]}"
+        path = folder / f"{label}.csv"
+        # 12/22: 한두 곳만 끊겨도 그 달이 통째로 안 바뀌던 것(12/19~22 매매 12월분) → 실패한 곳만 천천히 두 번 더 받는다
+        for wait in (5, 20):
+            if not errs or len(errs) > len(sgg) * 0.3:
+                break
+            time.sleep(wait)
+            left = []
+            for e in errs:
+                code = e.split(":")[0]
+                try:
+                    rows += [to_row(it, spec, code, names) for it in fetch_one(key, spec["url"], code, ym)]
+                except Stop as x:
+                    failures.append(f"{spec['label']}: {x}")
+                    log(f"[멈춤] {x}")
+                    return
+                except Exception as x:
+                    left.append(f"{code}: {x}")
+            log(f"[다시 받기] {spec['label']} {label}: {len(errs)}곳 중 {len(errs) - len(left)}곳 받음")
+            errs = left
         if errs:
             failures.append(f"{spec['label']} {label}: 시군구 {len(errs)}곳 실패 (예: {errs[0][:120]})")
-            log(f"[실패] {spec['label']} {label}: {len(errs)}곳 실패, 이 달 파일은 그대로 둠")
             if len(errs) == len(sgg):
+                log(f"[실패] {spec['label']} {label}: 모두 실패, 이 달 파일은 그대로 둠")
                 return  # 전부 실패면 API 자체 문제라 다음 달도 같음
-            continue
-        changed = write_month(folder / f"{label}.csv", rows, spec["cols"])
+            if not path.exists() or len(errs) > len(sgg) * 0.1:
+                log(f"[실패] {spec['label']} {label}: {len(errs)}곳 실패, 이 달 파일은 그대로 둠")
+                continue
+            # 끝내 못 받은 곳은 전에 받아 둔 줄을 그대로 쓴다(빠진 채로 저장되지 않게)
+            bad = {e.split(":")[0] for e in errs}
+            bad_nm = {names.get(c, "") for c in bad}
+            with open(path, encoding="utf-8-sig") as f:
+                keep = [r for r in csv.DictReader(f) if r["지역"] in bad_nm]
+            rows += keep
+            log(f"[일부 실패] {spec['label']} {label}: {len(errs)}곳은 전에 받은 {len(keep)}건을 그대로 씀")
+        changed = write_month(path, rows, spec["cols"])
         log(f"[{spec['label']} {label}] {len(rows)}건 {'저장' if changed else '그대로'}")
 
 

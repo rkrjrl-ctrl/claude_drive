@@ -55,6 +55,8 @@ jobs:
         run: |
           # 변경 확정·접속 실패·기한 지남·신규 논문 중 하나라도 있으면 이슈 1개를 갱신(없으면 생성)
           cat medical/WATCH.md > /tmp/body.md; cat medical/LAWWATCH.md >> /tmp/body.md 2>/dev/null || true
+          # 12/22: 이슈 글은 65,536자까지라 길면 앞부분만 싣는다(12/20부터 이 단계가 실패했음). 전체는 medical/WATCH.md
+          python3 -c "p='/tmp/body.md';s=open(p,encoding='utf-8').read();open(p,'w',encoding='utf-8').write(s if len(s)<60000 else s[:60000].rsplit(chr(10),1)[0]+chr(10)*2+'(길어서 여기까지만 실음. 전체는 medical/WATCH.md)'+chr(10)+open('medical/LAWWATCH.md',encoding='utf-8').read()[:4000])"
           if grep -qE '^## 원문 변경 확정 \([1-9]|^## 접속 .* \([1-9]|기한 지남|^\*\*|alerts: [1-9]' /tmp/body.md; then
             n=$(gh issue list --label medical-watch --state open --json number --jq '.[0].number')
             if [ -n "$n" ]; then
