@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T01:06+09:00",
+"updated": "2026-12-23T01:58+09:00",
 "items": [
 {
 "kind": "속보",
@@ -10845,6 +10845,185 @@
 "지진",
 "충남"
 ]
+},
+{
+"kind": "속보",
+"link": "https://www.yna.co.kr/view/AKR20261222186800004",
+"t": "2026-12-23T01:58+09:00",
+"tok": [
+"가결",
+"결의안",
+"규탄",
+"대법원장",
+"서강대",
+"탄핵소추",
+"학생총회서"
+],
+"g": "https://www.fnnews.com/news/202612221709246823"
+},
+{
+"kind": "속보",
+"link": "https://www.fnnews.com/news/202612222352373853",
+"t": "2026-12-23T01:58+09:00",
+"tok": [
+"91",
+"가결",
+"결의안",
+"규탄",
+"대법원장",
+"서강대",
+"조희대",
+"찬성률",
+"초유의",
+"탄핵",
+"학생총회서"
+],
+"g": "https://www.fnnews.com/news/202612221709246823"
+},
+{
+"kind": "속보",
+"link": "https://www.yna.co.kr/view/AKR20261223000700004",
+"t": "2026-12-23T01:58+09:00",
+"tok": [
+"가결",
+"결의안",
+"규탄",
+"대법원장",
+"서울대",
+"탄핵소추",
+"학생총회서"
+],
+"g": "https://www.fnnews.com/news/202612221709246823"
+},
+{
+"kind": "속보",
+"link": "https://www.fnnews.com/news/202612222314141884",
+"t": "2026-12-23T01:58+09:00",
+"tok": [
+"가결",
+"결의안",
+"규탄",
+"대법원장",
+"서울대",
+"조희대",
+"초유의",
+"탄핵",
+"탄핵소추",
+"학생총회서"
+],
+"g": "https://www.fnnews.com/news/202612221709246823"
+},
+{
+"kind": "속보",
+"link": "https://www.hani.co.kr/arti/society/society_general/1293250.html",
+"t": "2026-12-23T01:58+09:00",
+"tok": [
+"결의",
+"규탄",
+"대법원장",
+"서강대",
+"탄핵",
+"학생총회도"
+],
+"g": "https://www.fnnews.com/news/202612221709246823"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9kRnlGSXJjWC0yZFg0akd4ZXp5S25CSHMwLU51T0tIM2lSRDJDM1FkN1BIUTNFZXlMcGdSdllmTExMdjNoTEEtSVk2dEI5bk5rZVFxaFA5bnVUUmpfZll6d0RoZUlwZERsVWYyd25NbksySzQzc1FQQtIBeEFVX3lxTFBEYUdyQU9VS2t2aUF4UTZmVnRZbHlxZThVZXppbVpXSVVLRjhHU2ZrUmFXUDM5NnpuOS1BZXRia1NaRWxwWFdwNFppT25oeGZ6WXVUYnlXeDVqMExLSG9pdU1fcnZlQWhsbUZMYjBRR1pGVllDNGFvZA?oc=5",
+"t": "2026-12-23T01:58+09:00",
+"tok": [
+"310표",
+"가결",
+"규탄안",
+"대법원장",
+"서울대",
+"찬성",
+"탄핵소추",
+"학생총회서"
+],
+"g": "https://www.fnnews.com/news/202612221709246823"
+},
+{
+"kind": "속보",
+"link": "https://www.hani.co.kr/arti/society/society_general/1293251.html",
+"t": "2026-12-23T01:58+09:00",
+"tok": [
+"결의안",
+"규탄",
+"논의중",
+"대법원장",
+"등도",
+"밤새",
+"서울대도",
+"이대",
+"탄핵",
+"통과"
+],
+"g": "https://www.fnnews.com/news/202612221709246823"
+},
+{
+"kind": "속보",
+"link": "https://www.hani.co.kr/arti/society/society_general/1293250.html",
+"t": "2026-12-23T01:58+09:00",
+"tok": [
+"91",
+"결의안",
+"규탄",
+"대법원장",
+"서강대",
+"찬성",
+"탄핵",
+"통과"
+],
+"g": "https://www.fnnews.com/news/202612221709246823"
+},
+{
+"kind": "속보",
+"link": "https://www.fnnews.com/news/202612230136353766",
+"t": "2026-12-23T01:58+09:00",
+"tok": [
+"99",
+"가결",
+"결의안",
+"경희대",
+"규탄",
+"대법원장",
+"찬성률",
+"초유의",
+"탄핵",
+"학생총회"
+],
+"g": "https://www.fnnews.com/news/202612221709246823"
+},
+{
+"kind": "속보",
+"link": "https://www.yna.co.kr/view/AKR20261223002300061",
+"t": "2026-12-23T01:58+09:00",
+"tok": [
+"가결",
+"결의안",
+"규탄",
+"단국대",
+"대법원장",
+"탄핵소추",
+"학생총회서"
+],
+"g": "https://www.fnnews.com/news/202612221709246823"
+},
+{
+"kind": "속보",
+"link": "https://www.yna.co.kr/view/AKR20261223002400004",
+"t": "2026-12-23T01:58+09:00",
+"tok": [
+"가결",
+"결의안",
+"경희대",
+"규탄",
+"대법원장",
+"탄핵소추",
+"학생총회서"
+],
+"g": "https://www.fnnews.com/news/202612221709246823"
 }
 ]
 }

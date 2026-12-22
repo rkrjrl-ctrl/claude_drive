@@ -1,12 +1,57 @@
 {
- "구글뉴스 세계": {
+ "JTBC 경제": {
   "count": 1,
-  "since": "2026-12-23T01:05+09:00",
-  "reason": "HTTPError: HTTP Error 429: Too Many Requests"
+  "since": "2026-12-23T01:57+09:00",
+  "reason": "URLError: <urlopen error timed out>"
  },
- "구글뉴스:반도체 주가": {
+ "JTBC 사회": {
   "count": 1,
-  "since": "2026-12-23T01:05+09:00",
-  "reason": "HTTPError: HTTP Error 429: Too Many Requests"
+  "since": "2026-12-23T01:57+09:00",
+  "reason": "URLError: <urlopen error timed out>"
+ },
+ "금융위원회": {
+  "count": 1,
+  "since": "2026-12-23T01:57+09:00",
+  "reason": "URLError: <urlopen error timed out>"
+ },
+ "동아 경제": {
+  "count": 1,
+  "since": "2026-12-23T01:57+09:00",
+  "reason": "TimeoutError: The read operation timed out"
+ },
+ "동아 사회": {
+  "count": 1,
+  "since": "2026-12-23T01:57+09:00",
+  "reason": "TimeoutError: The read operation timed out"
+ },
+ "보건복지부": {
+  "count": 1,
+  "since": "2026-12-23T01:57+09:00",
+  "reason": "URLError: <urlopen error timed out>"
+ },
+ "정책브리핑": {
+  "count": 1,
+  "since": "2026-12-23T01:57+09:00",
+  "reason": "URLError: <urlopen error timed out>"
+ },
+ "한국경제 경제": {
+  "count": 1,
+  "since": "2026-12-23T01:57+09:00",
+  "reason": "HTTPError: HTTP Error 403: Forbidden"
+ },
+ "한국경제 국제": {
+  "count": 1,
+  "since": "2026-12-23T01:57+09:00",
+  "reason": "HTTPError: HTTP Error 403: Forbidden"
+ },
+ "한국경제 금융": {
+  "count": 1,
+  "since": "2026-12-23T01:57+09:00",
+  "reason": "HTTPError: HTTP Error 403: Forbidden"
+ },
+ "한국경제 부동산": {
+  "count": 1,
+  "since": "2026-12-23T01:57+09:00",
+  "reason": "HTTPError: HTTP Error 403: Forbidden"
  }
 }
