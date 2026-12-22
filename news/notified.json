@@ -1,71 +1,6 @@
 {
-"updated": "2026-12-23T07:06+09:00",
+"updated": "2026-12-23T08:07+09:00",
 "items": [
-{
-"kind": "단독",
-"link": "https://www.insjournal.co.kr/news/articleView.html?idxno=34463",
-"t": "2026-12-15T08:06+09:00",
-"tok": [
-"390",
-"4년",
-"700",
-"대비",
-"분급",
-"상품별",
-"수수료",
-"시책",
-"월초보험료",
-"윤곽",
-"지급률"
-]
-},
-{
-"kind": "속보",
-"link": "https://www.newsis.com/view/NISX20261215_0003908804",
-"t": "2026-12-15T08:06+09:00",
-"tok": [
-"SK하이닉스",
-"공장",
-"닛케이",
-"미야기현에",
-"반도체",
-"추진",
-"후공정"
-],
-"g": "https://www.newsis.com/view/NISX20261215_0003908804"
-},
-{
-"kind": "단독",
-"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1vRG1idmNIRjFVTk95RWlzbkdReXRuVnIxQjk5aXBwUzdWaWdqb3owVHNyR1hhUk9aSjZWWW1CUmNoYUtsdHRXTlpISW9iM3JjOC1XNFZQcVZ3OXZBUzA1RDkxZkJZbDA?oc=5",
-"t": "2026-12-15T08:06+09:00",
-"tok": [
-"AI",
-"AI로",
-"금감원",
-"동양생명",
-"보험요율",
-"약관위반에",
-"업계",
-"오산출",
-"잡았다",
-"정기검사에",
-"최초",
-"활용"
-]
-},
-{
-"kind": "크게",
-"link": "https://www.yna.co.kr/view/AKR20261214166200002",
-"t": "2026-12-15T08:06+09:00",
-"tok": [
-"11월",
-"국제유가",
-"급락에",
-"수입물가",
-"연속",
-"하락"
-]
-},
 {
 "kind": "속보",
 "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4tOFpYS1lVWXRETVgxUUxuQVF2a1RER0VwQl9mVkJhbWYtWEFPXzk1SHlZMTY4aGFnREI2cnVtR3JRekszZTJNSmF4QTd0Q3hXNHNVZjNFeFlqRVY5WUFaZDBIS2VMU0pqaGNMa2lfbXhXZ3R5VmJnc21Bd9IBgAFBVV95cUxQWnFMekhMMmk1Um1YZFByRm5zT1F1Qlc1ZGk4OERmSkptNWVfRkhiS0Zzd21IZkNMVGN5eW9TZWtBUDVOMHktSGg1d09tVG8zNnh6bXZET2ZjTlJxOWU5NF9aeHVKMjVSdGFYS3U2NnhuLUJUemhrd2RPbXNTNVFGVA?oc=5",
@@ -10905,6 +10840,31 @@
 ],
 "m": 1,
 "g": "https://www.newsis.com/view/NISX20261223_0003920234"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1TNFFMb0QzcFV5ZTl3VnZ2SXo4aVdVSnJPeW45QlJ5dWF6X2FkckF2dU1zeG9XWks4dXkxdWV4WU0wRE5ONUt3Q2w4N0IyN1NHeVlWRUw3b1Y3Y0VHcFI3RzBqNWgxM2dmUjdlZXhsYnU3SHg1?oc=5",
+"t": "2026-12-23T08:07+09:00",
+"tok": [
+"WTI",
+"격화에",
+"공습",
+"국제유가",
+"상승",
+"중동"
+],
+"g": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1TNFFMb0QzcFV5ZTl3VnZ2SXo4aVdVSnJPeW45QlJ5dWF6X2FkckF2dU1zeG9XWks4dXkxdWV4WU0wRE5ONUt3Q2w4N0IyN1NHeVlWRUw3b1Y3Y0VHcFI3RzBqNWgxM2dmUjdlZXhsYnU3SHg1?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5RVWRlUG1HWjRZcGF2ek5qVHRiRXlBQnZSRzZrem1hOThVMEtrRER5ZGN0TGxYZ1dxYzlqeV9GN0txZFd2cm8zQlFmT2FqYXFDUVQxbGkyVjc?oc=5",
+"t": "2026-12-23T08:07+09:00",
+"tok": [
+"4만9000달러",
+"돌파",
+"비트코인"
+],
+"g": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5RVWRlUG1HWjRZcGF2ek5qVHRiRXlBQnZSRzZrem1hOThVMEtrRER5ZGN0TGxYZ1dxYzlqeV9GN0txZFd2cm8zQlFmT2FqYXFDUVQxbGkyVjc?oc=5"
 }
 ]
 }
