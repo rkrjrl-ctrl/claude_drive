@@ -1,96 +1,6 @@
 {
-"updated": "2026-12-22T09:06+09:00",
+"updated": "2026-12-22T10:06+09:00",
 "items": [
-{
-"kind": "gov",
-"link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793530",
-"t": "2026-12-14T10:06+09:00",
-"tok": [
-"기준은",
-"기한",
-"늘리고",
-"명확히",
-"신청",
-"안심상속",
-"원스톱서비스",
-"행안부"
-]
-},
-{
-"kind": "속보",
-"link": "https://www.hankyung.com/article/2026121474706",
-"t": "2026-12-14T10:06+09:00",
-"tok": [
-"5100선",
-"95",
-"상승",
-"위로",
-"출발",
-"코스피"
-],
-"m": 1,
-"g": "https://www.hankyung.com/article/2026121474706"
-},
-{
-"kind": "단독",
-"link": "https://www.fnnews.com/news/202612140845086916",
-"t": "2026-12-14T10:06+09:00",
-"tok": [
-"기준",
-"마련",
-"반도체",
-"반입",
-"보안",
-"사내",
-"삼성",
-"스마트글래스",
-"제한",
-"착수"
-]
-},
-{
-"kind": "주목",
-"link": "https://www.econovill.com/news/articleView.html?idxno=760659",
-"t": "2026-12-14T10:06+09:00",
-"tok": [
-"대웅제약",
-"신약",
-"포트폴리오",
-"항암",
-"확대"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5zSWpBcEJUNkhkZm1VcWVYT3UyRktyT3FMSm5wMV9EUmlOWHJzMTcwYklqYVRTdjV5ckZqYm5tY2pyZC1wVjVVVkwxMFhlOGwweGZiY1NlRDJObF90UnAw?oc=5",
-"t": "2026-12-14T10:06+09:00",
-"tok": [
-"MTS",
-"iM증권",
-"국내",
-"단기사채",
-"도입",
-"매매",
-"서비스",
-"장외채권",
-"통한"
-]
-},
-{
-"kind": "크게",
-"link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBhejFSWk5YV1d3eldKdmoxMUFKRUNzM3VzZnhkSVNiLUswclBCQUstaGRPTTRqWnFsblZqNXBRRVl2MXhlXzJUeVVnQ25IVnpPRjJkd3VFb1J4cEhCcXVoT05qaDNDTWl0aFVUbGdPVWM3MTlrRDVjQdIBeEFVX3lxTE1VcXIwdkUtUzR1LXd0a09TTDFjTXhoUHFUdGNUT1I4aHp3SHlFSWM3anlPOHdiRTFSZ0lvaTlGeUlvWURCX3pYdTlaUTR4OGNFaTVKYkcwSDhUVndDN2VTYVV3Q0hISnR1Q0o4ekRobmdHNVo1R18tWA?oc=5",
-"t": "2026-12-14T10:06+09:00",
-"tok": [
-"30cm",
-"강원",
-"날씨",
-"남부",
-"산지",
-"제주에",
-"최대",
-"폭설"
-]
-},
 {
 "kind": "gov",
 "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793591",
@@ -11150,6 +11060,40 @@
 "수당재단",
 "장학금",
 "저소득"
+]
+},
+{
+"kind": "속보",
+"link": "https://www.mt.co.kr/politics/2026/12/22/2026122209170052742",
+"t": "2026-12-22T10:06+09:00",
+"tok": [
+"겸허히",
+"과정",
+"김민석",
+"대법원장",
+"받아들여",
+"부족",
+"소통",
+"지적",
+"탄핵"
+],
+"g": "https://www.mt.co.kr/politics/2026/12/22/2026122209170052742"
+},
+{
+"kind": "크게",
+"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008904033&plink=RSSLINK&cooper=RSSREADER",
+"t": "2026-12-22T10:06+09:00",
+"tok": [
+"46명",
+"규모",
+"마약",
+"사기",
+"송환",
+"역대",
+"최대",
+"캄보디아서",
+"피의자",
+"한국인"
 ]
 }
 ]
