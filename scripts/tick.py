@@ -19,6 +19,7 @@ DAILY = [
     ("collect-rates.yml", 5),       # 금감원 공시 금리
     ("collect-housing.yml", 5),     # 청약·LH·지원 제도. 11/30 사용자: 9시 → 5시(새벽)
     ("collect-trades.yml", 5),      # 아파트 실거래가(오래 걸림)
+    ("freshness.yml", 10),          # 자료 최신화 점검표(12/22). 다른 작업이 끝난 뒤
     ("collect-festivals.yml", 9),   # 전국 축제(daily-card 월요일 지도, PC에서도 받음)
 ]
 MAX_TRIES = 3          # 오늘 실패가 이만큼 쌓이면 더 돌리지 않는다(같은 오류를 매시간 되풀이하지 않게)

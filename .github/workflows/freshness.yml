@@ -1,0 +1,39 @@
+name: freshness
+
+# 자료 최신화 점검표. 예약은 tick.yml이 대신 깨운다(10:00 KST)
+on:
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  actions: read
+
+concurrency:
+  group: freshness
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 점검
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: python scripts/freshness.py
+      - name: 저장
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/freshness
+          git diff --cached --quiet && exit 0
+          git commit -m "freshness: 자료 점검표 $(TZ=Asia/Seoul date +%F)"
+          ok=; for n in 1 2 3 4 5; do
+            if git pull --rebase -q && git push; then ok=1; break; fi
+            git rebase --abort 2>/dev/null || true; sleep $((n * 7))
+          done; [ -n "$ok" ]
