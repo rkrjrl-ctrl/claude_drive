@@ -1,58 +1,6 @@
 {
-"updated": "2026-12-22T13:06+09:00",
+"updated": "2026-12-22T14:06+09:00",
 "items": [
-{
-"kind": "gov",
-"link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793641",
-"t": "2026-12-14T14:06+09:00",
-"tok": [
-"6개월",
-"국민이",
-"당부",
-"만의",
-"반영",
-"수급안정",
-"신속",
-"유통단계",
-"인하",
-"있도록",
-"체감할",
-"총력",
-"최고가격"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5MRXNTT3Zlak1ReGc4cGpTVUcwNTBRcEM1Mm13NHNON21iY2dqU0RFSndJajF1Skc1d0dpLURCN1YwQ2V6UjljRGs2aWItb1lYV3A0MkNiT04yYWNIeld0OC1DWXdOZw?oc=5",
-"t": "2026-12-14T14:06+09:00",
-"tok": [
-"4월부터",
-"60쪽",
-"개편",
-"내년",
-"보험",
-"보험료",
-"상품설명서",
-"장에",
-"한눈에",
-"해약환급금"
-]
-},
-{
-"kind": "크게",
-"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008891838&plink=RSSLINK&cooper=RSSREADER",
-"t": "2026-12-14T14:06+09:00",
-"tok": [
-"경찰",
-"고려대",
-"리트",
-"만점자",
-"수능시험지",
-"수사",
-"입학",
-"확보"
-]
-},
 {
 "kind": "속보",
 "link": "https://www.fnnews.com/news/202612141005041389",
@@ -11022,6 +10970,171 @@
 "중수청",
 "직원",
 "한화오션"
+]
+},
+{
+"kind": "gov",
+"link": "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&list_no=1493144&act=view",
+"t": "2026-12-22T14:06+09:00",
+"tok": [
+"9994",
+"내년도",
+"대비",
+"안정성",
+"장기요양보험료율",
+"재정",
+"초고령사회",
+"확보",
+"확정"
+]
+},
+{
+"kind": "gov",
+"link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794941",
+"t": "2026-12-22T14:06+09:00",
+"tok": [
+"200억",
+"8명",
+"검거부터",
+"경찰관",
+"공무원상",
+"구조까지",
+"국민",
+"대한민국",
+"사기조직",
+"수상",
+"안전",
+"원대",
+"지킨",
+"화재"
+]
+},
+{
+"kind": "단독",
+"link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBsOENoQXJmaXc0VTI3OEpDRXcyTEE4X2FIa0RhNUtZbm9Da2s2a0duMEFjbU5BVjhZd0tGZ2VTYUM2dThaYVJIVUEzXzl2Vko0eE9Lbkdn?oc=5",
+"t": "2026-12-22T14:06+09:00",
+"tok": [
+"국힘",
+"당대표들",
+"대법원장",
+"모인다",
+"뭉치나",
+"전직",
+"탄핵에도",
+"한자리"
+]
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1zYTNPMmcybFVZVmUyTEZ6X3Z5YzVJbHlGaUNUTHRBRzBMUDR1NWRBMlQ3RFdKaUhqRV9GQllQRGRialZDZEc2MEFjc0ZWMFVlZUFVYw?oc=5",
+"t": "2026-12-22T14:06+09:00",
+"tok": [
+"내년",
+"상향",
+"성장률",
+"전망",
+"정부",
+"포인트"
+],
+"g": "https://www.newsis.com/view/NISX20261222_0003918795"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcFZETEpRaGFSU3ZjQTVRLWllbURQMTBWVW1tZ2lWV25nbDJOcmthQ0FiWDlhNmtLS2wtaXRQYXZ6bXFKaTFEbS1lQkhPMWVuaTlYRjBMRXVXN1BiWEMzUlJUVHFOWlNQaEIwbkdZWXA4M203cjFaLUdZVjdwT2pMN3UtTElyQXhEMjJwYzRTeHFqVVE?oc=5",
+"t": "2026-12-22T14:06+09:00",
+"tok": [
+"내년",
+"대전환의",
+"민생",
+"상향",
+"서막",
+"성장률",
+"전망"
+],
+"g": "https://www.newsis.com/view/NISX20261222_0003918795"
+},
+{
+"kind": "단독",
+"link": "https://www.chosun.com/economy/tech_it/2026/12/22/6WH5IFFUD5EY5HVOE7WRQVSQC4/",
+"t": "2026-12-22T14:06+09:00",
+"tok": [
+"AI",
+"SK하이닉스",
+"검증",
+"구축",
+"데이터센터에서",
+"메모리",
+"실밸에",
+"차세대",
+"테스트베드"
+]
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1oYUViT0JvZXpWY1NfbGswd2xTZkwtaENnWTVaUVVtckxEWC1qbmZPMGNGQWFjTlNxdTZHUzdJc0g5Tzd1ZUZ1X3JXY0JqZjZxbTctc3FxcVpuSC14RVRiOXp3?oc=5",
+"t": "2026-12-22T14:06+09:00",
+"tok": [
+"100만원",
+"1월",
+"1인당",
+"1일부터",
+"50만원",
+"내년",
+"부부",
+"지원금",
+"혼인신고하면"
+],
+"g": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1oYUViT0JvZXpWY1NfbGswd2xTZkwtaENnWTVaUVVtckxEWC1qbmZPMGNGQWFjTlNxdTZHUzdJc0g5Tzd1ZUZ1X3JXY0JqZjZxbTctc3FxcVpuSC14RVRiOXp3?oc=5"
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1jaGZLLU9FNlRseTZnOUprS0YtQURkX0ZocWVfRG9xbldxYlgyMDAtTWkyUnJwcFBKV0ZIWVZtOTluTWZKLVRwM0hpcGdpZVMyUWxxRV9qM25DVlM2ZDBkdFBGZU1zUjRfR2E0V0pIS2hzLW1TV1FiM0F3ZDQ?oc=5",
+"t": "2026-12-22T14:06+09:00",
+"tok": [
+"100인",
+"2조",
+"가입",
+"공공",
+"기금형",
+"대상",
+"돌파",
+"미만",
+"적립금",
+"퇴직연금",
+"푸른씨앗",
+"확대"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ic2xoYnRUOC00YXZNYlRZdDVJX2t1blA1QkxmUkpLbUxqbHdyTFpiLV9Fb0lvdkFIUEtxT1lVdUx2ZXRkYzMyRjM2X09WenVCSUFHRUI3R2liT1QwUnNVU0prVTBmVzRubGlqME13?oc=5",
+"t": "2026-12-22T14:06+09:00",
+"tok": [
+"2배",
+"공무원",
+"사망조위금도",
+"산재",
+"수준으로",
+"순직",
+"위험직무",
+"유족연금",
+"인상"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE45TEVndmRiYUtKOXBhWnVlcG94NU1rZ0U5UExvR0lSWkdLVzN5YzVVNC1WdjBsbm55ZFRrMVN5LXpnaWFxXzJJSjFnY3JZMTNubnJ1UG1lTlZib1RQVkxXZEppQ2p5cGpnNHVGTnp5VjQ?oc=5",
+"t": "2026-12-22T14:06+09:00",
+"tok": [
+"강성삼",
+"경기도의원",
+"반환",
+"부담금",
+"신혼부부",
+"전세사기",
+"전액",
+"피해",
+"환영"
 ]
 }
 ]
