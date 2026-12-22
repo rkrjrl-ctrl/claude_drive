@@ -1,85 +1,6 @@
 {
-"updated": "2026-12-22T18:06+09:00",
+"updated": "2026-12-22T19:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://www.newsis.com/view/NISX20261214_0003908565",
-"t": "2026-12-14T19:06+09:00",
-"tok": [
-"깊은",
-"대법원장",
-"서울고법",
-"우려와",
-"유감",
-"탄핵소추에"
-],
-"g": "https://view.asiae.co.kr/article/2026121417393468257"
-},
-{
-"kind": "속보",
-"link": "https://www.khan.co.kr/article/202612141826001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
-"t": "2026-12-14T19:06+09:00",
-"tok": [
-"깊은",
-"대법원장",
-"서울고법",
-"우려와",
-"유감",
-"직무정지에",
-"탄핵소추",
-"판사들"
-],
-"g": "https://view.asiae.co.kr/article/2026121417393468257"
-},
-{
-"kind": "주목",
-"link": "https://biz.chosun.com/industry/company/2026/12/14/W5W4KESH6NAILDRTKGQRNDDBJM/",
-"t": "2026-12-14T19:06+09:00",
-"tok": [
-"5개월여",
-"60원",
-"떨어지나",
-"만에",
-"석유",
-"언제부터",
-"인하",
-"주유소",
-"최고가격",
-"판매가는"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Va0ZZVS1ueHRPRzdFQ1FTXzFTRWg2VjNtaUQ3Tk1pVnpObFpzc09XQW5janQ3VE1zd25WLVFSZ1lLWmFvMjZUZ0hqbzZncnFabUpWZjR5elM2OUp2anZDNDBoUUpCVndLRkE?oc=5",
-"t": "2026-12-14T19:06+09:00",
-"tok": [
-"1억",
-"경주",
-"농협",
-"눈썰미",
-"막았다",
-"보이스피싱",
-"직원의",
-"피해"
-]
-},
-{
-"kind": "크게",
-"link": "https://www.khan.co.kr/article/202612141739001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
-"t": "2026-12-14T19:06+09:00",
-"tok": [
-"1호선",
-"방학역",
-"부근",
-"사다리차",
-"양방향",
-"운행",
-"의정부",
-"전도",
-"정지",
-"창동역"
-]
-},
 {
 "kind": "속보",
 "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOczJxWGkzaVZnRmpRQTJNdlBTN29Hdll5dVFHYVRqVXhLdEZDbVY0a1hLZ1NET1Mzcl9jVWdlbUJQNkRwV01wZXRMT3FvYVBla1JJeUlmSGl3VnVkLTVYcEpWY0phRks2T2pac0tQVEc1ZjB3S1hhaEpNaHg2MG1fOU1wNDVLelE?oc=5",
@@ -10850,6 +10771,54 @@
 "직원에",
 "피해",
 "하동경찰서"
+]
+},
+{
+"kind": "단독",
+"link": "https://www.hankyung.com/article/2026122261431",
+"t": "2026-12-22T19:06+09:00",
+"tok": [
+"건설로",
+"공세에",
+"공장",
+"기아",
+"돌파",
+"맞불",
+"분쟁",
+"브라질",
+"중국"
+]
+},
+{
+"kind": "주목",
+"link": "https://www.fnnews.com/news/202612221811391059",
+"t": "2026-12-22T19:06+09:00",
+"tok": [
+"AI성장세에",
+"경계까지",
+"금리",
+"내년",
+"물가",
+"연준",
+"인상",
+"차례"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQM00wNmkxUE5YbllFTjFMREhJQk5CbkQ3TmxJak5RNG0yN3REZFFVRDY1N0JaNFNjZjFwSkVIZkdNUk1lQWY5YWpFZWJVdHRyRjBKeC1oaEhkNVNTeVA1ZWE4WldtQnBnNTNLRFlyTDdFVkdIZ05QQ0JTRE96TWtaakYwQnZxZWtoR2F6dWxDWVNqRDY2RkRCWFNxbTlIcC1xTFZjekd6MkV2U1lJbzRQdDhGS182U2kwVU9vdXd2Q2gzR2FyOEZPSjdSOC0tSUZzZG5R?oc=5",
+"t": "2026-12-22T19:06+09:00",
+"tok": [
+"AI",
+"고평가",
+"금리",
+"다우존스",
+"상승",
+"선물",
+"연준",
+"우려와",
+"인상",
+"전망에도"
 ]
 }
 ]
