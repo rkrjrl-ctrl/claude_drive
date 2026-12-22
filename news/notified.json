@@ -1,17 +1,6 @@
 {
-"updated": "2026-12-23T00:06+09:00",
+"updated": "2026-12-23T01:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5mNlQtbFp2VFpSSjdwdFUwX0RyS2E1aTRjb3FVbHFoVEpYRHRUTzBGZzNpY3g4VlRJcnJCeThzdFNRT0dpNF9oeW0tVFdpcWhnNGdkYk03anY?oc=5",
-"t": "2026-12-15T01:06+09:00",
-"tok": [
-"4만7000달러",
-"비트코인",
-"터치"
-],
-"g": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5mNlQtbFp2VFpSSjdwdFUwX0RyS2E1aTRjb3FVbHFoVEpYRHRUTzBGZzNpY3g4VlRJcnJCeThzdFNRT0dpNF9oeW0tVFdpcWhnNGdkYk03anY?oc=5"
-},
 {
 "kind": "속보",
 "link": "https://www.fnnews.com/news/202612150154298203",
@@ -10732,6 +10721,130 @@
 ],
 "m": 1,
 "g": "https://www.newsis.com/view/NISX20261222_0003920185"
+},
+{
+"kind": "속보",
+"link": "https://www.fnnews.com/news/202612221709246823",
+"t": "2026-12-23T01:06+09:00",
+"tok": [
+"2시부터",
+"교통통제",
+"규탄",
+"대법원장",
+"연세로",
+"오후",
+"조희대",
+"집회로",
+"초유의",
+"탄핵"
+],
+"g": "https://www.fnnews.com/news/202612221709246823"
+},
+{
+"kind": "속보",
+"link": "https://www.newsis.com/view/NISX20261222_0003919812",
+"t": "2026-12-23T01:06+09:00",
+"tok": [
+"10년",
+"규탄",
+"논의",
+"대법원장",
+"만에",
+"서강대",
+"성사",
+"탄핵",
+"학생총회"
+],
+"g": "https://www.newsis.com/view/NISX20261222_0003919812"
+},
+{
+"kind": "속보",
+"link": "https://news.jtbc.co.kr/article/NB12334358",
+"t": "2026-12-23T01:06+09:00",
+"tok": [
+"10년",
+"규탄",
+"논의",
+"대법원장",
+"서강대",
+"성사",
+"탄핵",
+"학생총회"
+],
+"g": "https://www.newsis.com/view/NISX20261222_0003919812"
+},
+{
+"kind": "속보",
+"link": "https://www.fnnews.com/news/202612222129552471",
+"t": "2026-12-23T01:06+09:00",
+"tok": [
+"10년",
+"개의",
+"대법원장",
+"만에",
+"서강대",
+"정족수",
+"조희대",
+"초유의",
+"충족",
+"탄핵",
+"학생총회"
+],
+"g": "https://www.fnnews.com/news/202612221709246823"
+},
+{
+"kind": "속보",
+"link": "https://www.fnnews.com/news/202612230010534315",
+"t": "2026-12-23T01:06+09:00",
+"tok": [
+"5시간",
+"개회",
+"논의",
+"대법원장",
+"만에",
+"소집",
+"이화여대",
+"조희대",
+"초유의",
+"탄핵",
+"학생총회"
+],
+"g": "https://www.fnnews.com/news/202612221709246823"
+},
+{
+"kind": "속보",
+"link": "https://www.fnnews.com/news/202612222319577045",
+"t": "2026-12-23T01:06+09:00",
+"tok": [
+"개회",
+"경희대",
+"규탄",
+"논의",
+"대법원장",
+"예정",
+"정족수",
+"조희대",
+"채워",
+"초유의",
+"탄핵",
+"탄핵소추",
+"학생총회"
+],
+"g": "https://www.fnnews.com/news/202612221709246823"
+},
+{
+"kind": "크게",
+"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008905561&plink=RSSLINK&cooper=RSSREADER",
+"t": "2026-12-23T01:06+09:00",
+"tok": [
+"규모",
+"기상청",
+"동쪽서",
+"발생",
+"서천",
+"지진",
+"충남"
+]
 }
 ]
 }

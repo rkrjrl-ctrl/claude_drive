@@ -1,12 +1,12 @@
 {
- "경향 경제": {
+ "구글뉴스 세계": {
   "count": 1,
-  "since": "2026-12-23T00:06+09:00",
-  "reason": "받았지만 글이 0건"
+  "since": "2026-12-23T01:05+09:00",
+  "reason": "HTTPError: HTTP Error 429: Too Many Requests"
  },
- "경향 사회": {
+ "구글뉴스:반도체 주가": {
   "count": 1,
-  "since": "2026-12-23T00:06+09:00",
-  "reason": "받았지만 글이 0건"
+  "since": "2026-12-23T01:05+09:00",
+  "reason": "HTTPError: HTTP Error 429: Too Many Requests"
  }
 }
