@@ -1,181 +1,6 @@
 {
-"updated": "2026-12-22T17:08+09:00",
+"updated": "2026-12-22T18:06+09:00",
 "items": [
-{
-"kind": "단독",
-"link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9WMFB5djNoWnJDWUswSnNoOTZmeWJwZl85RFZOa3lCQ3FFVzEwcUljdHJXNnRBRndPMWVhTXB6eTZGQ2Y4SGQxMlAzOE91TWt6bWNHeEdYSDPSAVhBVV95cUxPVjBQeXYzaFpyQ1lLMEpzaDk2ZnlicGZfOURWTmt5QkNxRVcxMHFJY3RyVzZ0QUZ3TzFlYU1wenk2RkNmOEhkMTJQMzhPdU1rem1jR3hHWEgz?oc=5",
-"t": "2026-12-14T18:06+09:00",
-"tok": [
-"36",
-"경영진",
-"리스크",
-"뭉칫돈",
-"보호에",
-"소송",
-"임원배상보험료",
-"커지자"
-]
-},
-{
-"kind": "속보",
-"link": "http://www.edaily.co.kr/news/newspath.asp?newsid=02965126645678520",
-"t": "2026-12-14T18:06+09:00",
-"tok": [
-"개인",
-"기관",
-"매수에",
-"반등",
-"반발",
-"사자",
-"외인",
-"코스피",
-"팔자"
-],
-"m": 1,
-"g": "http://www.edaily.co.kr/news/newspath.asp?newsid=02965126645678520"
-},
-{
-"kind": "속보",
-"link": "https://view.asiae.co.kr/article/2026121417393468257",
-"t": "2026-12-14T18:06+09:00",
-"tok": [
-"대법원장",
-"반대",
-"서울가정법원",
-"입장",
-"조희대",
-"탄핵",
-"판사들",
-"표명"
-],
-"g": "https://view.asiae.co.kr/article/2026121417393468257"
-},
-{
-"kind": "속보",
-"link": "https://www.yna.co.kr/view/AKR20261214159300053",
-"t": "2026-12-14T18:06+09:00",
-"tok": [
-"깊은",
-"대구고법",
-"대법원장",
-"우려",
-"의결에",
-"탄핵소추"
-],
-"g": "https://www.yna.co.kr/view/AKR20261214159300053"
-},
-{
-"kind": "속보",
-"link": "https://view.asiae.co.kr/article/2026121417461594529",
-"t": "2026-12-14T18:06+09:00",
-"tok": [
-"대구고법",
-"대법원장",
-"우려",
-"입장",
-"조희대",
-"탄핵소추에"
-],
-"g": "https://view.asiae.co.kr/article/2026121417393468257"
-},
-{
-"kind": "단독",
-"link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBSSmRRVnczekRXWGVyZHVWR3FHeldIZEhQbldWbGVxNWlzLTRpd2FzS0NLRDJWRHFGNWpzMGp6RVNLb0xqWWtwNGJZTnR2SW03LXJySmszelM?oc=5",
-"t": "2026-12-14T18:06+09:00",
-"tok": [
-"3개월",
-"70",
-"단기",
-"시행",
-"신청자",
-"아빠",
-"육아휴직"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA1Y1lKWmFadDlzZTVHSXRMcWYtWjR6WGFKWEtTTUtwUm94czV6QmhQVlFtRVVnX1d1RjgzWGNVNTcwTUtpaEJNZm56c0pnRTZ2NmJF0gFYQVVfeXFMT25CZHpoUUpKZC0tMjB2bVRGOTktMy16cDlKTUFIYTRNZDJXb05JZEdRVGRQVDBsYVZqblp5QlA0Z0ExM1kzTDlMcjVCUUhVZENqRDNMeU5hcw?oc=5",
-"t": "2026-12-14T18:06+09:00",
-"tok": [
-"10만명",
-"국민연금",
-"돌파",
-"보험료",
-"사전신청",
-"지원"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1KUnVRYnpERGFQbkxHX0sweVpIeS1kS2NUX0JOWERMRnN2WXhQbkJXaU1pNEdSR0JBaWdsTXRuWXl1aU5PbDI2eC1ORWNqQQ?oc=5",
-"t": "2026-12-14T18:06+09:00",
-"tok": [
-"2006년생은",
-"203만원",
-"26배",
-"5400만원",
-"가입자",
-"국민연금",
-"내고",
-"대박",
-"받을까",
-"수령",
-"얼마",
-"초창기"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5NeEtuOF91aUFwakl0M1c1U09JUVRwXzFYcHVyS3ljdVFEZy0wV3hQbW1JNjNPM3J1V3BBTWdLRm1ocmpreHFicDB3WUV0bkxucEF5amx6WnNKczBNZXNBbjRhUWpNcGlEUUVn?oc=5",
-"t": "2026-12-14T18:06+09:00",
-"tok": [
-"1인",
-"가구",
-"계약부터",
-"광진구",
-"구청이",
-"월세까지",
-"자취",
-"주거",
-"지원",
-"챙긴다",
-"청년",
-"확대"
-]
-},
-{
-"kind": "크게",
-"link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5kOG1XNTRRcHV2MklwWTZrNnRxdDZSZFhORjVxeks3M0VnR2w2RmpFeXQ5V28yWUY4RzYtUEVtTzRsYkpjaEJ3blVpTXpydTNLWmt1VURrRnQ3UHc?oc=5",
-"t": "2026-12-14T18:06+09:00",
-"tok": [
-"ICT",
-"넘어",
-"반도체가",
-"수출",
-"역대",
-"전체",
-"절반",
-"지난달",
-"최대"
-]
-},
-{
-"kind": "크게",
-"link": "https://www.newsis.com/view/NISX20261214_0003908424",
-"t": "2026-12-14T18:06+09:00",
-"tok": [
-"10억",
-"사무총장",
-"선관위",
-"수수",
-"압수수색",
-"업체에",
-"의심",
-"이상",
-"자택",
-"특검"
-]
-},
 {
 "kind": "속보",
 "link": "https://www.newsis.com/view/NISX20261214_0003908565",
@@ -10994,6 +10819,37 @@
 "조사에도",
 "통상본부장",
 "한미"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE55cHQ4Nm5adjFtbHpSNVlJd3NoQjNsR1NMdFRDSWhTUzNZeG9LUmVLSlRnM1E4aml2ZzlvaXdXZzFPb0lOMWJfVG9ER3NEQkxlZnlqcEZFVkNQa3Jwa2hqU3NIQXU?oc=5",
+"t": "2026-12-22T18:06+09:00",
+"tok": [
+"3대질병보험",
+"가입",
+"간병비보험",
+"비교할",
+"사항은",
+"암보험",
+"외교저널",
+"유병자보험",
+"치아보험"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9DbC15X2hzWnNNYy1NNmJ6c1JMUEpIemxPUnlVYkVVYm9nckczaWt3d3ZxTUdKcGQ1NnFJeGVLY0YxYkgzQUlmZERVcW5HNXVfQ01YQ21IUEk2R19wbkRudGV3R3ExLW9fSm5BVENMLUQ?oc=5",
+"t": "2026-12-22T18:06+09:00",
+"tok": [
+"4000만",
+"감사장",
+"농협",
+"보이스피싱",
+"예방",
+"직원에",
+"피해",
+"하동경찰서"
 ]
 }
 ]
