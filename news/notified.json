@@ -1,147 +1,6 @@
 {
-"updated": "2026-12-22T12:06+09:00",
+"updated": "2026-12-22T13:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA4MEJWaV9hbWRSLUh0aVVzWmsxdl9EVWJqNzlwb25hRjhqd0Y3YXd4b3dLT1JWbEYwNjlYeHc0UFpuaXRiUXJTRzA1aWptdHZGdXNUWVB4T1RaaEcxRmw4Y0E1OW9vNlBuVkE?oc=5",
-"t": "2026-12-14T13:06+09:00",
-"tok": [
-"319",
-"320원선",
-"80원",
-"달러",
-"돌파",
-"장중",
-"하향",
-"한때"
-],
-"g": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA4MEJWaV9hbWRSLUh0aVVzWmsxdl9EVWJqNzlwb25hRjhqd0Y3YXd4b3dLT1JWbEYwNjlYeHc0UFpuaXRiUXJTRzA1aWptdHZGdXNUWVB4T1RaaEcxRmw4Y0E1OW9vNlBuVkE?oc=5"
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9vaXlTaE1JSkNnSDluZlVvQXRSRjhWWkpjODM1akpCZHU5dU5HdGtUWk1yQ3dZa21FTXduN3hTYk1lS2JPT0hGdzBqcG9zWHBzQXhGcWZJa2Y2anBqRko5SXFldURIX19td3VWZQ?oc=5",
-"t": "2026-12-14T13:06+09:00",
-"tok": [
-"21",
-"6억",
-"9억",
-"뛰었다",
-"서울",
-"아파트"
-],
-"g": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9vaXlTaE1JSkNnSDluZlVvQXRSRjhWWkpjODM1akpCZHU5dU5HdGtUWk1yQ3dZa21FTXduN3hTYk1lS2JPT0hGdzBqcG9zWHBzQXhGcWZJa2Y2anBqRko5SXFldURIX19td3VWZQ?oc=5"
-},
-{
-"kind": "속보",
-"link": "https://www.yna.co.kr/view/AKR20261214087300053",
-"t": "2026-12-14T13:06+09:00",
-"tok": [
-"깊은",
-"대구지법",
-"대법원장",
-"유감",
-"유례없는",
-"탄핵소추에",
-"헌정사상"
-],
-"g": "https://www.yna.co.kr/view/AKR20261214087300053"
-},
-{
-"kind": "단독",
-"link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBoZElTUUZRa0h2ZnNERmpNQkRtMGljZ2sxUWpYUjB2alRYTnBSaUlVeS1VQ1ozVy1NemxyQXJnRjlLYjdtZk9CVmdCRHhfb1gxNXh5eWpKc2RPRGxuVFZ6cTU3a1J6U2pfN0Jsd2tB?oc=5",
-"t": "2026-12-14T13:06+09:00",
-"tok": [
-"AI",
-"AI에",
-"LG",
-"베팅",
-"시각추론",
-"엔비디아도",
-"영토",
-"찍은",
-"피지컬",
-"확장"
-]
-},
-{
-"kind": "단독",
-"link": "https://biz.chosun.com/stock/market_trend/2026/12/14/6VOKU2E4TRFSJJANCOXEVQ267E/",
-"t": "2026-12-14T13:06+09:00",
-"tok": [
-"검사",
-"금감원",
-"마스턴투자운용",
-"실태",
-"운용",
-"점검",
-"펀드"
-]
-},
-{
-"kind": "속보",
-"link": "https://www.khan.co.kr/article/202612141301001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
-"t": "2026-12-14T13:06+09:00",
-"tok": [
-"깊은",
-"대구지법",
-"대법원장",
-"유감",
-"유례없는",
-"탄핵소추",
-"판사들",
-"헌정사상"
-],
-"g": "https://www.yna.co.kr/view/AKR20261214087300053"
-},
-{
-"kind": "크게",
-"link": "https://biz.chosun.com/stock/finance/2026/12/14/5A7MZBSOSZFFXIEBDIAIILONC4/",
-"t": "2026-12-14T13:06+09:00",
-"tok": [
-"개편",
-"계약정보",
-"담는다",
-"보험",
-"상품설명서",
-"쉽게",
-"장에",
-"주요"
-]
-},
-{
-"kind": "크게",
-"link": "https://biz.chosun.com/stock/stock_general/2026/12/14/MM4DMMBSMI4DGZTGMQZGCYJVGA/",
-"t": "2026-12-14T13:06+09:00",
-"tok": [
-"27만원으로",
-"가격",
-"메모리",
-"목표가",
-"범용",
-"빨라",
-"삼성전자",
-"예상보다",
-"키움",
-"하락",
-"하향"
-]
-},
-{
-"kind": "크게",
-"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008891419&plink=RSSLINK&cooper=RSSREADER",
-"t": "2026-12-14T13:06+09:00",
-"tok": [
-"국회",
-"여당",
-"주도",
-"채택",
-"청문보고서",
-"한준호",
-"행안위",
-"행안장관",
-"후보"
-]
-},
 {
 "kind": "gov",
 "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793641",
@@ -11084,6 +10943,85 @@
 "안내",
 "안해",
 "요금"
+]
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBvazFwTHV0UF82RW14bjh1Zmp6WHUzZmhtMlpJZHNLUTJZQ3g2Zm5SMVRRT3drdl9aN2hZU0hmSmV3MUFmZ2NpS2ctRlNKcVNleTlrLW5ScW_SAVhBVV95cUxQb2sxcEx1dFBfNkVteG44dWZqelh1M2ZobTJaSWRzS1EyWUN4NmZuUjFUUU93a3ZfWjdoWVNIZkpldzFBZmdjaUtnLUZTSnFTZXk5ay1uUnFv?oc=5",
+"t": "2026-12-22T13:06+09:00",
+"tok": [
+"1천만원",
+"2027",
+"30",
+"경제정책",
+"기초연금",
+"소득하위",
+"첫째",
+"추가지원",
+"출산에"
+],
+"g": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBvazFwTHV0UF82RW14bjh1Zmp6WHUzZmhtMlpJZHNLUTJZQ3g2Zm5SMVRRT3drdl9aN2hZU0hmSmV3MUFmZ2NpS2ctRlNKcVNleTlrLW5ScW_SAVhBVV95cUxQb2sxcEx1dFBfNkVteG44dWZqelh1M2ZobTJaSWRzS1EyWUN4NmZuUjFUUU93a3ZfWjdoWVNIZkpldzFBZmdjaUtnLUZTSnFTZXk5ay1uUnFv?oc=5"
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBUVjIzZzRSX05pbEdSX2lNdndfa1p3bHJxNHVrVFZkTVF5UEhZUW5DS01pMUcxVVQzUjZiRHpkUFh0cjZ3SnQ1Mm1RVHdId0diMy1xRnJsdlBNa1NlMkN5VHJsOXZfVmpV?oc=5",
+"t": "2026-12-22T13:06+09:00",
+"tok": [
+"내년",
+"들썩",
+"실손보험료",
+"인상",
+"자동차보험도",
+"전망"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBCOU5peDc1ZGFkSVpwY3BnSXV0R183WHBsdDEzVFVDbmR3LUpDZlF6UmpnZnFRb3lUSGFpTW1vUnZnNEZkVU90Skp5d1RUZnNkczN3SHh3TEZydw?oc=5",
+"t": "2026-12-22T13:06+09:00",
+"tok": [
+"5조원",
+"누가",
+"부담하나",
+"비용은",
+"산업용",
+"인하",
+"전기료",
+"지역별",
+"차등",
+"할인"
+]
+},
+{
+"kind": "주목",
+"link": "https://view.asiae.co.kr/article/2026122208582696649",
+"t": "2026-12-22T13:06+09:00",
+"tok": [
+"4월",
+"내년",
+"멀수록",
+"산업용",
+"수도권서",
+"시행",
+"싸진다",
+"전기료",
+"지역요금제"
+]
+},
+{
+"kind": "크게",
+"link": "https://www.newsis.com/view/NISX20261222_0003919246",
+"t": "2026-12-22T13:06+09:00",
+"tok": [
+"기술유출",
+"수사",
+"압수수색",
+"의혹",
+"인지",
+"자체",
+"중수청",
+"직원",
+"한화오션"
 ]
 }
 ]
