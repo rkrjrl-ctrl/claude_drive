@@ -1,22 +1,6 @@
 {
-"updated": "2026-12-22T23:08+09:00",
+"updated": "2026-12-23T00:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://www.newsis.com/view/NISX20261214_0003908703",
-"t": "2026-12-15T00:06+09:00",
-"tok": [
-"76",
-"G20",
-"나스닥",
-"뉴욕증시",
-"상승",
-"앞두고",
-"출발"
-],
-"m": 1,
-"g": "https://www.newsis.com/view/NISX20261214_0003908703"
-},
 {
 "kind": "속보",
 "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5mNlQtbFp2VFpSSjdwdFUwX0RyS2E1aTRjb3FVbHFoVEpYRHRUTzBGZzNpY3g4VlRJcnJCeThzdFNRT0dpNF9oeW0tVFdpcWhnNGdkYk03anY?oc=5",
@@ -10728,6 +10712,26 @@
 "존중해",
 "처리하라"
 ]
+},
+{
+"kind": "속보",
+"link": "https://www.newsis.com/view/NISX20261222_0003920185",
+"t": "2026-12-23T00:06+09:00",
+"tok": [
+"14",
+"나스닥",
+"뉴욕증시",
+"반도체",
+"법안",
+"수출",
+"의회",
+"제한",
+"출발",
+"통과",
+"하락세"
+],
+"m": 1,
+"g": "https://www.newsis.com/view/NISX20261222_0003920185"
 }
 ]
 }
