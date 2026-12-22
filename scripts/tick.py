@@ -19,9 +19,10 @@ DAILY = [
     ("collect-rates.yml", 5),       # 금감원 공시 금리
     ("collect-housing.yml", 5),     # 청약·LH·지원 제도. 11/30 사용자: 9시 → 5시(새벽)
     ("collect-trades.yml", 5),      # 아파트 실거래가(오래 걸림)
-    ("freshness.yml", 10),          # 자료 최신화 점검표(12/22). 다른 작업이 끝난 뒤
     ("collect-festivals.yml", 9),   # 전국 축제(daily-card 월요일 지도, PC에서도 받음)
 ]
+# 매주 한 번(요일 0=월). 12/22 사용자 「매일하는 작업은 매주로 돌려」
+WEEKLY = [("freshness.yml", 0, 10)]   # 자료 최신화 점검표
 MAX_TRIES = 3          # 오늘 실패가 이만큼 쌓이면 더 돌리지 않는다(같은 오류를 매시간 되풀이하지 않게)
 NEWS = "news-collect.yml"
 NEWS_GAP_MIN = 40      # 뉴스는 매시간. 이 안에 이미 시작한 게 있으면 건너뛴다(신호가 몰릴 때)
@@ -58,7 +59,7 @@ def main():
         dispatch(NEWS, "매시간")
 
     # 하루 한 번 작업: 시각이 지났고 오늘 성공·진행 중인 실행이 없으면
-    for wf, hour in DAILY:
+    for wf, hour in DAILY + [(w, h) for w, d, h in WEEKLY if NOW.weekday() == d]:
         if NOW.hour < hour:
             continue
         today = [r for r in runs(wf) if r["t"] >= TODAY0]

@@ -1,6 +1,6 @@
 name: freshness
 
-# 자료 최신화 점검표. 예약은 tick.yml이 대신 깨운다(10:00 KST)
+# 자료 최신화 점검표. 예약은 tick.yml이 대신 깨운다(월요일 10:00 KST)
 on:
   workflow_dispatch: {}
 
