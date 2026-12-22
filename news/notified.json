@@ -1,48 +1,6 @@
 {
-"updated": "2026-12-22T20:07+09:00",
+"updated": "2026-12-22T21:07+09:00",
 "items": [
-{
-"kind": "단독",
-"link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5VSzlrOXFiZFhrd3hPdzlUWVFnTi1PckhSbmlVTU9maTFzM2JlbEx0aWx4SkM1VkhhT2RNaVY5UktING52bEMxMmx3NzJjRXJDcGRQcQ?oc=5",
-"t": "2026-12-14T21:06+09:00",
-"tok": [
-"국민연금",
-"낮춘다",
-"수령액",
-"악화땐",
-"인상률",
-"재정"
-]
-},
-{
-"kind": "단독",
-"link": "http://www.edaily.co.kr/news/newspath.asp?newsid=04040966645678520",
-"t": "2026-12-14T21:06+09:00",
-"tok": [
-"개최",
-"국내주식",
-"국민연금",
-"기금위",
-"비중",
-"성탄",
-"손보나",
-"전야"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOLXZYbExCQk5LMWMxRmRteDRXWkM1R2FnX1FDNnBNT05Zc2c4U3BQMUFMbGtaaG52dVJyOVVmd1k5TFQyeXprQVhqOTdLZEdzZGF0RERpcUhlU0FEbm0zVU1NMEpUbm1LNjQ1X29hZkZmWTdtRkh3ZW5mQU90TUhVLXVtQzNmbGx1a3hUaE8zcXRBcG94R2c?oc=5",
-"t": "2026-12-14T21:06+09:00",
-"tok": [
-"2027년",
-"뉴스",
-"선원",
-"인상",
-"최저임금",
-"통계",
-"한국"
-]
-},
 {
 "kind": "크게",
 "link": "https://www.khan.co.kr/article/202612142110015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
@@ -10771,6 +10729,34 @@
 "특약",
 "할인",
 "활용"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008905364&plink=RSSLINK&cooper=RSSREADER",
+"t": "2026-12-22T21:07+09:00",
+"tok": [
+"100만",
+"내년부터",
+"혼인신고하면",
+"혼인지원금"
+]
+},
+{
+"kind": "크게",
+"link": "https://biz.chosun.com/science-chosun/medicine-health/2026/12/22/BQYVN2FXVZDSBKVM33V2JCM5PM/",
+"t": "2026-12-22T21:07+09:00",
+"tok": [
+"권고",
+"사망",
+"수개월",
+"시기",
+"연명의료",
+"임종",
+"전으로",
+"중단",
+"직전서",
+"확대"
 ]
 }
 ]
