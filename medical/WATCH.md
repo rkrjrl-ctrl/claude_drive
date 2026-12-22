@@ -1,126 +1,120 @@
 # 자동 감시 결과 (자동 생성 — 직접 수정 금지)
 
-- 실행일: 2026-12-22  /  감시 url 2334개  /  자료 2334건  /  이번에 확인 2088개(연속 실패로 쉼 246개, 시간 초과로 넘김 0개)
+- 실행일: 2026-12-22  /  감시 url 2334개  /  자료 2334건  /  이번에 확인 2062개(연속 실패로 쉼 272개, 시간 초과로 넘김 0개)
 - 이 파일은 **감지만** 한다. 원문 내용 확인·자료 갱신은 Claude Code가 한다.
 
-## 원문 변경 확정 (111건)
+## 원문 변경 확정 (104건)
 
-- MED-0252 — https://www.gastrokorea.org/bbs2/index.php?code=guide2&number=2205&mode=view
-- MED-0253 — https://www.gastrokorea.org/bbs2/index.php?code=guide2&number=2012&mode=view
-- MED-0255 — https://www.gastrokorea.org/bbs2/index.php?code=guide2&number=2018&mode=view
-- MED-0256 — https://www.gastrokorea.org/bbs2/index.php?code=guide2&number=2016&mode=view
-- MED-0257 — https://www.gastrokorea.org/bbs2/index.php?code=guide2&number=2006&mode=view
-- MED-0258 — https://www.gastrokorea.org/bbs2/index.php?code=guide2&number=2005&mode=view
-- MED-0288 — https://pmc.ncbi.nlm.nih.gov/articles/PMC13009686/
-- MED-0289 — https://pmc.ncbi.nlm.nih.gov/articles/PMC13009690/
-- MED-0290 — https://pmc.ncbi.nlm.nih.gov/articles/PMC12971177/
-- MED-0476 — https://www.gastrokorea.org/bbs2/index.php?code=guide2&number=2395&mode=view
-- MED-0482 — https://www.gastrokorea.org/bbs2/index.php?code=guide2&number=2019&mode=view
-- MED-0578 — https://www.who.int/news-room/fact-sheets/detail/burns
-- MED-0674 — https://www.nice.org.uk/guidance/ng236
-- MED-0692 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/abdominal-aortic-aneurysm-screening
-- MED-0693 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/anxiety-adults-screening
-- MED-0694 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/asymptomatic-bacteriuria-in-adults-screening
-- MED-0695 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/brca-related-cancer-risk-assessment-genetic-counseling-and-genetic-testing
-- MED-0696 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/breast-cancer-medications-for-risk-reduction
-- MED-0697 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/breast-cancer-screening
-- MED-0698 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/breastfeeding-primary-care-interventions
-- MED-0699 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/cervical-cancer-screening
-- MED-0700 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/child-maltreatment-primary-care-interventions
-- MED-0701 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/chlamydia-and-gonorrhea-screening
-- MED-0702 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/colorectal-cancer-screening
-- MED-0703 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/drug-use-illicit-screening
-- MED-0704 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/falls-prevention-community-dwelling-older-adults-interventions
-- MED-0705 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/folic-acid-for-the-prevention-of-neural-tube-defects-preventive-medication
-- MED-0706 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/food-insecurity-screening
-- MED-0707 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/gestational-diabetes-screening
-- MED-0708 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/healthy-diet-and-physical-activity-counseling-adults-with-high-risk-of-cvd
-- MED-0709 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/healthy-weight-and-weight-gain-during-pregnancy-behavioral-counseling-interventions
-- MED-0710 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/hepatitis-b-virus-infection-in-pregnant-women-screening
-- MED-0711 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/hepatitis-b-virus-infection-screening
-- MED-0712 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/hepatitis-c-screening
-- MED-0713 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/human-immunodeficiency-virus-hiv-infection-screening
-- MED-0714 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/hypertension-in-adults-screening
-- MED-0715 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/hypertensive-disorders-pregnancy-screening
-- MED-0716 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/intimate-partner-violence-and-abuse-of-elderly-and-vulnerable-adults-screening
-- MED-0717 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/iron-deficiency-anemia-in-pregnant-women-screening-and-supplementation
-- MED-0718 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/latent-tuberculosis-infection-screening
-- MED-0719 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/lipid-disorders-in-children-screening
-- MED-0720 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/low-dose-aspirin-use-for-the-prevention-of-morbidity-and-mortality-from-preeclampsia-preventive-medication
-- MED-0721 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/lung-cancer-screening
-- MED-0722 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/obesity-in-adults-interventions
-- MED-0723 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/obesity-in-children-and-adolescents-screening
-- MED-0724 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/ocular-prophylaxis-for-gonococcal-ophthalmia-neonatorum-preventive-medication
-- MED-0725 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/oral-health-adults-screening-preventive-interventions
-- MED-0726 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/oral-health-children-adolescents-screening-preventive-interventions
-- MED-0727 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/perinatal-depression-preventive-interventions
-- MED-0728 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/prevention-of-dental-caries-in-children-younger-than-age-5-years-screening-and-interventions1
-- MED-0729 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/prevention-of-human-immunodeficiency-virus-hiv-infection-pre-exposure-prophylaxis
-- MED-0730 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/rh-d-incompatibility-screening
-- MED-0731 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/screening-anxiety-children-adolescents
-- MED-0732 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/screening-depression-suicide-risk-adults
-- MED-0733 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/screening-depression-suicide-risk-children-adolescents
-- MED-0734 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/screening-for-prediabetes-and-type-2-diabetes
-- MED-0735 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/sexually-transmitted-infections-behavioral-counseling
-- MED-0736 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/skin-cancer-counseling
-- MED-0737 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/speech-and-language-delay-and-disorders-in-children-age-5-and-younger-screening
-- MED-0738 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/statin-use-in-adults-preventive-medication
-- MED-0739 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/syphilis-infection-nonpregnant-adults-adolescents-screening
-- MED-0740 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/unhealthy-alcohol-use-in-adolescents-and-adults-screening-and-behavioral-counseling-interventions
-- MED-0741 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/vision-in-children-ages-6-months-to-5-years-screening
-- MED-1108 — https://pmc.ncbi.nlm.nih.gov/articles/PMC11794292/
-- MED-1109 — https://pmc.ncbi.nlm.nih.gov/articles/PMC8419613/
-- MED-1110 — https://pmc.ncbi.nlm.nih.gov/articles/PMC11739644/
-- MED-1111 — https://pmc.ncbi.nlm.nih.gov/articles/PMC12230267/
-- MED-1112 — https://pmc.ncbi.nlm.nih.gov/articles/PMC11511309/
-- MED-1225 — https://www.data.go.kr/data/15101151/fileData.do
-- MED-1227 — https://www.data.go.kr/data/15159616/fileData.do
-- MED-1228 — https://www.data.go.kr/data/15104692/fileData.do
-- MED-1229 — https://www.data.go.kr/data/15074889/fileData.do
-- MED-1230 — https://www.data.go.kr/data/15144293/fileData.do
-- MED-1231 — https://www.data.go.kr/data/15117753/fileData.do
-- MED-1232 — https://www.data.go.kr/data/15117426/fileData.do
-- MED-1233 — https://www.data.go.kr/data/3051778/fileData.do
-- MED-1293 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/osteoporosis-screening
-- MED-1294 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/tobacco-use-in-adults-and-pregnant-women-counseling-and-interventions
-- MED-1295 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/prostate-cancer-screening
-- MED-1296 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/aspirin-to-prevent-cardiovascular-disease-preventive-medication
-- MED-1297 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/atrial-fibrillation-screening
-- MED-1298 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/cognitive-impairment-in-older-adults-screening
-- MED-1299 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/skin-cancer-screening
-- MED-1300 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/ovarian-cancer-screening
-- MED-1301 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/pancreatic-cancer-screening
-- MED-1302 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/thyroid-cancer-screening
-- MED-1303 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/testicular-cancer-screening
-- MED-1304 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/bladder-cancer-in-adults-screening
-- MED-1305 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/oral-cancer-screening
-- MED-1306 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/carotid-artery-stenosis-screening
-- MED-1307 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/chronic-obstructive-pulmonary-disease-screening
-- MED-1308 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/hearing-loss-in-older-adults-screening
-- MED-1309 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/impaired-visual-acuity-screening-older-adults
-- MED-1310 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/obstructive-sleep-apnea-in-adults-screening
-- MED-1311 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/vitamin-d-deficiency-screening
-- MED-1312 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/vitamin-supplementation-to-prevent-cvd-and-cancer-preventive-medication
-- MED-1313 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/menopausal-hormone-therapy-preventive-medication
-- MED-1314 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/cardiovascular-disease-risk-screening-with-electrocardiography
-- MED-1315 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/vitamin-d-calcium-or-combined-supplementation-for-the-primary-prevention-of-fractures-in-adults-preventive-medication
-- MED-1316 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/cardiovascular-disease-screening-using-nontraditional-risk-assessment
-- MED-1323 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/syphilis-infection-in-pregnancy-screening
-- MED-1324 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/tobacco-and-nicotine-use-prevention-in-children-and-adolescents-primary-care-interventions
-- MED-1325 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/primary-open-angle-glaucoma-screening
-- MED-1326 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/peripheral-artery-disease-in-adults-screening-with-the-ankle-brachial-index
-- MED-1327 — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/blood-pressure-in-children-and-adolescents-hypertension-screening
-- MED-1400 — https://www.ijthyroid.org/journal/view.html?doi=10.11106/ijt.2024.17.1.1
-- MED-1449 — https://www.mohw.go.kr/board.es?mid=a10501010100&bid=0003&act=view&list_no=1484804&part=herbal-pilot
-- MED-1607 — https://mods.go.kr/board.es?act=view&bid=246&list_no=437418&mid=a10301010000&part=kcd9-overview
-- MED-1608 — https://mods.go.kr/board.es?act=view&bid=246&list_no=437418&mid=a10301010000&part=kcd9-neoplasm-morphology
-- MED-1689 — https://www.data.go.kr/data/15067467/fileData.do
-- MED-2327 — https://fine.fss.or.kr/fine/main/contents.do?menuNo=900209&part=inherit-guide
+- MED-0001 — https://www.cancer.go.kr/lay1/program/S1T211C223/cancer/view.do?cancer_seq=4373
+- MED-0002 — https://www.cancer.go.kr/lay1/program/S1T211C708/cancer/view.do?cancer_seq=4373&menu_seq=4385
+- MED-0003 — https://www.cancer.go.kr/lay1/program/S1T211C708/cancer/view.do?cancer_seq=4373&menu_seq=4376
+- MED-0004 — https://cancer.go.kr/lay1/program/S1T211C708/cancer/view.do?cancer_seq=4373&menu_seq=4384
+- MED-0005 — https://www.cancer.go.kr/lay1/program/S1T211C708/cancer/view.do?cancer_seq=4373&menu_seq=4386
+- MED-0006 — https://www.cancer.go.kr/lay1/program/S1T211C708/cancer/view.do?cancer_seq=4373&menu_seq=4389
+- MED-0008 — https://www.cancer.go.kr/lay1/program/S1T211C708/cancer/view.do?cancer_seq=4373&menu_seq=4391
+- MED-0009 — https://www.cancer.go.kr/lay1/program/S1T211C708/cancer/view.do?cancer_seq=4373&menu_seq=4390
+- MED-0011 — https://cancer.go.kr/lay1/program/S1T211C223/cancer/view.do?cancer_seq=4373&menu_seq=4394
+- MED-0012 — https://www.cancer.go.kr/lay1/program/S1T211C223/cancer/view.do?cancer_seq=4373&menu_seq=4395
+- MED-0018 — https://www.cancer.go.kr/lay1/S1T549C683/contents.do
+- MED-0024 — https://www.cancer.go.kr/lay1/S1T684C840/contents.do
+- MED-0032 — https://www.cancer.go.kr/lay1/program/S1T211C213/cancer/view.do?cancer_seq=4661
+- MED-0033 — https://www.cancer.go.kr/lay1/program/S1T211C213/cancer/view.do?cancer_seq=4661&menu_seq=4670
+- MED-0034 — https://www.cancer.go.kr/lay1/program/S1T211C213/cancer/view.do?cancer_seq=4661&menu_seq=4673
+- MED-0035 — https://www.cancer.go.kr/lay1/program/S1T211C213/cancer/view.do?cancer_seq=4661&menu_seq=4674
+- MED-0036 — https://www.cancer.go.kr/lay1/program/S1T211C213/cancer/view.do?cancer_seq=4661&menu_seq=4677
+- MED-0037 — https://www.cancer.go.kr/lay1/program/S1T211C213/cancer/view.do?cancer_seq=4661&menu_seq=4678
+- MED-0038 — https://www.cancer.go.kr/lay1/program/S1T211C213/cancer/view.do?cancer_seq=4661&menu_seq=4679
+- MED-0039 — https://www.cancer.go.kr/lay1/program/S1T211C214/cancer/view.do?cancer_seq=3797
+- MED-0040 — https://www.cancer.go.kr/lay1/program/S1T211C214/cancer/view.do?cancer_seq=3797&menu_seq=3810
+- MED-0041 — https://www.cancer.go.kr/lay1/program/S1T211C214/cancer/view.do?cancer_seq=3797&menu_seq=3813
+- MED-0042 — https://www.cancer.go.kr/lay1/program/S1T211C214/cancer/view.do?cancer_seq=3797&menu_seq=3814
+- MED-0043 — https://www.cancer.go.kr/lay1/program/S1T211C214/cancer/view.do?cancer_seq=3797&menu_seq=3815
+- MED-0044 — https://www.cancer.go.kr/lay1/program/S1T211C214/cancer/view.do?cancer_seq=3797&menu_seq=3809
+- MED-0045 — https://www.cancer.go.kr/lay1/program/S1T211C215/cancer/view.do?cancer_seq=5237
+- MED-0046 — https://www.cancer.go.kr/lay1/program/S1T211C215/cancer/view.do?cancer_seq=5237&menu_seq=5249
+- MED-0047 — https://www.cancer.go.kr/lay1/program/S1T211C215/cancer/view.do?cancer_seq=5237&menu_seq=5250
+- MED-0048 — https://www.cancer.go.kr/lay1/program/S1T211C215/cancer/view.do?cancer_seq=5237&menu_seq=5253
+- MED-0049 — https://www.cancer.go.kr/lay1/program/S1T211C215/cancer/view.do?cancer_seq=5237&menu_seq=5254
+- MED-0050 — https://www.cancer.go.kr/lay1/program/S1T211C215/cancer/view.do?cancer_seq=5237&menu_seq=5255
+- MED-0051 — https://www.cancer.go.kr/lay1/program/S1T211C217/cancer/view.do?cancer_seq=4757
+- MED-0052 — https://www.cancer.go.kr/lay1/program/S1T211C217/cancer/view.do?cancer_seq=4757&menu_seq=4769
+- MED-0053 — https://www.cancer.go.kr/lay1/program/S1T211C217/cancer/view.do?cancer_seq=4757&menu_seq=4770
+- MED-0054 — https://www.cancer.go.kr/lay1/program/S1T211C217/cancer/view.do?cancer_seq=4757&menu_seq=4773
+- MED-0055 — https://www.cancer.go.kr/lay1/program/S1T211C217/cancer/view.do?cancer_seq=4757&menu_seq=4774
+- MED-0056 — https://www.cancer.go.kr/lay1/program/S1T211C217/cancer/view.do?cancer_seq=4757&menu_seq=4775
+- MED-0057 — https://www.cancer.go.kr/lay1/program/S1T211C216/cancer/view.do?cancer_seq=3317
+- MED-0058 — https://www.cancer.go.kr/lay1/program/S1T211C216/cancer/view.do?cancer_seq=3317&menu_seq=3329
+- MED-0059 — https://www.cancer.go.kr/lay1/program/S1T211C216/cancer/view.do?cancer_seq=3317&menu_seq=3330
+- MED-0060 — https://www.cancer.go.kr/lay1/program/S1T211C216/cancer/view.do?cancer_seq=3317&menu_seq=3333
+- MED-0061 — https://www.cancer.go.kr/lay1/program/S1T211C216/cancer/view.do?cancer_seq=3317&menu_seq=3334
+- MED-0062 — https://www.cancer.go.kr/lay1/program/S1T211C216/cancer/view.do?cancer_seq=3317&menu_seq=3335
+- MED-0063 — https://www.cancer.go.kr/lay1/program/S1T211C218/cancer/view.do?cancer_seq=4949
+- MED-0064 — https://www.cancer.go.kr/lay1/program/S1T211C218/cancer/view.do?cancer_seq=4949&menu_seq=4961
+- MED-0065 — https://www.cancer.go.kr/lay1/program/S1T211C218/cancer/view.do?cancer_seq=4949&menu_seq=4962
+- MED-0070 — https://www.cancer.go.kr/lay1/program/S1T211C212/cancer/view.do?cancer_seq=3341&menu_seq=3353
+- MED-0079 — https://www.cancer.go.kr/lay1/program/S1T211C221/cancer/view.do?cancer_seq=5117&menu_seq=5135
+- MED-0088 — https://www.cancer.go.kr/lay1/program/S1T211C220/cancer/view.do?cancer_seq=3773&menu_seq=3785
+- MED-0254 — https://www.gastrokorea.org/bbs2/index.php?code=guide2&number=2297&mode=view
+- MED-0259 — https://www.cancer.go.kr/lay1/S1T289C848/contents.do
+- MED-0547 — https://pmc.ncbi.nlm.nih.gov/articles/PMC13277409/
+- MED-0548 — https://pmc.ncbi.nlm.nih.gov/articles/PMC13277416/
+- MED-0549 — https://pmc.ncbi.nlm.nih.gov/articles/PMC12910989/
+- MED-0550 — https://pmc.ncbi.nlm.nih.gov/articles/PMC7711116/
+- MED-0551 — https://pmc.ncbi.nlm.nih.gov/articles/PMC8813311/
+- MED-0552 — https://pmc.ncbi.nlm.nih.gov/articles/PMC12285778/
+- MED-0553 — https://pmc.ncbi.nlm.nih.gov/articles/PMC10351367/
+- MED-0554 — https://pmc.ncbi.nlm.nih.gov/articles/PMC6670210/
+- MED-0555 — https://pmc.ncbi.nlm.nih.gov/articles/PMC6670135/
+- MED-0557 — https://pmc.ncbi.nlm.nih.gov/articles/PMC12547687/
+- MED-1077 — https://www.cancer.go.kr/lay1/program/S1T211C216/cancer/view.do?cancer_seq=3317&menu_seq=3320
+- MED-1078 — https://www.cancer.go.kr/lay1/program/S1T211C216/cancer/view.do?cancer_seq=3317&menu_seq=3321
+- MED-1079 — https://www.cancer.go.kr/lay1/program/S1T211C216/cancer/view.do?cancer_seq=3317&menu_seq=3336
+- MED-1080 — https://www.cancer.go.kr/lay1/program/S1T211C212/cancer/view.do?cancer_seq=3341&menu_seq=3344
+- MED-1081 — https://www.cancer.go.kr/lay1/program/S1T211C212/cancer/view.do?cancer_seq=3341&menu_seq=3345
+- MED-1082 — https://www.cancer.go.kr/lay1/program/S1T211C212/cancer/view.do?cancer_seq=3341&menu_seq=3360
+- MED-1083 — https://www.cancer.go.kr/lay1/program/S1T211C219/cancer/view.do?cancer_seq=3749&menu_seq=3752
+- MED-1084 — https://www.cancer.go.kr/lay1/program/S1T211C219/cancer/view.do?cancer_seq=3749&menu_seq=3768
+- MED-1085 — https://www.cancer.go.kr/lay1/program/S1T211C220/cancer/view.do?cancer_seq=3773&menu_seq=3776
+- MED-1086 — https://www.cancer.go.kr/lay1/program/S1T211C220/cancer/view.do?cancer_seq=3773&menu_seq=3777
+- MED-1087 — https://www.cancer.go.kr/lay1/program/S1T211C220/cancer/view.do?cancer_seq=3773&menu_seq=3792
+- MED-1088 — https://www.cancer.go.kr/lay1/program/S1T211C214/cancer/view.do?cancer_seq=3797&menu_seq=3800
+- MED-1089 — https://www.cancer.go.kr/lay1/program/S1T211C214/cancer/view.do?cancer_seq=3797&menu_seq=3801
+- MED-1090 — https://www.cancer.go.kr/lay1/program/S1T211C214/cancer/view.do?cancer_seq=3797&menu_seq=3816
+- MED-1091 — https://www.cancer.go.kr/lay1/program/S1T211C223/cancer/view.do?cancer_seq=4373&menu_seq=4377
+- MED-1092 — https://www.cancer.go.kr/lay1/program/S1T211C223/cancer/view.do?cancer_seq=4373&menu_seq=4392
+- MED-1093 — https://www.cancer.go.kr/lay1/program/S1T211C213/cancer/view.do?cancer_seq=4661&menu_seq=4664
+- MED-1094 — https://www.cancer.go.kr/lay1/program/S1T211C213/cancer/view.do?cancer_seq=4661&menu_seq=4665
+- MED-1095 — https://www.cancer.go.kr/lay1/program/S1T211C213/cancer/view.do?cancer_seq=4661&menu_seq=4680
+- MED-1096 — https://www.cancer.go.kr/lay1/program/S1T211C217/cancer/view.do?cancer_seq=4757&menu_seq=4760
+- MED-1097 — https://www.cancer.go.kr/lay1/program/S1T211C217/cancer/view.do?cancer_seq=4757&menu_seq=4761
+- MED-1098 — https://www.cancer.go.kr/lay1/program/S1T211C217/cancer/view.do?cancer_seq=4757&menu_seq=4776
+- MED-1099 — https://www.cancer.go.kr/lay1/program/S1T211C218/cancer/view.do?cancer_seq=4949&menu_seq=4952
+- MED-1101 — https://www.cancer.go.kr/lay1/program/S1T211C218/cancer/view.do?cancer_seq=4949&menu_seq=7182
+- MED-1102 — https://www.cancer.go.kr/lay1/program/S1T211C221/cancer/view.do?cancer_seq=5117&menu_seq=5120
+- MED-1104 — https://www.cancer.go.kr/lay1/program/S1T211C221/cancer/view.do?cancer_seq=5117&menu_seq=5136
+- MED-1105 — https://www.cancer.go.kr/lay1/program/S1T211C215/cancer/view.do?cancer_seq=5237&menu_seq=5240
+- MED-1106 — https://www.cancer.go.kr/lay1/program/S1T211C215/cancer/view.do?cancer_seq=5237&menu_seq=5241
+- MED-1107 — https://www.cancer.go.kr/lay1/program/S1T211C215/cancer/view.do?cancer_seq=5237&menu_seq=5256
+- MED-1264 — https://pmc.ncbi.nlm.nih.gov/articles/PMC13430407/
+- MED-1265 — https://pmc.ncbi.nlm.nih.gov/articles/PMC7160350/
+- MED-1266 — https://pmc.ncbi.nlm.nih.gov/articles/PMC10079515/
+- MED-1267 — https://pmc.ncbi.nlm.nih.gov/articles/PMC12620694/
+- MED-1268 — https://pmc.ncbi.nlm.nih.gov/articles/PMC6435847/
+- MED-1269 — https://pmc.ncbi.nlm.nih.gov/articles/PMC11261187/
+- MED-1270 — https://pmc.ncbi.nlm.nih.gov/articles/PMC6901690/
+- MED-1271 — https://pmc.ncbi.nlm.nih.gov/articles/PMC6310769/
+- MED-1272 — https://pmc.ncbi.nlm.nih.gov/articles/PMC11739646/
+- MED-1399 — https://pmc.ncbi.nlm.nih.gov/articles/PMC6609748/
+- MED-1463 — https://pmc.ncbi.nlm.nih.gov/articles/PMC13093029/
+- MED-1997 — https://www.cancer.go.kr/lay1/program/S1T211C223/cancer/view.do?cancer_seq=4517&menu_seq=4521
+- MED-1998 — https://www.cancer.go.kr/lay1/program/S1T211C223/cancer/view.do?cancer_seq=5285&menu_seq=5290
+- MED-2201 — https://www.kihasa.re.kr/news/event/view?seq=76736
 
-## 접속 3회 이상 연속 실패 (272건)
+## 접속 3회 이상 연속 실패 (273건)
 
 - MED-0010 — 29회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.nhis.or.kr/renewal_popup/poster/20260608_poster_longdesc_1.html
 - MED-0014 — 13회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.hira.or.kr/bbsDummy.do?brdBltNo=45666&brdScnBltNo=4&pgmid=HIRAA030023080000
+- MED-0016 — 9회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-22, 7일마다 재시도) — https://www.hira.or.kr/bbsDummy.do?brdBltNo=45655&brdScnBltNo=4&pgmid=HIRAA030023010000
 - MED-0017 — 29회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.nhis.or.kr/lm/lmxsrv/law/lawFullContent.do?SEQ=477&SEQ_HISTORY=
 - MED-0029 — 13회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.hira.or.kr/bbsDummy.do?brdBltNo=45661&brdScnBltNo=4&pgmid=HIRAA030023010000
 - MED-0030 — 29회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.nhis.or.kr/nhis/minwon/wbhapa01000m01.do?mode=view&articleNo=10946900
@@ -130,6 +124,7 @@
 - MED-0083 — 3회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-19, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C219/cancer/view.do?cancer_seq=3749&menu_seq=3761
 - MED-0084 — 3회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-19, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C219/cancer/view.do?cancer_seq=3749&menu_seq=3762
 - MED-0085 — 3회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-19, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C219/cancer/view.do?cancer_seq=3749&menu_seq=3765
+- MED-0087 — 5회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-22, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C219/cancer/view.do?cancer_seq=3749&menu_seq=3767
 - MED-0089 — 3회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C220/cancer/view.do?cancer_seq=3773&menu_seq=3786
 - MED-0090 — 3회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-20, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C220/cancer/view.do?cancer_seq=3773&menu_seq=3789
 - MED-0091 — 3회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C220/cancer/view.do?cancer_seq=3773&menu_seq=3790
@@ -144,10 +139,18 @@
 - MED-0110 — 3회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-19, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C215/cancer/view.do?cancer_seq=5237&menu_seq=5242
 - MED-0111 — 3회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-19, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C217/cancer/view.do?cancer_seq=4757&menu_seq=4762
 - MED-0112 — 3회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-19, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C216/cancer/view.do?cancer_seq=3317&menu_seq=3322
+- MED-0113 — 10회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-22, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C218/cancer/view.do?cancer_seq=4949&menu_seq=4954
 - MED-0114 — 3회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-19, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C212/cancer/view.do?cancer_seq=3341&menu_seq=3346
+- MED-0115 — 10회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-22, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C221/cancer/view.do?cancer_seq=5117&menu_seq=5122
 - MED-0117 — 16회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.cancer.go.kr/lay1/S1T648C650/contents.do
+- MED-0153 — 4회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-12-22, 7일마다 재시도) — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=19618
 - MED-0154 — 4회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-12-19, 7일마다 재시도) — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=17106
+- MED-0166 — 4회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-12-22, 7일마다 재시도) — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=18847&chapter=1
+- MED-0167 — 10회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-12-22, 7일마다 재시도) — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=18847&chapter=2
+- MED-0168 — 10회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-12-22, 7일마다 재시도) — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=18847&chapter=3
 - MED-0169 — 4회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-12-19, 7일마다 재시도) — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=18847&chapter=4-6
+- MED-0170 — 4회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-12-22, 7일마다 재시도) — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=18847&chapter=7
+- MED-0171 — 4회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-12-22, 7일마다 재시도) — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=18847&chapter=8-9
 - MED-0172 — 4회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-12-19, 7일마다 재시도) — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=18579
 - MED-0174 — 6회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-12-17, 7일마다 재시도) — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=10288
 - MED-0175 — 4회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-12-19, 7일마다 재시도) — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=10597
@@ -167,6 +170,7 @@
 - MED-1069 — 13회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=7&apndBrdTyNo=5&apndBltNo=487
 - MED-1070 — 13회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=7&apndBrdTyNo=5&apndBltNo=487&part=gastric-thyroid
 - MED-1071 — 13회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=7&apndBrdTyNo=5&apndBltNo=487&part=colorectal
+- MED-1072 — 10회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-22, 7일마다 재시도) — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=7&apndBrdTyNo=5&apndBltNo=487&part=lung
 - MED-1073 — 13회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=7&apndBrdTyNo=5&apndBltNo=487&part=liver-biliary-prostate
 - MED-1074 — 13회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=7&apndBrdTyNo=5&apndBltNo=487&part=breast
 - MED-1214 — 23회 — HTTPError: HTTP Error 400: Bad Request (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.comwel.or.kr/comwel/info/laws/rule.jsp?mode=view&article_no=2239620&board_no=69
@@ -187,10 +191,16 @@
 - MED-1248 — 13회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20260301&sno=1&mtgMtrRegSno=0001&part=osteoporosis
 - MED-1249 — 13회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20240701&sno=4&mtgMtrRegSno=0005&part=cgrp
 - MED-1250 — 13회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20240201&sno=4&mtgMtrRegSno=0002&part=finerenone
+- MED-1251 — 3회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-22, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20230701&sno=5&mtgMtrRegSno=0004&part=sacubitril
 - MED-1252 — 11회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20260601&sno=1&mtgMtrRegSno=0013&part=diabetes
 - MED-1253 — 13회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20260801&sno=1&mtgMtrRegSno=0007&part=sglt2
 - MED-1255 — 13회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA030023010000&brdScnBltNo=4&brdBltNo=45654
+- MED-1256 — 10회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-22, 7일마다 재시도) — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=8&apndBrdTyNo=5&apndBltNo=487&part=gastric
+- MED-1257 — 10회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-22, 7일마다 재시도) — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=8&apndBrdTyNo=5&apndBltNo=487&part=colorectal
 - MED-1258 — 5회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-18, 7일마다 재시도) — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=8&apndBrdTyNo=5&apndBltNo=487&part=lung
+- MED-1259 — 10회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-22, 7일마다 재시도) — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=8&apndBrdTyNo=5&apndBltNo=487&part=breast
+- MED-1260 — 10회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-22, 7일마다 재시도) — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=8&apndBrdTyNo=5&apndBltNo=487&part=liver
+- MED-1261 — 10회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-22, 7일마다 재시도) — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=8&apndBrdTyNo=5&apndBltNo=487&part=thyroid
 - MED-1262 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-16, 7일마다 재시도) — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=8&apndBrdTyNo=5&apndBltNo=487&part=prostate
 - MED-1263 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-16, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20250201&sno=6&mtgMtrRegSno=0005&part=xgeva
 - MED-1291 — 23회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=10849366&attachNo=369449&part=rare-neuro
@@ -219,7 +229,9 @@
 - MED-1434 — 13회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.hira.or.kr/ebooksc/2026/02/BZ202602273023260.pdf?part=ltc-hospital
 - MED-1435 — 13회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20210114&sno=3&mtgMtrRegSno=0001&part=chuna
 - MED-1436 — 13회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20210701&sno=9&mtgMtrRegSno=0001&part=fdgpet
+- MED-1437 — 3회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-22, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20231201&sno=7&mtgMtrRegSno=0001&part=ngs
 - MED-1443 — 14회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20210216&sno=1&mtgMtrRegSno=0005&part=ltc-select
+- MED-1444 — 8회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-22, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20240912&sno=1&mtgMtrRegSno=0009&part=er-qa
 - MED-1446 — 5회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-17, 7일마다 재시도) — https://www.hira.or.kr/ebooksc/2026/02/BZ202602273023260.pdf?part=ward-fee
 - MED-1450 — 13회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20180628&sno=1&mtgMtrRegSno=0001&part=ward-history
 - MED-1461 — 23회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec07200m01.do?mode=view&articleNo=11012134
@@ -266,17 +278,21 @@
 - MED-1572 — 23회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=kneeOA
 - MED-1573 — 23회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=disc
 - MED-1574 — 13회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-21, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=C16
+- MED-1575 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-22, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=C18-C19-C20
 - MED-1576 — 13회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-21, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=C34
 - MED-1577 — 13회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-21, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=C50
 - MED-1578 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-21, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=C73
 - MED-1579 — 13회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-21, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=C22
 - MED-1580 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-16, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=C25
+- MED-1581 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-22, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=C61
+- MED-1582 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-22, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=I63
 - MED-1583 — 6회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-17, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=I21
 - MED-1584 — 10회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-21, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=F00-F01-F03-G30
 - MED-1598 — 13회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=ward-ABZ01-02
 - MED-1599 — 4회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-17, 7일마다 재시도) — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=msk-MX122-SZ084-MY142-143
 - MED-1600 — 13회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=mri-HE1010-1090-1110-1150-1200-1260
 - MED-1601 — 13회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=us-EB414-421-423-441-442-455-EZ987
+- MED-1602 — 3회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-22, 7일마다 재시도) — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=robot-QZ966
 - MED-1603 — 13회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=iol-BI0208EB-0209EB-0207LN-0208LN
 - MED-1651 — 6회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-20, 7일마다 재시도) — https://kpub.knia.or.kr/etcDisc/inCompSale/carInsurance.do?part=nonlife-car
 - MED-1653 — 22회 — HTTPError: HTTP Error 400: Bad Request (마지막 시도 2026-12-21, 7일마다 재시도) — https://incos.kidi.or.kr:5443/insLife/selStattbleDetail.do?part=stattbl10170
@@ -325,6 +341,7 @@
 - MED-1784 — 3회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-12-21, 7일마다 재시도) — https://ksn.or.kr/bbs/skin/publication/download.php?code=report&number=2381
 - MED-1785 — 3회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-12-21, 7일마다 재시도) — https://ksn.or.kr/bbs/skin/publication/download.php?code=Factsheet&number=2175
 - MED-1786 — 22회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=age-cost
+- MED-1830 — 8회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-22, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olapDiagBhvInfoTab1.do?part=O7020
 - MED-1831 — 11회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-21, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olapDiagBhvInfoTab1.do?part=SZ084-R3505
 - MED-1991 — 22회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=varicose-I83
 - MED-1992 — 13회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=varicose-OY201-204-OZ303-305-308-EB489-EZ867
@@ -340,6 +357,7 @@
 - MED-2004 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=dental-resin-inlay-U0239-0241-UZ004-005
 - MED-2005 — 10회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=dental-implant-scaling-UB001-UW3021
 - MED-2006 — 13회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20250201&sno=5&mtgMtrRegSno=0003&part=implant-denture-65
+- MED-2007 — 10회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-22, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20171227&sno=1&mtgMtrRegSno=0001&part=scaling
 - MED-2008 — 13회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020041000100&brdScnBltNo=4&brdBltNo=10925
 - MED-2014 — 13회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=kmed-chuna-acupharm-4071-4073-4901-4902
 - MED-2016 — 13회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020041000100&brdScnBltNo=4&brdBltNo=11129
@@ -362,35 +380,11 @@
 - MED-2255 — 13회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.hira.or.kr/dummy.do?pgmid=HIRAA020020000005
 - MED-2263 — 3회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-20, 7일마다 재시도) — https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000276312
 - MED-2287 — 3회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-20, 7일마다 재시도) — https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1491490
+- MED-2301 — 10회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-22, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaea01000m01.do?mode=view&articleNo=11008009
 - MED-2303 — 6회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-20, 7일마다 재시도) — https://consumer.knia.or.kr/disclosure/item/01.do?part=2026q3
 - MED-2304 — 6회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-20, 7일마다 재시도) — https://consumer.knia.or.kr/disclosure/item/09.do?part=2026q3
 - MED-2334 — 6회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-20, 7일마다 재시도) — https://kpub.knia.or.kr/etcDisc/cardPayment/cardPaymentIdx.do
-- MED-0016 — 9회 — URLError: <urlopen error timed out> — https://www.hira.or.kr/bbsDummy.do?brdBltNo=45655&brdScnBltNo=4&pgmid=HIRAA030023010000
-- MED-0087 — 5회 — URLError: <urlopen error timed out> — https://www.cancer.go.kr/lay1/program/S1T211C219/cancer/view.do?cancer_seq=3749&menu_seq=3767
-- MED-0113 — 10회 — URLError: <urlopen error timed out> — https://www.cancer.go.kr/lay1/program/S1T211C218/cancer/view.do?cancer_seq=4949&menu_seq=4954
-- MED-0115 — 10회 — URLError: <urlopen error timed out> — https://www.cancer.go.kr/lay1/program/S1T211C221/cancer/view.do?cancer_seq=5117&menu_seq=5122
-- MED-0153 — 4회 — TimeoutError: 총 20초 초과 — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=19618
-- MED-0166 — 4회 — TimeoutError: 총 20초 초과 — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=18847&chapter=1
-- MED-0167 — 10회 — TimeoutError: 총 20초 초과 — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=18847&chapter=2
-- MED-0168 — 10회 — TimeoutError: 총 20초 초과 — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=18847&chapter=3
-- MED-0170 — 4회 — TimeoutError: 총 20초 초과 — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=18847&chapter=7
-- MED-0171 — 4회 — TimeoutError: 총 20초 초과 — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=18847&chapter=8-9
-- MED-1072 — 10회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=7&apndBrdTyNo=5&apndBltNo=487&part=lung
-- MED-1251 — 3회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20230701&sno=5&mtgMtrRegSno=0004&part=sacubitril
-- MED-1256 — 10회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=8&apndBrdTyNo=5&apndBltNo=487&part=gastric
-- MED-1257 — 10회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=8&apndBrdTyNo=5&apndBltNo=487&part=colorectal
-- MED-1259 — 10회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=8&apndBrdTyNo=5&apndBltNo=487&part=breast
-- MED-1260 — 10회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=8&apndBrdTyNo=5&apndBltNo=487&part=liver
-- MED-1261 — 10회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=8&apndBrdTyNo=5&apndBltNo=487&part=thyroid
-- MED-1437 — 3회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20231201&sno=7&mtgMtrRegSno=0001&part=ngs
-- MED-1444 — 8회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20240912&sno=1&mtgMtrRegSno=0009&part=er-qa
-- MED-1575 — 9회 — TimeoutError: The read operation timed out — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=C18-C19-C20
-- MED-1581 — 9회 — TimeoutError: The read operation timed out — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=C61
-- MED-1582 — 9회 — TimeoutError: The read operation timed out — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=I63
-- MED-1602 — 3회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=robot-QZ966
-- MED-1830 — 8회 — TimeoutError: The read operation timed out — https://opendata.hira.or.kr/op/opc/olapDiagBhvInfoTab1.do?part=O7020
-- MED-2007 — 10회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20171227&sno=1&mtgMtrRegSno=0001&part=scaling
-- MED-2301 — 10회 — RemoteDisconnected: Remote end closed connection without response — https://www.nhis.or.kr/nhis/together/wbhaea01000m01.do?mode=view&articleNo=11008009
+- MED-1395 — 3회 — TimeoutError: 총 20초 초과 — https://ksn.or.kr/bbs/skin/publication/download.php?code=g_guideline&number=2200
 
 ## 재확인 기한 도래·30일 이내 (985건)
 
@@ -1380,11 +1374,9 @@
 - 2027-01-18 MED-2295 [verified] 보건복지부 보도자료(2019-07-15) 「장기기증자 유족에게 지원되는 장제비, 진료비 등 지원금 신청시 서류 간소화 추진」과 참고 지원금표 — 장기등 이식에 관한 법률 시행규칙 개정(2019-07-16 시행)으로 지원금 신청서류를 지급신청서만으로 간소화, 유족 신청 시 지원금 사회단체 기부 근거 법제화, 16세 이상 미성년자는 법정대리인 동의 없이 기증희망 등록, 2019년 지원금표: 뇌사 장기기증 장제비 360만 원·진료비 실비 상한 180만 원(장례지원서비스 상한 540만 원 또는 기부 540만 원 택1), 생존 순수기증 정기검진 진료비 상한 간장 70만 원·신장 등 60만 원, 사전검진 진료비 상한 150만 원(1회), 사용자 유급휴가 보상금(입원 최대 14일, 1일 최대 13만 원)
 - 2027-01-18 MED-2296 [verified] 보건복지부 보도자료(2017-02-01) 「장기 및 인체조직 기증자 위로금 폐지」 — 2017-02-01부터 장기·인체조직 기증자 유가족에게 지급하던 위로금 폐지(장제비·진료비·위로금 → 장제비·진료비), 이스탄불 선언의 금전적 보상 금지원칙 위배 지적 반영, 기증 감소 방지를 위해 장제비·진료비 금액 일부 조정, 장기적으로 금전 보상을 없애고 추모공원·장례지원서비스·자조모임·심리치료 등 예우 사업으로 전환 계획
 
-## PubMed 신규 가이드라인·RCT·메타분석 (2026-12-21 이후)
+## PubMed 신규 가이드라인·RCT·메타분석 (2026-12-22 이후)
 
-**폐암**
-- Efficacy and Safety of Immune Checkpoint Inhibitors Combined With Chemoradiotherapy in Limited-Stage Small Cell Lung Cancer. (2026 Oct 21) https://pubmed.ncbi.nlm.nih.gov/43221995/
-- Effect of multimodal prehabilitation with wearable device monitoring in lung cancer patients after neoadjuvant therapy: a randomized controlled trial. (2026 Aug 27) https://pubmed.ncbi.nlm.nih.gov/43218742/
+- 없음
 
 ## 아직 감시하지 않는 것
 
