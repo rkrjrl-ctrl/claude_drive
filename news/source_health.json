@@ -1,7 +1,1 @@
-{
- "구글뉴스:산정특례": {
-  "count": 1,
-  "since": "2026-12-23T06:05+09:00",
-  "reason": "HTTPError: HTTP Error 429: Too Many Requests"
- }
-}
+{}
