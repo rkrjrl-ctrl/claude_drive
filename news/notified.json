@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T04:06+09:00",
+"updated": "2026-12-23T05:06+09:00",
 "items": [
 {
 "kind": "gov",
@@ -10984,6 +10984,20 @@
 "엔비디아"
 ],
 "g": "https://www.fnnews.com/news/202612230226150870"
+},
+{
+"kind": "단독",
+"link": "https://www.chosun.com/economy/tech_it/2026/12/23/FGJDDVIMDJHA7NNDFTCQY43ISI/",
+"t": "2026-12-23T05:06+09:00",
+"tok": [
+"AI용",
+"검증",
+"구축한다",
+"반도체",
+"시설",
+"실리콘밸리에",
+"하이닉스"
+]
 }
 ]
 }
