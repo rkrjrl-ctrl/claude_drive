@@ -1,54 +1,6 @@
 {
-"updated": "2026-12-23T22:06+09:00",
+"updated": "2026-12-23T23:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4yUi14dE5ZaWtRYzhSUDA3X1NjNUtwNXhmOE1WbG15YU1HQnZQa0xYbUNOOFBmeFpybzZwczhLMlJydVZnZmRtYjNxQTZITDU3RGlwX1pfMXplUjlDTERoaUNRdXl4dW9U?oc=5",
-"t": "2026-12-15T23:06+09:00",
-"tok": [
-"11월",
-"PPI",
-"근원",
-"금리",
-"물가",
-"미국",
-"성적표는",
-"연준",
-"이후",
-"인상",
-"전년"
-],
-"g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4yUi14dE5ZaWtRYzhSUDA3X1NjNUtwNXhmOE1WbG15YU1HQnZQa0xYbUNOOFBmeFpybzZwczhLMlJydVZnZmRtYjNxQTZITDU3RGlwX1pfMXplUjlDTERoaUNRdXl4dW9U?oc=5"
-},
-{
-"kind": "속보",
-"link": "http://www.edaily.co.kr/news/newspath.asp?newsid=04857686645678848",
-"t": "2026-12-15T23:06+09:00",
-"tok": [
-"11월",
-"부합",
-"생산자물가",
-"예상",
-"전월"
-],
-"g": "http://www.edaily.co.kr/news/newspath.asp?newsid=04857686645678848"
-},
-{
-"kind": "속보",
-"link": "https://www.newsis.com/view/NISX20261215_0003910438",
-"t": "2026-12-15T23:06+09:00",
-"tok": [
-"11월",
-"급락",
-"대비",
-"생산자물가지수",
-"영향",
-"전월",
-"하락",
-"휘발유"
-],
-"g": "https://www.newsis.com/view/NISX20261215_0003910438"
-},
 {
 "kind": "속보",
 "link": "https://www.hankyung.com/article/2026121522257",
@@ -10672,6 +10624,52 @@
 "표명",
 "한은"
 ]
+},
+{
+"kind": "속보",
+"link": "https://www.yna.co.kr/view/AKR20261223183000072",
+"t": "2026-12-23T23:06+09:00",
+"tok": [
+"11월",
+"PCE",
+"대비",
+"물가",
+"상회",
+"예상치",
+"전년"
+],
+"g": "https://www.yna.co.kr/view/AKR20261223183000072"
+},
+{
+"kind": "속보",
+"link": "https://www.newsis.com/view/NISX20261223_0003922085",
+"t": "2026-12-23T23:06+09:00",
+"tok": [
+"11월",
+"PCE",
+"높아",
+"대비",
+"물가",
+"상승",
+"예상치보다",
+"전년"
+],
+"g": "https://www.yna.co.kr/view/AKR20261223183000072"
+},
+{
+"kind": "속보",
+"link": "https://www.newsis.com/view/NISX20261223_0003922089",
+"t": "2026-12-23T23:06+09:00",
+"tok": [
+"국회",
+"대법원장",
+"대학생집회",
+"마무리",
+"종료",
+"충돌없이",
+"탄핵규탄"
+],
+"g": "https://www.newsis.com/view/NISX20261223_0003922089"
 }
 ]
 }
