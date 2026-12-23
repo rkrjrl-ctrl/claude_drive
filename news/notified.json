@@ -1,31 +1,6 @@
 {
-"updated": "2026-12-24T00:06+09:00",
+"updated": "2026-12-24T01:07+09:00",
 "items": [
-{
-"kind": "단독",
-"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPb1liejJwMzd4QkRjM0FwMFFNbzdERHhaMGR0ZERCcHlRUmNkTlJMWkpkOTJlVzdJNFBKcEtFcGxtNkc5X3dnS0VQRHZYZVYtOHVGRVdFQnh3YTN1S01DVGZMMExVdndwWmNZNjlKSElONzFPRUVmaGZNVXFaN3djMXlZLXc?oc=5",
-"t": "2026-12-16T01:06+09:00",
-"tok": [
-"국제기구",
-"두려워하는",
-"때문에",
-"법관이",
-"상황",
-"탄핵",
-"판결"
-]
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE45WUN5X24tMmUyeWEyQVRRbFd6MmlNNENOVjdMOUgtNHNySDJ0Q1FGOW8wMGwzNEdhSUZWU0xGbFFDNVlOanRvdTk4b3JLa3V4TjVKUkRKbVQ?oc=5",
-"t": "2026-12-16T01:06+09:00",
-"tok": [
-"4만4000달러대",
-"비트코인",
-"하락"
-],
-"g": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9KZ0hIcnE2RlBERHlxbVVLa19qdnI5VnNXaHJBdlNLR2tKb1duRURRUktjWXB4OG1ER21pSjdOeWx3eVBVdmtPVnRndlRGU2VCTmptcTU2M1k?oc=5"
-},
 {
 "kind": "단독",
 "link": "https://www.donga.com/news/Society/article/all/20261216/135207435/2",
@@ -10652,6 +10627,44 @@
 "약세"
 ],
 "g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ibVBPbHRRNFkwa1ItZ3NoUnRSSHMxM2RaaUJtMUE2dkwwUV9WQ3A1UmRfVlg3STJyR2VVclpiRW9hbmhyQUNOdmc2cWhRLURHeUQwWXVoSGRYNElIUlJpdXo3RmNWdjBo?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://view.asiae.co.kr/article/2026122320122304976",
+"t": "2026-12-24T01:07+09:00",
+"tok": [
+"5000명",
+"8시",
+"규탄",
+"기준",
+"대법원장",
+"대학생집회",
+"오후",
+"집결",
+"탄핵"
+],
+"g": "https://view.asiae.co.kr/article/2026122320122304976"
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8xS0FVVU5PS2JOckZYRVNGUnhWeS1XM2p2VTIxNDZucVZqWHVSZmFMMUc3R0ttczZEbWRtMWItYk82Q2JTV1hIdS1RSXgxNUVESXpoMFBWeFdBdXBJQVdxVV9KRHRZZHFmeWJMQjNiRQ?oc=5",
+"t": "2026-12-24T01:07+09:00",
+"tok": [
+"5개",
+"경기의회",
+"경위",
+"내년부터",
+"부모급여",
+"시군",
+"양육",
+"유경현",
+"점검",
+"지급",
+"지연",
+"지원",
+"출산",
+"확대"
+]
 }
 ]
 }
