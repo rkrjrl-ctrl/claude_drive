@@ -1,38 +1,6 @@
 {
-"updated": "2026-12-23T19:06+09:00",
+"updated": "2026-12-23T20:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://www.yna.co.kr/view/AKR20261215152200004",
-"t": "2026-12-15T20:06+09:00",
-"tok": [
-"깊은",
-"대법원장",
-"서울회생법원",
-"유감",
-"탄핵소추",
-"판사들"
-],
-"g": "https://www.yna.co.kr/view/AKR20261215152200004"
-},
-{
-"kind": "크게",
-"link": "https://www.fnnews.com/news/202612151838392732",
-"t": "2026-12-15T20:06+09:00",
-"tok": [
-"AI",
-"SK하이닉스",
-"가격",
-"경쟁",
-"넘는다",
-"메모리",
-"시대",
-"연다",
-"용량",
-"통합",
-"플랫폼"
-]
-},
 {
 "kind": "속보",
 "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BR0VYUGlTbFJoYzViWmZRM3YwT2otZEh6b2U4RkF4cXp3LUg4VGZSRTIwR25aa3R2SzNGUjFqQ3Z3U1hiam9LMmtENWROUjF1TE5RcGw0M2t5UdIBX0FVX3lxTFBaUktzTG9CMmhadS1MbjYtd2EzY0VEUVNCMmw3enVaY3E4S1F4b3BkLTBHMlBlbDNzYWtuMmpKYjlYUkI3RGVCSGViWmxieDl2blNnZ0psZ3dwc00wTmJn?oc=5",
@@ -10606,6 +10574,54 @@
 "조희대",
 "퇴임",
 "파면해야"
+]
+},
+{
+"kind": "단독",
+"link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9YcXQ3bzNpOWlONzZUcTFJX2RnQUNPWk8yejdfbnVTaWpENnEtanJOLVd1T3h0dE5vWngwekEwelBheDI2S1prNXo2Ylc?oc=5",
+"t": "2026-12-23T20:06+09:00",
+"tok": [
+"20억",
+"강남",
+"강제",
+"경매행",
+"날리나",
+"아파트",
+"이승기",
+"차가원"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1pV3BNY2lDSWhPUGU0OWQ1eXNOMGhkdXIwRFdERVdVZVJTRGxHNTdhdjdrVHFETEd4NmF4MTQwX0VNMmJ5Ul9adkdrWE02WlExRDdiZWpJMnI2TXJVSGJtaXNTcWk5N0tV?oc=5",
+"t": "2026-12-23T20:06+09:00",
+"tok": [
+"15년",
+"2028년부터",
+"기금형",
+"도입",
+"만의",
+"사외적립",
+"의무",
+"일원화",
+"전부개정",
+"퇴직급여법",
+"퇴직연금"
+]
+},
+{
+"kind": "크게",
+"link": "https://www.hani.co.kr/arti/politics/assembly/1293419.html",
+"t": "2026-12-23T20:06+09:00",
+"tok": [
+"논의",
+"대책회의",
+"대통령",
+"부동산",
+"부동산감독원",
+"불법투기",
+"설립",
+"주재"
 ]
 }
 ]
