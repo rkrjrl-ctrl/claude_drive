@@ -1,107 +1,6 @@
 {
-"updated": "2026-12-23T18:07+09:00",
+"updated": "2026-12-23T19:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://view.asiae.co.kr/article/2026121518130993514",
-"t": "2026-12-15T19:06+09:00",
-"tok": [
-"규탄",
-"대법원장",
-"봉변",
-"영남대",
-"집회서",
-"탄핵",
-"한동훈"
-],
-"g": "https://view.asiae.co.kr/article/2026121518130993514"
-},
-{
-"kind": "속보",
-"link": "https://www.edaily.co.kr/News/Read?newsId=04493606645678848",
-"t": "2026-12-15T19:06+09:00",
-"tok": [
-"규탄",
-"대법원장",
-"봉변",
-"영남대총학",
-"집회",
-"찾은",
-"탄핵",
-"한동훈"
-],
-"g": "https://view.asiae.co.kr/article/2026121518130993514"
-},
-{
-"kind": "단독",
-"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnLWFwdEFYd3BhRUhETjB0QUhQMk9PNkRGdGx1NVBqdjFoZkt2ejBTMFRMeWxIb1N4UmtMeVRDVlNzU3RkSVliMnZvcjhYbXlDQjVlbE5ub19UQQ?oc=5",
-"t": "2026-12-15T19:06+09:00",
-"tok": [
-"걸린",
-"보험사들",
-"비상",
-"샌다는데",
-"아랫집에",
-"어쩌죠",
-"이유"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBmY1hlTy1Sc3dLY3p6Wi02VTQwcWVlMHBjb2thUnhzbWJodFhTLThWTnZMeDIyejBoNTZzQ2hmUHBycmJBUkUyZENTZjJjUFZLUzRfcQ?oc=5",
-"t": "2026-12-15T19:06+09:00",
-"tok": [
-"공공기관",
-"국민연금",
-"미래대응기금",
-"제안",
-"진출",
-"퇴직연금",
-"투입"
-]
-},
-{
-"kind": "주목",
-"link": "https://www.yna.co.kr/view/AKR20261215093351530",
-"t": "2026-12-15T19:06+09:00",
-"tok": [
-"공공기관부터",
-"국민연금에",
-"김성주",
-"미래기금",
-"퇴직연금",
-"투입해야"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE91T0VYcG5acTNiaVFuc1BNVHlvQ3BxcFVIWkdXc0xuempQSzE1ektScnQwOThjRnRyc1VocTdfa3pGd1hHbHdFQzhjbS1oWEZmQlJ5Z1RSYXpkbElIeHBpMjFLdFA?oc=5",
-"t": "2026-12-15T19:06+09:00",
-"tok": [
-"2026",
-"기간",
-"방법",
-"신청",
-"연말정산",
-"조회",
-"환급금"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1URUJxZ0RfUGZvbG1HVGdqal8tb0M2UHotb1R1bjFXcGFMM2VFbjdEdFk4LWRaRHNsLTgyZGQ0T2dBaENHdU51NG42SHg0Z0MxZmZKRUhrOUNCWWpFNURIX3gzd3dOQlMzbjZ2SQ?oc=5",
-"t": "2026-12-15T19:06+09:00",
-"tok": [
-"결혼축하금",
-"국민권익위",
-"권고",
-"다문화가족",
-"완화",
-"요건",
-"지급",
-"출산양육지원금"
-]
-},
 {
 "kind": "속보",
 "link": "https://www.yna.co.kr/view/AKR20261215152200004",
@@ -10597,6 +10496,116 @@
 "지역별",
 "차등요금제",
 "최대"
+]
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5fbnlCM21kbkVIYjJKLW5WSmVROEhBTHpYMU5oSE1tY0FHNXBzT0VOZzBQV2VxWkpUWTcwRjh0X2FiWTJjNGU1QndXRlkxa2d2aHdUd2JJY05saFdDeUk5SkZBdHJUb0plaVV6Zw?oc=5",
+"t": "2026-12-23T19:06+09:00",
+"tok": [
+"내년",
+"실손보험료",
+"인상"
+],
+"g": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5fbnlCM21kbkVIYjJKLW5WSmVROEhBTHpYMU5oSE1tY0FHNXBzT0VOZzBQV2VxWkpUWTcwRjh0X2FiWTJjNGU1QndXRlkxa2d2aHdUd2JJY05saFdDeUk5SkZBdHJUb0plaVV6Zw?oc=5"
+},
+{
+"kind": "단독",
+"link": "https://www.edaily.co.kr/News/Read?newsId=05270966645681472",
+"t": "2026-12-23T19:06+09:00",
+"tok": [
+"금감원",
+"농협금융",
+"수석부원장",
+"이세훈",
+"차기",
+"회장에"
+]
+},
+{
+"kind": "속보",
+"link": "https://www.yna.co.kr/view/AKR20261223170500002",
+"t": "2026-12-23T19:06+09:00",
+"tok": [
+"금감원",
+"내정",
+"농협금융",
+"수석부원장",
+"이세훈",
+"차기",
+"회장에"
+],
+"g": "https://www.yna.co.kr/view/AKR20261223170500002"
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5Fakg4QVVHQXBNcGZVdUpCTWJNSWVrVFhTNzFvdjVFNEtfcmRHYlRDc0l3WWVkbjFXTkFyZDhEVTBwUHgwZERlcm9nNzU5Q0hKbUY3ZjhITQ?oc=5",
+"t": "2026-12-23T19:06+09:00",
+"tok": [
+"2026",
+"간소화",
+"계산기",
+"기간",
+"미리보기",
+"서비스",
+"신청방법",
+"연말정산",
+"일반",
+"조회",
+"총정리",
+"환급금"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBmNGNvelBvVWx2LUZVR19aRGx3YzQtRkV6UlBfcmlCanhfZGhLT01yMkZFTWhfd29sdk1FQlhWMThVVmpFc1czaGMtV3NjbkE?oc=5",
+"t": "2026-12-23T19:06+09:00",
+"tok": [
+"112",
+"감사장과",
+"김천경찰서",
+"보상금",
+"보이스피싱",
+"수여",
+"시민",
+"신고로",
+"예방한",
+"피해"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE53NVByRnc2RTRnamlMQ0F6WGk5aEJNTEttY0tHNjI0LTRITUZZT3ZiTjNlNDlSY2ZSaHgzS09rY1h2V1VLckN2TmhkTm1qZDBTWWtxdC1hVElVZnd1TWk1d0REOVkwanp2WjY4LdIBcEFVX3lxTFBHYnNRVDg1NWxZOVROV0Rxbm01dHBQeENNQVVIZkxIbDRtM3BiUVluaHNkRTF2Q0lqX3FQaGJYQXlPUWJ3bTY3cjB4Sml5bWFVRmN6bkdSV3BrMWpTZ3gzSTdSVUtXYnR4TF9yZU9QMEQ?oc=5",
+"t": "2026-12-23T19:06+09:00",
+"tok": [
+"말아야",
+"민간",
+"발전사",
+"산업용",
+"서왕진",
+"의원",
+"인하",
+"재원",
+"전가",
+"전기요금",
+"지역",
+"한전"
+]
+},
+{
+"kind": "크게",
+"link": "https://news.jtbc.co.kr/article/NB12334541",
+"t": "2026-12-23T19:06+09:00",
+"tok": [
+"500여",
+"6개월도",
+"교수",
+"남았다",
+"연구자",
+"정년까지",
+"조희대",
+"퇴임",
+"파면해야"
 ]
 }
 ]
