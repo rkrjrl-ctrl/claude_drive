@@ -1,181 +1,6 @@
 {
-"updated": "2026-12-23T10:06+09:00",
+"updated": "2026-12-23T11:07+09:00",
 "items": [
-{
-"kind": "gov",
-"link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793785",
-"t": "2026-12-15T11:06+09:00",
-"tok": [
-"16일부터",
-"27년",
-"공시가격",
-"열람",
-"표준주택",
-"표준지"
-]
-},
-{
-"kind": "gov",
-"link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793783",
-"t": "2026-12-15T11:06+09:00",
-"tok": [
-"개선",
-"공동",
-"관세청",
-"민원신고",
-"법무부",
-"선박",
-"입출항",
-"접수체계",
-"질병관리청",
-"추진",
-"해양수산부"
-]
-},
-{
-"kind": "속보",
-"link": "https://www.yna.co.kr/view/AKR20261215064600008",
-"t": "2026-12-15T11:06+09:00",
-"tok": [
-"000선",
-"장중",
-"코스피",
-"하락",
-"하회"
-],
-"m": 1,
-"g": "https://www.yna.co.kr/view/AKR20261215064600008"
-},
-{
-"kind": "속보",
-"link": "https://view.asiae.co.kr/article/2026121510141078108",
-"t": "2026-12-15T11:06+09:00",
-"tok": [
-"5000",
-"매도세에",
-"붕괴",
-"외인",
-"코스피"
-],
-"m": 1,
-"g": "https://www.yna.co.kr/view/AKR20261215064600008"
-},
-{
-"kind": "속보",
-"link": "https://www.fnnews.com/news/202612151014511479",
-"t": "2026-12-15T11:06+09:00",
-"tok": [
-"5000선",
-"붕괴",
-"장중",
-"코스피"
-],
-"m": 1,
-"g": "https://www.yna.co.kr/view/AKR20261215064600008"
-},
-{
-"kind": "속보",
-"link": "http://www.edaily.co.kr/news/newspath.asp?newsid=02469846645678848",
-"t": "2026-12-15T11:06+09:00",
-"tok": [
-"12거래일만",
-"5000선",
-"급락에",
-"붕괴",
-"코스피"
-],
-"m": 1,
-"g": "https://www.yna.co.kr/view/AKR20261215064600008"
-},
-{
-"kind": "속보",
-"link": "https://www.mt.co.kr/stock/2026/12/15/2026121510170196281",
-"t": "2026-12-15T11:06+09:00",
-"tok": [
-"5000",
-"매도세에",
-"외국인",
-"코스피",
-"하회"
-],
-"m": 1,
-"g": "https://www.yna.co.kr/view/AKR20261215064600008"
-},
-{
-"kind": "속보",
-"link": "https://www.newsis.com/view/NISX20261215_0003909235",
-"t": "2026-12-15T11:06+09:00",
-"tok": [
-"5000선",
-"깨져",
-"낙폭",
-"이상",
-"코스피",
-"확대"
-],
-"m": 1,
-"g": "https://www.yna.co.kr/view/AKR20261215064600008"
-},
-{
-"kind": "단독",
-"link": "https://biz.chosun.com/stock/finance/2026/12/15/S4PQ74FA6JAWNPS2EHICTOH6TY/",
-"t": "2026-12-15T11:06+09:00",
-"tok": [
-"OK금융",
-"검토",
-"당국",
-"심사",
-"암초",
-"예별손보",
-"인수",
-"중단"
-]
-},
-{
-"kind": "속보",
-"link": "https://www.nocutnews.co.kr/news/6621778",
-"t": "2026-12-15T11:06+09:00",
-"tok": [
-"5천선",
-"깨졌다",
-"장중",
-"코스피",
-"하락"
-],
-"m": 1,
-"g": "https://www.yna.co.kr/view/AKR20261215064600008"
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1oWjdKQmJZa0lVaGJ5amYtT3lwcW9yempIT3U5TERPYmQwVjNiMEtJVkVkNjl5MDVwTlJtS0llSzVUYXd0M2hVNnM2S1RzSmZKN282dERQUXN2U0d0THZnYnJfMkRBbHRkOVE?oc=5",
-"t": "2026-12-15T11:06+09:00",
-"tok": [
-"17억",
-"경기도교육청",
-"아낀다",
-"연간",
-"전기요금",
-"진단으로",
-"학교"
-]
-},
-{
-"kind": "크게",
-"link": "https://www.mt.co.kr/economy/2026/12/15/2026121510374042582",
-"t": "2026-12-15T11:06+09:00",
-"tok": [
-"25",
-"가능성",
-"관세",
-"김정관",
-"미국이",
-"부과",
-"부분",
-"산업장관",
-"오해한",
-"풀어야"
-]
-},
 {
 "kind": "gov",
 "link": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250506&menuNo=200218&pageIndex=1",
@@ -10869,6 +10694,133 @@
 "총궐기",
 "탄핵",
 "행진"
+]
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5rc1NxQnhMSXpqMHN1OVk0S2lDZERlSUlMcElXMzFVVkpyVzFNb21LVk8wUWhhcy11dHJ2S25uOFlZMkszdDdyMnB6NGtTNFhOYkJDdk1SU293RkZNWVJsUjdwUjdHUDRY?oc=5",
+"t": "2026-12-23T11:07+09:00",
+"tok": [
+"107",
+"간편식",
+"넘어",
+"상장",
+"샐러드",
+"엠디에스코리아",
+"주가",
+"코스닥",
+"해외시장으로"
+],
+"g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5rc1NxQnhMSXpqMHN1OVk0S2lDZERlSUlMcElXMzFVVkpyVzFNb21LVk8wUWhhcy11dHJ2S25uOFlZMkszdDdyMnB6NGtTNFhOYkJDdk1SU293RkZNWVJsUjdwUjdHUDRY?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://www.yna.co.kr/view/AKR20261223051100001",
+"t": "2026-12-23T11:07+09:00",
+"tok": [
+"3대",
+"국책은행",
+"금감원",
+"기은",
+"산은",
+"서울",
+"수은",
+"잔류"
+],
+"g": "https://www.newsis.com/view/NISX20261223_0003920425"
+},
+{
+"kind": "속보",
+"link": "https://view.asiae.co.kr/article/2026122310020618523",
+"t": "2026-12-23T11:07+09:00",
+"tok": [
+"3대",
+"국책은행",
+"금감원",
+"서울",
+"세종",
+"이전",
+"잔류",
+"한국은행"
+],
+"g": "https://www.newsis.com/view/NISX20261223_0003920425"
+},
+{
+"kind": "속보",
+"link": "https://www.yna.co.kr/view/AKR20261223053300001",
+"t": "2026-12-23T11:07+09:00",
+"tok": [
+"공급",
+"신설",
+"이전수당",
+"이주종사자",
+"임대주택",
+"전용",
+"정부"
+],
+"g": "https://www.yna.co.kr/view/AKR20261223053300001"
+},
+{
+"kind": "속보",
+"link": "https://view.asiae.co.kr/article/2026122310052939587",
+"t": "2026-12-23T11:07+09:00",
+"tok": [
+"공급",
+"신설",
+"이전수당",
+"이주",
+"임대주택",
+"전용",
+"정부",
+"종사자",
+"지방"
+],
+"g": "https://www.yna.co.kr/view/AKR20261223053300001"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9FUDFPNXVNS0NzbXpwdlVldlkySUdRY0hGcUVsUmtoc0pBaGpoTV9sWTU1SHNlZkJickZnQ2R5aFYySi1ucEhvWEEyR3MycTJua0lnMndremE5UmdWams2YlZPN3prUWhKemlzU1owVjlqMWdENG5tMC1R0gF6QVVfeXFMTlNvNGVXNUNDQllrVlYxRWMwNDRBY3lyRkRYSzhRRVZXNVZMMHVWNlFXNW9URkhmRFh1dGVNWlAwZmdiNkNiVm9BMWRPX0dGTlBGY0hOWmUxTFUzeWtwcS1xcVh3bDdweTQ4NWplcXlvLUUwcVRuSks3ZHc?oc=5",
+"t": "2026-12-23T11:07+09:00",
+"tok": [
+"5곳",
+"금융기관",
+"세종",
+"예금보험공사",
+"이전",
+"한국은행"
+],
+"g": "https://www.newsis.com/view/NISX20261223_0003920425"
+},
+{
+"kind": "단독",
+"link": "https://www.sedaily.com/article/20130132",
+"t": "2026-12-23T11:07+09:00",
+"tok": [
+"경영독립성도",
+"국가신용등급",
+"기준",
+"변수로",
+"이전",
+"평가",
+"한은"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE52dktyczZoSDZTYnItVVIyZXlsZkk0eGNxT0FqdlJRVXlrTG83aEhEd2stWVBaV1VWXzI5VVpXRmFFMzRycHNoZ3M0WEowTUpVa2NJZWdZZEFsQQ?oc=5",
+"t": "2026-12-23T11:07+09:00",
+"tok": [
+"11",
+"75",
+"기준금리",
+"긴축",
+"서울",
+"아파트값",
+"인상",
+"점검",
+"하락",
+"한은",
+"효과"
 ]
 }
 ]
