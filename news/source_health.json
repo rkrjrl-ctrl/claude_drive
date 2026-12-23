@@ -1,7 +1,37 @@
 {
- "구글뉴스:삼성전자 SK하이닉스": {
+ "금융위원회": {
   "count": 1,
-  "since": "2026-12-24T02:05+09:00",
-  "reason": "HTTPError: HTTP Error 429: Too Many Requests"
+  "since": "2026-12-24T03:06+09:00",
+  "reason": "URLError: <urlopen error timed out>"
+ },
+ "보건복지부": {
+  "count": 1,
+  "since": "2026-12-24T03:06+09:00",
+  "reason": "URLError: <urlopen error timed out>"
+ },
+ "정책브리핑": {
+  "count": 1,
+  "since": "2026-12-24T03:06+09:00",
+  "reason": "URLError: <urlopen error timed out>"
+ },
+ "한국경제 경제": {
+  "count": 1,
+  "since": "2026-12-24T03:06+09:00",
+  "reason": "HTTPError: HTTP Error 403: Forbidden"
+ },
+ "한국경제 국제": {
+  "count": 1,
+  "since": "2026-12-24T03:06+09:00",
+  "reason": "HTTPError: HTTP Error 403: Forbidden"
+ },
+ "한국경제 금융": {
+  "count": 1,
+  "since": "2026-12-24T03:06+09:00",
+  "reason": "HTTPError: HTTP Error 403: Forbidden"
+ },
+ "한국경제 부동산": {
+  "count": 1,
+  "since": "2026-12-24T03:06+09:00",
+  "reason": "HTTPError: HTTP Error 403: Forbidden"
  }
 }
