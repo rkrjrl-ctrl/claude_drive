@@ -1,242 +1,6 @@
 {
-"updated": "2026-12-23T14:07+09:00",
+"updated": "2026-12-23T15:12+09:00",
 "items": [
-{
-"kind": "gov",
-"link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793851",
-"t": "2026-12-15T15:06+09:00",
-"tok": [
-"고용서비스",
-"만나다",
-"맞춤형",
-"우수사례를",
-"일자리",
-"첫걸음을",
-"청년의",
-"함께"
-]
-},
-{
-"kind": "속보",
-"link": "https://www.yna.co.kr/view/AKR20261215114600002",
-"t": "2026-12-15T15:06+09:00",
-"tok": [
-"목표제",
-"상승률",
-"소비자물가",
-"유지하기로",
-"총재",
-"한은"
-],
-"g": "https://www.yna.co.kr/view/AKR20261215114600002"
-},
-{
-"kind": "속보",
-"link": "https://www.yna.co.kr/view/AKR20261215113700002",
-"t": "2026-12-15T15:06+09:00",
-"tok": [
-"기간",
-"높은",
-"목표",
-"물가상승률",
-"상당",
-"수준",
-"웃도는",
-"총재",
-"한은"
-],
-"g": "https://www.yna.co.kr/view/AKR20261215114600002"
-},
-{
-"kind": "속보",
-"link": "https://www.newsis.com/view/NISX20261215_0003909678",
-"t": "2026-12-15T15:06+09:00",
-"tok": [
-"다음",
-"때까지",
-"목표",
-"물가",
-"상승률",
-"신현송",
-"유지",
-"점검"
-],
-"g": "https://www.newsis.com/view/NISX20261215_0003909678"
-},
-{
-"kind": "속보",
-"link": "https://www.fnnews.com/news/202612151408020495",
-"t": "2026-12-15T15:06+09:00",
-"tok": [
-"목표제",
-"상승률",
-"소비자물가",
-"유지",
-"총재",
-"한은"
-],
-"g": "https://www.yna.co.kr/view/AKR20261215114600002"
-},
-{
-"kind": "속보",
-"link": "https://www.yna.co.kr/view/AKR20261215121100002",
-"t": "2026-12-15T15:06+09:00",
-"tok": [
-"물가",
-"않아",
-"영향",
-"점진적",
-"제거",
-"총재",
-"최고가격제",
-"크지",
-"한은"
-],
-"g": "https://www.yna.co.kr/view/AKR20261215114600002"
-},
-{
-"kind": "속보",
-"link": "https://www.newsis.com/view/NISX20261215_0003909796",
-"t": "2026-12-15T15:06+09:00",
-"tok": [
-"신현송",
-"없어",
-"연결시킬",
-"중립금리",
-"통화정책과"
-],
-"g": "https://www.newsis.com/view/NISX20261215_0003909678"
-},
-{
-"kind": "속보",
-"link": "https://www.newsis.com/view/NISX20261215_0003909809",
-"t": "2026-12-15T15:06+09:00",
-"tok": [
-"24일",
-"노소영",
-"대법원",
-"선고",
-"재산분할",
-"재상고심",
-"최태원"
-],
-"g": "https://www.newsis.com/view/NISX20261215_0003909809"
-},
-{
-"kind": "단독",
-"link": "https://biz.chosun.com/topics/topics_social/2026/12/15/7G2T5MVVYZAYNO6ADCMH2AXBS4/",
-"t": "2026-12-15T15:06+09:00",
-"tok": [
-"SK에코플랜트",
-"대규모",
-"반도체",
-"용인",
-"원인",
-"정전",
-"파악",
-"현장서"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9hSC1Hd0M3SEdLaTgxRjg2UUtYOVVkVEIybXhhaGNfRG9pVkhFMlFhMlZ1RHpGb0RZWEtEZUhpREhOX0VvaDFfQjNKRDBOdzM3NHM2ZXRlamR2OW9BMFNSeEFSNjdIdw?oc=5",
-"t": "2026-12-15T15:06+09:00",
-"tok": [
-"15억8000만원",
-"금감원",
-"도수치료로",
-"미용시술이",
-"보험사기",
-"신고자에",
-"지급",
-"포상금"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBOXzZDXzlSVFIzQlZ3ZWppMVhzVGlJMFdMckxoeVhXMkp0ZjB3RDF0MnRLTHM1d3ZuQ3oxMW4zNEplWjQ2UVEtVUJ2OFJNNldRVTZmZGtBZlRkek1kTTRCNkhZVkVWdjR1ZGRrN0ln?oc=5",
-"t": "2026-12-15T15:06+09:00",
-"tok": [
-"국민연금",
-"기금형",
-"김성주",
-"서비스",
-"수수료",
-"유도",
-"이사장",
-"인하",
-"참여",
-"추진",
-"퇴직연금",
-"혁신"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBYQXZ3ajN0LVgySnoxa21rd2VheERmSlNISXZnMjl4MFRMN3BGMjg5WkN6UmZKVzJNS3hWOGNHM012a1M3MTVGX2ZLSVlmWm85U3JKMGRHd0pnb0hwZUI3QndObVFpdw?oc=5",
-"t": "2026-12-15T15:06+09:00",
-"tok": [
-"70",
-"구입",
-"그래픽",
-"노후자금",
-"당겨",
-"주택",
-"중도인출",
-"퇴직연금"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1UQXJZZmtnYkhpckN4R1o4NkVUcjRLMmI2Mld3ajJwVElwcTY2Z0tHTG4waUpEVTBsbV9NR1ZvNlE4U18xRHJwbjRpR1B2SkdISFhj?oc=5",
-"t": "2026-12-15T15:06+09:00",
-"tok": [
-"20",
-"AI",
-"거품",
-"경고음",
-"경기침체",
-"고점",
-"금리",
-"급락",
-"대비",
-"연준",
-"우려에",
-"은행주",
-"인상"
-]
-},
-{
-"kind": "크게",
-"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaHJ5RjZiTzctMG51bGxsR1U3YWxldWMtbEdDODNXNl9BZlpTSGtwNkRrRFVhWGdDNzhtalEzSHRNLV9QTWZCYWFRSDYwSERZcjVBMkVvRjRzZFV6NEpFcVNrUy14WlYxeHNyc2hhcThDR1g3dGRCZDlZb01XUXN6T3pKLXRfamt4?oc=5",
-"t": "2026-12-15T15:06+09:00",
-"tok": [
-"11월",
-"45",
-"65",
-"가파른",
-"둔화",
-"상승",
-"상승률",
-"서울",
-"월세",
-"지속",
-"집값"
-]
-},
-{
-"kind": "크게",
-"link": "https://www.yna.co.kr/view/AKR20261215066000017",
-"t": "2026-12-15T15:06+09:00",
-"tok": [
-"HK이노엔",
-"기술수출",
-"신약",
-"일본",
-"케이캡",
-"후지파마에"
-]
-},
 {
 "kind": "gov",
 "link": "https://www.bok.or.kr/portal/bbs/P0000559/view.do?nttId=11067843&menuNo=200690",
@@ -10621,6 +10385,81 @@
 "코스피"
 ],
 "g": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9hcTVhYXVDOUVubl9CeEh6cHJESUU2eGdaTDJNZmdONlNBd1R6MTQ3aVd4aDJSRmNxNm9RRjF3cWYyclllaS1ub1RmVm9IYXZNWTZtX0s3RmRfdTlYRDZFX2t3?oc=5"
+},
+{
+"kind": "gov",
+"link": "https://www.klia.or.kr/board/2/list.do",
+"t": "2026-12-23T15:12+09:00",
+"tok": [
+"27년도",
+"보도설명자료",
+"보험료",
+"실손의료보험",
+"안내",
+"조정"
+]
+},
+{
+"kind": "속보",
+"link": "https://www.newsis.com/view/NISX20261223_0003921267",
+"t": "2026-12-23T15:12+09:00",
+"tok": [
+"24일",
+"결정",
+"대법원",
+"명태균",
+"상고심",
+"생중계",
+"여론조사"
+],
+"g": "https://www.newsis.com/view/NISX20261223_0003921267"
+},
+{
+"kind": "주목",
+"link": "https://www.newsis.com/view/NISX20261223_0003921015",
+"t": "2026-12-23T15:12+09:00",
+"tok": [
+"국민연금",
+"내년",
+"노령연금",
+"본사업",
+"시범사업",
+"자동지급",
+"종료"
+]
+},
+{
+"kind": "주목",
+"link": "https://www.seoulfn.com/news/articleView.html?idxno=646627",
+"t": "2026-12-23T15:12+09:00",
+"tok": [
+"30일까지",
+"ELS",
+"전용",
+"증권브리핑",
+"청약",
+"키움증권",
+"퇴직연금"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ubm1tbG1teUZZdm5TMWxpVVhGb0tBQ2lGTDZ5aHFzclFSTXpfSEw2Z285alJIQjZFUUNfSXpiS2lpNFlQaVIwMVd2QWxFTzRGbjJQWTc1c2pMQ1pIQm9wSVhrSjZYTnJp?oc=5",
+"t": "2026-12-23T15:12+09:00",
+"tok": [
+"170만원",
+"90",
+"감면",
+"공제",
+"놓치면",
+"소득세",
+"손해",
+"연말정산",
+"월세",
+"중소기업",
+"청년",
+"최대"
+]
 }
 ]
 }
