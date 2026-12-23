@@ -1,99 +1,6 @@
 {
-"updated": "2026-12-23T11:07+09:00",
+"updated": "2026-12-23T12:07+09:00",
 "items": [
-{
-"kind": "gov",
-"link": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250506&menuNo=200218&pageIndex=1",
-"t": "2026-12-15T12:06+09:00",
-"tok": [
-"계획",
-"기간",
-"보험사기",
-"성과",
-"신고",
-"운영",
-"특별",
-"포상",
-"향후"
-]
-},
-{
-"kind": "gov",
-"link": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250505&menuNo=200218&pageIndex=1",
-"t": "2026-12-15T12:06+09:00",
-"tok": [
-"CARE하세요",
-"눈높이에",
-"맞게",
-"바뀐",
-"연금을",
-"이용자",
-"통합연금포털을"
-]
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1pbWRPa0k1NDVpYldvOGc4cG9vUnBwYUg4UkZuSG5MSVY2cjdqRXFRMzVaSTFidTBDUzJYLWwxb3JScWZlU2dCSl9tZi1oZENtRzlpZm14eldRWjhjMkgtNnh3?oc=5",
-"t": "2026-12-15T12:06+09:00",
-"tok": [
-"G20서",
-"관세",
-"다자무역",
-"맞불",
-"자화자찬",
-"정면충돌",
-"트럼프vs시진핑"
-],
-"g": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1pbWRPa0k1NDVpYldvOGc4cG9vUnBwYUg4UkZuSG5MSVY2cjdqRXFRMzVaSTFidTBDUzJYLWwxb3JScWZlU2dCSl9tZi1oZENtRzlpZm14eldRWjhjMkgtNnh3?oc=5"
-},
-{
-"kind": "단독",
-"link": "https://biz.chosun.com/topics/law_firm/2026/12/15/5UNLRAF6DND6RESPWW7AXZJNUU/",
-"t": "2026-12-15T12:06+09:00",
-"tok": [
-"310억",
-"80억",
-"LS증권",
-"PF",
-"곳에",
-"담보도",
-"반환",
-"보니",
-"빠뜨려",
-"쓰고",
-"판결문"
-]
-},
-{
-"kind": "주목",
-"link": "https://www.mt.co.kr/economy/2026/12/15/2026121508383276725",
-"t": "2026-12-15T12:06+09:00",
-"tok": [
-"500조",
-"돌파",
-"빼서",
-"샀다",
-"역대",
-"중도인출",
-"최대",
-"퇴직연금"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBweVhYUUh0Zzl6enlLSjZxYjlDUWxVR3Z0LXJXVVZRTk9KUnJtcnlJeHJzbzR6eU1rLVQ4akY0Z1g0MHFRTm9VZEk1emtuY2g5UkJKMDlMRXA?oc=5",
-"t": "2026-12-15T12:06+09:00",
-"tok": [
-"눈앞",
-"발행",
-"스테이블코인",
-"시작",
-"시행",
-"인가",
-"접수",
-"지니어스법"
-]
-},
 {
 "kind": "gov",
 "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793807",
@@ -10821,6 +10728,52 @@
 "하락",
 "한은",
 "효과"
+]
+},
+{
+"kind": "단독",
+"link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFB1TEJYM3NZQmpUTTdLWTFGUjVVUGFIYXhMUVBJb0RPeHpEYy1lMGxRclo3RTVwcVlhT1dFX1l5MnZQaFlm?oc=5",
+"t": "2026-12-23T12:07+09:00",
+"tok": [
+"5년",
+"계약",
+"국산",
+"다음",
+"렉라자",
+"번째",
+"신약으로",
+"위험분담제"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1EUElGcHRzZ2hxdzB3bHZjeTNtcW5hb1FZT0ItVGdXYlBmXzRQSWl6WFByTlBORVFKaFM2dUd5NlRUMU04OE1BaWI5eU5lX0I5WFpZQWE1QQ?oc=5",
+"t": "2026-12-23T12:07+09:00",
+"tok": [
+"13월의",
+"국세청",
+"맞춤",
+"사회",
+"안내",
+"연말정산",
+"월급",
+"절세법",
+"초년생"
+]
+},
+{
+"kind": "크게",
+"link": "https://www.yonhapnewstv.co.kr/news/AKR20261223103655Pa8",
+"t": "2026-12-23T12:07+09:00",
+"tok": [
+"내년",
+"상승",
+"서울",
+"우려",
+"전망",
+"전월세난",
+"주산연",
+"집값"
 ]
 }
 ]
