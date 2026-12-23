@@ -1,22 +1,12 @@
 {
- "구글뉴스 건강": {
+ "구글뉴스:종합부동산세 양도세": {
   "count": 1,
-  "since": "2026-12-23T21:05+09:00",
+  "since": "2026-12-23T22:05+09:00",
   "reason": "HTTPError: HTTP Error 429: Too Many Requests"
  },
- "서울경제 경제": {
-  "count": 2,
-  "since": "2026-12-23T20:05+09:00",
-  "reason": "HTTPError: HTTP Error 403: Forbidden"
- },
- "서울경제 금융": {
-  "count": 2,
-  "since": "2026-12-23T20:05+09:00",
-  "reason": "HTTPError: HTTP Error 403: Forbidden"
- },
- "서울경제 부동산": {
-  "count": 2,
-  "since": "2026-12-23T20:05+09:00",
-  "reason": "HTTPError: HTTP Error 403: Forbidden"
+ "구글뉴스:증시 폭락": {
+  "count": 1,
+  "since": "2026-12-23T22:05+09:00",
+  "reason": "HTTPError: HTTP Error 429: Too Many Requests"
  }
 }

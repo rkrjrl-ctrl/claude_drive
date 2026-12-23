@@ -1,21 +1,6 @@
 {
-"updated": "2026-12-23T21:06+09:00",
+"updated": "2026-12-23T22:06+09:00",
 "items": [
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAyQUUyeHFBQ0NWX21FS2VHWDc2ZmJ5Q29nTU93Y3FWM2o3YUVBTURmSHJUY3ZhNWtjU0tDRktPdzRZOW1DWUZZenhISk9BUk1JVkJUZTc4TE56Rnl3MjdyVXNRc1FiMUhsUHc?oc=5",
-"t": "2026-12-15T22:06+09:00",
-"tok": [
-"경제교육",
-"관리부터",
-"실생활",
-"예방까지",
-"용돈",
-"인천시교육청",
-"전세사기",
-"확대"
-]
-},
 {
 "kind": "속보",
 "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4yUi14dE5ZaWtRYzhSUDA3X1NjNUtwNXhmOE1WbG15YU1HQnZQa0xYbUNOOFBmeFpybzZwczhLMlJydVZnZmRtYjNxQTZITDU3RGlwX1pfMXplUjlDTERoaUNRdXl4dW9U?oc=5",
@@ -10637,6 +10622,55 @@
 "월급",
 "주휴수당",
 "최저임금"
+]
+},
+{
+"kind": "속보",
+"link": "https://www.hankyung.com/article/2026122390927",
+"t": "2026-12-23T22:06+09:00",
+"tok": [
+"75",
+"AA",
+"금리",
+"내년",
+"신용등급",
+"유지",
+"전망",
+"피치"
+],
+"g": "https://www.newsis.com/view/NISX20261223_0003922015"
+},
+{
+"kind": "크게",
+"link": "https://news.jtbc.co.kr/article/NB12334502",
+"t": "2026-12-23T22:06+09:00",
+"tok": [
+"경찰",
+"그대로",
+"본인",
+"사건",
+"인사권",
+"중지",
+"직무",
+"한준호"
+]
+},
+{
+"kind": "크게",
+"link": "https://www.econovill.com/news/articleView.html?idxno=762070",
+"t": "2026-12-23T22:06+09:00",
+"tok": [
+"경제",
+"금융",
+"금통위원들",
+"세종",
+"우려",
+"이전",
+"있어야",
+"전직",
+"중심지에",
+"표명",
+"한은"
 ]
 }
 ]
