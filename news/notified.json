@@ -1,54 +1,6 @@
 {
-"updated": "2026-12-24T06:06+09:00",
+"updated": "2026-12-24T07:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE02SzNBWnVXMXF6V0tZVzgwb1hqN0s1QUpzNmJPOURnRFdlQkJfb1huUFI4ejZHVUlFelFOZURsWVkzcjFVTVpKUUxnZ2Jfano0QVB6dGtfVVFENy1BX20xNnhOaHhfUWd3?oc=5",
-"t": "2026-12-16T06:07+09:00",
-"tok": [
-"18",
-"23",
-"급등",
-"뉴욕증시",
-"상승",
-"약세",
-"엔비디아는",
-"오라클",
-"테슬라"
-],
-"m": 1,
-"g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE02SzNBWnVXMXF6V0tZVzgwb1hqN0s1QUpzNmJPOURnRFdlQkJfb1huUFI4ejZHVUlFelFOZURsWVkzcjFVTVpKUUxnZ2Jfano0QVB6dGtfVVFENy1BX20xNnhOaHhfUWd3?oc=5"
-},
-{
-"kind": "속보",
-"link": "https://www.newsis.com/view/NISX20261216_0003910526",
-"t": "2026-12-16T06:07+09:00",
-"tok": [
-"87",
-"AI",
-"나스닥",
-"뉴욕증시",
-"마감",
-"불안에",
-"오라클",
-"하락",
-"호실적에도"
-],
-"m": 1,
-"g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE02SzNBWnVXMXF6V0tZVzgwb1hqN0s1QUpzNmJPOURnRFdlQkJfb1huUFI4ejZHVUlFelFOZURsWVkzcjFVTVpKUUxnZ2Jfano0QVB6dGtfVVFENy1BX20xNnhOaHhfUWd3?oc=5"
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE52YzZRY0RBRFdxbDc1a3kxZ0hsMk9DSGdqQk9FWW95LUlOaVN1SzVMcmt1TW9aZTZmZUJYOFdrV21pd2xvSmEzQ0ZhUFVLV01GeDJtdzlObGtfcFI0MTllbk1sbzd3VnN6dHdVclBR?oc=5",
-"t": "2026-12-16T06:07+09:00",
-"tok": [
-"86",
-"WTI",
-"국제유가",
-"하락"
-],
-"g": "https://news.google.com/rss/articles/CBMibkFVX3lxTE52YzZRY0RBRFdxbDc1a3kxZ0hsMk9DSGdqQk9FWW95LUlOaVN1SzVMcmt1TW9aZTZmZUJYOFdrV21pd2xvSmEzQ0ZhUFVLV01GeDJtdzlObGtfcFI0MTllbk1sbzd3VnN6dHdVclBR?oc=5"
-},
 {
 "kind": "속보",
 "link": "https://view.asiae.co.kr/article/2026121606093542112",
@@ -10724,6 +10676,117 @@
 "퇴직연금",
 "핀트"
 ]
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1qT0Vla0ZBSzJtRHh4dzVlYlRGVDFaSDVxTFd4bEdxa3E2aEwtY1pJd242N2ZibGRESjFKVHpHU05WQWZNOHpidjBtLU9La2YwdGxjekVUWWU?oc=5",
+"t": "2026-12-24T07:06+09:00",
+"tok": [
+"10",
+"급등",
+"뉴욕증시",
+"마감",
+"상승",
+"앤트로픽",
+"일제히"
+],
+"m": 1,
+"g": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1qT0Vla0ZBSzJtRHh4dzVlYlRGVDFaSDVxTFd4bEdxa3E2aEwtY1pJd242N2ZibGRESjFKVHpHU05WQWZNOHpidjBtLU9La2YwdGxjekVUWWU?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://www.newsis.com/view/NISX20261224_0003922138",
+"t": "2026-12-24T07:06+09:00",
+"tok": [
+"5만선",
+"뉴욕증시",
+"다우",
+"돌파",
+"랠리",
+"마감",
+"연말"
+],
+"m": 1,
+"g": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1qT0Vla0ZBSzJtRHh4dzVlYlRGVDFaSDVxTFd4bEdxa3E2aEwtY1pJd242N2ZibGRESjFKVHpHU05WQWZNOHpidjBtLU9La2YwdGxjekVUWWU?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://view.asiae.co.kr/article/2026122405311075707",
+"t": "2026-12-24T07:06+09:00",
+"tok": [
+"5만",
+"나스닥",
+"뉴욕증시",
+"다우",
+"돌파",
+"마감",
+"상승",
+"일제히"
+],
+"m": 1,
+"g": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1qT0Vla0ZBSzJtRHh4dzVlYlRGVDFaSDVxTFd4bEdxa3E2aEwtY1pJd242N2ZibGRESjFKVHpHU05WQWZNOHpidjBtLU9La2YwdGxjekVUWWU?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1UaXVHWk1xVkRJdk14S2dzUHV2Sy11cG9nOHpUT25SdzJoNjRoUmdxZnp4ZmFxc0hYZlNVclMwVUU4UmVjZlg3WGpYeFZPQzN3MDM0bg?oc=5",
+"t": "2026-12-24T07:06+09:00",
+"tok": [
+"62",
+"WTI",
+"국제유가",
+"급락"
+],
+"g": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1UaXVHWk1xVkRJdk14S2dzUHV2Sy11cG9nOHpUT25SdzJoNjRoUmdxZnp4ZmFxc0hYZlNVclMwVUU4UmVjZlg3WGpYeFZPQzN3MDM0bg?oc=5"
+},
+{
+"kind": "단독",
+"link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1sa05melFZWFZWWXB3aDdHUHZYYzhMN2JRbUhOUEExNWpaYWxpLXZVbWhsZzl6MU8yYndLODlFNUtNSVRSUmtQMlh4NEtRSTUzREp6ZQ?oc=5",
+"t": "2026-12-24T07:06+09:00",
+"tok": [
+"강행",
+"금통위원",
+"대외신인도",
+"위험",
+"이전",
+"일본은행",
+"재검토해야",
+"한은",
+"훼손"
+]
+},
+{
+"kind": "속보",
+"link": "http://www.edaily.co.kr/news/newspath.asp?newsid=02079526645681800",
+"t": "2026-12-24T07:06+09:00",
+"tok": [
+"5만선",
+"강세에",
+"기술주",
+"뉴욕증시",
+"다우",
+"마감",
+"상승",
+"일제히",
+"회복"
+],
+"m": 1,
+"g": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1qT0Vla0ZBSzJtRHh4dzVlYlRGVDFaSDVxTFd4bEdxa3E2aEwtY1pJd242N2ZibGRESjFKVHpHU05WQWZNOHpidjBtLU9La2YwdGxjekVUWWU?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1kODMzaDgwSGhKRXBfSzFQdFozbDNJeTBaUWRyYVdVUUFPMElZcjlZa05KTkU5Q2xoWGkyaFlFVlZBMlBoTFBtSWdnaFNLQjN4?oc=5",
+"t": "2026-12-24T07:06+09:00",
+"tok": [
+"36",
+"5만",
+"다우",
+"산타랠리",
+"없다더니",
+"엔비디아",
+"회복"
+],
+"m": 1,
+"g": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1qT0Vla0ZBSzJtRHh4dzVlYlRGVDFaSDVxTFd4bEdxa3E2aEwtY1pJd242N2ZibGRESjFKVHpHU05WQWZNOHpidjBtLU9La2YwdGxjekVUWWU?oc=5"
 }
 ]
 }
