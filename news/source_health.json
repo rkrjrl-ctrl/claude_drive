@@ -1,22 +1,7 @@
 {
- "구글뉴스:암 환자 지원": {
+ "구글뉴스:삼성전자 SK하이닉스": {
   "count": 1,
-  "since": "2026-12-24T01:05+09:00",
+  "since": "2026-12-24T02:05+09:00",
   "reason": "HTTPError: HTTP Error 429: Too Many Requests"
- },
- "금융위원회": {
-  "count": 1,
-  "since": "2026-12-24T01:05+09:00",
-  "reason": "URLError: <urlopen error timed out>"
- },
- "보건복지부": {
-  "count": 1,
-  "since": "2026-12-24T01:05+09:00",
-  "reason": "URLError: <urlopen error timed out>"
- },
- "정책브리핑": {
-  "count": 1,
-  "since": "2026-12-24T01:05+09:00",
-  "reason": "URLError: <urlopen error timed out>"
  }
 }
