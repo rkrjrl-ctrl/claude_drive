@@ -1,84 +1,6 @@
 {
-"updated": "2026-12-23T16:06+09:00",
+"updated": "2026-12-23T17:07+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://www.khan.co.kr/article/202612151605001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
-"t": "2026-12-15T17:06+09:00",
-"tok": [
-"24일",
-"대법원",
-"명태균",
-"무상",
-"선고",
-"수수",
-"여론조사",
-"윤석열",
-"혐의"
-],
-"g": "https://www.newsis.com/view/NISX20261215_0003909809"
-},
-{
-"kind": "속보",
-"link": "https://www.mt.co.kr/industry/2026/12/15/2026121516475680685",
-"t": "2026-12-15T17:06+09:00",
-"tok": [
-"3조원",
-"LG이노텍",
-"기판에",
-"대응",
-"반도체",
-"선제",
-"수요",
-"투자"
-],
-"g": "https://www.mt.co.kr/industry/2026/12/15/2026121516475680685"
-},
-{
-"kind": "속보",
-"link": "https://www.edaily.co.kr/News/Read?newsId=04175446645678848",
-"t": "2026-12-15T17:06+09:00",
-"tok": [
-"3조원",
-"LG이노텍",
-"구축",
-"국내",
-"기판에",
-"반도체",
-"베트남",
-"신공장",
-"투자"
-],
-"g": "https://www.mt.co.kr/industry/2026/12/15/2026121516475680685"
-},
-{
-"kind": "주목",
-"link": "https://www.edaily.co.kr/News/Read?newsId=04119686645678848",
-"t": "2026-12-15T17:06+09:00",
-"tok": [
-"1월",
-"국민연금",
-"내년",
-"받으며",
-"세금",
-"자동",
-"환급"
-]
-},
-{
-"kind": "주목",
-"link": "https://www.mt.co.kr/world/2026/12/15/2026121514542528560",
-"t": "2026-12-15T17:06+09:00",
-"tok": [
-"대중",
-"무게",
-"반도체",
-"수출",
-"자유시장주의자",
-"트럼프",
-"허용에"
-]
-},
 {
 "kind": "단독",
 "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPekR3cG9ockN6QmNxV0trZFlLUFhpZTg1RE9SOEdtUFo0M1M1alBXOWhKc0RmamxwRTJZT3d3NVZfS2lXczdaMjBGQTZJVk94bmJHb0IwU2F3YkZQMzdZU0RzWnhjZWx2SUdabmhoUDd2aHBVbGFrTF9pdmY3OVBYMWdsbzVIaG9OVS1zMlZ5OEt5U3Rlemp1RkRPTTlFMFZHSGRJcFZYTWZ3azVoWHhVRlhsZVdSVGdPVFZjbEhCYWdnWjhjdGwwd0ZFTF9YRXFBV1dNSmZLMnZzOUZyTEdKdWt6UWJrOWNpY0JDMWlPWHJPTXhzd2hWdW1VaUVXbTZxQUhJ?oc=5",
@@ -10508,6 +10430,183 @@
 "요구",
 "재제청",
 "헌재"
+]
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWnJDQjFuRUhVRi1WVTJsRGs3R3o2djNuNUJlYTFTY1RESmllSjlyY3VCMUktaGtCWHRaSWhLXzBuU0E1dDRsSmwyaGpNS01JQVFrSFlmVVcyMHZxR3dlWl85NTRRQm0ybjFQR2xtMGdiVEhZV2lkYlpma0NWY0d2OVFKaFUtREE?oc=5",
+"t": "2026-12-23T17:07+09:00",
+"tok": [
+"대법",
+"무효화했다",
+"인용",
+"재판소원",
+"판결",
+"헌재"
+],
+"g": "https://www.newsis.com/view/NISX20261223_0003921267"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBDbGZwUEZGbVQ4a1g4TzBuR0ZmLUlGRm0tcXpHQm9oN1ZCTFhtdldtZ0dLRmhBVjhpbkJPd01IRER4dkR1Q2F5b3ZUSWd6X255VW90RmZoQW1XeERrcFZaRVdWLUdUWFlaUmhfdjlCV194RVJBV0docNIBeEFVX3lxTFBYWGVGSV9mbFJ0SXhVd0hrR3pGcDRuNXVjeHY4c0dWUFdDUkJlNVplaUZxYkJkYVdDRGc4blNDcTEyaWFZM2NJS3Z3YnQyUFV6QnZnMVJLZGJZZFR4MHNvSmhoYTBXckR0X0Y1V2hTdHF6S0pseWp2Rw?oc=5",
+"t": "2026-12-23T17:07+09:00",
+"tok": [
+"권리",
+"대법원",
+"재판받을",
+"재판소원서",
+"취소",
+"침해",
+"판결",
+"헌재"
+],
+"g": "https://www.newsis.com/view/NISX20261223_0003921267"
+},
+{
+"kind": "속보",
+"link": "https://www.yna.co.kr/view/AKR20261223148600004",
+"t": "2026-12-23T17:07+09:00",
+"tok": [
+"깊은",
+"대법원장",
+"유감",
+"중앙지법",
+"직무정지",
+"초유의",
+"탄핵",
+"판사들"
+],
+"g": "https://www.yna.co.kr/view/AKR20261223148600004"
+},
+{
+"kind": "속보",
+"link": "https://www.fnnews.com/news/202612231647127496",
+"t": "2026-12-23T17:07+09:00",
+"tok": [
+"깊은",
+"대법원장",
+"독립은",
+"사법권",
+"서울중앙지법",
+"우려와",
+"유감",
+"재판",
+"전제",
+"직무정지",
+"탄핵",
+"필수"
+],
+"g": "https://www.yna.co.kr/view/AKR20261223148600004"
+},
+{
+"kind": "단독",
+"link": "https://www.mt.co.kr/finance/2026/12/23/2026122315034386374",
+"t": "2026-12-23T17:07+09:00",
+"tok": [
+"관리도",
+"발행",
+"스테이블코인",
+"유통",
+"은행들",
+"주도하라더니",
+"허용해달라"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBUcC1HMlhJRXFpMEFCM0lfNjI4MVl4QWRBT0J5RWNsRzBJa25MMlUtTHNCWmhnME5CNlBxdnIyb24xaks2dU9WYURRVkpuYWhRWVFpSWZmMi1MN28zV3ZXNEpGVWk1VUFnTWp1UEpfNGY?oc=5",
+"t": "2026-12-23T17:07+09:00",
+"tok": [
+"3년째",
+"내년",
+"누수에",
+"비급여",
+"실손보험료",
+"오른다",
+"인상폭",
+"확대"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9iX0REb2l3OWk0YTdxUVI3S2RXZW1aNDh4OGVRQkNiYld4QmdkRkh2bjBya2pUbjExeXdIUUdnN25IQVVycVZQemtjZERhOVlVeldqYVFRenZNbU02TkJ6Nw?oc=5",
+"t": "2026-12-23T17:07+09:00",
+"tok": [
+"10",
+"가까이",
+"내년",
+"세대별",
+"실손보험료",
+"오른다",
+"인상",
+"폭은"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9rWEtFWkFDbFVRUXl0MjVCZ2lOSWpWWVlDMHNrTTNLZlR3WjhGSldwblhuS1JJdlAtZExPR0E1R0htbFM2WUJ5eEJiU0VLOHg3Qm40aVlPY1VHUlllZ2RKcW94eXdNN1F2ZnfSAW5BVV95cUxNbFEzMF9kLXpFN1lzOWZZYUhjd3pqU3NudVMxdWNVVFF5Sm13bm42YnV3b3ZHdndnOGdUaGtGZVdDeE9oMlZFbFdiRnVjelZ1X3pQOXFONmI4ejJEaC16eTJjT2Z1cUJ4UHNMNS02UQ?oc=5",
+"t": "2026-12-23T17:07+09:00",
+"tok": [
+"08",
+"국제유가",
+"급등",
+"나스닥",
+"뉴욕증시",
+"반도체통제법",
+"여파에",
+"하락"
+]
+},
+{
+"kind": "주목",
+"link": "https://www.fnnews.com/news/202612231648208275",
+"t": "2026-12-23T17:07+09:00",
+"tok": [
+"FIU",
+"개정",
+"규제",
+"받는다",
+"발행사도",
+"스테이블코인",
+"자금세탁방지",
+"추진",
+"특금법"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9tWEtWRUhGQjdtNzdRU3Y4RmwyRk9nTkliZjVlWlVFZ0x2RFVtaW0zWHFTVzhtajZFaW4xZWFFWEFldk1RSlJKS3VzQnB6c3FEOVhoVEo0Zm1nRE1nemQ2cG5Md25WaWhaODRqZw?oc=5",
+"t": "2026-12-23T17:07+09:00",
+"tok": [
+"102만원",
+"50만원",
+"결혼까지",
+"국세청",
+"내는",
+"세금",
+"세액공제",
+"알짜",
+"월세",
+"중기",
+"청년",
+"취업",
+"혜택"
+]
+},
+{
+"kind": "크게",
+"link": "https://www.yna.co.kr/view/AKR20261223048951008",
+"t": "2026-12-23T17:07+09:00",
+"tok": [
+"강세",
+"관련주",
+"반도체",
+"보복",
+"수출통제법에",
+"우려",
+"중국",
+"특징주",
+"희토류"
 ]
 }
 ]
