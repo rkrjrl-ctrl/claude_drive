@@ -1,72 +1,6 @@
 {
-"updated": "2026-12-23T09:07+09:00",
+"updated": "2026-12-23T10:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Uenl2VHg2ZG9XcXNtUGlsaldFVnM5TjdMNDdGeE1OQ2pRQS1wc3pId0wydm1nZmc0c0laM0FIazZpYl9ZQ3QzOVdmaFRoWk1zY3B4Sy1NSkZDNGhReS1mX3J0Q0NSX0pS?oc=5",
-"t": "2026-12-15T10:06+09:00",
-"tok": [
-"10종목",
-"거래대금",
-"뉴욕증시",
-"마이크론",
-"상승",
-"상위",
-"시간외",
-"앤트로픽",
-"엔비디아",
-"흐름은"
-],
-"g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Uenl2VHg2ZG9XcXNtUGlsaldFVnM5TjdMNDdGeE1OQ2pRQS1wc3pId0wydm1nZmc0c0laM0FIazZpYl9ZQ3QzOVdmaFRoWk1zY3B4Sy1NSkZDNGhReS1mX3J0Q0NSX0pS?oc=5"
-},
-{
-"kind": "속보",
-"link": "https://www.fnnews.com/news/202612150903130103",
-"t": "2026-12-15T10:06+09:00",
-"tok": [
-"03",
-"13",
-"38",
-"5073",
-"735",
-"내린",
-"출발",
-"코스닥은",
-"코스피"
-],
-"m": 1,
-"g": "https://www.fnnews.com/news/202612150903130103"
-},
-{
-"kind": "단독",
-"link": "https://www.fnnews.com/news/202612150911439114",
-"t": "2026-12-15T10:06+09:00",
-"tok": [
-"AI로",
-"ALARM",
-"Fn",
-"fn마켓워치",
-"돌입",
-"베타서비스",
-"시그널",
-"에프앤자산평가",
-"채권시장"
-]
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5tMnR2WEs0VmhSMGxBWjlob3RDa3Z4R0pQcTQwNkNyOUhreTlRNi1ncXBybV9Id01WN2w5MDBhNDhXRzlhd08xZXBGZmJvc2w4bDQ0c2JicnVPU1lHMmppLWhB?oc=5",
-"t": "2026-12-15T10:06+09:00",
-"tok": [
-"4만5000달러선",
-"다시",
-"비명",
-"비트코인",
-"투자자",
-"후퇴"
-],
-"g": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5tMnR2WEs0VmhSMGxBWjlob3RDa3Z4R0pQcTQwNkNyOUhreTlRNi1ncXBybV9Id01WN2w5MDBhNDhXRzlhd08xZXBGZmJvc2w4bDQ0c2JicnVPU1lHMmppLWhB?oc=5"
-},
 {
 "kind": "gov",
 "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793785",
@@ -10873,6 +10807,69 @@
 ],
 "m": 1,
 "g": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBGQlA2RWhSVVVkaEVINVFvamM3eFdaYmdvYkxEM1E0ejE3aUVoQ1dxOGVBRFZHU2RtUk1MajVaTzJaWEVyZHdNNHNZOTdnOU1OdXB0Nw?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://www.newsis.com/view/NISX20261223_0003920425",
+"t": "2026-12-23T10:06+09:00",
+"tok": [
+"23곳",
+"금감원",
+"금융시장",
+"산은",
+"수도권",
+"연계",
+"잔류",
+"직접",
+"필수"
+],
+"g": "https://www.newsis.com/view/NISX20261223_0003920425"
+},
+{
+"kind": "속보",
+"link": "https://www.mt.co.kr/estate/2026/12/23/2026122309401583901",
+"t": "2026-12-23T10:06+09:00",
+"tok": [
+"6개",
+"금감원",
+"기준",
+"무보",
+"산은",
+"서울",
+"수출입은행",
+"잔류",
+"적용"
+],
+"g": "https://www.newsis.com/view/NISX20261223_0003920425"
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5jNDFLaW4yZGhPbFdwNGdFS2w3NTJmWWRxRmZ1SFM5dmQxVUwxZHlQLTRrRlpmbFByekJPSS1HaVdyYWVpdjY1b1AtdUNvWlB5aER5U0FwSG9MUzhQQnVUclpZSmdpNVNaVFZPeQ?oc=5",
+"t": "2026-12-23T10:06+09:00",
+"tok": [
+"DB손보",
+"기술분쟁",
+"맞손",
+"소송보험료",
+"수출",
+"지원",
+"코트라",
+"해외"
+]
+},
+{
+"kind": "크게",
+"link": "https://www.hani.co.kr/arti/politics/politics_general/1293269.html",
+"t": "2026-12-23T10:06+09:00",
+"tok": [
+"규탄",
+"대학생",
+"뷰리핑",
+"조희대",
+"총궐기",
+"탄핵",
+"행진"
+]
 }
 ]
 }

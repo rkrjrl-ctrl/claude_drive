@@ -1,17 +1,7 @@
 {
- "금융위원회": {
-  "count": 2,
-  "since": "2026-12-23T08:05+09:00",
-  "reason": "URLError: <urlopen error timed out>"
- },
- "보건복지부": {
-  "count": 2,
-  "since": "2026-12-23T08:05+09:00",
-  "reason": "URLError: <urlopen error timed out>"
- },
- "정책브리핑": {
-  "count": 2,
-  "since": "2026-12-23T08:05+09:00",
-  "reason": "URLError: <urlopen error timed out>"
+ "구글뉴스:실손보험": {
+  "count": 1,
+  "since": "2026-12-23T10:05+09:00",
+  "reason": "HTTPError: HTTP Error 429: Too Many Requests"
  }
 }
