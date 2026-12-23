@@ -1,26 +1,21 @@
 {
- "구글뉴스:간병보험": {
+ "구글뉴스 건강": {
   "count": 1,
-  "since": "2026-12-23T20:05+09:00",
-  "reason": "HTTPError: HTTP Error 429: Too Many Requests"
- },
- "구글뉴스:장기요양보험": {
-  "count": 1,
-  "since": "2026-12-23T20:05+09:00",
+  "since": "2026-12-23T21:05+09:00",
   "reason": "HTTPError: HTTP Error 429: Too Many Requests"
  },
  "서울경제 경제": {
-  "count": 1,
+  "count": 2,
   "since": "2026-12-23T20:05+09:00",
   "reason": "HTTPError: HTTP Error 403: Forbidden"
  },
  "서울경제 금융": {
-  "count": 1,
+  "count": 2,
   "since": "2026-12-23T20:05+09:00",
   "reason": "HTTPError: HTTP Error 403: Forbidden"
  },
  "서울경제 부동산": {
-  "count": 1,
+  "count": 2,
   "since": "2026-12-23T20:05+09:00",
   "reason": "HTTPError: HTTP Error 403: Forbidden"
  }
