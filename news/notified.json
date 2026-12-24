@@ -1,99 +1,6 @@
 {
-"updated": "2026-12-24T08:06+09:00",
+"updated": "2026-12-24T09:07+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://view.asiae.co.kr/article/2026121608102426753",
-"t": "2026-12-16T09:07+09:00",
-"tok": [
-"엔비디아",
-"우려",
-"젠슨황은",
-"증시",
-"천재",
-"충격",
-"트럼프"
-],
-"g": "https://view.asiae.co.kr/article/2026121608102426753"
-},
-{
-"kind": "속보",
-"link": "https://biz.chosun.com/stock/stock_general/2026/12/16/YOMNID2H3FE2JKD2VUZX6BYFHU/",
-"t": "2026-12-16T09:07+09:00",
-"tok": [
-"4880선에서",
-"출발",
-"코스피",
-"하락한"
-],
-"m": 1,
-"g": "https://biz.chosun.com/stock/stock_general/2026/12/16/YOMNID2H3FE2JKD2VUZX6BYFHU/"
-},
-{
-"kind": "속보",
-"link": "https://www.newsis.com/view/NISX20261216_0003910772",
-"t": "2026-12-16T09:07+09:00",
-"tok": [
-"18",
-"731",
-"76",
-"76포인트",
-"개장",
-"내린",
-"코스닥"
-],
-"m": 1,
-"g": "https://biz.chosun.com/stock/stock_general/2026/12/16/YOMNID2H3FE2JKD2VUZX6BYFHU/"
-},
-{
-"kind": "속보",
-"link": "https://www.newsis.com/view/NISX20261216_0003910768",
-"t": "2026-12-16T09:07+09:00",
-"tok": [
-"126",
-"31",
-"4883",
-"53",
-"73포인트",
-"개장",
-"내린",
-"코스피"
-],
-"m": 1,
-"g": "https://biz.chosun.com/stock/stock_general/2026/12/16/YOMNID2H3FE2JKD2VUZX6BYFHU/"
-},
-{
-"kind": "속보",
-"link": "https://www.newsis.com/view/NISX20261216_0003910773",
-"t": "2026-12-16T09:07+09:00",
-"tok": [
-"4900선",
-"가까이",
-"밑으로",
-"초반",
-"코스피",
-"하락"
-],
-"m": 1,
-"g": "https://biz.chosun.com/stock/stock_general/2026/12/16/YOMNID2H3FE2JKD2VUZX6BYFHU/"
-},
-{
-"kind": "크게",
-"link": "https://www.fnnews.com/news/202612160732314035",
-"t": "2026-12-16T09:07+09:00",
-"tok": [
-"AI",
-"금리",
-"내년",
-"뉴욕",
-"연은",
-"열풍",
-"인상",
-"총재",
-"추가",
-"필요"
-]
-},
 {
 "kind": "속보",
 "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE43bkRySGxENjcyclhaa0tZYU1rTjhXTG9MSnUzNDF6YUl0QnBfdTBDRGRDUFp3bnEwQWItR0x0ZmhXOEEyRHc1Vi1xRHJjRV9IM3hN0gFYQVVfeXFMTXZlZEJBaTdNdEtUdURmSkFEa0pnUl9IRzhGeVNyemU3NlNzdTgtRGNxbTVTa2NjZjRYQ0czOUl3V3JwYkZjN2JCdG82bDZkeDFlZFpBdm9HNQ?oc=5",
@@ -10650,6 +10557,104 @@
 "펀드에"
 ],
 "g": "https://www.edaily.co.kr/News/Read?newsId=02637126645681800"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBYbFR5YmJVaEUxUVh6SXlWdjJ6UE1sYzlzcWJRZ3RYczhtVGlqMmVjdjhOa255V0xnS2Q5dUMwRlNYRm1icDlyaDRaY1pJeUIzRkV2UGI2bFMtdGdpTF9Qd2R2SE45b2VJMWNsLU5WM29EQ1pfSzZLYnZ2Y9IBgAFBVV95cUxPbzhEM0w5V2loVzNNZWR3OGQ3a0kwWTlZN3Znc0dSWWFZNEJUUWc0d09wTHF3bkZvM3loVk1DT0JyRkQ2VGtxR09fQ24xV3RTcnd6OUo0UjJic0NKSV9zS3cyU1FaQTBoQVlpNnBMbWktaVMxekZsQjE2UU1IRmw3Wg?oc=5",
+"t": "2026-12-24T09:07+09:00",
+"tok": [
+"36",
+"물가",
+"삼전닉스",
+"상승",
+"압력에도",
+"엔비디아",
+"프리장"
+],
+"g": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBYbFR5YmJVaEUxUVh6SXlWdjJ6UE1sYzlzcWJRZ3RYczhtVGlqMmVjdjhOa255V0xnS2Q5dUMwRlNYRm1icDlyaDRaY1pJeUIzRkV2UGI2bFMtdGdpTF9Qd2R2SE45b2VJMWNsLU5WM29EQ1pfSzZLYnZ2Y9IBgAFBVV95cUxPbzhEM0w5V2loVzNNZWR3OGQ3a0kwWTlZN3Znc0dSWWFZNEJUUWc0d09wTHF3bkZvM3loVk1DT0JyRkQ2VGtxR09fQ24xV3RTcnd6OUo0UjJic0NKSV9zS3cyU1FaQTBoQVlpNnBMbWktaVMxekZsQjE2UU1IRmw3Wg?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://www.newsis.com/view/NISX20261224_0003922338",
+"t": "2026-12-24T09:07+09:00",
+"tok": [
+"03포인트",
+"56",
+"746",
+"81",
+"개장",
+"오른",
+"코스닥"
+],
+"m": 1,
+"g": "https://www.newsis.com/view/NISX20261224_0003922338"
+},
+{
+"kind": "속보",
+"link": "https://www.newsis.com/view/NISX20261224_0003922337",
+"t": "2026-12-24T09:07+09:00",
+"tok": [
+"32",
+"34",
+"5293",
+"69",
+"88포인트",
+"개장",
+"오른",
+"코스피"
+],
+"m": 1,
+"g": "https://www.newsis.com/view/NISX20261224_0003922338"
+},
+{
+"kind": "속보",
+"link": "https://www.fnnews.com/news/202612240900580585",
+"t": "2026-12-24T09:07+09:00",
+"tok": [
+"32",
+"34",
+"5293",
+"오른",
+"출발",
+"코스피"
+],
+"m": 1,
+"g": "https://www.newsis.com/view/NISX20261224_0003922338"
+},
+{
+"kind": "속보",
+"link": "http://www.edaily.co.kr/news/newspath.asp?newsid=02889686645681800",
+"t": "2026-12-24T09:07+09:00",
+"tok": [
+"34",
+"5300선",
+"눈앞",
+"무역휴전",
+"미중",
+"상승",
+"연장에",
+"코스피"
+],
+"m": 1,
+"g": "https://www.newsis.com/view/NISX20261224_0003922338"
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1McTRvdElvM2JWZmsxQldQMnBRN01aR0FGM1FUd1MwZ3djZHhRa3ZLckZ0WG9vaUZ0VUhwYUxTd19WVUFPbkg4Wm5CZ1FYZGtTLV9HNQ?oc=5",
+"t": "2026-12-24T09:07+09:00",
+"tok": [
+"KB",
+"SK하이닉스",
+"기대",
+"배당소득",
+"분리과세",
+"삼성전자",
+"소각",
+"수혜",
+"자사주",
+"재평가",
+"확대"
+]
 }
 ]
 }
