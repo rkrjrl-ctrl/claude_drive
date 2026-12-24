@@ -1,122 +1,6 @@
 {
-"updated": "2026-12-24T17:07+09:00",
+"updated": "2026-12-24T18:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1raTBQS0dyeU1fSXJoYXR3V21aX1UxUHNGZW9VR2hwd09SNDNiX3NBd1FleHZUS21OczBMZ3c0NFAydFpRTTJCeFZmTGRxR0YxOWR2YXo2VXdqZGFQUjF2cHpR?oc=5",
-"t": "2026-12-16T18:06+09:00",
-"tok": [
-"304번",
-"3년간",
-"노렸다",
-"수출",
-"시도",
-"엔비디아칩",
-"연구",
-"중국군",
-"핵무기"
-],
-"g": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1raTBQS0dyeU1fSXJoYXR3V21aX1UxUHNGZW9VR2hwd09SNDNiX3NBd1FleHZUS21OczBMZ3c0NFAydFpRTTJCeFZmTGRxR0YxOWR2YXo2VXdqZGFQUjF2cHpR?oc=5"
-},
-{
-"kind": "속보",
-"link": "https://www.newsis.com/view/NISX20261216_0003912086",
-"t": "2026-12-16T18:06+09:00",
-"tok": [
-"대법원장",
-"법관교수들",
-"부당한",
-"사법연수원",
-"우려",
-"탄핵"
-],
-"g": "https://www.newsis.com/view/NISX20261216_0003912086"
-},
-{
-"kind": "단독",
-"link": "https://news.jtbc.co.kr/article/NB12333355",
-"t": "2026-12-16T18:06+09:00",
-"tok": [
-"국토부",
-"논란에",
-"배달노동자",
-"신설하라",
-"아파트",
-"인권",
-"전국",
-"조항",
-"지자체에",
-"천룡인"
-]
-},
-{
-"kind": "단독",
-"link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1OLXZFSU9mNXR5ZU5MV1d3b0Z5ZE9KTnlieHlKNmNqWklXSlRWZHdSZ2x0RURvTEc0UkFyWGY5UTJ2QXI1SWJJT2ZoYUw2R2FDYnfSAVNBVV95cUxOSU5tdGVlVmwxQ3pCb2VHeWtTaE1qSDl4dW42UGtkajhYVU56NDdMOThRUGY4RWZJVlZ6R3ZiN3RJNk5McC1QTkFSbXQ5NWk4V1Raaw?oc=5",
-"t": "2026-12-16T18:06+09:00",
-"tok": [
-"1200번",
-"VI",
-"개선책",
-"거래소에",
-"경보",
-"금융위",
-"요구",
-"울리는",
-"증시",
-"하루"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBsQkxxTVN1NUw2MVVLZW5tcFl2bjJqMmRPZXZya2twZXVROHRDTVhXYUdEM3RDN0h5c2JtTEZteXhkMUctQTZNQ0Fsc2Q5Nkl5X2Y2Q0ZvNS1JRUotZE1tZERwbWZWMVF4ZndR?oc=5",
-"t": "2026-12-16T18:06+09:00",
-"tok": [
-"2030",
-"203만",
-"26",
-"400만",
-"6배",
-"가입자",
-"국민연금",
-"내고",
-"불신",
-"증폭",
-"초창기",
-"타갔다"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5RdkJ3MV8yMXZrWVpTdFJQS1JkTl9POXo2R3IyM0wyRkdDbTZoOGFxMHV5VXhJaDlEaE1SbWkyQ0I4RlRvT0F6cjVQb0UwaWRKTWJ4SVhqOUNDeS1O?oc=5",
-"t": "2026-12-16T18:06+09:00",
-"tok": [
-"17개",
-"AI가",
-"공개",
-"대상",
-"산정특례",
-"심사기준",
-"심평원",
-"읽는",
-"항목"
-]
-},
-{
-"kind": "주목",
-"link": "https://www.fnnews.com/news/202612161734267650",
-"t": "2026-12-16T18:06+09:00",
-"tok": [
-"ETF",
-"가상자산",
-"거래",
-"대한상의",
-"법인",
-"중개부터",
-"해외",
-"허용해야",
-"현물"
-]
-},
 {
 "kind": "단독",
 "link": "https://www.hani.co.kr/arti/economy/property/1292346.html",
@@ -10474,6 +10358,67 @@
 "양평고속도로",
 "의혹",
 "판결"
+]
+},
+{
+"kind": "주목",
+"link": "https://www.donga.com/news/Society/article/all/20261224/135262407/1",
+"t": "2026-12-24T18:06+09:00",
+"tok": [
+"84",
+"나설",
+"내년",
+"등록금",
+"상당수",
+"상한",
+"인상"
+]
+},
+{
+"kind": "크게",
+"link": "https://biz.chosun.com/stock/finance/2026/12/24/XGDW7SE6UJEXZJ7BMEGLZTKJBU/",
+"t": "2026-12-24T18:06+09:00",
+"tok": [
+"간부",
+"결정",
+"반발",
+"서울보증보험",
+"예보",
+"이전",
+"지방",
+"철회하라"
+]
+},
+{
+"kind": "크게",
+"link": "https://www.hani.co.kr/arti/society/society_general/1293571.html",
+"t": "2026-12-24T18:06+09:00",
+"tok": [
+"1심보다",
+"2년",
+"4개월",
+"늘어",
+"정교유착",
+"징역",
+"한학자",
+"항소심서",
+"형량"
+]
+},
+{
+"kind": "크게",
+"link": "https://www.newsis.com/view/NISX20261224_0003923601",
+"t": "2026-12-24T18:06+09:00",
+"tok": [
+"1심",
+"가담",
+"김명수",
+"내란",
+"무죄",
+"자체",
+"충격",
+"특검",
+"합참의장"
 ]
 }
 ]
