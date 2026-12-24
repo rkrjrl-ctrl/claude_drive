@@ -1,12 +1,17 @@
 {
- "경향 경제": {
+ "금융위원회": {
   "count": 1,
-  "since": "2026-12-25T00:06+09:00",
-  "reason": "받았지만 글이 0건"
+  "since": "2026-12-25T01:05+09:00",
+  "reason": "URLError: <urlopen error timed out>"
  },
- "경향 사회": {
+ "보건복지부": {
   "count": 1,
-  "since": "2026-12-25T00:06+09:00",
-  "reason": "받았지만 글이 0건"
+  "since": "2026-12-25T01:05+09:00",
+  "reason": "URLError: <urlopen error timed out>"
+ },
+ "정책브리핑": {
+  "count": 1,
+  "since": "2026-12-25T01:05+09:00",
+  "reason": "URLError: <urlopen error timed out>"
  }
 }
