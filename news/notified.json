@@ -1,28 +1,6 @@
 {
-"updated": "2026-12-25T01:07+09:00",
+"updated": "2026-12-25T02:07+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ObXZ3TXpDRm82ZERrUVFtT1JqTXFtRzY1R21fbnljU1NZTVlxTWhJV1Y5TnFzTVl5eWdRUkdoT2JVQXBWaU83WkJKQldvaHRJck51N0FBbEE?oc=5",
-"t": "2026-12-17T02:06+09:00",
-"tok": [
-"4만3000달러대",
-"비트코인",
-"하락"
-],
-"g": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ObXZ3TXpDRm82ZERrUVFtT1JqTXFtRzY1R21fbnljU1NZTVlxTWhJV1Y5TnFzTVl5eWdRUkdoT2JVQXBWaU83WkJKQldvaHRJck51N0FBbEE?oc=5"
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBsWWhERU9saUZBMEFlSFpVS3lFUl9ucnRMWWlPdDc1TG05MDY1YTJDREstbHdJTGo1X29zVGF2Si1BemlrdDdtajhsSE9ucXdLZXktM3RCMDI?oc=5",
-"t": "2026-12-17T02:06+09:00",
-"tok": [
-"4만2000달러대",
-"비트코인",
-"하락"
-],
-"g": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ObXZ3TXpDRm82ZERrUVFtT1JqTXFtRzY1R21fbnljU1NZTVlxTWhJV1Y5TnFzTVl5eWdRUkdoT2JVQXBWaU83WkJKQldvaHRJck51N0FBbEE?oc=5"
-},
 {
 "kind": "속보",
 "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5xVEpWbFlhTDl5c0RoVjVMRV9zX1JYRk85bi1NcU4xQ2o3VVNRbkgxRFVJN1dqUnViNE9wRlBqdUJxZGRSRHRadUpmS0hlWmhsM1ZjazZ5dFUtU05TU3NHTEN5NWZOaFFv?oc=5",
@@ -10465,6 +10443,35 @@
 "국민건강보험",
 "연속",
 "일산병원"
+]
+},
+{
+"kind": "단독",
+"link": "https://www.donga.com/news/Society/article/all/20261224/135264785/2",
+"t": "2026-12-25T02:07+09:00",
+"tok": [
+"기증에",
+"난임",
+"시술",
+"어려운",
+"제약"
+]
+},
+{
+"kind": "단독",
+"link": "https://www.donga.com/news/Economy/article/all/20261224/135264979/2",
+"t": "2026-12-25T02:07+09:00",
+"tok": [
+"1년새",
+"36",
+"공포에",
+"늘어",
+"모시기",
+"보안",
+"연준",
+"임원",
+"출신",
+"해킹"
 ]
 }
 ]
