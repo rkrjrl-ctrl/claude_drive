@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T03:06+09:00",
+"updated": "2026-12-25T03:55+09:00",
 "items": [
 {
 "kind": "단독",
@@ -10462,6 +10462,40 @@
 "출신",
 "해킹"
 ]
+},
+{
+"kind": "속보",
+"link": "http://www.edaily.co.kr/news/newspath.asp?newsid=01295606645682128",
+"t": "2026-12-25T03:55+09:00",
+"tok": [
+"86",
+"다우",
+"무역휴전",
+"미중",
+"산타랠리",
+"연장에",
+"웃었다",
+"첫날"
+],
+"m": 1,
+"g": "http://www.edaily.co.kr/news/newspath.asp?newsid=01295606645682128"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5tMlo5TnZkM1VPNlJCdEE1Z21tRlZxa2lvMUNxQ3JoYVZsQTlYM3VwM0E4TWZoMnBCOFlGTzRIcl9hT2tKZ29VQktzMDF1OXdCcXg0ZmlpQVFRY2M?oc=5",
+"t": "2026-12-25T03:55+09:00",
+"tok": [
+"3대",
+"기대감",
+"뉴욕증시",
+"마감",
+"모두",
+"산타랠리",
+"상승",
+"지수"
+],
+"m": 1,
+"g": "http://www.edaily.co.kr/news/newspath.asp?newsid=01295606645682128"
 }
 ]
 }
