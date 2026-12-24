@@ -1,163 +1,6 @@
 {
-"updated": "2026-12-24T14:06+09:00",
+"updated": "2026-12-24T15:07+09:00",
 "items": [
-{
-"kind": "gov",
-"link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794043",
-"t": "2026-12-16T15:06+09:00",
-"tok": [
-"꼼꼼하게",
-"돌려받으세요",
-"연말정산",
-"챙겨서",
-"혜택으로"
-]
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9lcWM3TW5PY1pBdVVMcndCb1ZTRmluWEZ2eVBlSzgwWU1PbGt4X0RjZ2VFZDJZTXJ3dkFXWXVYYU1EMHM2NkxBZWhMOGFDdno1WVl6LXNsQk1Mak4xaVlvYXFHNW5YNFhY?oc=5",
-"t": "2026-12-16T15:06+09:00",
-"tok": [
-"국제유가",
-"급증",
-"원유",
-"재고"
-],
-"g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9lcWM3TW5PY1pBdVVMcndCb1ZTRmluWEZ2eVBlSzgwWU1PbGt4X0RjZ2VFZDJZTXJ3dkFXWXVYYU1EMHM2NkxBZWhMOGFDdno1WVl6LXNsQk1Mak4xaVlvYXFHNW5YNFhY?oc=5"
-},
-{
-"kind": "속보",
-"link": "https://www.hankyung.com/article/2026121636207",
-"t": "2026-12-16T15:06+09:00",
-"tok": [
-"동의",
-"미중",
-"반도체",
-"분야",
-"실현",
-"윈윈",
-"협력과",
-"호혜"
-],
-"g": "https://www.yna.co.kr/view/AKR20261216101900083"
-},
-{
-"kind": "속보",
-"link": "https://www.fnnews.com/news/202612161400206805",
-"t": "2026-12-16T15:06+09:00",
-"tok": [
-"10명",
-"11명",
-"40명",
-"금감원",
-"법무부",
-"요청",
-"조작기소",
-"중수청",
-"특검",
-"파견"
-],
-"g": "https://www.fnnews.com/news/202612161400206805"
-},
-{
-"kind": "단독",
-"link": "https://biz.chosun.com/topics/law_firm/2026/12/16/ARE4GQPGZBCUTP7SRGYCH3VV44/",
-"t": "2026-12-16T15:06+09:00",
-"tok": [
-"SK하이닉스",
-"고소",
-"김희영",
-"대표",
-"동거인",
-"매체",
-"보도한",
-"부친의",
-"의혹",
-"중개",
-"최태원"
-]
-},
-{
-"kind": "단독",
-"link": "https://www.edaily.co.kr/News/Read?newsId=03562086645679176",
-"t": "2026-12-16T15:06+09:00",
-"tok": [
-"갈등",
-"극한",
-"명시",
-"배달",
-"서울시",
-"아파트",
-"인권",
-"제동",
-"존중",
-"준칙에"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9IYVp6SHU1bXJ6dm5oZHFYWl93ODRIdFh2UnVRY094MG9qcjgtVExUMVNHRHkteXA2UnZOcUhQakNVZ0dUSC02THo4RFR1OTdWdUU5UmVwdnNsbFlkODBsSkNVd1hQZw?oc=5",
-"t": "2026-12-16T15:06+09:00",
-"tok": [
-"2026년",
-"기초연금",
-"보건복지부",
-"사업",
-"선정",
-"우수",
-"울진군",
-"지자체"
-]
-},
-{
-"kind": "크게",
-"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008895722&plink=RSSLINK&cooper=RSSREADER",
-"t": "2026-12-16T15:06+09:00",
-"tok": [
-"논의",
-"문제",
-"미중",
-"반도체",
-"수출",
-"신화통신",
-"정상",
-"타이완",
-"한반도"
-]
-},
-{
-"kind": "크게",
-"link": "https://www.yna.co.kr/view/AKR20261216117400004",
-"t": "2026-12-16T15:06+09:00",
-"tok": [
-"고의인정",
-"대표",
-"리셋",
-"무죄",
-"법원",
-"어려워",
-"전현직",
-"쿠팡CFS",
-"퇴직금"
-]
-},
-{
-"kind": "크게",
-"link": "https://biz.chosun.com/science-chosun/bio/2026/12/16/S6MKDFLMXJAFXPWPI4MMFXTWIM/",
-"t": "2026-12-16T15:06+09:00",
-"tok": [
-"감소",
-"결과",
-"공개",
-"비임상",
-"셀트리온",
-"신약",
-"자가면역질환",
-"항체",
-"확인",
-"효과"
-]
-},
 {
 "kind": "속보",
 "link": "https://www.newsis.com/view/NISX20261216_0003911217",
@@ -10643,6 +10486,99 @@
 "지켜질",
 "평화",
 "휴전"
+]
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBJYm5Qc0x6MWg4emVNMDVJRlRXeFI2ZUxTTnBYWEZ2NkFBUGJlcUZXZU9KSkVYQmlsb0gzdjRTYmo1ZWF0S1h1bDNaRFhFUXlaa0l4MHg5ZEs?oc=5",
+"t": "2026-12-24T15:07+09:00",
+"tok": [
+"4주째",
+"꺾였다",
+"서울",
+"아파트값",
+"양천",
+"영등포도",
+"하락"
+],
+"g": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBJYm5Qc0x6MWg4emVNMDVJRlRXeFI2ZUxTTnBYWEZ2NkFBUGJlcUZXZU9KSkVYQmlsb0gzdjRTYmo1ZWF0S1h1bDNaRFhFUXlaa0l4MHg5ZEs?oc=5"
+},
+{
+"kind": "단독",
+"link": "https://www.fnnews.com/news/202612221458260264",
+"t": "2026-12-24T15:07+09:00",
+"tok": [
+"10년째",
+"꿈틀",
+"물류단지",
+"시장정비사업",
+"시흥유통상가",
+"아파트",
+"지지부진",
+"짓자"
+]
+},
+{
+"kind": "속보",
+"link": "https://www.mt.co.kr/society/2026/12/24/2026122414131360140",
+"t": "2026-12-24T15:07+09:00",
+"tok": [
+"기존",
+"대법",
+"대법관",
+"배당",
+"배제",
+"예정",
+"재판소원",
+"주심",
+"취소사건"
+],
+"g": "https://www.mt.co.kr/society/2026/12/24/2026122414131360140"
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5qT1puVk5zWDVieF9ob1RBS2ZvdC1FY1g5VF9scVg0UjNXVVpxazVnNGxMZXJJdVkzZkxxTURaWkpHbUNKNDRFeG5TTkFQQTllUzVKclJuMFJGNjZCYUY1RWJkbE5QVlV4RmhtWUhkYmdvdw?oc=5",
+"t": "2026-12-24T15:07+09:00",
+"tok": [
+"2027년",
+"30",
+"38만원",
+"기초연금",
+"달라진다",
+"받나",
+"부부",
+"소득",
+"수령액도",
+"인상",
+"하위"
+]
+},
+{
+"kind": "주목",
+"link": "https://www.edaily.co.kr/News/Read?newsId=03995046645681800",
+"t": "2026-12-24T15:07+09:00",
+"tok": [
+"국민연금공단",
+"본부",
+"부서장",
+"인사",
+"전보"
+]
+},
+{
+"kind": "주목",
+"link": "https://www.edaily.co.kr/News/Read?newsId=03998326645681800",
+"t": "2026-12-24T15:07+09:00",
+"tok": [
+"노사",
+"인상",
+"임금",
+"임단협",
+"체결",
+"총파업",
+"최종",
+"코레일",
+"피한"
 ]
 }
 ]
