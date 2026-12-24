@@ -1,22 +1,6 @@
 {
-"updated": "2026-12-24T20:07+09:00",
+"updated": "2026-12-24T21:07+09:00",
 "items": [
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE81bHFKOFZYSGNvc1FKUmEtenRGU3F5eTVKX2p6dG5vcFkyY3hwSXdTZGhZOEUzVnpiM1loblk1dE5JMkFQUTZHSWVhSF9EWVBxSXpTRml4VHhodw?oc=5",
-"t": "2026-12-16T21:06+09:00",
-"tok": [
-"10명",
-"8명",
-"간병비",
-"건보",
-"보험료",
-"요양병원",
-"의향은",
-"적용",
-"찬성"
-]
-},
 {
 "kind": "주목",
 "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWFhvRkotR1ZqV0lfV1EyWXVlQmp2SUdoLWFIRmRDdXg0V3hEU284RXpJanRDeFpyQUE2RGtiUW1IMlhUX1U3UEY0cGVBZWtJS1BUbkFxa054c3N1akI2Z2dSWlNTWjkzOC1oVFdtT01jUlZlMUNnQmJzNnNTT0x2UG95NHB4bFdxdUtWV2w0cENiS2FNNGtwZmFFVzRIT1I0VEFFUk1JRE5lanlBZEZRTg?oc=5",
@@ -10454,6 +10438,62 @@
 "조석래",
 "혐의",
 "효성"
+]
+},
+{
+"kind": "gov",
+"link": "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&list_no=1493314&act=view",
+"t": "2026-12-24T21:07+09:00",
+"tok": [
+"개최",
+"국민연금기금운용위원회",
+"제9차"
+]
+},
+{
+"kind": "주목",
+"link": "https://www.fnnews.com/news/202612242046085714",
+"t": "2026-12-24T21:07+09:00",
+"tok": [
+"국내주식",
+"국민연금",
+"내년",
+"수급",
+"영향",
+"줄인다",
+"증시",
+"촉각",
+"투자",
+"허용"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeTlPZ3JrbGFXTDd0QzRHVDl2aEg4LVhzVDdONXFQbUlyWkdOOTlJYXh5T2VLU1RhQ3VmSS12dzVyWGZWSFV4MmtYZnhqSThIblViLW9IOEJNTkNzS1hVWGptZXdYbGF6UmYzMlVtRjg3aFVoUXdkSmItTGNlVy00ZGMtY0lkbWE3UVprME82eGVvWmtVWlFJaEJRTm1Ib3BXb240M1FaTGFQQUFBOWN2aTBYa1N1aGxn?oc=5",
+"t": "2026-12-24T21:07+09:00",
+"tok": [
+"검토",
+"결제",
+"도입",
+"동대문종합시장",
+"스테이블코인",
+"정산",
+"카카오페이"
+]
+},
+{
+"kind": "크게",
+"link": "https://view.asiae.co.kr/article/2026122420502668218",
+"t": "2026-12-24T21:07+09:00",
+"tok": [
+"AI",
+"경찰",
+"관세사",
+"부정행위",
+"수사",
+"수석",
+"의혹",
+"합격자"
 ]
 }
 ]
