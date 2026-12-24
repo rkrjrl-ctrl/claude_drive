@@ -1,22 +1,22 @@
 {
- "금융감독원 보도자료": {
+ "한국경제 경제": {
   "count": 1,
-  "since": "2026-12-25T03:54+09:00",
-  "reason": "URLError: <urlopen error timed out>"
+  "since": "2026-12-25T05:06+09:00",
+  "reason": "HTTPError: HTTP Error 403: Forbidden"
  },
- "금융위원회": {
+ "한국경제 국제": {
   "count": 1,
-  "since": "2026-12-25T03:54+09:00",
-  "reason": "URLError: <urlopen error timed out>"
+  "since": "2026-12-25T05:06+09:00",
+  "reason": "HTTPError: HTTP Error 403: Forbidden"
  },
- "보건복지부": {
+ "한국경제 금융": {
   "count": 1,
-  "since": "2026-12-25T03:54+09:00",
-  "reason": "URLError: <urlopen error timed out>"
+  "since": "2026-12-25T05:06+09:00",
+  "reason": "HTTPError: HTTP Error 403: Forbidden"
  },
- "정책브리핑": {
+ "한국경제 부동산": {
   "count": 1,
-  "since": "2026-12-25T03:54+09:00",
-  "reason": "URLError: <urlopen error timed out>"
+  "since": "2026-12-25T05:06+09:00",
+  "reason": "HTTPError: HTTP Error 403: Forbidden"
  }
 }
