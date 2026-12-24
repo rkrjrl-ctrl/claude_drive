@@ -1,36 +1,6 @@
 {
-"updated": "2026-12-24T12:07+09:00",
+"updated": "2026-12-24T13:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBTUUY0OUtjWTgtVnQ1MkFGWW9uS0RUWTEtTE1EdHhoX1U4SEw2VW5IVUltY3ppU3Z2RElsWWdPak1ENV83ZGVXUmd5Z2prYkxEU09Qd1NNQTlEakhBT0ZINnZR?oc=5",
-"t": "2026-12-16T13:06+09:00",
-"tok": [
-"279조3500억년",
-"걸릴",
-"나와",
-"보고서",
-"비트코인",
-"해킹"
-],
-"g": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBTUUY0OUtjWTgtVnQ1MkFGWW9uS0RUWTEtTE1EdHhoX1U4SEw2VW5IVUltY3ppU3Z2RElsWWdPak1ENV83ZGVXUmd5Z2prYkxEU09Qd1NNQTlEakhBT0ZINnZR?oc=5"
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1IMjJSbnI3M2stU1pleTlleldKdy0wSzJsOUFOekJQMU5MalhraUpmNWMwcFB0QUluV1FvaDg1YzNnWGtoVDkxTGZwbzlOZzRqT3JjODQ0d3NRazd3SUcxZkN1SVVfeWVzaEE?oc=5",
-"t": "2026-12-16T13:06+09:00",
-"tok": [
-"국세청",
-"맞벌이",
-"부부",
-"연말정산",
-"월세부터",
-"자녀",
-"학원비까지",
-"혜택",
-"확대"
-]
-},
 {
 "kind": "속보",
 "link": "https://www.yna.co.kr/view/AKR20261216101500083",
@@ -10650,6 +10620,60 @@
 "최저",
 "하락",
 "후퇴"
+]
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kaEVuRTRMd29mUjctOHlVUEkwcVpjNGVMeUlaMG5qbTU0blRORWJjYjA3SFJxSllNd0ZGREhONGdXZG5WckJTS2U5cTJGOEctRlVnczRxbFN6UdIBX0FVX3lxTE5TV1RHR1M4SGdoNnJsaHVFTDZJYW90bUpVcVBqY2FzV3k1MndHN0ZGLTJHNXRjUFZmWkpNd180cmxPS0hzU2FFSlBxSDhCRmhSRF9PTFhnUFBFMENFTDU4?oc=5",
+"t": "2026-12-24T13:06+09:00",
+"tok": [
+"9440억원",
+"9년",
+"노소영에",
+"다툼",
+"대법원",
+"마무리",
+"법정",
+"지급",
+"최태원",
+"확정"
+],
+"g": "https://www.mt.co.kr/society/2026/12/24/2026122410222116996"
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oaDBZYXJBbUJOZjFYTnhZbFBtRlEtZHpTSlc4TEFiUndMZEZBSjh6Mk9oVjRXLWFRdExRUjIzSDl1blNzczJwWFE0ZmdzRk82cEZSWE1tQkZZZEpsbjYw?oc=5",
+"t": "2026-12-24T13:06+09:00",
+"tok": [
+"172",
+"8개",
+"구서",
+"산업용",
+"역설",
+"인천",
+"인하",
+"전국",
+"전기료",
+"전기요금의",
+"전력자급률",
+"절반",
+"평균",
+"폭은"
+]
+},
+{
+"kind": "크게",
+"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008908356&plink=RSSLINK&cooper=RSSREADER",
+"t": "2026-12-24T13:06+09:00",
+"tok": [
+"당원권",
+"무효소송",
+"배현진",
+"사퇴해야",
+"승소",
+"정지",
+"지도부",
+"징계"
 ]
 }
 ]
