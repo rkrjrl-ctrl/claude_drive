@@ -1,51 +1,6 @@
 {
-"updated": "2026-12-25T05:06+09:00",
+"updated": "2026-12-25T06:06+09:00",
 "items": [
-{
-"kind": "단독",
-"link": "https://biz.chosun.com/topics/topics_social/2026/12/17/4JVIB5H7U5CYTD2PIL4RK7EWCY/",
-"t": "2026-12-17T06:06+09:00",
-"tok": [
-"3배",
-"5년",
-"90만건",
-"경로우대",
-"무료",
-"서울",
-"손실액",
-"승차",
-"외국인",
-"지하철"
-]
-},
-{
-"kind": "속보",
-"link": "https://www.newsis.com/view/NISX20261217_0003912299",
-"t": "2026-12-17T06:06+09:00",
-"tok": [
-"강세에",
-"나스닥",
-"뉴욕증시",
-"반도체주",
-"반등"
-],
-"m": 1,
-"g": "https://www.newsis.com/view/NISX20261217_0003912299"
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOV3ZTVGJsVVZncHFWTmlBU0MwNWRBcFpUc1Z5MmJ3NFVyTVJqOER6alFqZ19zcWY2OHlCYjZxVFRYeUVjdjBDVS16UVpWOUc4UEMyUk1BcWRHVUNJRXJBd21uTEFsRG81LTFDdnZKT1JvMzlabGphUUhBNGthWm1DNw?oc=5",
-"t": "2026-12-17T06:06+09:00",
-"tok": [
-"마이크론",
-"반도체",
-"반등에",
-"상승",
-"일제히",
-"증시"
-],
-"g": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOV3ZTVGJsVVZncHFWTmlBU0MwNWRBcFpUc1Z5MmJ3NFVyTVJqOER6alFqZ19zcWY2OHlCYjZxVFRYeUVjdjBDVS16UVpWOUc4UEMyUk1BcWRHVUNJRXJBd21uTEFsRG81LTFDdnZKT1JvMzlabGphUUhBNGthWm1DNw?oc=5"
-},
 {
 "kind": "속보",
 "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBQUG5aOWI1aC1hZm95d19FbE15LVZmR3ZCTmpsOHBRRlF6N3VfQ1hHajlNWkF3VFhRX1FRVGZrOC0zeUpkSkRzcklHRkt0RFVtNGo00gFYQVVfeXFMT0YzUWhyRXJCYzR5czl1ZnhvTThBZjJqenN0WFF6RnBudVVYMjYzOEhaTWRmTnNCYkVIQ2kyaHUybFhXc1UyaUhhUGE1MzlLdWk0S0dRaW9nSA?oc=5",
@@ -10510,6 +10465,17 @@
 "트럼프",
 "행사"
 ]
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1TMzZrUjZwODhsTVpNRml4SUctcU91a0JZNXhDQkN5M2hpUFg5c21qMGYtR3VGNGVOVWJfaXFwWVBQOHVsWS1GbW1VYUFwMTA2OGNjMTNFemk?oc=5",
+"t": "2026-12-25T06:06+09:00",
+"tok": [
+"4만8000달러대",
+"비트코인",
+"하락"
+],
+"g": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1TMzZrUjZwODhsTVpNRml4SUctcU91a0JZNXhDQkN5M2hpUFg5c21qMGYtR3VGNGVOVWJfaXFwWVBQOHVsWS1GbW1VYUFwMTA2OGNjMTNFemk?oc=5"
 }
 ]
 }

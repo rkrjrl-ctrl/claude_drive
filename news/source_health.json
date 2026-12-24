@@ -1,22 +1,12 @@
 {
- "한국경제 경제": {
+ "구글뉴스:개인투자자 순매수": {
   "count": 1,
-  "since": "2026-12-25T05:06+09:00",
-  "reason": "HTTPError: HTTP Error 403: Forbidden"
+  "since": "2026-12-25T06:05+09:00",
+  "reason": "HTTPError: HTTP Error 429: Too Many Requests"
  },
- "한국경제 국제": {
+ "구글뉴스:자동차보험": {
   "count": 1,
-  "since": "2026-12-25T05:06+09:00",
-  "reason": "HTTPError: HTTP Error 403: Forbidden"
- },
- "한국경제 금융": {
-  "count": 1,
-  "since": "2026-12-25T05:06+09:00",
-  "reason": "HTTPError: HTTP Error 403: Forbidden"
- },
- "한국경제 부동산": {
-  "count": 1,
-  "since": "2026-12-25T05:06+09:00",
-  "reason": "HTTPError: HTTP Error 403: Forbidden"
+  "since": "2026-12-25T06:05+09:00",
+  "reason": "HTTPError: HTTP Error 429: Too Many Requests"
  }
 }
