@@ -1,12 +1,1 @@
-{
- "구글뉴스:GA 보험대리점": {
-  "count": 1,
-  "since": "2026-12-24T10:05+09:00",
-  "reason": "HTTPError: HTTP Error 429: Too Many Requests"
- },
- "구글뉴스:코스닥": {
-  "count": 1,
-  "since": "2026-12-24T10:05+09:00",
-  "reason": "HTTPError: HTTP Error 429: Too Many Requests"
- }
-}
+{}

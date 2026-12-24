@@ -1,251 +1,6 @@
 {
-"updated": "2026-12-24T10:06+09:00",
+"updated": "2026-12-24T11:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE43bkRySGxENjcyclhaa0tZYU1rTjhXTG9MSnUzNDF6YUl0QnBfdTBDRGRDUFp3bnEwQWItR0x0ZmhXOEEyRHc1Vi1xRHJjRV9IM3hN0gFYQVVfeXFMTXZlZEJBaTdNdEtUdURmSkFEa0pnUl9IRzhGeVNyemU3NlNzdTgtRGNxbTVTa2NjZjRYQ0czOUl3V3JwYkZjN2JCdG82bDZkeDFlZFpBdm9HNQ?oc=5",
-"t": "2026-12-16T10:07+09:00",
-"tok": [
-"5천피",
-"붕괴",
-"코스닥",
-"코스피",
-"하락",
-"하락에"
-],
-"m": 1,
-"g": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE43bkRySGxENjcyclhaa0tZYU1rTjhXTG9MSnUzNDF6YUl0QnBfdTBDRGRDUFp3bnEwQWItR0x0ZmhXOEEyRHc1Vi1xRHJjRV9IM3hN0gFYQVVfeXFMTXZlZEJBaTdNdEtUdURmSkFEa0pnUl9IRzhGeVNyemU3NlNzdTgtRGNxbTVTa2NjZjRYQ0czOUl3V3JwYkZjN2JCdG82bDZkeDFlZFpBdm9HNQ?oc=5"
-},
-{
-"kind": "속보",
-"link": "https://www.yna.co.kr/view/AKR20261216040000008",
-"t": "2026-12-16T10:07+09:00",
-"tok": [
-"5천피",
-"아래로",
-"출발",
-"코스피",
-"하락"
-],
-"m": 1,
-"g": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE43bkRySGxENjcyclhaa0tZYU1rTjhXTG9MSnUzNDF6YUl0QnBfdTBDRGRDUFp3bnEwQWItR0x0ZmhXOEEyRHc1Vi1xRHJjRV9IM3hN0gFYQVVfeXFMTXZlZEJBaTdNdEtUdURmSkFEa0pnUl9IRzhGeVNyemU3NlNzdTgtRGNxbTVTa2NjZjRYQ0czOUl3V3JwYkZjN2JCdG82bDZkeDFlZFpBdm9HNQ?oc=5"
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE50clZrVDVXRGtoU0JRMHF2YVAyRUlia3JlRjZmNXBQaVdvSy1aR0ZzM3ZEU01TM0N2MGo1Mko0QmtoMmlFZGR1TUhLcWhpb3laV05WRGZIS2lPRXpyZWVraGdmYlFpOGlqTWc?oc=5",
-"t": "2026-12-16T10:07+09:00",
-"tok": [
-"4천800대로",
-"밀려",
-"장초반",
-"코스닥",
-"코스피",
-"하락"
-],
-"m": 1,
-"g": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE43bkRySGxENjcyclhaa0tZYU1rTjhXTG9MSnUzNDF6YUl0QnBfdTBDRGRDUFp3bnEwQWItR0x0ZmhXOEEyRHc1Vi1xRHJjRV9IM3hN0gFYQVVfeXFMTXZlZEJBaTdNdEtUdURmSkFEa0pnUl9IRzhGeVNyemU3NlNzdTgtRGNxbTVTa2NjZjRYQ0czOUl3V3JwYkZjN2JCdG82bDZkeDFlZFpBdm9HNQ?oc=5"
-},
-{
-"kind": "속보",
-"link": "https://www.nocutnews.co.kr/news/6622423",
-"t": "2026-12-16T10:07+09:00",
-"tok": [
-"5천피",
-"다시",
-"아래로",
-"출발",
-"코스피",
-"하락"
-],
-"m": 1,
-"g": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE43bkRySGxENjcyclhaa0tZYU1rTjhXTG9MSnUzNDF6YUl0QnBfdTBDRGRDUFp3bnEwQWItR0x0ZmhXOEEyRHc1Vi1xRHJjRV9IM3hN0gFYQVVfeXFMTXZlZEJBaTdNdEtUdURmSkFEa0pnUl9IRzhGeVNyemU3NlNzdTgtRGNxbTVTa2NjZjRYQ0czOUl3V3JwYkZjN2JCdG82bDZkeDFlZFpBdm9HNQ?oc=5"
-},
-{
-"kind": "주목",
-"link": "http://www.edaily.co.kr/news/newspath.asp?newsid=02374726645679176",
-"t": "2026-12-16T10:07+09:00",
-"tok": [
-"수익률",
-"신한투자증권",
-"원리금보장상품",
-"증권업권",
-"최상위",
-"퇴직연금"
-]
-},
-{
-"kind": "크게",
-"link": "https://www.fnnews.com/news/202612160929462022",
-"t": "2026-12-16T10:07+09:00",
-"tok": [
-"1심서",
-"30대",
-"대형",
-"변호사",
-"보험사",
-"상대",
-"소송",
-"승소",
-"없이",
-"챗GPT로"
-]
-},
-{
-"kind": "gov",
-"link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793996",
-"t": "2026-12-16T11:06+09:00",
-"tok": [
-"농산물가격안정제",
-"박차",
-"시행을",
-"없는",
-"위한",
-"준비에",
-"차질"
-]
-},
-{
-"kind": "gov",
-"link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793991",
-"t": "2026-12-16T11:06+09:00",
-"tok": [
-"강화",
-"분쟁",
-"예방부터",
-"정부지원",
-"지식재산",
-"피해구제까지"
-]
-},
-{
-"kind": "gov",
-"link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793938",
-"t": "2026-12-16T11:06+09:00",
-"tok": [
-"가이드",
-"미국",
-"배포",
-"보도참고",
-"수출",
-"식약처",
-"식품첨가물",
-"신청",
-"위한",
-"지원을",
-"푸드"
-]
-},
-{
-"kind": "속보",
-"link": "https://www.hankyung.com/article/2026121624697",
-"t": "2026-12-16T11:06+09:00",
-"tok": [
-"그는",
-"반도체",
-"수도",
-"젠슨",
-"중국",
-"천재",
-"트럼프",
-"홀대하면"
-],
-"g": "https://www.hankyung.com/article/2026121624697"
-},
-{
-"kind": "속보",
-"link": "https://www.yna.co.kr/view/AKR20261216060000001",
-"t": "2026-12-16T11:06+09:00",
-"tok": [
-"15",
-"관세",
-"내에서",
-"진행",
-"한미",
-"협상",
-"협의"
-],
-"g": "https://www.yna.co.kr/view/AKR20261216060000001"
-},
-{
-"kind": "단독",
-"link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9wcmU3T3JkbmlUNmM2Ql82N1dUa3NZWkQ0azZSZUY5d19OVjRidTBUV0ZzajBuSGNib0w4VWh4TjNoNExMWWcxTU1tOFZYTEUwc1NGdFNielRTSDhQSlBxb1RSdTdTSGtmdFg3SHdrX2k4cUQzOGQ0?oc=5",
-"t": "2026-12-16T11:06+09:00",
-"tok": [
-"SK하이닉스",
-"SSD",
-"공급망",
-"루빈",
-"베라",
-"블랙웰",
-"솔리다임",
-"엔비디아",
-"이어",
-"자회사",
-"합류"
-]
-},
-{
-"kind": "속보",
-"link": "https://www.newsis.com/view/NISX20261216_0003911114",
-"t": "2026-12-16T11:06+09:00",
-"tok": [
-"대법원장",
-"사의",
-"서울북부지법원장",
-"여파",
-"탄핵소추",
-"표명"
-],
-"g": "https://www.newsis.com/view/NISX20261216_0003911114"
-},
-{
-"kind": "속보",
-"link": "https://www.khan.co.kr/article/202612161105001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
-"t": "2026-12-16T11:06+09:00",
-"tok": [
-"국면",
-"대법원장",
-"법원장",
-"사의",
-"서울북부지법원장",
-"탄핵",
-"표명"
-],
-"g": "https://www.newsis.com/view/NISX20261216_0003911114"
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5NdndIS0FCZ3I1UkRqSW1icG9HT0NHWXNRSklrd05yVGhDWV9mdFJua2p6d3lKdUlrVmdUeEpqb0dRdUNiUmVKX1dGZEczU1JmVWtpOU9wY3R6N0NzaXVGMkVjVXRQRzUyT29PTUVxN1XSAXRBVV95cUxPUXlpbi1BY1AxbWFGVGV2WTNpR1NhdkVqUm9qcFZwNTFzNVdVc1Ywa3djSnN6Zy03Z2RSWmNrRklGLTRnMDRhaTFGdERvQ191U1o1VUcxdjFzTkY0SFd0TWNBcjIxeGxScTBSNG1la1QyT3BFOA?oc=5",
-"t": "2026-12-16T11:06+09:00",
-"tok": [
-"100만",
-"내년부터",
-"무관",
-"부부당",
-"소득",
-"연령",
-"전남광주시",
-"지급",
-"최대",
-"혼인지원금"
-]
-},
-{
-"kind": "크게",
-"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBtalpOMzhCaG5Vd3pLYXZOeUV1UVNzdW9OeUtxWVRNT1FodXpaS2I5anYta1g2SVRqbmdka25CZFpSTVVKaXhDdWlEM3BaUXlmcEZNVzdNYThZSUZYQ2dJdnVUQUVNUXZxTV9qeGZhbw?oc=5",
-"t": "2026-12-16T11:06+09:00",
-"tok": [
-"10만",
-"고용",
-"내수",
-"아래로",
-"증가",
-"지난달",
-"청년",
-"취업자",
-"한파"
-]
-},
 {
 "kind": "gov",
 "link": "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&list_no=1492958&act=view",
@@ -10698,6 +10453,201 @@
 "특교세",
 "피해지원금",
 "확보"
+]
+},
+{
+"kind": "gov",
+"link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795314",
+"t": "2026-12-24T11:06+09:00",
+"tok": [
+"400만",
+"6억",
+"개인정보위",
+"과징금",
+"델인터내셔널에",
+"부과",
+"안전조치",
+"위반한",
+"의무"
+]
+},
+{
+"kind": "gov",
+"link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795316",
+"t": "2026-12-24T11:06+09:00",
+"tok": [
+"2027학년도",
+"공고",
+"대학",
+"대학원",
+"등록금",
+"보도참고자료",
+"산정방법",
+"인상률"
+]
+},
+{
+"kind": "속보",
+"link": "https://www.yna.co.kr/view/AKR20261224052000004",
+"t": "2026-12-24T11:06+09:00",
+"tok": [
+"가처분은",
+"결론",
+"대법원장",
+"조희대",
+"직무정지",
+"추후"
+],
+"g": "https://www.yna.co.kr/view/AKR20261224052000004"
+},
+{
+"kind": "단독",
+"link": "https://www.econovill.com/news/articleView.html?idxno=762141",
+"t": "2026-12-24T11:06+09:00",
+"tok": [
+"낙인",
+"더스윙",
+"모녀",
+"보험사도",
+"사고",
+"송도",
+"없는",
+"유발자",
+"인천",
+"잊었나",
+"킥라니"
+]
+},
+{
+"kind": "단독",
+"link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBIazlSdmtHS1pHMmVBYjlLaDlXUXBoM1hNX3pYNk1oNjVKSVV2Q2ZWQUxSNTZuWmY4V0FKbFhIaUxTSC1zcEtCb0hzOENaMURzOTZseG9nZw?oc=5",
+"t": "2026-12-24T11:06+09:00",
+"tok": [
+"5년간",
+"7000만원",
+"과징금",
+"내과원장",
+"당혹",
+"믿고",
+"심평원",
+"안내",
+"처분에",
+"청구했는데"
+]
+},
+{
+"kind": "속보",
+"link": "https://www.mt.co.kr/society/2026/12/24/2026122410222116996",
+"t": "2026-12-24T11:06+09:00",
+"tok": [
+"9440억",
+"기각",
+"노소영",
+"대법원",
+"상고",
+"재산분할",
+"최태원",
+"확정"
+],
+"g": "https://www.mt.co.kr/society/2026/12/24/2026122410222116996"
+},
+{
+"kind": "속보",
+"link": "https://www.khan.co.kr/article/202612241024001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+"t": "2026-12-24T11:06+09:00",
+"tok": [
+"9440억원",
+"9년",
+"노소영에",
+"다툼",
+"대법원",
+"마무리",
+"법정",
+"지급",
+"최태원",
+"확정"
+],
+"g": "https://www.mt.co.kr/society/2026/12/24/2026122410222116996"
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1yQm5fdnR6OXpLT3hVUzJCVmFNbjdGS0hKNXRVZll0SUJ4b3hiOUw5Z1dBTmtTNDdHMlFYYlpvemRXSExXLUE5OWJMODU2cUhMczRWcGFsMjRwVUppdVNaM1NUYld0a3Z5QmI5NXlKcHV3QWM?oc=5",
+"t": "2026-12-24T11:06+09:00",
+"tok": [
+"OCC",
+"검토",
+"규제",
+"발행사",
+"스테이블코인",
+"시행",
+"앞두고",
+"완화",
+"지니어스법"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNaXotcG91V3JfYjdSV1pXVllVTjhtXzFTYkFpcnhPQlk1LXNkeVdhM2JtS0JMZlltWWI0RE9jUUVrMFE3TWFjMDZwQ2xjbmJQRURDN2hXRkV4NVB2dzQ4WS1UY3BFV1dBMnVfbnZ2dFljMXdmcEgwTE96LURkanBLLVJCV2pRNTRLRXJ6THpOQ2s4VmhmOGVkQ29Ha3U5V1FGRExIQzNnbzFOaDA4VlI5SnMwcU9mWjNLWllsWmxPYUtTWks3QVZOMzNLejY3bEZISHJpMnpsLTUzR0h5ZlZhTGM1Nmp3VnEyZVhEbHZGNUtWMU55Q21raGQ5MTJfQThNOUtncGxsTkVJX3hKTmVtSkxtRE1KcUhoc3NFd3RfeFVIWU0?oc=5",
+"t": "2026-12-24T11:06+09:00",
+"tok": [
+"금융",
+"무료",
+"보상",
+"보험",
+"사기",
+"웰컴저축은행",
+"지원",
+"취약계층에",
+"피해"
+]
+},
+{
+"kind": "크게",
+"link": "https://www.hani.co.kr/arti/society/society_general/1293482.html",
+"t": "2026-12-24T11:06+09:00",
+"tok": [
+"2명",
+"대학가",
+"방화",
+"사망",
+"실화",
+"아닌",
+"적용",
+"혐의",
+"화재"
+]
+},
+{
+"kind": "크게",
+"link": "https://www.mt.co.kr/thebio/2026/12/24/2026122411034722212",
+"t": "2026-12-24T11:06+09:00",
+"tok": [
+"대원제약",
+"도전",
+"번째",
+"신약",
+"신청",
+"위식도역류질환",
+"치료제",
+"파도원",
+"허가"
+]
+},
+{
+"kind": "크게",
+"link": "https://www.fnnews.com/news/202612240726084474",
+"t": "2026-12-24T11:06+09:00",
+"tok": [
+"559명",
+"5시",
+"규탄",
+"대법원장",
+"새벽",
+"제주대생",
+"조희대",
+"초유의",
+"탄핵",
+"탄핵소추"
 ]
 }
 ]
