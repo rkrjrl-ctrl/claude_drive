@@ -1,54 +1,6 @@
 {
-"updated": "2026-12-24T23:06+09:00",
+"updated": "2026-12-25T00:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://www.newsis.com/view/NISX20261216_0003912269",
-"t": "2026-12-17T00:06+09:00",
-"tok": [
-"나스닥",
-"뉴욕증시",
-"다우",
-"출발",
-"혼조"
-],
-"m": 1,
-"g": "https://www.newsis.com/view/NISX20261216_0003912269"
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5LMXByZVZ2ZWxERXdQTDZDalNFa1V6VlZHTXhjbFFpbFQ1NnB4MnBiSGt2QjlHRl83b2ZKOTJKSzcxS3hMR2dpeE8yV2dLSkVRU0RJTFNSMmY4Qm84TkNTUUppbTVLTEhk?oc=5",
-"t": "2026-12-17T00:06+09:00",
-"tok": [
-"11월",
-"4만3400달러대",
-"가상자산",
-"발표에",
-"비트코인",
-"소매판매",
-"시장",
-"약세",
-"주목"
-],
-"g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5LMXByZVZ2ZWxERXdQTDZDalNFa1V6VlZHTXhjbFFpbFQ1NnB4MnBiSGt2QjlHRl83b2ZKOTJKSzcxS3hMR2dpeE8yV2dLSkVRU0RJTFNSMmY4Qm84TkNTUUppbTVLTEhk?oc=5"
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9neElRWVZkSlNibjRidjIxTXNqcHRISGJ6dE1fdUwwb1Zlay15SW1JWm9ZemN5SHZfLUtqdWVUWW83QUJuQTByWGdRbU9lWE8zYmNqdnh2WTZTUVhmVkZoQ01hdzU3bHFC?oc=5",
-"t": "2026-12-17T00:06+09:00",
-"tok": [
-"95",
-"나스닥",
-"뉴욕증시",
-"다우",
-"상승",
-"약세",
-"혼조세",
-"홀로"
-],
-"m": 1,
-"g": "https://www.newsis.com/view/NISX20261216_0003912269"
-},
 {
 "kind": "단독",
 "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1IcU9ZckMydk90RFptZHZQSmdHbTRCemhxUnN3TzVmaDZtbTJWdklKTXNJc0lQLWdENGxJWmEzSWlHMkpQS1FlNjFyMHJMQkMwMElWamttYndMMzA?oc=5",
@@ -10471,6 +10423,37 @@
 "수석",
 "의혹",
 "합격자"
+]
+},
+{
+"kind": "속보",
+"link": "https://www.newsis.com/view/NISX20261224_0003923825",
+"t": "2026-12-25T00:06+09:00",
+"tok": [
+"53",
+"기대감에",
+"나스닥",
+"뉴욕증시",
+"산타랠리",
+"상승",
+"출발"
+],
+"m": 1,
+"g": "https://www.newsis.com/view/NISX20261224_0003923825"
+},
+{
+"kind": "주목",
+"link": "https://www.donga.com/news/Society/article/all/20261224/135264660/1",
+"t": "2026-12-25T00:06+09:00",
+"tok": [
+"1월부터",
+"국내",
+"국민연금",
+"내년",
+"보유",
+"조정",
+"주식",
+"한도"
 ]
 }
 ]
