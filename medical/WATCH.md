@@ -1,103 +1,650 @@
 # 자동 감시 결과 (자동 생성 — 직접 수정 금지)
 
-- 실행일: 2026-12-23  /  감시 url 2928개  /  자료 2928건  /  이번에 확인 2658개(연속 실패로 쉼 270개, 시간 초과로 넘김 0개)
+- 실행일: 2026-12-24  /  감시 url 2928개  /  자료 2928건  /  이번에 확인 2653개(연속 실패로 쉼 275개, 시간 초과로 넘김 0개)
 - 이 파일은 **감지만** 한다. 원문 내용 확인·자료 갱신은 Claude Code가 한다.
 
-## 원문 변경 확정 (91건)
+## 원문 변경 확정 (638건)
 
-- MED-0076 — https://www.cancer.go.kr/lay1/program/S1T211C221/cancer/view.do?cancer_seq=5117&menu_seq=5130
-- MED-0257 — https://www.gastrokorea.org/bbs2/index.php?code=guide2&number=2006&mode=view
-- MED-0258 — https://www.gastrokorea.org/bbs2/index.php?code=guide2&number=2005&mode=view
-- MED-0550 — https://pmc.ncbi.nlm.nih.gov/articles/PMC7711116/
-- MED-0551 — https://pmc.ncbi.nlm.nih.gov/articles/PMC8813311/
-- MED-0552 — https://pmc.ncbi.nlm.nih.gov/articles/PMC12285778/
-- MED-0553 — https://pmc.ncbi.nlm.nih.gov/articles/PMC10351367/
-- MED-0554 — https://pmc.ncbi.nlm.nih.gov/articles/PMC6670210/
-- MED-0621 — https://www.who.int/news-room/fact-sheets/detail/pneumonia
-- MED-0806 — https://medlineplus.gov/acutemyeloidleukemia.html
-- MED-0812 — https://medlineplus.gov/angioplasty.html
-- MED-0814 — https://medlineplus.gov/antidepressants.html
-- MED-0815 — https://medlineplus.gov/anxiety.html
-- MED-0816 — https://medlineplus.gov/aorticaneurysm.html
-- MED-0824 — https://medlineplus.gov/atrialfibrillation.html
-- MED-0829 — https://medlineplus.gov/bloodglucose.html
-- MED-0830 — https://medlineplus.gov/bloodpressuremedicines.html
-- MED-0834 — https://medlineplus.gov/breastcancer.html
-- MED-0838 — https://medlineplus.gov/cancerchemotherapy.html
-- MED-0842 — https://medlineplus.gov/celiacdisease.html
-- MED-0846 — https://medlineplus.gov/chestinjuriesanddisorders.html
-- MED-0847 — https://medlineplus.gov/childhoodleukemia.html
-- MED-0853 — https://medlineplus.gov/chronicmyeloidleukemia.html
-- MED-0868 — https://medlineplus.gov/depression.html
-- MED-0870 — https://medlineplus.gov/diabetes.html
-- MED-0871 — https://medlineplus.gov/diabetesandpregnancy.html
-- MED-0875 — https://medlineplus.gov/diabetestype2.html
-- MED-0880 — https://medlineplus.gov/diagnosticimaging.html
-- MED-0885 — https://medlineplus.gov/eatingdisorders.html
-- MED-0888 — https://medlineplus.gov/endocarditis.html
-- MED-0894 — https://medlineplus.gov/gastroenteritis.html
-- MED-0896 — https://medlineplus.gov/gerd.html
-- MED-0899 — https://medlineplus.gov/hdlthegoodcholesterol.html
-- MED-0903 — https://medlineplus.gov/heartdiseaseinwomen.html
-- MED-0904 — https://medlineplus.gov/heartdiseases.html
-- MED-0907 — https://medlineplus.gov/heartsurgery.html
-- MED-0915 — https://medlineplus.gov/hepatitisc.html
-- MED-0916 — https://medlineplus.gov/highbloodpressure.html
-- MED-0921 — https://medlineplus.gov/howtolowercholesterol.html
-- MED-0924 — https://medlineplus.gov/howtopreventheartdisease.html
-- MED-0925 — https://medlineplus.gov/howtopreventhighbloodpressure.html
-- MED-0926 — https://medlineplus.gov/hyperglycemia.html
-- MED-0928 — https://medlineplus.gov/hypoglycemia.html
-- MED-0930 — https://medlineplus.gov/insomnia.html
-- MED-0931 — https://medlineplus.gov/ischemicstroke.html
-- MED-0932 — https://medlineplus.gov/isletcelltransplantation.html
-- MED-0941 — https://medlineplus.gov/leukemia.html
-- MED-0944 — https://medlineplus.gov/lungcancer.html
-- MED-0950 — https://medlineplus.gov/migraine.html
-- MED-0951 — https://medlineplus.gov/mitralvalveprolapse.html
-- MED-0956 — https://medlineplus.gov/myalgicencephalomyelitischronicfatiguesyndrome.html
-- MED-0957 — https://medlineplus.gov/myastheniagravis.html
-- MED-0958 — https://medlineplus.gov/nauseaandvomiting.html
-- MED-0961 — https://medlineplus.gov/obesity.html
-- MED-0967 — https://medlineplus.gov/ovariancancer.html
-- MED-0968 — https://medlineplus.gov/oxygentherapy.html
-- MED-0970 — https://medlineplus.gov/pain.html
-- MED-0981 — https://medlineplus.gov/prenataltesting.html
-- MED-0984 — https://medlineplus.gov/prostatecancer.html
-- MED-0985 — https://medlineplus.gov/prostatecancerscreening.html
-- MED-0989 — https://medlineplus.gov/radiationtherapy.html
-- MED-0993 — https://medlineplus.gov/respiratoryfailure.html
-- MED-1007 — https://medlineplus.gov/stress.html
-- MED-1008 — https://medlineplus.gov/stroke.html
-- MED-1010 — https://medlineplus.gov/stuttering.html
-- MED-1013 — https://medlineplus.gov/teendepression.html
-- MED-1019 — https://medlineplus.gov/tuberculosis.html
-- MED-1020 — https://medlineplus.gov/turnersyndrome.html
-- MED-1025 — https://medlineplus.gov/westnilevirus.html
-- MED-1026 — https://medlineplus.gov/whoopingcough.html
-- MED-1048 — https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=1746
-- MED-1233 — https://www.data.go.kr/data/3051778/fileData.do
-- MED-1456 — https://www.fsc.go.kr/no010101/76157
-- MED-1688 — https://www.fsc.go.kr/no010101/86831
-- MED-1750 — https://www.fsc.go.kr/no010101/84272
-- MED-1751 — https://www.fsc.go.kr/po020201/84273
-- MED-1752 — https://www.fsc.go.kr/no010101/85456
-- MED-1753 — https://www.fsc.go.kr/no010101/86709
-- MED-1823 — https://www.fsc.go.kr/no010101/79680
-- MED-2039 — https://www.fsc.go.kr/no010101/73088
-- MED-2041 — https://www.fsc.go.kr/no010101/71166
-- MED-2042 — https://www.fsc.go.kr/no010101/83985
-- MED-2288 — https://www.geumcheon.go.kr/health/contents.do?key=4523
-- MED-2306 — https://www.fsc.go.kr/no010101/73428
-- MED-2307 — https://www.fsc.go.kr/no010101/82452
-- MED-2308 — https://www.fsc.go.kr/no010101/86831?part=consumer-protection
-- MED-2319 — https://www.fsc.go.kr/no010101/73753
-- MED-2320 — https://www.fsc.go.kr/no010101/76503
-- MED-2324 — https://www.fsc.go.kr/po020201/75644
-- MED-2325 — https://www.fsc.go.kr/no010101/87270
-- MED-2328 — https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=17400000001&part=safe-inherit
+- MED-0103 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=271009&efYd=20250719&ancYnChk=0
+- MED-0104 — https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000283320
+- MED-0105 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=249317&efYd=20230929&ancYnChk=0
+- MED-0106 — https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulId=63412&efYd=0
+- MED-0107 — https://www.law.go.kr/LSW/lsInfoP.do?lsId=012492
+- MED-0273 — https://pmc.ncbi.nlm.nih.gov/articles/PMC13197191/
+- MED-0274 — https://pmc.ncbi.nlm.nih.gov/articles/PMC13646841/
+- MED-0275 — https://pmc.ncbi.nlm.nih.gov/articles/PMC12438153/
+- MED-0276 — https://pmc.ncbi.nlm.nih.gov/articles/PMC12583794/
+- MED-0277 — https://pmc.ncbi.nlm.nih.gov/articles/PMC13555224/
+- MED-0278 — https://pmc.ncbi.nlm.nih.gov/articles/PMC13277415/
+- MED-0279 — https://pmc.ncbi.nlm.nih.gov/articles/PMC13277413/
+- MED-0280 — https://pmc.ncbi.nlm.nih.gov/articles/PMC13285305/
+- MED-0492 — https://pmc.ncbi.nlm.nih.gov/articles/PMC10088549/
+- MED-0493 — https://pmc.ncbi.nlm.nih.gov/articles/PMC9911619/
+- MED-0539 — https://pmc.ncbi.nlm.nih.gov/articles/PMC10765003/
+- MED-0540 — https://pmc.ncbi.nlm.nih.gov/articles/PMC10406530/
+- MED-0541 — https://pmc.ncbi.nlm.nih.gov/articles/PMC11082542/
+- MED-0542 — https://pmc.ncbi.nlm.nih.gov/articles/PMC11016639/
+- MED-0543 — https://pmc.ncbi.nlm.nih.gov/articles/PMC12286448/
+- MED-0544 — https://pmc.ncbi.nlm.nih.gov/articles/PMC12094011/
+- MED-0582 — https://www.who.int/news-room/fact-sheets/detail/chronic-obstructive-pulmonary-disease-(copd)
+- MED-0588 — https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease
+- MED-0680 — https://www.nice.org.uk/guidance/cg150
+- MED-0774 — https://www.nice.org.uk/guidance/ng130
+- MED-0813 — https://medlineplus.gov/ankylosingspondylitis.html
+- MED-0825 — https://medlineplus.gov/attentiondeficithyperactivitydisorder.html
+- MED-0833 — https://medlineplus.gov/bonedensity.html
+- MED-0836 — https://medlineplus.gov/calcium.html
+- MED-0837 — https://medlineplus.gov/cancer.html
+- MED-0840 — https://medlineplus.gov/cancerlivingwithcancer.html
+- MED-0841 — https://medlineplus.gov/carpaltunnelsyndrome.html
+- MED-0850 — https://medlineplus.gov/cholesterolmedicines.html
+- MED-0862 — https://medlineplus.gov/cpr.html
+- MED-0867 — https://medlineplus.gov/dementia.html
+- MED-0869 — https://medlineplus.gov/developmentaldisabilities.html
+- MED-0872 — https://medlineplus.gov/diabetescomplications.html
+- MED-0878 — https://medlineplus.gov/diabeticfoot.html
+- MED-0879 — https://medlineplus.gov/diabeticheartdisease.html
+- MED-0881 — https://medlineplus.gov/diarrhea.html
+- MED-0886 — https://medlineplus.gov/emphysema.html
+- MED-0887 — https://medlineplus.gov/encephalitis.html
+- MED-0889 — https://medlineplus.gov/eosinophilicesophagitis.html
+- MED-0891 — https://medlineplus.gov/fibromyalgia.html
+- MED-0892 — https://medlineplus.gov/flu.html
+- MED-0893 — https://medlineplus.gov/fractures.html
+- MED-0897 — https://medlineplus.gov/gout.html
+- MED-0905 — https://medlineplus.gov/heartfailure.html
+- MED-0909 — https://medlineplus.gov/hemophilia.html
+- MED-0914 — https://medlineplus.gov/hepatitisb.html
+- MED-0923 — https://medlineplus.gov/howtopreventdiabetes.html
+- MED-0929 — https://medlineplus.gov/hypothyroidism.html
+- MED-0933 — https://medlineplus.gov/jointdisorders.html
+- MED-0934 — https://medlineplus.gov/juvenilearthritis.html
+- MED-0937 — https://medlineplus.gov/kneereplacement.html
+- MED-0938 — https://medlineplus.gov/ldlthebadcholesterol.html
+- MED-0947 — https://medlineplus.gov/mentaldisorders.html
+- MED-0954 — https://medlineplus.gov/musclecramps.html
+- MED-0955 — https://medlineplus.gov/musculardystrophy.html
+- MED-0959 — https://medlineplus.gov/neuroblastoma.html
+- MED-0965 — https://medlineplus.gov/osteoarthritis.html
+- MED-0969 — https://medlineplus.gov/pagetsdiseaseofbone.html
+- MED-0973 — https://medlineplus.gov/personalitydisorders.html
+- MED-0976 — https://medlineplus.gov/polioandpostpoliosyndrome.html
+- MED-0990 — https://medlineplus.gov/raynaudphenomenon.html
+- MED-0996 — https://medlineplus.gov/rheumatoidarthritis.html
+- MED-0997 — https://medlineplus.gov/rotatorcuffinjuries.html
+- MED-1002 — https://medlineplus.gov/sjogrenssyndrome.html
+- MED-1009 — https://medlineplus.gov/strokerehabilitation.html
+- MED-1011 — https://medlineplus.gov/suddencardiacarrest.html
+- MED-1014 — https://medlineplus.gov/testicularcancer.html
+- MED-1021 — https://medlineplus.gov/urinaryincontinence.html
+- MED-1027 — https://medlineplus.gov/wristinjuriesanddisorders.html
+- MED-1103 — https://www.cancer.go.kr/lay1/program/S1T211C221/cancer/view.do?cancer_seq=5117&menu_seq=5121
+- MED-1211 — https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000275360&chrClsCd=010201
+- MED-1213 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=253647
+- MED-1232 — https://www.data.go.kr/data/15117426/fileData.do
+- MED-1234 — https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000270432&chrClsCd=010201
+- MED-1235 — https://pmc.ncbi.nlm.nih.gov/articles/PMC12515044/
+- MED-1254 — https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000287566
+- MED-1265 — https://pmc.ncbi.nlm.nih.gov/articles/PMC7160350/
+- MED-1266 — https://pmc.ncbi.nlm.nih.gov/articles/PMC10079515/
+- MED-1267 — https://pmc.ncbi.nlm.nih.gov/articles/PMC12620694/
+- MED-1268 — https://pmc.ncbi.nlm.nih.gov/articles/PMC6435847/
+- MED-1269 — https://pmc.ncbi.nlm.nih.gov/articles/PMC11261187/
+- MED-1270 — https://pmc.ncbi.nlm.nih.gov/articles/PMC6901690/
+- MED-1271 — https://pmc.ncbi.nlm.nih.gov/articles/PMC6310769/
+- MED-1272 — https://pmc.ncbi.nlm.nih.gov/articles/PMC11739646/
+- MED-1361 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=286011
+- MED-1364 — https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000206468
+- MED-1372 — https://www.who.int/news-room/fact-sheets/detail/ambient-(outdoor)-air-quality-and-health
+- MED-1394 — https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000274952
+- MED-1403 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=280315
+- MED-1404 — https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000143049
+- MED-1407 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=290599
+- MED-1420 — https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000285724
+- MED-1432 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=285273
+- MED-1438 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=290599&part=byul6-emergency
+- MED-1440 — https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000271088
+- MED-1447 — https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000243466
+- MED-1462 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=290667
+- MED-1604 — https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000230772
+- MED-1605 — https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000277296
+- MED-1606 — https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000260878
+- MED-1611 — https://www.law.go.kr/precInfoP.do?precSeq=199737&part=prec199737
+- MED-1612 — https://www.law.go.kr/precInfoP.do?precSeq=204878&part=prec204878
+- MED-1613 — https://www.law.go.kr/precInfoP.do?precSeq=167253&part=prec167253
+- MED-1614 — https://www.law.go.kr/precInfoP.do?precSeq=213145&part=prec213145
+- MED-1615 — https://www.law.go.kr/precInfoP.do?precSeq=204888&part=prec204888
+- MED-1616 — https://www.law.go.kr/precInfoP.do?precSeq=157232&part=prec157232
+- MED-1617 — https://www.law.go.kr/precInfoP.do?precSeq=605061&part=prec605061
+- MED-1618 — https://www.law.go.kr/precInfoP.do?precSeq=605759&part=prec605759
+- MED-1619 — https://www.law.go.kr/precInfoP.do?precSeq=613099&part=prec613099
+- MED-1620 — https://www.law.go.kr/precInfoP.do?precSeq=147411&part=prec147411
+- MED-1621 — https://www.law.go.kr/precInfoP.do?precSeq=145257&part=prec145257
+- MED-1622 — https://www.law.go.kr/precInfoP.do?precSeq=238453&part=prec238453
+- MED-1623 — https://www.law.go.kr/precInfoP.do?precSeq=241059&part=prec241059
+- MED-1624 — https://www.law.go.kr/precInfoP.do?precSeq=241861&part=prec241861
+- MED-1625 — https://www.law.go.kr/precInfoP.do?precSeq=624503&part=prec624503
+- MED-1626 — https://www.law.go.kr/precInfoP.do?precSeq=135786&part=prec135786
+- MED-1627 — https://www.law.go.kr/precInfoP.do?precSeq=600295&part=prec600295
+- MED-1628 — https://www.law.go.kr/precInfoP.do?precSeq=241519&part=prec241519
+- MED-1629 — https://www.law.go.kr/precInfoP.do?precSeq=240965&part=prec240965
+- MED-1630 — https://www.law.go.kr/precInfoP.do?precSeq=233009&part=prec233009
+- MED-1631 — https://www.law.go.kr/precInfoP.do?precSeq=177908&part=prec177908
+- MED-1632 — https://www.law.go.kr/precInfoP.do?precSeq=613211&part=prec613211
+- MED-1633 — https://www.law.go.kr/precInfoP.do?precSeq=210421&part=prec210421
+- MED-1634 — https://www.law.go.kr/precInfoP.do?precSeq=618695&part=prec618695
+- MED-1635 — https://www.law.go.kr/precInfoP.do?precSeq=604041&part=prec604041
+- MED-1704 — https://www.law.go.kr/precInfoP.do?precSeq=226781&part=prec226781
+- MED-1705 — https://www.law.go.kr/precInfoP.do?precSeq=239649&part=prec239649
+- MED-1706 — https://www.law.go.kr/precInfoP.do?precSeq=240827&part=prec240827
+- MED-1707 — https://www.law.go.kr/precInfoP.do?precSeq=241671&part=prec241671
+- MED-1708 — https://www.law.go.kr/precInfoP.do?precSeq=183594&part=prec183594
+- MED-1710 — https://www.law.go.kr/precInfoP.do?precSeq=175136&part=prec175136
+- MED-1711 — https://www.law.go.kr/precInfoP.do?precSeq=81989&part=prec81989
+- MED-1712 — https://www.law.go.kr/precInfoP.do?precSeq=84103&part=prec84103
+- MED-1713 — https://www.law.go.kr/precInfoP.do?precSeq=68589&part=prec68589
+- MED-1714 — https://www.law.go.kr/precInfoP.do?precSeq=240575&part=prec240575
+- MED-1716 — https://www.law.go.kr/precInfoP.do?precSeq=195511&part=prec195511
+- MED-1717 — https://www.law.go.kr/precInfoP.do?precSeq=206290&part=prec206290
+- MED-1718 — https://www.law.go.kr/precInfoP.do?precSeq=231575&part=prec231575
+- MED-1719 — https://www.law.go.kr/precInfoP.do?precSeq=613007&part=prec613007
+- MED-1766 — https://www.law.go.kr/precInfoP.do?precSeq=69548&part=prec69548
+- MED-1767 — https://www.law.go.kr/precInfoP.do?precSeq=145377&part=prec145377
+- MED-1768 — https://www.law.go.kr/precInfoP.do?precSeq=614529&part=prec614529
+- MED-1779 — https://www.law.go.kr/precInfoP.do?precSeq=212363&part=prec212363
+- MED-1792 — https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000286736
+- MED-1851 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279731
+- MED-1852 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=286213
+- MED-1853 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=286217&part=amend21690
+- MED-1854 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=280447
+- MED-1855 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=289409
+- MED-1856 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=285699
+- MED-1857 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=286719
+- MED-2036 — https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000283320&part=byl4-2-dialysis
+- MED-2037 — https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000283320&part=byl4-2-epilepsy
+- MED-2038 — https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000283320&part=byl4-2-psychosis
+- MED-2040 — https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000279112
+- MED-2045 — https://www.law.go.kr/precInfoP.do?precSeq=179723&part=prec179723
+- MED-2047 — https://www.law.go.kr/precInfoP.do?precSeq=165161&part=prec165161
+- MED-2048 — https://www.law.go.kr/precInfoP.do?precSeq=144228&part=prec144228
+- MED-2049 — https://www.law.go.kr/precInfoP.do?precSeq=624501&part=prec624501
+- MED-2065 — https://www.law.go.kr/precInfoP.do?precSeq=234637&part=prec234637
+- MED-2066 — https://www.law.go.kr/precInfoP.do?precSeq=82945&part=prec82945
+- MED-2067 — https://www.law.go.kr/precInfoP.do?precSeq=241153&part=prec241153
+- MED-2076 — https://www.law.go.kr/precInfoP.do?precSeq=150034&part=prec150034
+- MED-2077 — https://www.law.go.kr/precInfoP.do?precSeq=606103&part=prec606103
+- MED-2079 — https://www.law.go.kr/precInfoP.do?precSeq=85474&part=prec85474
+- MED-2090 — https://www.law.go.kr/precInfoP.do?precSeq=209911&part=prec209911
+- MED-2091 — https://www.law.go.kr/precInfoP.do?precSeq=235329&part=prec235329
+- MED-2093 — https://www.law.go.kr/precInfoP.do?precSeq=606493&part=prec606493
+- MED-2094 — https://www.law.go.kr/precInfoP.do?precSeq=204231&part=prec204231
+- MED-2097 — https://www.law.go.kr/precInfoP.do?precSeq=210793&part=prec210793
+- MED-2098 — https://www.law.go.kr/precInfoP.do?precSeq=192963&part=prec192963
+- MED-2100 — https://www.law.go.kr/precInfoP.do?precSeq=228553&part=prec228553
+- MED-2101 — https://www.law.go.kr/precInfoP.do?precSeq=199851&part=prec199851
+- MED-2110 — https://www.law.go.kr/precInfoP.do?precSeq=233945&part=prec233945
+- MED-2119 — https://www.law.go.kr/precInfoP.do?precSeq=237881&part=prec237881
+- MED-2120 — https://www.law.go.kr/precInfoP.do?precSeq=234873&part=prec234873
+- MED-2149 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=285273&part=jo69-75
+- MED-2150 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=289701&part=jo44-rate2026
+- MED-2151 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=289701&part=byul4-property
+- MED-2152 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=290599&part=jo2-byul1
+- MED-2153 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=290599&part=byul1-2
+- MED-2154 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=285273&part=jo110-voluntary
+- MED-2155 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=286011&part=jo4-rate2026
+- MED-2168 — https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000262584
+- MED-2169 — https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000283464
+- MED-2172 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=288079&part=byul1-2
+- MED-2173 — https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000271124
+- MED-2176 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=270789&part=jo2-10
+- MED-2177 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=242023&part=jo3-7
+- MED-2178 — https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000269954
+- MED-2180 — https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000280438
+- MED-2181 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=283459&part=jo36-112
+- MED-2182 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=283459&part=jo40-42
+- MED-2183 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=283459&part=jo52-56
+- MED-2184 — https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000271404
+- MED-2185 — https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000271480
+- MED-2186 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=283459&part=jo66-69
+- MED-2187 — https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000271500
+- MED-2188 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=283459&part=jo37
+- MED-2189 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=283459&part=jo80-87
+- MED-2190 — https://www.law.go.kr/precInfoP.do?precSeq=222621&part=prec222621
+- MED-2192 — https://www.law.go.kr/precInfoP.do?precSeq=616499&part=prec616499
+- MED-2202 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=276683
+- MED-2203 — https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000272272
+- MED-2212 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=285325&part=jo24-71
+- MED-2222 — https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000286910
+- MED-2223 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=265473&part=jo27-44
+- MED-2224 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=265473&part=jo46
+- MED-2225 — https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000284060
+- MED-2226 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=265473&part=jo47-50
+- MED-2233 — https://www.law.go.kr/precInfoP.do?precSeq=600421&part=prec600421
+- MED-2234 — https://www.law.go.kr/precInfoP.do?precSeq=234339&part=prec234339
+- MED-2235 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=285341&part=jo86
+- MED-2236 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=282415&part=byeol
+- MED-2237 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=282415&part=jo6-17
+- MED-2238 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=280763&part=jo2-19
+- MED-2239 — https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000093192
+- MED-2240 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=285341&part=jo68-8
+- MED-2250 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=285341&part=relation
+- MED-2251 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=280429&part=jo19-22
+- MED-2252 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=289431&part=jo12-23
+- MED-2253 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=288097&part=jo9-10
+- MED-2254 — https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000201381
+- MED-2257 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=290793&part=jo16-32
+- MED-2258 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=290407&part=jo22-24
+- MED-2259 — https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000286276
+- MED-2260 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=290659&part=jo30
+- MED-2261 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=290599&part=jo26
+- MED-2262 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=290599&part=byeol7
+- MED-2264 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=288079&part=jo25-byeol2
+- MED-2266 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=265917&part=jo7-8
+- MED-2268 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=285513&part=byeol1-7
+- MED-2273 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=289701&part=jo23
+- MED-2274 — https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000277954
+- MED-2275 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=288079&part=jo8-2
+- MED-2276 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=286727&part=jo10-11
+- MED-2277 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=289701&part=byeol2-3ka
+- MED-2283 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=266647&part=jo2-12
+- MED-2284 — https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000251944
+- MED-2286 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=257869&part=jo12
+- MED-2289 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=285345&part=jo11-80
+- MED-2292 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=290599&part=byeol3-4
+- MED-2293 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=289701&part=byeol2-child
+- MED-2294 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=290657&part=jo32
+- MED-2297 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=285273&part=art109
+- MED-2298 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=289701&part=art76
+- MED-2299 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=290599&part=art61-2
+- MED-2300 — https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000258096
+- MED-2312 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=286963&part=art13-3
+- MED-2313 — https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000197953
+- MED-2316 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=265389&part=art185-189
+- MED-2317 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=290427&part=art96-3
+- MED-2318 — https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000279112&part=chap9-adjust
+- MED-2321 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=277247&part=art46
+- MED-2322 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=277247&part=art47
+- MED-2326 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=290243&part=art39-45
+- MED-2332 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=265389&part=art97
+- MED-2335 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=290113&part=appraisal
+- MED-2337 — https://www.law.go.kr/precInfoP.do?precSeq=207541&part=prec207541
+- MED-2338 — https://www.law.go.kr/precInfoP.do?precSeq=210853&part=prec210853
+- MED-2339 — https://www.law.go.kr/precInfoP.do?precSeq=67542&part=prec67542
+- MED-2340 — https://www.law.go.kr/precInfoP.do?precSeq=216259&part=prec216259
+- MED-2341 — https://www.law.go.kr/precInfoP.do?precSeq=144006&part=prec144006
+- MED-2342 — https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000288080&part=art4-35-2
+- MED-2343 — https://www.law.go.kr/precInfoP.do?precSeq=136263&part=prec136263
+- MED-2344 — https://www.law.go.kr/precInfoP.do?precSeq=228279&part=prec228279
+- MED-2345 — https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2200000109541&part=chap6-adjust
+- MED-2348 — https://www.law.go.kr/precInfoP.do?precSeq=231745&part=prec231745
+- MED-2349 — https://www.law.go.kr/precInfoP.do?precSeq=81093&part=prec81093
+- MED-2350 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=265389&part=adjust-penalty
+- MED-2351 — https://www.law.go.kr/precInfoP.do?precSeq=192121&part=prec192121
+- MED-2352 — https://www.law.go.kr/precInfoP.do?precSeq=81374&part=prec81374
+- MED-2353 — https://www.law.go.kr/precInfoP.do?precSeq=143353&part=prec143353
+- MED-2354 — https://www.law.go.kr/precInfoP.do?precSeq=171491&part=prec171491
+- MED-2355 — https://www.law.go.kr/precInfoP.do?precSeq=81842&part=prec81842
+- MED-2357 — https://www.law.go.kr/precInfoP.do?precSeq=238661&part=prec238661
+- MED-2358 — https://www.law.go.kr/precInfoP.do?precSeq=239715&part=prec239715
+- MED-2359 — https://www.law.go.kr/precInfoP.do?precSeq=239595&part=prec239595
+- MED-2360 — https://www.law.go.kr/precInfoP.do?precSeq=171756&part=prec171756
+- MED-2362 — https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000261136&part=art6
+- MED-2363 — https://www.law.go.kr/precInfoP.do?precSeq=199617&part=prec199617
+- MED-2364 — https://www.law.go.kr/precInfoP.do?precSeq=69337&part=prec69337
+- MED-2369 — https://www.law.go.kr/precInfoP.do?precSeq=125060&part=prec125060
+- MED-2370 — https://www.law.go.kr/precInfoP.do?precSeq=140865&part=prec140865
+- MED-2371 — https://www.law.go.kr/precInfoP.do?precSeq=227219&part=prec227219
+- MED-2372 — https://www.law.go.kr/precInfoP.do?precSeq=169484&part=prec169484
+- MED-2373 — https://www.law.go.kr/precInfoP.do?precSeq=64898&part=prec64898
+- MED-2375 — https://www.law.go.kr/precInfoP.do?precSeq=212291&part=prec212291
+- MED-2376 — https://www.law.go.kr/precInfoP.do?precSeq=192402&part=prec192402
+- MED-2377 — https://www.law.go.kr/precInfoP.do?precSeq=223807&part=prec223807
+- MED-2378 — https://www.klia.or.kr/member/insurRegul/selfRegul/list.do?part=medadv-2021
+- MED-2380 — https://www.kca.go.kr/home/sub.do?menukey=4002&mode=view&no=1004474597&part=no1004474597
+- MED-2381 — https://www.klia.or.kr/member/insurRegul/selfRegul/list.do?part=adjuster-2024
+- MED-2382 — https://www.klia.or.kr/member/insurRegul/selfRegul/list.do?part=claim-explain-2016
+- MED-2384 — https://www.law.go.kr/precInfoP.do?precSeq=211751&part=prec211751
+- MED-2385 — https://www.law.go.kr/precInfoP.do?precSeq=134181&part=prec134181
+- MED-2386 — https://www.law.go.kr/precInfoP.do?precSeq=68584&part=prec68584
+- MED-2387 — https://www.law.go.kr/precInfoP.do?precSeq=147174&part=prec147174
+- MED-2388 — https://www.law.go.kr/precInfoP.do?precSeq=239627&part=prec239627
+- MED-2389 — https://www.law.go.kr/precInfoP.do?precSeq=199776&part=prec199776
+- MED-2390 — https://www.law.go.kr/precInfoP.do?precSeq=201853&part=prec201853
+- MED-2391 — https://www.law.go.kr/precInfoP.do?precSeq=212985&part=prec212985
+- MED-2392 — https://www.law.go.kr/precInfoP.do?precSeq=238031&part=prec238031
+- MED-2393 — https://www.law.go.kr/precInfoP.do?precSeq=187237&part=prec187237
+- MED-2395 — https://www.law.go.kr/precInfoP.do?precSeq=232749&part=prec232749
+- MED-2397 — https://www.law.go.kr/precInfoP.do?precSeq=142293&part=prec142293
+- MED-2398 — https://www.law.go.kr/precInfoP.do?precSeq=223393&part=prec223393
+- MED-2399 — https://www.law.go.kr/precInfoP.do?precSeq=599781&part=prec599781
+- MED-2401 — https://www.law.go.kr/precInfoP.do?precSeq=179934&part=prec179934
+- MED-2402 — https://www.law.go.kr/precInfoP.do?precSeq=204564&part=prec204564
+- MED-2404 — https://www.law.go.kr/precInfoP.do?precSeq=157243&part=prec157243
+- MED-2405 — https://www.law.go.kr/precInfoP.do?precSeq=175603&part=prec175603
+- MED-2408 — https://www.law.go.kr/precInfoP.do?precSeq=177704&part=prec177704
+- MED-2409 — https://www.law.go.kr/precInfoP.do?precSeq=205791&part=prec205791
+- MED-2410 — https://www.law.go.kr/precInfoP.do?precSeq=67281&part=prec67281
+- MED-2411 — https://www.law.go.kr/precInfoP.do?precSeq=80774&part=prec80774
+- MED-2412 — https://www.law.go.kr/precInfoP.do?precSeq=114586&part=prec114586
+- MED-2414 — https://www.law.go.kr/precInfoP.do?precSeq=80870&part=prec80870
+- MED-2415 — https://www.law.go.kr/precInfoP.do?precSeq=211091&part=prec211091
+- MED-2417 — https://www.law.go.kr/precInfoP.do?precSeq=176258&part=prec176258
+- MED-2418 — https://www.law.go.kr/precInfoP.do?precSeq=64913&part=prec64913
+- MED-2419 — https://www.law.go.kr/precInfoP.do?precSeq=193928&part=prec193928
+- MED-2420 — https://www.law.go.kr/precInfoP.do?precSeq=241997&part=prec241997
+- MED-2421 — https://www.law.go.kr/precInfoP.do?precSeq=624233&part=prec624233
+- MED-2425 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=290113&part=jo98-131
+- MED-2426 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=277247&part=jo36-42
+- MED-2427 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=265473&part=jo25-38
+- MED-2429 — https://www.law.go.kr/precInfoP.do?precSeq=613175&part=prec613175
+- MED-2430 — https://www.law.go.kr/precInfoP.do?precSeq=147364&part=prec147364
+- MED-2431 — https://www.law.go.kr/precInfoP.do?precSeq=179694&part=prec179694
+- MED-2432 — https://www.law.go.kr/precInfoP.do?precSeq=64597&part=prec64597
+- MED-2433 — https://www.law.go.kr/precInfoP.do?precSeq=219589&part=prec219589
+- MED-2434 — https://www.law.go.kr/precInfoP.do?precSeq=225929&part=prec225929
+- MED-2435 — https://www.law.go.kr/precInfoP.do?precSeq=208795&part=prec208795
+- MED-2436 — https://www.law.go.kr/precInfoP.do?precSeq=178729&part=prec178729
+- MED-2437 — https://www.law.go.kr/precInfoP.do?precSeq=222743&part=prec222743
+- MED-2438 — https://www.law.go.kr/precInfoP.do?precSeq=202754&part=prec202754
+- MED-2439 — https://www.law.go.kr/precInfoP.do?precSeq=83823&part=prec83823
+- MED-2440 — https://www.law.go.kr/precInfoP.do?precSeq=190914&part=prec190914
+- MED-2441 — https://www.law.go.kr/precInfoP.do?precSeq=235091&part=prec235091
+- MED-2442 — https://www.law.go.kr/precInfoP.do?precSeq=108582&part=prec108582
+- MED-2443 — https://www.law.go.kr/precInfoP.do?precSeq=175392&part=prec175392
+- MED-2444 — https://www.law.go.kr/precInfoP.do?precSeq=185575&part=prec185575
+- MED-2445 — https://www.law.go.kr/precInfoP.do?precSeq=112457&part=prec112457
+- MED-2448 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=269221&part=jo52-55
+- MED-2455 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=273629&part=jo638-646
+- MED-2456 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=273629&part=jo647-658
+- MED-2457 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=273629&part=jo659-664
+- MED-2458 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=273629&part=jo665-674
+- MED-2459 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=273629&part=jo675-682
+- MED-2460 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=273629&part=jo683-692
+- MED-2461 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=273629&part=jo693-718
+- MED-2462 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=273629&part=jo719-726
+- MED-2463 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=273629&part=jo726-2
+- MED-2464 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=273629&part=jo727-739
+- MED-2465 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=265389&part=jo2-4
+- MED-2466 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=265389&part=jo95-102
+- MED-2467 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=284415&part=jo750-766
+- MED-2468 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=193381&part=all
+- MED-2469 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=268079&part=jo2-5
+- MED-2470 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=93181&part=all
+- MED-2471 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=248933&part=jo2-9
+- MED-2472 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=287233&part=jo9-3
+- MED-2473 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=286771&part=jo78-92
+- MED-2479 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=290659&part=jo2-11
+- MED-2514 — https://pmc.ncbi.nlm.nih.gov/articles/PMC2690066/
+- MED-2515 — https://pmc.ncbi.nlm.nih.gov/articles/PMC2690062/
+- MED-2530 — https://www.law.go.kr/precInfoP.do?precSeq=226453&part=prec226453
+- MED-2532 — https://www.law.go.kr/precInfoP.do?precSeq=203976&part=prec203976
+- MED-2533 — https://www.law.go.kr/precInfoP.do?precSeq=225157&part=prec225157
+- MED-2534 — https://www.law.go.kr/precInfoP.do?precSeq=612075&part=prec612075
+- MED-2535 — https://www.law.go.kr/precInfoP.do?precSeq=171816&part=prec171816
+- MED-2536 — https://www.law.go.kr/precInfoP.do?precSeq=235333&part=prec235333
+- MED-2537 — https://www.law.go.kr/precInfoP.do?precSeq=211461&part=prec211461
+- MED-2538 — https://www.law.go.kr/precInfoP.do?precSeq=240897&part=prec240897
+- MED-2539 — https://www.law.go.kr/precInfoP.do?precSeq=219701&part=prec219701
+- MED-2540 — https://www.law.go.kr/precInfoP.do?precSeq=225147&part=prec225147
+- MED-2541 — https://www.law.go.kr/precInfoP.do?precSeq=229391&part=prec229391
+- MED-2542 — https://www.law.go.kr/precInfoP.do?precSeq=83809&part=prec83809
+- MED-2543 — https://www.law.go.kr/precInfoP.do?precSeq=194515&part=prec194515
+- MED-2544 — https://www.law.go.kr/precInfoP.do?precSeq=161519&part=prec161519
+- MED-2545 — https://www.law.go.kr/precInfoP.do?precSeq=599779&part=prec599779
+- MED-2546 — https://www.law.go.kr/precInfoP.do?precSeq=241029&part=prec241029
+- MED-2547 — https://www.law.go.kr/precInfoP.do?precSeq=599671&part=prec599671
+- MED-2548 — https://www.law.go.kr/precInfoP.do?precSeq=221991&part=prec221991
+- MED-2549 — https://www.law.go.kr/precInfoP.do?precSeq=616497&part=prec616497
+- MED-2550 — https://www.law.go.kr/precInfoP.do?precSeq=231493&part=prec231493
+- MED-2551 — https://www.law.go.kr/precInfoP.do?precSeq=618087&part=prec618087
+- MED-2552 — https://www.law.go.kr/precInfoP.do?precSeq=219509&part=prec219509
+- MED-2553 — https://www.law.go.kr/precInfoP.do?precSeq=127012&part=prec127012
+- MED-2554 — https://www.law.go.kr/precInfoP.do?precSeq=225333&part=prec225333
+- MED-2555 — https://www.law.go.kr/precInfoP.do?precSeq=615639&part=prec615639
+- MED-2556 — https://www.law.go.kr/precInfoP.do?precSeq=616249&part=prec616249
+- MED-2557 — https://www.law.go.kr/precInfoP.do?precSeq=621987&part=prec621987
+- MED-2558 — https://www.law.go.kr/precInfoP.do?precSeq=240743&part=prec240743
+- MED-2559 — https://www.law.go.kr/precInfoP.do?precSeq=80487&part=prec80487
+- MED-2560 — https://www.law.go.kr/precInfoP.do?precSeq=173153&part=prec173153
+- MED-2561 — https://www.law.go.kr/precInfoP.do?precSeq=147465&part=prec147465
+- MED-2562 — https://www.law.go.kr/precInfoP.do?precSeq=116628&part=prec116628
+- MED-2563 — https://www.law.go.kr/precInfoP.do?precSeq=128120&part=prec128120
+- MED-2564 — https://www.law.go.kr/precInfoP.do?precSeq=199852&part=prec199852
+- MED-2565 — https://www.law.go.kr/precInfoP.do?precSeq=179707&part=prec179707
+- MED-2566 — https://www.law.go.kr/precInfoP.do?precSeq=624907&part=prec624907
+- MED-2567 — https://www.law.go.kr/precInfoP.do?precSeq=626213&part=prec626213
+- MED-2568 — https://www.law.go.kr/precInfoP.do?precSeq=239455&part=prec239455
+- MED-2569 — https://www.law.go.kr/precInfoP.do?precSeq=622945&part=prec622945
+- MED-2570 — https://www.law.go.kr/precInfoP.do?precSeq=625287&part=prec625287
+- MED-2571 — https://www.law.go.kr/precInfoP.do?precSeq=240825&part=prec240825
+- MED-2572 — https://www.law.go.kr/precInfoP.do?precSeq=625683&part=prec625683
+- MED-2573 — https://www.law.go.kr/precInfoP.do?precSeq=230869&part=prec230869
+- MED-2574 — https://www.law.go.kr/precInfoP.do?precSeq=608447&part=prec608447
+- MED-2576 — https://www.law.go.kr/precInfoP.do?precSeq=226953&part=prec226953
+- MED-2577 — https://www.law.go.kr/precInfoP.do?precSeq=240821&part=prec240821
+- MED-2578 — https://www.law.go.kr/precInfoP.do?precSeq=613251&part=prec613251
+- MED-2579 — https://www.law.go.kr/precInfoP.do?precSeq=173804&part=prec173804
+- MED-2580 — https://www.law.go.kr/precInfoP.do?precSeq=184692&part=prec184692
+- MED-2582 — https://www.law.go.kr/precInfoP.do?precSeq=218267&part=prec218267
+- MED-2596 — https://www.law.go.kr/precInfoP.do?precSeq=612087&part=prec612087
+- MED-2597 — https://www.law.go.kr/precInfoP.do?precSeq=225133&part=prec225133
+- MED-2598 — https://www.law.go.kr/precInfoP.do?precSeq=166942&part=prec166942
+- MED-2599 — https://www.law.go.kr/precInfoP.do?precSeq=165159&part=prec165159
+- MED-2601 — https://www.law.go.kr/precInfoP.do?precSeq=83298&part=prec83298
+- MED-2602 — https://www.law.go.kr/precInfoP.do?precSeq=200900&part=prec200900
+- MED-2603 — https://www.law.go.kr/precInfoP.do?precSeq=193636&part=prec193636
+- MED-2605 — https://www.law.go.kr/precInfoP.do?precSeq=140279&part=prec140279
+- MED-2606 — https://www.law.go.kr/precInfoP.do?precSeq=612847&part=prec612847
+- MED-2607 — https://www.law.go.kr/precInfoP.do?precSeq=618143&part=prec618143
+- MED-2608 — https://www.law.go.kr/precInfoP.do?precSeq=240281&part=prec240281
+- MED-2609 — https://www.law.go.kr/precInfoP.do?precSeq=206140&part=prec206140
+- MED-2610 — https://www.law.go.kr/precInfoP.do?precSeq=179446&part=prec179446
+- MED-2611 — https://www.law.go.kr/precInfoP.do?precSeq=171622&part=prec171622
+- MED-2612 — https://www.law.go.kr/precInfoP.do?precSeq=215471&part=prec215471
+- MED-2613 — https://www.law.go.kr/precInfoP.do?precSeq=68060&part=prec68060
+- MED-2614 — https://www.law.go.kr/precInfoP.do?precSeq=84444&part=prec84444
+- MED-2615 — https://www.law.go.kr/precInfoP.do?precSeq=67395&part=prec67395
+- MED-2616 — https://www.law.go.kr/precInfoP.do?precSeq=233873&part=prec233873
+- MED-2617 — https://www.law.go.kr/precInfoP.do?precSeq=187246&part=prec187246
+- MED-2618 — https://www.law.go.kr/precInfoP.do?precSeq=171952&part=prec171952
+- MED-2619 — https://www.law.go.kr/precInfoP.do?precSeq=83414&part=prec83414
+- MED-2620 — https://www.law.go.kr/precInfoP.do?precSeq=194943&part=prec194943
+- MED-2621 — https://www.law.go.kr/precInfoP.do?precSeq=200259&part=prec200259
+- MED-2622 — https://www.law.go.kr/precInfoP.do?precSeq=140277&part=prec140277
+- MED-2623 — https://www.law.go.kr/precInfoP.do?precSeq=206317&part=prec206317
+- MED-2624 — https://www.law.go.kr/precInfoP.do?precSeq=197938&part=prec197938
+- MED-2625 — https://www.law.go.kr/precInfoP.do?precSeq=232011&part=prec232011
+- MED-2626 — https://www.law.go.kr/precInfoP.do?precSeq=215779&part=prec215779
+- MED-2627 — https://www.law.go.kr/precInfoP.do?precSeq=136363&part=prec136363
+- MED-2628 — https://www.law.go.kr/precInfoP.do?precSeq=69161&part=prec69161
+- MED-2630 — https://www.law.go.kr/precInfoP.do?precSeq=82897&part=prec82897
+- MED-2631 — https://www.law.go.kr/precInfoP.do?precSeq=184812&part=prec184812
+- MED-2632 — https://www.law.go.kr/precInfoP.do?precSeq=237923&part=prec237923
+- MED-2633 — https://www.law.go.kr/precInfoP.do?precSeq=241363&part=prec241363
+- MED-2634 — https://www.law.go.kr/precInfoP.do?precSeq=81656&part=prec81656
+- MED-2635 — https://www.law.go.kr/precInfoP.do?precSeq=241945&part=prec241945
+- MED-2636 — https://www.law.go.kr/precInfoP.do?precSeq=225421&part=prec225421
+- MED-2637 — https://www.law.go.kr/precInfoP.do?precSeq=219537&part=prec219537
+- MED-2638 — https://www.law.go.kr/precInfoP.do?precSeq=218985&part=prec218985
+- MED-2639 — https://www.law.go.kr/precInfoP.do?precSeq=216941&part=prec216941
+- MED-2640 — https://www.law.go.kr/precInfoP.do?precSeq=204270&part=prec204270
+- MED-2641 — https://www.law.go.kr/precInfoP.do?precSeq=195342&part=prec195342
+- MED-2642 — https://www.law.go.kr/precInfoP.do?precSeq=173010&part=prec173010
+- MED-2643 — https://www.law.go.kr/precInfoP.do?precSeq=182988&part=prec182988
+- MED-2644 — https://www.law.go.kr/precInfoP.do?precSeq=138390&part=prec138390
+- MED-2645 — https://www.law.go.kr/precInfoP.do?precSeq=172482&part=prec172482
+- MED-2646 — https://www.law.go.kr/precInfoP.do?precSeq=117865&part=prec117865
+- MED-2647 — https://www.law.go.kr/precInfoP.do?precSeq=195058&part=prec195058
+- MED-2648 — https://www.law.go.kr/precInfoP.do?precSeq=190399&part=prec190399
+- MED-2649 — https://www.law.go.kr/precInfoP.do?precSeq=229775&part=prec229775
+- MED-2650 — https://www.law.go.kr/precInfoP.do?precSeq=80855&part=prec80855
+- MED-2651 — https://www.law.go.kr/precInfoP.do?precSeq=135836&part=prec135836
+- MED-2652 — https://www.law.go.kr/precInfoP.do?precSeq=211607&part=prec211607
+- MED-2653 — https://www.law.go.kr/precInfoP.do?precSeq=84242&part=prec84242
+- MED-2654 — https://www.law.go.kr/precInfoP.do?precSeq=143380&part=prec143380
+- MED-2655 — https://www.law.go.kr/precInfoP.do?precSeq=84909&part=prec84909
+- MED-2656 — https://www.law.go.kr/precInfoP.do?precSeq=241627&part=prec241627
+- MED-2657 — https://www.law.go.kr/precInfoP.do?precSeq=204566&part=prec204566
+- MED-2658 — https://www.law.go.kr/precInfoP.do?precSeq=174892&part=prec174892
+- MED-2659 — https://www.law.go.kr/precInfoP.do?precSeq=147374&part=prec147374
+- MED-2660 — https://www.law.go.kr/precInfoP.do?precSeq=82995&part=prec82995
+- MED-2662 — https://www.law.go.kr/precInfoP.do?precSeq=615657&part=prec615657
+- MED-2663 — https://www.law.go.kr/precInfoP.do?precSeq=231535&part=prec231535
+- MED-2664 — https://www.law.go.kr/precInfoP.do?precSeq=232867&part=prec232867
+- MED-2665 — https://www.law.go.kr/precInfoP.do?precSeq=219159&part=prec219159
+- MED-2666 — https://www.law.go.kr/precInfoP.do?precSeq=225749&part=prec225749
+- MED-2667 — https://www.law.go.kr/precInfoP.do?precSeq=204347&part=prec204347
+- MED-2668 — https://www.law.go.kr/precInfoP.do?precSeq=85045&part=prec85045
+- MED-2669 — https://www.law.go.kr/precInfoP.do?precSeq=200054&part=prec200054
+- MED-2670 — https://www.law.go.kr/precInfoP.do?precSeq=614371&part=prec614371
+- MED-2672 — https://www.law.go.kr/precInfoP.do?precSeq=240289&part=prec240289
+- MED-2673 — https://www.law.go.kr/precInfoP.do?precSeq=237879&part=prec237879
+- MED-2674 — https://www.law.go.kr/precInfoP.do?precSeq=233041&part=prec233041
+- MED-2675 — https://www.law.go.kr/precInfoP.do?precSeq=182984&part=prec182984
+- MED-2676 — https://www.law.go.kr/precInfoP.do?precSeq=614323&part=prec614323
+- MED-2677 — https://www.law.go.kr/precInfoP.do?precSeq=230925&part=prec230925
+- MED-2678 — https://www.law.go.kr/precInfoP.do?precSeq=211329&part=prec211329
+- MED-2679 — https://www.law.go.kr/precInfoP.do?precSeq=184748&part=prec184748
+- MED-2680 — https://www.law.go.kr/precInfoP.do?precSeq=227067&part=prec227067
+- MED-2681 — https://www.law.go.kr/precInfoP.do?precSeq=225171&part=prec225171
+- MED-2682 — https://www.law.go.kr/precInfoP.do?precSeq=234601&part=prec234601
+- MED-2683 — https://www.law.go.kr/precInfoP.do?precSeq=239511&part=prec239511
+- MED-2684 — https://www.law.go.kr/precInfoP.do?precSeq=213003&part=prec213003
+- MED-2685 — https://www.law.go.kr/precInfoP.do?precSeq=226633&part=prec226633
+- MED-2686 — https://www.law.go.kr/precInfoP.do?precSeq=217421&part=prec217421
+- MED-2687 — https://www.law.go.kr/precInfoP.do?precSeq=625263&part=prec625263
+- MED-2720 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=277341&part=all
+- MED-2722 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=286213&part=a53-58
+- MED-2723 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=280025&part=a34-45
+- MED-2724 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=259475&part=a30
+- MED-2725 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=282883&part=a76-5
+- MED-2726 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=228817&part=a2-15
+- MED-2727 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=291275&part=a94-106
+- MED-2728 — https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=291347&part=a67-114
+- MED-2729 — https://www.law.go.kr/precInfoP.do?precSeq=109773&part=prec109773
+- MED-2730 — https://www.law.go.kr/precInfoP.do?precSeq=229173&part=prec229173
+- MED-2731 — https://www.law.go.kr/precInfoP.do?precSeq=80850&part=prec80850
+- MED-2732 — https://www.law.go.kr/precInfoP.do?precSeq=85794&part=prec85794
+- MED-2733 — https://www.law.go.kr/precInfoP.do?precSeq=80438&part=prec80438
+- MED-2734 — https://www.law.go.kr/precInfoP.do?precSeq=84997&part=prec84997
+- MED-2735 — https://www.law.go.kr/precInfoP.do?precSeq=199221&part=prec199221
+- MED-2736 — https://www.law.go.kr/precInfoP.do?precSeq=83103&part=prec83103
+- MED-2737 — https://www.law.go.kr/precInfoP.do?precSeq=116774&part=prec116774
+- MED-2738 — https://www.law.go.kr/precInfoP.do?precSeq=116542&part=prec116542
+- MED-2739 — https://www.law.go.kr/precInfoP.do?precSeq=110084&part=prec110084
+- MED-2740 — https://www.law.go.kr/precInfoP.do?precSeq=114993&part=prec114993
+- MED-2741 — https://www.law.go.kr/precInfoP.do?precSeq=192454&part=prec192454
+- MED-2742 — https://www.law.go.kr/precInfoP.do?precSeq=192303&part=prec192303
+- MED-2743 — https://www.law.go.kr/precInfoP.do?precSeq=228933&part=prec228933
+- MED-2744 — https://www.law.go.kr/precInfoP.do?precSeq=191559&part=prec191559
+- MED-2745 — https://www.law.go.kr/precInfoP.do?precSeq=229313&part=prec229313
+- MED-2747 — https://www.law.go.kr/precInfoP.do?precSeq=173764&part=prec173764
+- MED-2748 — https://www.law.go.kr/precInfoP.do?precSeq=146591&part=prec146591
+- MED-2749 — https://www.law.go.kr/precInfoP.do?precSeq=116485&part=prec116485
+- MED-2750 — https://www.law.go.kr/precInfoP.do?precSeq=117412&part=prec117412
+- MED-2751 — https://www.law.go.kr/precInfoP.do?precSeq=190962&part=prec190962
+- MED-2752 — https://www.law.go.kr/precInfoP.do?precSeq=113281&part=prec113281
+- MED-2753 — https://www.law.go.kr/precInfoP.do?precSeq=111900&part=prec111900
+- MED-2754 — https://www.law.go.kr/precInfoP.do?precSeq=195108&part=prec195108
+- MED-2755 — https://www.law.go.kr/precInfoP.do?precSeq=202805&part=prec202805
+- MED-2756 — https://www.law.go.kr/precInfoP.do?precSeq=112574&part=prec112574
+- MED-2757 — https://www.law.go.kr/precInfoP.do?precSeq=198752&part=prec198752
+- MED-2758 — https://www.law.go.kr/precInfoP.do?precSeq=185085&part=prec185085
+- MED-2759 — https://www.law.go.kr/precInfoP.do?precSeq=138512&part=prec138512
+- MED-2760 — https://www.law.go.kr/precInfoP.do?precSeq=184704&part=prec184704
+- MED-2761 — https://www.law.go.kr/precInfoP.do?precSeq=212905&part=prec212905
+- MED-2762 — https://www.law.go.kr/precInfoP.do?precSeq=230939&part=prec230939
+- MED-2763 — https://www.law.go.kr/precInfoP.do?precSeq=241035&part=prec241035
+- MED-2764 — https://www.law.go.kr/precInfoP.do?precSeq=221967&part=prec221967
+- MED-2765 — https://www.law.go.kr/precInfoP.do?precSeq=218743&part=prec218743
+- MED-2766 — https://www.law.go.kr/precInfoP.do?precSeq=161635&part=prec161635
+- MED-2767 — https://www.law.go.kr/precInfoP.do?precSeq=619427&part=prec619427
+- MED-2769 — https://www.law.go.kr/precInfoP.do?precSeq=195274&part=prec195274
+- MED-2770 — https://www.law.go.kr/precInfoP.do?precSeq=191581&part=prec191581
+- MED-2771 — https://www.law.go.kr/precInfoP.do?precSeq=179163&part=prec179163
+- MED-2772 — https://www.law.go.kr/precInfoP.do?precSeq=172531&part=prec172531
+- MED-2773 — https://www.law.go.kr/precInfoP.do?precSeq=187244&part=prec187244
+- MED-2774 — https://www.law.go.kr/precInfoP.do?precSeq=197949&part=prec197949
+- MED-2775 — https://www.law.go.kr/precInfoP.do?precSeq=116378&part=prec116378
+- MED-2776 — https://www.law.go.kr/precInfoP.do?precSeq=167081&part=prec167081
+- MED-2777 — https://www.law.go.kr/precInfoP.do?precSeq=230103&part=prec230103
+- MED-2778 — https://www.law.go.kr/precInfoP.do?precSeq=98668&part=prec98668
+- MED-2779 — https://www.law.go.kr/precInfoP.do?precSeq=613081&part=prec613081
+- MED-2780 — https://www.law.go.kr/precInfoP.do?precSeq=194236&part=prec194236
+- MED-2781 — https://www.law.go.kr/precInfoP.do?precSeq=198198&part=prec198198
+- MED-2794 — https://www.law.go.kr/precInfoP.do?precSeq=80501&part=prec80501
+- MED-2795 — https://www.law.go.kr/precInfoP.do?precSeq=196733&part=prec196733
+- MED-2796 — https://www.law.go.kr/precInfoP.do?precSeq=177864&part=prec177864
+- MED-2797 — https://www.law.go.kr/precInfoP.do?precSeq=143818&part=prec143818
+- MED-2799 — https://www.law.go.kr/precInfoP.do?precSeq=191153&part=prec191153
+- MED-2800 — https://www.law.go.kr/precInfoP.do?precSeq=207137&part=prec207137
+- MED-2801 — https://www.law.go.kr/precInfoP.do?precSeq=172022&part=prec172022
+- MED-2802 — https://www.law.go.kr/precInfoP.do?precSeq=136479&part=prec136479
+- MED-2804 — https://www.law.go.kr/precInfoP.do?precSeq=200648&part=prec200648
+- MED-2805 — https://www.law.go.kr/precInfoP.do?precSeq=164574&part=prec164574
+- MED-2807 — https://www.law.go.kr/precInfoP.do?precSeq=211395&part=prec211395
+- MED-2808 — https://www.law.go.kr/precInfoP.do?precSeq=226353&part=prec226353
+- MED-2809 — https://www.law.go.kr/precInfoP.do?precSeq=140085&part=prec140085
+- MED-2811 — https://www.law.go.kr/precInfoP.do?precSeq=165436&part=prec165436
+- MED-2812 — https://www.law.go.kr/precInfoP.do?precSeq=85560&part=prec85560
+- MED-2814 — https://www.law.go.kr/precInfoP.do?precSeq=113413&part=prec113413
+- MED-2815 — https://www.law.go.kr/precInfoP.do?precSeq=122035&part=prec122035
+- MED-2816 — https://www.law.go.kr/precInfoP.do?precSeq=108350&part=prec108350
+- MED-2817 — https://www.law.go.kr/precInfoP.do?precSeq=118091&part=prec118091
+- MED-2818 — https://www.law.go.kr/precInfoP.do?precSeq=206875&part=prec206875
+- MED-2819 — https://www.law.go.kr/precInfoP.do?precSeq=196316&part=prec196316
+- MED-2820 — https://www.law.go.kr/precInfoP.do?precSeq=201111&part=prec201111
+- MED-2821 — https://www.law.go.kr/precInfoP.do?precSeq=197448&part=prec197448
+- MED-2823 — https://www.law.go.kr/precInfoP.do?precSeq=110838&part=prec110838
+- MED-2824 — https://www.law.go.kr/precInfoP.do?precSeq=237201&part=prec237201
+- MED-2826 — https://www.law.go.kr/precInfoP.do?precSeq=127080&part=prec127080
+- MED-2827 — https://www.law.go.kr/precInfoP.do?precSeq=225805&part=prec225805
+- MED-2828 — https://www.law.go.kr/precInfoP.do?precSeq=215747&part=prec215747
+- MED-2829 — https://www.law.go.kr/precInfoP.do?precSeq=187504&part=prec187504
+- MED-2830 — https://www.law.go.kr/precInfoP.do?precSeq=149315&part=prec149315
+- MED-2832 — https://www.law.go.kr/precInfoP.do?precSeq=171497&part=prec171497
+- MED-2833 — https://www.law.go.kr/precInfoP.do?precSeq=104044&part=prec104044
+- MED-2834 — https://www.law.go.kr/precInfoP.do?precSeq=177883&part=prec177883
+- MED-2835 — https://www.law.go.kr/precInfoP.do?precSeq=143404&part=prec143404
+- MED-2836 — https://www.law.go.kr/precInfoP.do?precSeq=184746&part=prec184746
+- MED-2837 — https://www.law.go.kr/precInfoP.do?precSeq=177440&part=prec177440
+- MED-2838 — https://www.law.go.kr/precInfoP.do?precSeq=191266&part=prec191266
+- MED-2839 — https://www.law.go.kr/precInfoP.do?precSeq=227739&part=prec227739
+- MED-2841 — https://www.law.go.kr/precInfoP.do?precSeq=199488&part=prec199488
+- MED-2842 — https://www.law.go.kr/precInfoP.do?precSeq=69275&part=prec69275
+- MED-2843 — https://www.law.go.kr/precInfoP.do?precSeq=85026&part=prec85026
+- MED-2846 — https://www.law.go.kr/precInfoP.do?precSeq=241365&part=prec241365
+- MED-2847 — https://www.law.go.kr/precInfoP.do?precSeq=173842&part=prec173842
+- MED-2850 — https://www.law.go.kr/precInfoP.do?precSeq=165177&part=prec165177
+- MED-2851 — https://www.law.go.kr/precInfoP.do?precSeq=210833&part=prec210833
+- MED-2852 — https://www.law.go.kr/precInfoP.do?precSeq=210565&part=prec210565
+- MED-2853 — https://www.law.go.kr/precInfoP.do?precSeq=177604&part=prec177604
+- MED-2854 — https://www.law.go.kr/precInfoP.do?precSeq=164326&part=prec164326
+- MED-2855 — https://www.law.go.kr/precInfoP.do?precSeq=81708&part=prec81708
+- MED-2856 — https://www.law.go.kr/precInfoP.do?precSeq=157112&part=prec157112
+- MED-2858 — https://www.law.go.kr/precInfoP.do?precSeq=146357&part=prec146357
+- MED-2859 — https://www.law.go.kr/precInfoP.do?precSeq=173296&part=prec173296
+- MED-2860 — https://www.law.go.kr/precInfoP.do?precSeq=214313&part=prec214313
+- MED-2862 — https://www.law.go.kr/precInfoP.do?precSeq=216413&part=prec216413
+- MED-2863 — https://www.law.go.kr/precInfoP.do?precSeq=212917&part=prec212917
+- MED-2865 — https://www.law.go.kr/precInfoP.do?precSeq=225477&part=prec225477
+- MED-2867 — https://www.law.go.kr/precInfoP.do?precSeq=81196&part=prec81196
+- MED-2868 — https://www.law.go.kr/precInfoP.do?precSeq=226243&part=prec226243
+- MED-2870 — https://www.law.go.kr/precInfoP.do?precSeq=138265&part=prec138265
+- MED-2871 — https://www.law.go.kr/precInfoP.do?precSeq=144231&part=prec144231
+- MED-2872 — https://www.law.go.kr/precInfoP.do?precSeq=216519&part=prec216519
+- MED-2873 — https://www.law.go.kr/precInfoP.do?precSeq=191554&part=prec191554
+- MED-2874 — https://www.law.go.kr/precInfoP.do?precSeq=192560&part=prec192560
+- MED-2875 — https://www.law.go.kr/precInfoP.do?precSeq=196285&part=prec196285
+- MED-2877 — https://www.law.go.kr/precInfoP.do?precSeq=191217&part=prec191217
+- MED-2878 — https://www.law.go.kr/precInfoP.do?precSeq=108594&part=prec108594
+- MED-2879 — https://www.law.go.kr/precInfoP.do?precSeq=187541&part=prec187541
+- MED-2881 — https://www.law.go.kr/precInfoP.do?precSeq=195077&part=prec195077
+- MED-2882 — https://www.law.go.kr/precInfoP.do?precSeq=195087&part=prec195087
+- MED-2883 — https://www.law.go.kr/precInfoP.do?precSeq=191987&part=prec191987
+- MED-2887 — https://www.law.go.kr/precInfoP.do?precSeq=116278&part=prec116278
 
-## 접속 3회 이상 연속 실패 (285건)
+## 접속 3회 이상 연속 실패 (293건)
 
 - MED-0010 — 29회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.nhis.or.kr/renewal_popup/poster/20260608_poster_longdesc_1.html
 - MED-0014 — 13회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.hira.or.kr/bbsDummy.do?brdBltNo=45666&brdScnBltNo=4&pgmid=HIRAA030023080000
@@ -106,7 +653,6 @@
 - MED-0029 — 13회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.hira.or.kr/bbsDummy.do?brdBltNo=45661&brdScnBltNo=4&pgmid=HIRAA030023010000
 - MED-0030 — 29회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.nhis.or.kr/nhis/minwon/wbhapa01000m01.do?mode=view&articleNo=10946900
 - MED-0080 — 3회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-20, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C219/cancer/view.do?cancer_seq=3749&menu_seq=3753
-- MED-0081 — 4회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-17, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C219/cancer/view.do?cancer_seq=3749&menu_seq=3754
 - MED-0082 — 3회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-19, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C219/cancer/view.do?cancer_seq=3749&menu_seq=3760
 - MED-0083 — 3회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-19, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C219/cancer/view.do?cancer_seq=3749&menu_seq=3761
 - MED-0084 — 3회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-19, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C219/cancer/view.do?cancer_seq=3749&menu_seq=3762
@@ -117,12 +663,17 @@
 - MED-0091 — 3회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C220/cancer/view.do?cancer_seq=3773&menu_seq=3790
 - MED-0092 — 4회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-18, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C220/cancer/view.do?cancer_seq=3773&menu_seq=3791
 - MED-0093 — 3회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-19, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C213/cancer/view.do?cancer_seq=4661&menu_seq=4672
+- MED-0094 — 3회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-23, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C214/cancer/view.do?cancer_seq=3797&menu_seq=3808
+- MED-0095 — 3회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-23, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C215/cancer/view.do?cancer_seq=5237&menu_seq=5248
 - MED-0096 — 3회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C217/cancer/view.do?cancer_seq=4757&menu_seq=4768
 - MED-0097 — 3회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C216/cancer/view.do?cancer_seq=3317&menu_seq=3328
 - MED-0098 — 3회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C218/cancer/view.do?cancer_seq=4949&menu_seq=4960
+- MED-0099 — 3회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-23, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C212/cancer/view.do?cancer_seq=3341&menu_seq=3352
 - MED-0100 — 3회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C221/cancer/view.do?cancer_seq=5117&menu_seq=5128
 - MED-0101 — 4회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-18, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C220/cancer/view.do?cancer_seq=3773&menu_seq=3784
+- MED-0102 — 3회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-23, 7일마다 재시도) — https://www.cancer.go.kr/lay1/S1T261C262/contents.do
 - MED-0108 — 3회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-19, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C213/cancer/view.do?cancer_seq=4661&menu_seq=4666
+- MED-0109 — 3회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-23, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C214/cancer/view.do?cancer_seq=3797&menu_seq=3802
 - MED-0110 — 3회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-19, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C215/cancer/view.do?cancer_seq=5237&menu_seq=5242
 - MED-0111 — 3회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-19, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C217/cancer/view.do?cancer_seq=4757&menu_seq=4762
 - MED-0112 — 3회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-19, 7일마다 재시도) — https://www.cancer.go.kr/lay1/program/S1T211C216/cancer/view.do?cancer_seq=3317&menu_seq=3322
@@ -140,9 +691,10 @@
 - MED-0170 — 4회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-12-22, 7일마다 재시도) — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=18847&chapter=7
 - MED-0171 — 4회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-12-22, 7일마다 재시도) — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=18847&chapter=8-9
 - MED-0172 — 4회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-12-19, 7일마다 재시도) — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=18579
-- MED-0174 — 6회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-12-17, 7일마다 재시도) — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=10288
 - MED-0175 — 4회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-12-19, 7일마다 재시도) — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=10597
 - MED-0176 — 3회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-12-20, 7일마다 재시도) — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=18575
+- MED-0177 — 3회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-12-23, 7일마다 재시도) — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=14697
+- MED-0184 — 3회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-12-23, 7일마다 재시도) — https://www.circulation.or.kr/bbs/skin/guideline/download.php?code=guide&number=2961
 - MED-0185 — 3회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-12-20, 7일마다 재시도) — https://ksn.or.kr/bbs/skin/publication/download.php?code=guideline_k&number=2303
 - MED-0212 — 3회 — TimeoutError: 총 45초 초과 (마지막 시도 2026-12-22, 7일마다 재시도) — https://www.circulation.or.kr/bbs/skin/guideline/download.php?code=guide&number=2636
 - MED-0232 — 6회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-12-20, 7일마다 재시도) — https://www.guideline.or.kr/func/download_chronic.php?number=701
@@ -190,6 +742,8 @@
 - MED-1259 — 10회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-22, 7일마다 재시도) — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=8&apndBrdTyNo=5&apndBltNo=487&part=breast
 - MED-1260 — 10회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-22, 7일마다 재시도) — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=8&apndBrdTyNo=5&apndBltNo=487&part=liver
 - MED-1261 — 10회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-22, 7일마다 재시도) — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=8&apndBrdTyNo=5&apndBltNo=487&part=thyroid
+- MED-1262 — 10회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-23, 7일마다 재시도) — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=8&apndBrdTyNo=5&apndBltNo=487&part=prostate
+- MED-1263 — 10회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-23, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20250201&sno=6&mtgMtrRegSno=0005&part=xgeva
 - MED-1291 — 23회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=10849366&attachNo=369449&part=rare-neuro
 - MED-1292 — 23회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.nhis.or.kr/nhis/minwon/wbhaba03900m01.do?mode=download&articleNo=10849366&attachNo=369449&part=rare-immune
 - MED-1342 — 13회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20250501&sno=2&mtgMtrRegSno=0003&part=dementia
@@ -200,26 +754,26 @@
 - MED-1347 — 13회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20251101&sno=1&mtgMtrRegSno=0001&part=hbv
 - MED-1348 — 13회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20200501&sno=3&mtgMtrRegSno=0007&part=hyaluronate
 - MED-1349 — 13회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20210101&sno=15&mtgMtrRegSno=0001&part=zoledronic
+- MED-1358 — 3회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-12-23, 7일마다 재시도) — https://ksn.or.kr/bbs/skin/publication/download.php?code=g_guideline&number=2368
 - MED-1359 — 3회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-12-20, 7일마다 재시도) — https://ksn.or.kr/bbs/skin/publication/download.php?code=g_guideline&number=2289
 - MED-1365 — 23회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.nhis.or.kr/announce/wbhaec11503m01.do
 - MED-1389 — 13회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20240730&sno=4&mtgMtrRegSno=0006&part=mri
 - MED-1390 — 13회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20230701&sno=1&mtgMtrRegSno=0001&part=ultrasound
+- MED-1391 — 10회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-23, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20260701&sno=4&mtgMtrRegSno=0001&part=manualtherapy
 - MED-1392 — 13회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20151029&sno=2&mtgMtrRegSno=0001&part=eswl
 - MED-1393 — 14회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20110124&sno=2&mtgMtrRegSno=0008&part=varicose
 - MED-1395 — 3회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-12-22, 7일마다 재시도) — https://ksn.or.kr/bbs/skin/publication/download.php?code=g_guideline&number=2200
-- MED-1397 — 6회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-12-17, 7일마다 재시도) — https://ksn.or.kr/bbs/skin/publication/download.php?code=g_guideline&number=2293
+- MED-1396 — 3회 — TimeoutError: 총 20초 초과 (마지막 시도 2026-12-23, 7일마다 재시도) — https://ksn.or.kr/bbs/skin/publication/download.php?code=g_guideline&number=2245
 - MED-1401 — 23회 — UnicodeEncodeError: 'ascii' codec can't encode characters in position 25-30: ordinal not in range(12 (마지막 시도 2026-12-21, 7일마다 재시도) — https://cdn.medsoft.co.kr/309/data/recom/11/11차진료권고안.pdf
 - MED-1417 — 13회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.hira.or.kr/ebooksc/2026/02/BZ202602273023260.pdf?part=nonpay-procedures
 - MED-1418 — 13회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.hira.or.kr/ebooksc/2026/02/BZ202602273023260.pdf?part=cataract-drg
 - MED-1419 — 13회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.hira.or.kr/ebooksc/2026/02/BZ202602273023260.pdf?part=highcost-nonpay
-- MED-1433 — 6회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-17, 7일마다 재시도) — https://www.hira.or.kr/ebooksc/2026/08/BZ202608113877543.pdf
 - MED-1434 — 13회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.hira.or.kr/ebooksc/2026/02/BZ202602273023260.pdf?part=ltc-hospital
 - MED-1435 — 13회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20210114&sno=3&mtgMtrRegSno=0001&part=chuna
 - MED-1436 — 13회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20210701&sno=9&mtgMtrRegSno=0001&part=fdgpet
 - MED-1437 — 3회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-22, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20231201&sno=7&mtgMtrRegSno=0001&part=ngs
 - MED-1443 — 14회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20210216&sno=1&mtgMtrRegSno=0005&part=ltc-select
 - MED-1444 — 8회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-22, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20240912&sno=1&mtgMtrRegSno=0009&part=er-qa
-- MED-1446 — 5회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-17, 7일마다 재시도) — https://www.hira.or.kr/ebooksc/2026/02/BZ202602273023260.pdf?part=ward-fee
 - MED-1450 — 13회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20180628&sno=1&mtgMtrRegSno=0001&part=ward-history
 - MED-1461 — 23회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec07200m01.do?mode=view&articleNo=11012134
 - MED-1524 — 6회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-20, 7일마다 재시도) — https://kpub.knia.or.kr/etcDisc/inCompSale/longTermLossInsurance.do?part=nonlife-pay-summary
@@ -270,12 +824,11 @@
 - MED-1577 — 13회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-21, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=C50
 - MED-1578 — 12회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-21, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=C73
 - MED-1579 — 13회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-21, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=C22
+- MED-1580 — 10회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-23, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=C25
 - MED-1581 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-22, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=C61
 - MED-1582 — 9회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-22, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=I63
-- MED-1583 — 6회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-17, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=I21
 - MED-1584 — 10회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-21, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=F00-F01-F03-G30
 - MED-1598 — 13회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=ward-ABZ01-02
-- MED-1599 — 4회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-17, 7일마다 재시도) — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=msk-MX122-SZ084-MY142-143
 - MED-1600 — 13회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=mri-HE1010-1090-1110-1150-1200-1260
 - MED-1601 — 13회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=us-EB414-421-423-441-442-455-EZ987
 - MED-1602 — 3회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-22, 7일마다 재시도) — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=robot-QZ966
@@ -299,7 +852,6 @@
 - MED-1672 — 22회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=ovary
 - MED-1673 — 22회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=hematologic
 - MED-1674 — 22회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=ckd
-- MED-1675 — 5회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-17, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=E11-E14
 - MED-1676 — 13회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-21, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=I10
 - MED-1677 — 10회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-21, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=H25-H26
 - MED-1678 — 13회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-21, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=M17
@@ -320,7 +872,6 @@
 - MED-1742 — 13회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-21, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=C67
 - MED-1743 — 13회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-21, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=C64
 - MED-1744 — 13회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-21, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=C53
-- MED-1745 — 5회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-17, 7일마다 재시도) — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=N18
 - MED-1780 — 6회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-20, 7일마다 재시도) — https://kpub.knia.or.kr/productDisc/lostHealth/lostHealthIncreaseRate.do?part=standard
 - MED-1781 — 6회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-20, 7일마다 재시도) — https://kpub.knia.or.kr/productDisc/lostHealth/lostHealthIncreaseRate.do?part=retire
 - MED-1782 — 6회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-20, 7일마다 재시도) — https://kpub.knia.or.kr/productDisc/lostHealth/lostHealthIncreaseRate.do?part=preexisting
@@ -332,10 +883,10 @@
 - MED-1991 — 22회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=varicose-I83
 - MED-1992 — 13회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=varicose-OY201-204-OZ303-305-308-EB489-EZ867
 - MED-1993 — 22회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=zoster-B02
-- MED-1994 — 5회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-17, 7일마다 재시도) — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=zoster-vaccine-3Z52003
 - MED-1995 — 13회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20130901&sno=1&mtgMtrRegSno=0433&part=zoster-antiviral
 - MED-1996 — 13회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20190901&sno=6&mtgMtrRegSno=0013&part=phn-pregabalin-gabapentin
 - MED-1999 — 22회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaec06300m01.do?mode=view&articleNo=11007426&part=skin-cancer-registration
+- MED-2000 — 10회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-23, 7일마다 재시도) — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=7&apndBrdTyNo=5&apndBltNo=487&part=melanoma
 - MED-2001 — 13회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20261001&sno=2&mtgMtrRegSno=0001&part=ruxolitinib-gvhd
 - MED-2002 — 13회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20261001&sno=2&mtgMtrRegSno=0002&part=cinnamon-gastritis
 - MED-2003 — 13회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=dental-crown-UW607-613-UZ001
@@ -360,6 +911,7 @@
 - MED-2216 — 20회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaea01600m01.do?mode=view&articleNo=11014123
 - MED-2217 — 20회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.nhis.or.kr/nhis/together/wbhaea01600m01.do?mode=view&articleNo=11005254
 - MED-2219 — 3회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-20, 7일마다 재시도) — https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1483375
+- MED-2220 — 3회 — RemoteDisconnected: Remote end closed connection without response (마지막 시도 2026-12-23, 7일마다 재시도) — https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1488455
 - MED-2227 — 3회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-20, 7일마다 재시도) — https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1490272
 - MED-2232 — 3회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-20, 7일마다 재시도) — https://www.law.go.kr/precInfoP.do?precSeq=238639&part=prec238639
 - MED-2255 — 13회 — TimeoutError: The read operation timed out (마지막 시도 2026-12-21, 7일마다 재시도) — https://www.hira.or.kr/dummy.do?pgmid=HIRAA020020000005
@@ -369,21 +921,24 @@
 - MED-2303 — 6회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-20, 7일마다 재시도) — https://consumer.knia.or.kr/disclosure/item/01.do?part=2026q3
 - MED-2304 — 6회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-20, 7일마다 재시도) — https://consumer.knia.or.kr/disclosure/item/09.do?part=2026q3
 - MED-2334 — 6회 — URLError: <urlopen error timed out> (마지막 시도 2026-12-20, 7일마다 재시도) — https://kpub.knia.or.kr/etcDisc/cardPayment/cardPaymentIdx.do
-- MED-0094 — 3회 — URLError: <urlopen error timed out> — https://www.cancer.go.kr/lay1/program/S1T211C214/cancer/view.do?cancer_seq=3797&menu_seq=3808
-- MED-0095 — 3회 — URLError: <urlopen error timed out> — https://www.cancer.go.kr/lay1/program/S1T211C215/cancer/view.do?cancer_seq=5237&menu_seq=5248
-- MED-0099 — 3회 — URLError: <urlopen error timed out> — https://www.cancer.go.kr/lay1/program/S1T211C212/cancer/view.do?cancer_seq=3341&menu_seq=3352
-- MED-0102 — 3회 — URLError: <urlopen error timed out> — https://www.cancer.go.kr/lay1/S1T261C262/contents.do
-- MED-0109 — 3회 — URLError: <urlopen error timed out> — https://www.cancer.go.kr/lay1/program/S1T211C214/cancer/view.do?cancer_seq=3797&menu_seq=3802
-- MED-0177 — 3회 — TimeoutError: 총 20초 초과 — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=14697
-- MED-0184 — 3회 — TimeoutError: 총 20초 초과 — https://www.circulation.or.kr/bbs/skin/guideline/download.php?code=guide&number=2961
-- MED-1262 — 10회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=8&apndBrdTyNo=5&apndBltNo=487&part=prostate
-- MED-1263 — 10회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20250201&sno=6&mtgMtrRegSno=0005&part=xgeva
-- MED-1358 — 3회 — TimeoutError: 총 20초 초과 — https://ksn.or.kr/bbs/skin/publication/download.php?code=g_guideline&number=2368
-- MED-1391 — 10회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20260701&sno=4&mtgMtrRegSno=0001&part=manualtherapy
-- MED-1396 — 3회 — TimeoutError: 총 20초 초과 — https://ksn.or.kr/bbs/skin/publication/download.php?code=g_guideline&number=2245
-- MED-1580 — 10회 — TimeoutError: The read operation timed out — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=C25
-- MED-2000 — 10회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/bbs/bbsCDownLoad.do?apndNo=1&apndBrdBltNo=7&apndBrdTyNo=5&apndBltNo=487&part=melanoma
-- MED-2220 — 3회 — RemoteDisconnected: Remote end closed connection without response — https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1488455
+- MED-0142 — 3회 — URLError: <urlopen error timed out> — https://m.circulation.or.kr/bbs/download.php?code=guide&number=2685
+- MED-0143 — 3회 — URLError: <urlopen error timed out> — https://diabetes.or.kr/bbs/download.php?code=guide&number=1522
+- MED-0174 — 7회 — TimeoutError: 총 20초 초과 — https://www.lungkorea.org/bbs/skin/guide/download.php?code=guide&number=10288
+- MED-0181 — 3회 — TimeoutError: 총 20초 초과 — https://www.circulation.or.kr/bbs/skin/guideline/download.php?code=guide&number=3067
+- MED-0183 — 3회 — TimeoutError: 총 20초 초과 — https://www.circulation.or.kr/bbs/skin/guideline/download.php?code=guide&number=2442
+- MED-0211 — 3회 — URLError: <urlopen error timed out> — https://www.circulation.or.kr/bbs/skin/guideline/download.php?code=guide&number=2962
+- MED-0259 — 3회 — URLError: <urlopen error timed out> — https://www.cancer.go.kr/lay1/S1T289C848/contents.do
+- MED-1397 — 7회 — TimeoutError: 총 20초 초과 — https://ksn.or.kr/bbs/skin/publication/download.php?code=g_guideline&number=2293
+- MED-1433 — 7회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/ebooksc/2026/08/BZ202608113877543.pdf
+- MED-1446 — 6회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/ebooksc/2026/02/BZ202602273023260.pdf?part=ward-fee
+- MED-1583 — 7회 — TimeoutError: The read operation timed out — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=I21
+- MED-1599 — 5회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=msk-MX122-SZ084-MY142-143
+- MED-1675 — 6회 — TimeoutError: The read operation timed out — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=E11-E14
+- MED-1745 — 6회 — TimeoutError: The read operation timed out — https://opendata.hira.or.kr/op/opc/olap3thDsInfoTab1.do?part=N18
+- MED-1994 — 6회 — TimeoutError: The read operation timed out — https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000&part=zoster-vaccine-3Z52003
+- MED-2423 — 3회 — HTTPError: HTTP Error 403: Forbidden — https://lbox.kr/statute-admin/%EA%B0%90%EC%A0%95%EC%9D%B8%EB%93%B1%EC%84%A0%EC%A0%95%EA%B3%BC%EA%B0%90%EC%A0%95%EB%A3%8C%EC%82%B0%EC%A0%95%EA%B8%B0%EC%A4%80%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%EC%98%88%EA%B7%9C(%EC%9E%AC%EC%9D%BC2008-1)?part=jo39
+- MED-2424 — 3회 — HTTPError: HTTP Error 403: Forbidden — https://lbox.kr/statute-admin/%EA%B0%90%EC%A0%95%EC%9D%B8%EB%93%B1%EC%84%A0%EC%A0%95%EA%B3%BC%EA%B0%90%EC%A0%95%EB%A3%8C%EC%82%B0%EC%A0%95%EA%B8%B0%EC%A4%80%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%EC%98%88%EA%B7%9C(%EC%9E%AC%EC%9D%BC2008-1)?part=jo6-24
+- MED-2787 — 3회 — UnicodeEncodeError: 'ascii' codec can't encode characters in position 9-12: ordinal not in range(128 — https://www.kiri.or.kr/pdf/연구자료/연구보고서/nre2026-06_2.pdf
 
 ## 재확인 기한 도래·30일 이내 (986건)
 
@@ -1374,17 +1929,19 @@
 - 2027-01-22 MED-2379 [partial] 생명보험협회 「의료자문 표준내부통제기준」 개정안 공고(2026-12-14, 의견 접수 12-21까지) 보도 — 상급종합병원에서 진단·치료받은 건은 위원회 사전심의, 첫 자문부터 소비자가 과목별로 병원 2곳 이상을 골라 협의, 요건에서 '주변인 진술·정황' 삭제, 회신서 원본 열람·사본, 성과지표 연계 금지; 2027년 시행 추진(공고문 원문 미확보)
 - 2027-01-22 MED-2789 [partial] 의사협회 제3의료자문(보도) — 2026년 6월 시범 시작, 11월 25일까지 시범 결과가 공개되지 않음
 
-## PubMed 신규 가이드라인·RCT·메타분석 (2026-12-22 이후)
+## PubMed 신규 가이드라인·RCT·메타분석 (2026-12-23 이후)
 
+**위암**
+- The CD8⁺T/MDSC ratio: a novel prognostic and predictive biomarker for immunotherapy response in gastric cancer. (2026 Oct 5) https://pubmed.ncbi.nlm.nih.gov/43235077/
+**대장암**
+- [Fruquintinib versus regorafenib in the treatment of metastatic colorectal cancer: a matching-adjusted indirect comparison]. (2026 Dec 23) https://pubmed.ncbi.nlm.nih.gov/43235684/
 **폐암**
-- Pulmonary nodules in breast cancer patients: prevalence, diagnostic intervention rate, and pathologic spectrum. (2026 Oct 3) https://pubmed.ncbi.nlm.nih.gov/43224240/
+- Preoperative Body Composition and Inflammatory-Nutritional Status as Prognostic Determinants in Adults with Non-Small-Cell Lung Cancer Undergoing Curative-Intent Anatomical Pulmonary Resection: A Systematic Review and Meta-Analysis. (2026 Nov 25) https://pubmed.ncbi.nlm.nih.gov/43237759/
+- [Hippocampal avoidance versus conventional prophylactic cranial irradiation in small-cell lung cancer: a meta-analysis]. (2026 Dec 23) https://pubmed.ncbi.nlm.nih.gov/43235681/
 **유방암**
 - Contrast-enhanced ultrasound versus blue dye with or without radioisotope for sentinel lymph node mapping and metastasis assessment in early-stage breast cancer: a systematic review and meta-analysis. (2026 Oct 13) https://pubmed.ncbi.nlm.nih.gov/43233455/
-- Pulmonary nodules in breast cancer patients: prevalence, diagnostic intervention rate, and pathologic spectrum. (2026 Oct 3) https://pubmed.ncbi.nlm.nih.gov/43224240/
 **갑상선암**
 - Surgical treatment for papillary thyroid cancer: hemithyroidectomy or total thyroidectomy? Results of an updated systematic review and meta-analysis. (2026 Dec 23) https://pubmed.ncbi.nlm.nih.gov/43231430/
-**췌장암**
-- Development and validation of a scoring system for early recurrence risk in patients with pancreatic cancer after radical resection based on systematic review and meta-analysis. (2026 Oct 2) https://pubmed.ncbi.nlm.nih.gov/43224450/
 
 ## 아직 감시하지 않는 것
 
