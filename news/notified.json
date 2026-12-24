@@ -1,54 +1,6 @@
 {
-"updated": "2026-12-24T11:06+09:00",
+"updated": "2026-12-24T12:07+09:00",
 "items": [
-{
-"kind": "gov",
-"link": "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&list_no=1492958&act=view",
-"t": "2026-12-16T12:06+09:00",
-"tok": [
-"건강보험",
-"건강한",
-"내년",
-"수준으로",
-"식대",
-"식사",
-"의료급여",
-"인상",
-"입원환자",
-"지원한다"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE42QlJyaDVZbk85YVBZVHFTRlhqeGxjem43aEl5cHllVkdaeFdKLVN5ZUpOaFk3bXMtT1dzREhISlk4bVNMUHBqQmxvLWwza0U?oc=5",
-"t": "2026-12-16T12:06+09:00",
-"tok": [
-"AI",
-"공급",
-"대중국",
-"선회",
-"수출",
-"엔비디아",
-"전략",
-"중국에",
-"중단",
-"칩도",
-"허용된"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1XZW5RR29yNGlXLTdUaHZ6Z3pkLVRJbG11VDc3Y1I3WGtHenEwTWZxZ05VRm9sdG9QSVNwQXJUSmVZUzNFY3hlalU2NA?oc=5",
-"t": "2026-12-16T12:06+09:00",
-"tok": [
-"110",
-"미만",
-"비수도권",
-"전공의",
-"절반",
-"최저임금"
-]
-},
 {
 "kind": "속보",
 "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBTUUY0OUtjWTgtVnQ1MkFGWW9uS0RUWTEtTE1EdHhoX1U4SEw2VW5IVUltY3ppU3Z2RElsWWdPak1ENV83ZGVXUmd5Z2prYkxEU09Qd1NNQTlEakhBT0ZINnZR?oc=5",
@@ -10648,6 +10600,56 @@
 "초유의",
 "탄핵",
 "탄핵소추"
+]
+},
+{
+"kind": "속보",
+"link": "https://www.newsis.com/view/NISX20261224_0003922760",
+"t": "2026-12-24T12:07+09:00",
+"tok": [
+"대법원",
+"명태균",
+"무상",
+"무죄",
+"여론조사",
+"확정"
+],
+"g": "https://www.mt.co.kr/society/2026/12/24/2026122410222116996"
+},
+{
+"kind": "속보",
+"link": "https://www.mt.co.kr/society/2026/12/24/2026122411004379371",
+"t": "2026-12-24T12:07+09:00",
+"tok": [
+"대법원",
+"명태균",
+"무죄",
+"여론조사",
+"위반",
+"윤석열",
+"정치자금법",
+"확정"
+],
+"g": "https://www.mt.co.kr/society/2026/12/24/2026122410222116996"
+},
+{
+"kind": "크게",
+"link": "https://www.khan.co.kr/article/202612240814001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+"t": "2026-12-24T12:07+09:00",
+"tok": [
+"20개월만에",
+"9개월만에",
+"기대는",
+"달째",
+"상승",
+"소비심리",
+"일자리",
+"전망",
+"집값",
+"최대폭",
+"최저",
+"하락",
+"후퇴"
 ]
 }
 ]
