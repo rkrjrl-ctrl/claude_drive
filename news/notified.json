@@ -1,101 +1,6 @@
 {
-"updated": "2026-12-25T06:06+09:00",
+"updated": "2026-12-25T07:07+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBQUG5aOWI1aC1hZm95d19FbE15LVZmR3ZCTmpsOHBRRlF6N3VfQ1hHajlNWkF3VFhRX1FRVGZrOC0zeUpkSkRzcklHRkt0RFVtNGo00gFYQVVfeXFMT0YzUWhyRXJCYzR5czl1ZnhvTThBZjJqenN0WFF6RnBudVVYMjYzOEhaTWRmTnNCYkVIQ2kyaHUybFhXc1UyaUhhUGE1MzlLdWk0S0dRaW9nSA?oc=5",
-"t": "2026-12-17T06:50+09:00",
-"tok": [
-"17",
-"3대",
-"48",
-"나스닥",
-"뉴욕증시",
-"마감",
-"상승",
-"지수"
-],
-"m": 1,
-"g": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBQUG5aOWI1aC1hZm95d19FbE15LVZmR3ZCTmpsOHBRRlF6N3VfQ1hHajlNWkF3VFhRX1FRVGZrOC0zeUpkSkRzcklHRkt0RFVtNGo00gFYQVVfeXFMT0YzUWhyRXJCYzR5czl1ZnhvTThBZjJqenN0WFF6RnBudVVYMjYzOEhaTWRmTnNCYkVIQ2kyaHUybFhXc1UyaUhhUGE1MzlLdWk0S0dRaW9nSA?oc=5"
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE91LXJyTDVFUnR2OWJzcUFjVE5LOTNyYmI0ZWpOeF9rLS1KQ0NDMFMtY0RXaHdJSkpfcXhoQS03bnNoZVFUemNiR2JXTjNmNmxIUnFvMVpaVHhjNFZaRWdtbU50dDgyRDRJTEtlag?oc=5",
-"t": "2026-12-17T06:50+09:00",
-"tok": [
-"97",
-"WTI",
-"국제유가",
-"급등"
-],
-"g": "https://news.google.com/rss/articles/CBMibEFVX3lxTE91LXJyTDVFUnR2OWJzcUFjVE5LOTNyYmI0ZWpOeF9rLS1KQ0NDMFMtY0RXaHdJSkpfcXhoQS03bnNoZVFUemNiR2JXTjNmNmxIUnFvMVpaVHhjNFZaRWdtbU50dDgyRDRJTEtlag?oc=5"
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE02eVNSenVSMzE4LVdxUzVSQmhXOXlFSnVFTjE4aUV5VDFMTnVRNjlvcGQtbW5GRTBzcTBSUjBjWlNMSFd3bEtqOWN4MTJUTHZDMUtGa1ZnX0lBbm1zVzlZNGtuLW5RMS1k?oc=5",
-"t": "2026-12-17T06:50+09:00",
-"tok": [
-"기술주",
-"마이크론",
-"미국",
-"시간외",
-"엔비디아",
-"주시",
-"흐름",
-"희비"
-],
-"g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE02eVNSenVSMzE4LVdxUzVSQmhXOXlFSnVFTjE4aUV5VDFMTnVRNjlvcGQtbW5GRTBzcTBSUjBjWlNMSFd3bEtqOWN4MTJUTHZDMUtGa1ZnX0lBbm1zVzlZNGtuLW5RMS1k?oc=5"
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5zTUlncWJucEZfTDlTRndsWm8xVDFLYml1cjlucVhmeDhnS2dudHNIdUR0aUkzRW1SQlVTRVNaZXk1aG5ocHpqUDdjcGpSY2Na?oc=5",
-"t": "2026-12-17T06:50+09:00",
-"tok": [
-"48",
-"87",
-"급등",
-"나스닥",
-"마이크론",
-"상승"
-],
-"m": 1,
-"g": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBQUG5aOWI1aC1hZm95d19FbE15LVZmR3ZCTmpsOHBRRlF6N3VfQ1hHajlNWkF3VFhRX1FRVGZrOC0zeUpkSkRzcklHRkt0RFVtNGo00gFYQVVfeXFMT0YzUWhyRXJCYzR5czl1ZnhvTThBZjJqenN0WFF6RnBudVVYMjYzOEhaTWRmTnNCYkVIQ2kyaHUybFhXc1UyaUhhUGE1MzlLdWk0S0dRaW9nSA?oc=5"
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9GWkg0azlIcXkxUWl4T0dtYnlQVG9tbGFtcXB6OVZQYm1qOWR3SUlrYkpuY1lYYUI0Q2VlMm1KdzRnLUVDWWJWNVcxYnpoMUo1VmE0c1ZrZ2I4dWZYR2tFT0YzQTc1X1dl?oc=5",
-"t": "2026-12-17T06:50+09:00",
-"tok": [
-"3대",
-"48",
-"국내",
-"나스닥",
-"뉴욕증시",
-"상승",
-"일제히",
-"증시",
-"지수",
-"향방은"
-],
-"m": 1,
-"g": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBQUG5aOWI1aC1hZm95d19FbE15LVZmR3ZCTmpsOHBRRlF6N3VfQ1hHajlNWkF3VFhRX1FRVGZrOC0zeUpkSkRzcklHRkt0RFVtNGo00gFYQVVfeXFMT0YzUWhyRXJCYzR5czl1ZnhvTThBZjJqenN0WFF6RnBudVVYMjYzOEhaTWRmTnNCYkVIQ2kyaHUybFhXc1UyaUhhUGE1MzlLdWk0S0dRaW9nSA?oc=5"
-},
-{
-"kind": "크게",
-"link": "https://www.mt.co.kr/politics/2026/12/16/2026121623383696623",
-"t": "2026-12-17T06:50+09:00",
-"tok": [
-"8년",
-"국정원에",
-"기술",
-"기술자에",
-"반도체",
-"선고",
-"알린",
-"유출",
-"징역"
-]
-},
 {
 "kind": "속보",
 "link": "https://www.yna.co.kr/view/AKR20261217022700071",
@@ -10476,6 +10381,38 @@
 "하락"
 ],
 "g": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1TMzZrUjZwODhsTVpNRml4SUctcU91a0JZNXhDQkN5M2hpUFg5c21qMGYtR3VGNGVOVWJfaXFwWVBQOHVsWS1GbW1VYUFwMTA2OGNjMTNFemk?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://www.newsis.com/view/NISX20261225_0003923833",
+"t": "2026-12-25T07:07+09:00",
+"tok": [
+"79",
+"뉴욕증시",
+"다우",
+"마감",
+"무역",
+"미중",
+"상승",
+"연장에",
+"휴전"
+],
+"m": 1,
+"g": "https://www.newsis.com/view/NISX20261225_0003923833"
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBUQ19XY2JFUzdzMFZ4VmY2MVU3eVhnaTJLT3FlU0hXVFNVUmQ3Wkx6bkN2azQtaVZGR1d4S0NUR0JLMTA0VlZPZ1JqNXM5T2ZyNTlGcHE1dndCckRwQk5pQ2NZZjQ4dHBKZGfSAW5BVV95cUxQYU9teG5yMmxlWW1yR0cwYVB2Z2VXM1J4THhvUjBFRmpkZlpmODV3R1Z2ZXVxRkFZdnZ3SkxFRk1WcjJsbjNMX2pMQzJsY2lua3pqbzFfNW5aM2NobTNGUkEtVWV1aUVQNTk0ZHExUQ?oc=5",
+"t": "2026-12-25T07:07+09:00",
+"tok": [
+"강세에",
+"국제유가",
+"급락",
+"기술주",
+"나스닥",
+"뉴욕증시",
+"반등"
+]
 }
 ]
 }
