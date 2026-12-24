@@ -1,113 +1,6 @@
 {
-"updated": "2026-12-24T13:06+09:00",
+"updated": "2026-12-24T14:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://www.yna.co.kr/view/AKR20261216101500083",
-"t": "2026-12-16T14:06+09:00",
-"tok": [
-"많은",
-"반도체",
-"수출",
-"용의",
-"중국에",
-"트럼프"
-],
-"g": "https://www.yna.co.kr/view/AKR20261216101500083"
-},
-{
-"kind": "속보",
-"link": "https://www.yna.co.kr/view/AKR20261216101900083",
-"t": "2026-12-16T14:06+09:00",
-"tok": [
-"동의",
-"미중",
-"반도체",
-"분야",
-"실현에",
-"윈윈",
-"협력과",
-"호혜"
-],
-"g": "https://www.yna.co.kr/view/AKR20261216101900083"
-},
-{
-"kind": "단독",
-"link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAzMG5aQUluRmxQT25zZWVYcVBsS01WUjlfSWh2TG4wektESTl2TWE1aVF2SExnRzhvRWViai0yZDJfVXRWV1k4eFNSQ2xzSEZnR1d3TUNn?oc=5",
-"t": "2026-12-16T14:06+09:00",
-"tok": [
-"1명",
-"3명",
-"걱정에",
-"대학원생",
-"밑돌아",
-"서울대",
-"실험실",
-"연구",
-"월급은",
-"집중",
-"최저임금"
-]
-},
-{
-"kind": "속보",
-"link": "https://www.mt.co.kr/world/2026/12/16/2026121613180493119",
-"t": "2026-12-16T14:06+09:00",
-"tok": [
-"마이애미",
-"만찬서",
-"반도체",
-"시진핑",
-"트럼프",
-"합의",
-"협력"
-],
-"g": "https://www.mt.co.kr/world/2026/12/16/2026121613180493119"
-},
-{
-"kind": "속보",
-"link": "https://www.newsis.com/view/NISX20261216_0003911380",
-"t": "2026-12-16T14:06+09:00",
-"tok": [
-"많은",
-"매체",
-"수출할",
-"의향",
-"중국",
-"중국에",
-"트럼프"
-],
-"g": "https://www.yna.co.kr/view/AKR20261216101500083"
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5LMGtHZkQ5Q0hIQ01jbVN1M1pOVFlQU0xyZTJrOHFwQi1zRko5ZWV4WHhzWTg1RnFHQUJZLWxuR21aV3BDbFM1eVV2c1FLczNvcUJ0cnBXUFpQU25WU3FOQmJxZkw4bjAxR0JYQ0k1Q0h1MTQ?oc=5",
-"t": "2026-12-16T14:06+09:00",
-"tok": [
-"공제",
-"달라지는",
-"연말정산",
-"월세",
-"주말부부",
-"초등생",
-"학원비도",
-"혜택은"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1TZW9JbGpiRUItRXdDeFVPYUNBUExjUHUtallGXzdMM192OWRlcks0YmRSNW5UM3VsNklWeWx3SUh5UHhWRktXTHVPeHJyQW0yeHNnQm0waUFUbldMT0FtZjBCM1ZUaFJKZnZ4NA?oc=5",
-"t": "2026-12-16T14:06+09:00",
-"tok": [
-"공무원",
-"대상",
-"신규",
-"예방교육",
-"전세사기",
-"청년",
-"파주시"
-]
-},
 {
 "kind": "gov",
 "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794043",
@@ -10674,6 +10567,82 @@
 "정지",
 "지도부",
 "징계"
+]
+},
+{
+"kind": "gov",
+"link": "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&list_no=1493303&act=view",
+"t": "2026-12-24T14:06+09:00",
+"tok": [
+"27년",
+"개편",
+"건강보험",
+"검체검사",
+"만에",
+"수탁",
+"제도"
+]
+},
+{
+"kind": "속보",
+"link": "https://www.chosun.com/economy/realty/apartment_sales/2026/12/24/G44TKZJYHA3TSMTFHFTDMY3GGA/",
+"t": "2026-12-24T14:06+09:00",
+"tok": [
+"1월4일부터",
+"디에이치반포124",
+"승인",
+"입주자모집공고",
+"접수",
+"청약",
+"최종"
+],
+"g": "https://www.chosun.com/economy/realty/apartment_sales/2026/12/24/G44TKZJYHA3TSMTFHFTDMY3GGA/"
+},
+{
+"kind": "단독",
+"link": "https://biz.chosun.com/stock/finance/2026/12/24/45TIQN4GCJEBPBAEIE6KCT5VI4/",
+"t": "2026-12-24T14:06+09:00",
+"tok": [
+"AI",
+"개발",
+"검사",
+"검증",
+"금감원",
+"내년",
+"보험약관",
+"추진",
+"투입"
+]
+},
+{
+"kind": "단독",
+"link": "https://www.edaily.co.kr/News/Read?newsId=03772006645681800",
+"t": "2026-12-24T14:06+09:00",
+"tok": [
+"가세",
+"배송비",
+"번개장터도",
+"전쟁",
+"중고거래",
+"택배",
+"편의점보다"
+]
+},
+{
+"kind": "크게",
+"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1nTWVnMDB3RjlVX1ZUTzBCYmJRTGVoVHA4NGUwYlVJMzN6WDYwMl9NbXhJdUZnQzAxdFh1WXk2bWxPaHhtYWs5VUF3cGU1d3Vnczk2d2FGUFJ1dw?oc=5",
+"t": "2026-12-24T14:06+09:00",
+"tok": [
+"6개월의",
+"가까스로",
+"갈등",
+"무역",
+"수출통제",
+"연장",
+"있을까",
+"지켜질",
+"평화",
+"휴전"
 ]
 }
 ]
