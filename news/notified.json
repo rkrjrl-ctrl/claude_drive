@@ -1,36 +1,6 @@
 {
-"updated": "2026-12-24T18:06+09:00",
+"updated": "2026-12-24T19:06+09:00",
 "items": [
-{
-"kind": "단독",
-"link": "https://www.hani.co.kr/arti/economy/property/1292346.html",
-"t": "2026-12-16T19:06+09:00",
-"tok": [
-"1명",
-"1억",
-"6명",
-"넘게",
-"보호막",
-"사라지자",
-"서울",
-"전세금",
-"폭등"
-]
-},
-{
-"kind": "크게",
-"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008896103&plink=RSSLINK&cooper=RSSREADER",
-"t": "2026-12-16T19:06+09:00",
-"tok": [
-"강금실",
-"대통령",
-"요청",
-"인사청문보고서",
-"임웅순",
-"재송부",
-"홍익표"
-]
-},
 {
 "kind": "주목",
 "link": "https://www.newsis.com/view/NISX20261216_0003911934",
@@ -10419,6 +10389,51 @@
 "충격",
 "특검",
 "합참의장"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5JQnR0b3cwWFVJZGVRR0FSeUFFUEtSTEVNcEtxUmZqZlRLRmM1dDRWdUNESm43OThQUDhUdXZPVXNwdUN0anNYQXVscC1Wc3o4b1NfcGxUejB2VDJOeVJkRnQ3ektsNkRJMDdvTtIBcEFVX3lxTE1ROWZ2eUhzdWp3eV9ybTQtR05PTFJPZnFXZksyQW1WVTFULWNqYXZXMEdQMmVocnlfaWdLdDJDaEpWdmc1MlhaVVp5RnFHbGdtZHBQNDh2QzhCTUhDNWJTbkFobkZrY082TWVIUmwzbWY?oc=5",
+"t": "2026-12-24T19:06+09:00",
+"tok": [
+"내년",
+"보험금",
+"실손보험료",
+"인상",
+"적자",
+"증가에",
+"평균",
+"확대"
+]
+},
+{
+"kind": "주목",
+"link": "https://www.fnnews.com/news/202612241811133486",
+"t": "2026-12-24T19:06+09:00",
+"tok": [
+"1등급",
+"거래증권사",
+"국민연금",
+"메리츠",
+"키움"
+]
+},
+{
+"kind": "크게",
+"link": "https://www.newsis.com/view/NISX20261224_0003922817",
+"t": "2026-12-24T19:06+09:00",
+"tok": [
+"1조",
+"3사",
+"대부업",
+"대형",
+"도입",
+"매각",
+"매입",
+"새도약기금에",
+"연체채권",
+"의사",
+"쿼터제"
 ]
 }
 ]
