@@ -1,34 +1,6 @@
 {
-"updated": "2026-12-26T02:06+09:00",
+"updated": "2026-12-26T03:07+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "http://www.edaily.co.kr/news/newspath.asp?newsid=04838006645679504",
-"t": "2026-12-18T03:06+09:00",
-"tok": [
-"25",
-"75",
-"기준금리",
-"유럽중앙은행",
-"인상"
-],
-"g": "http://www.edaily.co.kr/news/newspath.asp?newsid=04838006645679504"
-},
-{
-"kind": "속보",
-"link": "https://www.yna.co.kr/view/AKR20261218004600004",
-"t": "2026-12-18T03:06+09:00",
-"tok": [
-"가결",
-"결의안",
-"고려대",
-"규탄",
-"대법원장",
-"탄핵소추",
-"학생총회서"
-],
-"g": "https://www.newsis.com/view/NISX20261218_0003914126"
-},
 {
 "kind": "속보",
 "link": "https://www.newsis.com/view/NISX20261218_0003914137",
