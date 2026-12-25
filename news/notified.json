@@ -1,38 +1,6 @@
 {
-"updated": "2026-12-25T19:07+09:00",
+"updated": "2026-12-25T20:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBmUlYxZGdpX2dxaHkyRkdqTXlmOFE3YXo1Tk1mNXFRRVI3MGlxWVJTeWFETEV2STlwY2IybDlORlEyWHpKQkRBXzc3RWtLXzFXdUg2dm00WXlHcnl3ZjNoRnNZRVBlR0FsMU1iZ3g5eWE?oc=5",
-"t": "2026-12-17T20:06+09:00",
-"tok": [
-"개정",
-"부결하라",
-"약관",
-"이사회장",
-"전력노조",
-"점거",
-"차등요금제",
-"한전"
-],
-"g": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBmUlYxZGdpX2dxaHkyRkdqTXlmOFE3YXo1Tk1mNXFRRVI3MGlxWVJTeWFETEV2STlwY2IybDlORlEyWHpKQkRBXzc3RWtLXzFXdUg2dm00WXlHcnl3ZjNoRnNZRVBlR0FsMU1iZ3g5eWE?oc=5"
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ZQ1B2TmJScUFZcWpZbmtWUlJMbENqTGFxa3dlc29IMTlRUWhHVWVyYnhqdEFPRzZDazk1dE1HZ0NXdm5Tb1VFWG8yc1BaMi1yWmNzeE93UDFsOG51dTBTX2hrZFVpeDA?oc=5",
-"t": "2026-12-17T20:06+09:00",
-"tok": [
-"18일부터",
-"모든",
-"번으로",
-"보이스피싱",
-"시행",
-"신고",
-"이용정지",
-"카드",
-"피해"
-]
-},
 {
 "kind": "단독",
 "link": "https://news.jtbc.co.kr/article/NB12333524",
@@ -9483,6 +9451,17 @@
 "전남광주",
 "주택서",
 "초등생"
+]
+},
+{
+"kind": "단독",
+"link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5oQjExQ2prejNmeUlBNmJEd0Z6NnVFRDZhbXVoV2J4WU13Sm9MS3Q1c2U0aTUwNTZ4RWxDck5oQXBtTnB2YkR6bWNVLWtqM1JaUXFNSzNB?oc=5",
+"t": "2026-12-25T20:06+09:00",
+"tok": [
+"5년경력",
+"버리고",
+"신입으로",
+"하이닉스"
 ]
 }
 ]
