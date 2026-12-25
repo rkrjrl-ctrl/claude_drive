@@ -1,1 +1,7 @@
-{}
+{
+ "구글뉴스:가스요금 난방비": {
+  "count": 1,
+  "since": "2026-12-25T21:05+09:00",
+  "reason": "HTTPError: HTTP Error 429: Too Many Requests"
+ }
+}

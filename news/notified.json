@@ -1,74 +1,6 @@
 {
-"updated": "2026-12-25T20:06+09:00",
+"updated": "2026-12-25T21:06+09:00",
 "items": [
-{
-"kind": "단독",
-"link": "https://news.jtbc.co.kr/article/NB12333524",
-"t": "2026-12-17T21:06+09:00",
-"tok": [
-"40억",
-"사기",
-"유튜버",
-"참교육",
-"펑펑",
-"피해자",
-"호화생활"
-]
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9xUFZOYkQ4WUNwbGZXRlpMTGhWZzRCb3ZSTGtHMTB0SlN5ZVNCUG90eEdZRWxNNHFoTmJ4SkU5TWVBSmg4VFJMcFFYQjcwRU9sSXhsYXV0TW9iQm1Z?oc=5",
-"t": "2026-12-17T21:06+09:00",
-"tok": [
-"기준금리",
-"동결",
-"영란은행"
-],
-"g": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9xUFZOYkQ4WUNwbGZXRlpMTGhWZzRCb3ZSTGtHMTB0SlN5ZVNCUG90eEdZRWxNNHFoTmJ4SkU5TWVBSmg4VFJMcFFYQjcwRU9sSXhsYXV0TW9iQm1Z?oc=5"
-},
-{
-"kind": "속보",
-"link": "https://view.asiae.co.kr/article/2026121721044342535",
-"t": "2026-12-17T21:06+09:00",
-"tok": [
-"기준금리",
-"동결",
-"영국"
-],
-"g": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9xUFZOYkQ4WUNwbGZXRlpMTGhWZzRCb3ZSTGtHMTB0SlN5ZVNCUG90eEdZRWxNNHFoTmJ4SkU5TWVBSmg4VFJMcFFYQjcwRU9sSXhsYXV0TW9iQm1Z?oc=5"
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0tTkY1Nmh6aHEzYURUZmM3czJNR1M2d0JueVZvQ2U2Z05Id3VoVkNyb2FzTHJnYVMweEVtSXVXUUdHcXJKU0pfUGtYUDFSYVB3a1B1RVRVX2xyREV5cDJGU2ZtcW0?oc=5",
-"t": "2026-12-17T21:06+09:00",
-"tok": [
-"IRP",
-"모니모",
-"삼성금융",
-"연금",
-"예적금",
-"오픈",
-"저축라인업",
-"한눈에"
-]
-},
-{
-"kind": "크게",
-"link": "https://www.fnnews.com/news/202612172014056095",
-"t": "2026-12-17T21:06+09:00",
-"tok": [
-"8시간",
-"넘는",
-"논의",
-"대법원장",
-"조희대",
-"초유의",
-"탄핵",
-"탄핵심판",
-"평의서",
-"헌재"
-]
-},
 {
 "kind": "속보",
 "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LakY1QlNma1lQekllZ2FTX25Hd014OFkzdnZ2eGZ3bUdvcVZXaHZtR1JjOE9kVXRnbW95cmtaMkdNai1lMnNReXdtY1Zkd0pjS2c3TXMtVW4wQQ?oc=5",
@@ -9463,6 +9395,20 @@
 "신입으로",
 "하이닉스"
 ]
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5GZXQ5T29iWk1ndGRZbUxJUmxLNmItakt2azZPdEUtVUZoTGt3b2lTRWt6OGJGNGt0RjRaMEMwTm1MRWtCUnVidTc1Z2NVdFVFQmtfMG03eVNpaVEzUTlEeEVacFBqSERS?oc=5",
+"t": "2026-12-25T21:06+09:00",
+"tok": [
+"87p",
+"90",
+"99",
+"오른",
+"코스닥"
+],
+"m": 1,
+"g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5GZXQ5T29iWk1ndGRZbUxJUmxLNmItakt2azZPdEUtVUZoTGt3b2lTRWt6OGJGNGt0RjRaMEMwTm1MRWtCUnVidTc1Z2NVdFVFQmtfMG03eVNpaVEzUTlEeEVacFBqSERS?oc=5"
 }
 ]
 }
