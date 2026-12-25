@@ -1,45 +1,6 @@
 {
-"updated": "2026-12-25T22:07+09:00",
+"updated": "2026-12-25T23:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE80dDdKYlVOdHA2Z2JmZWp1cDdWSk16QWtvSzUxYjNRREJaeWh6N0h5Y25sU2NlLXJKU2RubldtUUF6NXd6akdkbE84WGRRYTVCWEHSAVNBVV95cUxPMVd2X2RKT3FRbTlzVkYxck1yZnpzVmxzMG5FM3JLWl9aSnJzY3ZBS1ZOblpQS21kbG9LS3o2VjJfancyVlBRdENORzh3cE5ibDVOMA?oc=5",
-"t": "2026-12-17T23:06+09:00",
-"tok": [
-"기준금리",
-"동결",
-"영국중앙은행"
-],
-"g": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9xUFZOYkQ4WUNwbGZXRlpMTGhWZzRCb3ZSTGtHMTB0SlN5ZVNCUG90eEdZRWxNNHFoTmJ4SkU5TWVBSmg4VFJMcFFYQjcwRU9sSXhsYXV0TW9iQm1Z?oc=5"
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0zbkhVcURmdkpkdEtfQ2U5YUNzTnN4WnYyOXFMaDJkZm9ZbUlZemZlWUVLNktkRTJlSVZ2MmlxMFowNy1pcmhSenBaSQ?oc=5",
-"t": "2026-12-17T23:06+09:00",
-"tok": [
-"기준금리",
-"깜짝",
-"동결",
-"영국",
-"인상",
-"했다"
-],
-"g": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9xUFZOYkQ4WUNwbGZXRlpMTGhWZzRCb3ZSTGtHMTB0SlN5ZVNCUG90eEdZRWxNNHFoTmJ4SkU5TWVBSmg4VFJMcFFYQjcwRU9sSXhsYXV0TW9iQm1Z?oc=5"
-},
-{
-"kind": "속보",
-"link": "https://www.newsis.com/view/NISX20261217_0003914077",
-"t": "2026-12-17T23:06+09:00",
-"tok": [
-"75",
-"ECB",
-"금리",
-"번째",
-"예금금리",
-"인상"
-],
-"g": "https://www.newsis.com/view/NISX20261217_0003914077"
-},
 {
 "kind": "속보",
 "link": "https://www.yna.co.kr/view/AKR20261217191800071",
