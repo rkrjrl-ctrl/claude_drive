@@ -1,70 +1,6 @@
 {
-"updated": "2026-12-25T16:06+09:00",
+"updated": "2026-12-25T17:07+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9ELUpUZDV5TmFWbXpZNE5MRXItTUhCQjE0eWpVQ2VMWHViVXkyV3ZLR2REY091eHZOSFE1UGJkb2JQbjVYRzhZREh5Zk1XUQ?oc=5",
-"t": "2026-12-17T17:06+09:00",
-"tok": [
-"110만가구",
-"49만원씩",
-"근로장려금",
-"단독가구",
-"받는다",
-"앞당겨",
-"지급",
-"평균"
-],
-"g": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9ELUpUZDV5TmFWbXpZNE5MRXItTUhCQjE0eWpVQ2VMWHViVXkyV3ZLR2REY091eHZOSFE1UGJkb2JQbjVYRzhZREh5Zk1XUQ?oc=5"
-},
-{
-"kind": "단독",
-"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBGQlh1VVMyN1p1eV9CVEpjY2RQS3JDdjdlYmQybldLZmU4d3A3a0gxelhQNW0xVGUtcmV1RlF1dkdKQ0Zmaktsb3FDX1pDSTQ1VWgyNVNDVHNpTldlYXZsRm93ME41dWoz?oc=5",
-"t": "2026-12-17T17:06+09:00",
-"tok": [
-"3년",
-"검사장비",
-"낸드",
-"대규모",
-"멈춘",
-"삼성전자",
-"재개",
-"투자"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE42VzhqQTBXVlpFZzM4dzV5czRCZjU5dFFCWmR6aGZpY0lscXFVQVNMTWdKQkc4dVlqc1lWY0huZTJOUFQ3eTRfcWduTVlrRXdqbk80UTVlOGxGc2V1VUFyX1JjSQ?oc=5",
-"t": "2026-12-17T17:06+09:00",
-"tok": [
-"1조1571억원",
-"미용",
-"보험사기",
-"시술이",
-"역대",
-"적발액",
-"최대",
-"치료로",
-"통증"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBtSGF5SEpmaVBiZC1FRlFmMmhwa0hScXlqLUtBTThKWFA2OUNVXzA4MTUwd2p2MjgtMVNQaVdmRlM0czV2UUZ0UmVjZlpzLV80SVVGaW96VHYyVUZ4Z2k3Y0VCMzBiaGgwN01F?oc=5",
-"t": "2026-12-17T17:06+09:00",
-"tok": [
-"ELB",
-"공정위",
-"담합",
-"발행",
-"여파",
-"일시",
-"조사",
-"중단",
-"퇴직연금",
-"한국투자증권"
-]
-},
 {
 "kind": "단독",
 "link": "https://www.hankyung.com/article/202612176870i",
@@ -9628,6 +9564,27 @@
 "충돌",
 "해상서",
 "화물선끼리"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9CUjd5R2Y4Rk1ONHVrT0ZXMDBPM0FCM3p0d2FBZWU3QzFfdGp6dzJiajJGcjNqZVIySmZGNlhNVjBCNFdVdkxSaHdDaDd4Ulk1bnltQzVuUzlnS3dsdXJiclpZV1NPRmxs?oc=5",
+"t": "2026-12-25T17:07+09:00",
+"tok": [
+"19분기째",
+"210조",
+"내일의",
+"동결",
+"될까",
+"민생",
+"부채",
+"심층기획",
+"안정은",
+"오늘의",
+"전기료",
+"전기요금",
+"폭탄이",
+"한전"
 ]
 }
 ]
