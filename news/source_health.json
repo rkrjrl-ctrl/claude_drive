@@ -1,12 +1,7 @@
 {
- "구글뉴스:건강보험 재정": {
+ "구글뉴스:엔비디아": {
   "count": 1,
-  "since": "2026-12-26T00:05+09:00",
-  "reason": "HTTPError: HTTP Error 429: Too Many Requests"
- },
- "구글뉴스:택배 배송": {
-  "count": 1,
-  "since": "2026-12-26T00:05+09:00",
+  "since": "2026-12-26T01:05+09:00",
   "reason": "HTTPError: HTTP Error 429: Too Many Requests"
  }
 }
