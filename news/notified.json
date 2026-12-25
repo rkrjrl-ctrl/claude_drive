@@ -1,123 +1,6 @@
 {
-"updated": "2026-12-25T14:06+09:00",
+"updated": "2026-12-25T15:06+09:00",
 "items": [
-{
-"kind": "gov",
-"link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794268",
-"t": "2026-12-17T15:06+09:00",
-"tok": [
-"35개소",
-"민간고용서비스",
-"발굴에",
-"선정",
-"앞장선",
-"우수기관",
-"원스톱",
-"일자리",
-"지역",
-"지원",
-"취업"
-]
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1jMUtuLUI5cFBzc3ZuUldZa3ZXaTF3bDhiUHNuWnAtd041a3hWQnZDaVE4VlNHT3czSEZLemJ2OEZMcGxmTG42elh5RzF0Sl9pTG9peXlVeU5SWUxfTkp2VzVfeUVrb3VmM1pB?oc=5",
-"t": "2026-12-17T15:06+09:00",
-"tok": [
-"110만가구에",
-"2주",
-"49만원",
-"근로장려금",
-"법정기한보다",
-"일찍",
-"준다",
-"지급",
-"평균"
-],
-"g": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5OX3RiS2Y3MjNCVm0zZnZsN2xCZkdZZk1OdDdRSFdma3FPUHZzdjMwMG1DYkdVMEFaOGphLVhlRi1JdFZBMThvOHB1anp1UEpXcTRKNnMzc0YwWmc?oc=5"
-},
-{
-"kind": "속보",
-"link": "https://www.mt.co.kr/society/2026/12/17/2026121714311350584",
-"t": "2026-12-17T15:06+09:00",
-"tok": [
-"2심",
-"검사",
-"법률",
-"법무부",
-"상고",
-"위반",
-"인사명령",
-"정유미",
-"취소소송",
-"판결",
-"헌법"
-],
-"g": "https://www.mt.co.kr/society/2026/12/17/2026121714311350584"
-},
-{
-"kind": "속보",
-"link": "https://www.newsis.com/view/NISX20261217_0003913358",
-"t": "2026-12-17T15:06+09:00",
-"tok": [
-"강등",
-"검사장",
-"법무부",
-"상고",
-"정유미",
-"취소",
-"판결에",
-"항소심"
-],
-"g": "https://www.mt.co.kr/society/2026/12/17/2026121714311350584"
-},
-{
-"kind": "단독",
-"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBOUVpXVy1LeUdfU3ppaGc1WjV6Nk5wcmgxT0tsYnVrTG56bXhnekFQeXdqeng2V21sWXQyQm9iYVdRQ1JXaHp4ckRjV1UxOEFYTmpVRnVEZ1pVQQ?oc=5",
-"t": "2026-12-17T15:06+09:00",
-"tok": [
-"40",
-"60",
-"배당",
-"보험사",
-"숨통",
-"줄어들",
-"트인다",
-"해약환급금준비금"
-]
-},
-{
-"kind": "단독",
-"link": "https://www.hani.co.kr/arti/society/rights/1292434.html",
-"t": "2026-12-17T15:06+09:00",
-"tok": [
-"87",
-"강남",
-"부모",
-"생애",
-"서울",
-"신청",
-"연금보험료",
-"자녀",
-"재테크",
-"지원",
-"최다"
-]
-},
-{
-"kind": "주목",
-"link": "https://www.fnnews.com/news/202612171354403524",
-"t": "2026-12-17T15:06+09:00",
-"tok": [
-"도입",
-"메리츠증권",
-"모음",
-"차트",
-"투자",
-"트레이딩뷰",
-"플랫폼"
-]
-},
 {
 "kind": "단독",
 "link": "https://www.mt.co.kr/society/2026/12/17/2026121713541428760",
@@ -9885,6 +9768,68 @@
 "위기경보",
 "주의",
 "한파"
+]
+},
+{
+"kind": "속보",
+"link": "https://www.yna.co.kr/view/AKR20261225038000002",
+"t": "2026-12-25T15:06+09:00",
+"tok": [
+"86만명",
+"AI해킹",
+"관세청",
+"세관신고",
+"여행자",
+"유출",
+"정보",
+"추정"
+],
+"g": "https://www.yna.co.kr/view/AKR20261225038000002"
+},
+{
+"kind": "속보",
+"link": "https://www.donga.com/news/Economy/article/all/20261225/135266474/1",
+"t": "2026-12-25T15:06+09:00",
+"tok": [
+"86만명",
+"AI",
+"관세청도",
+"당했다",
+"세관신고",
+"유출",
+"정보",
+"해킹에"
+],
+"g": "https://www.yna.co.kr/view/AKR20261225038000002"
+},
+{
+"kind": "속보",
+"link": "https://www.yonhapnewstv.co.kr/news/AKR20261225144801hxM",
+"t": "2026-12-25T15:06+09:00",
+"tok": [
+"86만",
+"관세청",
+"세관신고",
+"여행자",
+"유출",
+"정보",
+"추정",
+"해킹"
+],
+"g": "https://www.yna.co.kr/view/AKR20261225038000002"
+},
+{
+"kind": "크게",
+"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909725&plink=RSSLINK&cooper=RSSREADER",
+"t": "2026-12-25T15:06+09:00",
+"tok": [
+"동거차도",
+"벙커C유",
+"유출",
+"진도",
+"충돌",
+"해상서",
+"화물선끼리"
 ]
 }
 ]
