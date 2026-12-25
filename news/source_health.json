@@ -1,12 +1,1 @@
-{
- "구글뉴스 세계": {
-  "count": 1,
-  "since": "2026-12-25T13:05+09:00",
-  "reason": "HTTPError: HTTP Error 429: Too Many Requests"
- },
- "구글뉴스:국민연금 수급": {
-  "count": 1,
-  "since": "2026-12-25T13:05+09:00",
-  "reason": "HTTPError: HTTP Error 429: Too Many Requests"
- }
-}
+{}
