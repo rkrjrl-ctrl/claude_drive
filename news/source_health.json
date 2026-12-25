@@ -1,32 +1,72 @@
 {
- "서울경제 경제": {
-  "count": 2,
-  "since": "2026-12-26T02:05+09:00",
+ "구글뉴스:4세대 실손": {
+  "count": 1,
+  "since": "2026-12-26T04:05+09:00",
+  "reason": "HTTPError: HTTP Error 429: Too Many Requests"
+ },
+ "메디파나": {
+  "count": 1,
+  "since": "2026-12-26T04:05+09:00",
   "reason": "HTTPError: HTTP Error 403: Forbidden"
  },
- "서울경제 금융": {
-  "count": 2,
-  "since": "2026-12-26T02:05+09:00",
+ "보험매일": {
+  "count": 1,
+  "since": "2026-12-26T04:05+09:00",
   "reason": "HTTPError: HTTP Error 403: Forbidden"
  },
- "서울경제 부동산": {
-  "count": 2,
-  "since": "2026-12-26T02:05+09:00",
+ "보험신보": {
+  "count": 1,
+  "since": "2026-12-26T04:05+09:00",
   "reason": "HTTPError: HTTP Error 403: Forbidden"
  },
- "한국은행 보도자료": {
+ "보험저널": {
   "count": 1,
-  "since": "2026-12-26T03:05+09:00",
-  "reason": "TimeoutError: The read operation timed out"
+  "since": "2026-12-26T04:05+09:00",
+  "reason": "HTTPError: HTTP Error 403: Forbidden"
  },
- "한국은행 통계": {
+ "서울파이낸스": {
   "count": 1,
-  "since": "2026-12-26T03:05+09:00",
-  "reason": "TimeoutError: The read operation timed out"
+  "since": "2026-12-26T04:05+09:00",
+  "reason": "HTTPError: HTTP Error 403: Forbidden"
  },
- "한국은행 통화정책": {
+ "의협신문": {
   "count": 1,
-  "since": "2026-12-26T03:05+09:00",
-  "reason": "TimeoutError: The read operation timed out"
+  "since": "2026-12-26T04:05+09:00",
+  "reason": "HTTPError: HTTP Error 403: Forbidden"
+ },
+ "이코노믹리뷰": {
+  "count": 1,
+  "since": "2026-12-26T04:05+09:00",
+  "reason": "HTTPError: HTTP Error 403: Forbidden"
+ },
+ "인포맥스": {
+  "count": 1,
+  "since": "2026-12-26T04:05+09:00",
+  "reason": "HTTPError: HTTP Error 403: Forbidden"
+ },
+ "인포스탁데일리": {
+  "count": 1,
+  "since": "2026-12-26T04:05+09:00",
+  "reason": "HTTPError: HTTP Error 403: Forbidden"
+ },
+ "청년의사": {
+  "count": 1,
+  "since": "2026-12-26T04:05+09:00",
+  "reason": "HTTPError: HTTP Error 403: Forbidden"
+ },
+ "코리아바이오메드": {
+  "count": 1,
+  "since": "2026-12-26T04:05+09:00",
+  "reason": "HTTPError: HTTP Error 403: Forbidden"
+ },
+ "한국보험신문": {
+  "count": 1,
+  "since": "2026-12-26T04:05+09:00",
+  "reason": "HTTPError: HTTP Error 403: Forbidden"
+ },
+ "히트뉴스": {
+  "count": 1,
+  "since": "2026-12-26T04:05+09:00",
+  "reason": "HTTPError: HTTP Error 403: Forbidden"
  }
 }
