@@ -1,101 +1,6 @@
 {
-"updated": "2026-12-25T17:07+09:00",
+"updated": "2026-12-25T18:07+09:00",
 "items": [
-{
-"kind": "단독",
-"link": "https://www.hankyung.com/article/202612176870i",
-"t": "2026-12-17T18:06+09:00",
-"tok": [
-"D램",
-"SK하이닉스",
-"계약가격",
-"곽노정",
-"낮아진",
-"낸드",
-"사장",
-"아냐"
-]
-},
-{
-"kind": "단독",
-"link": "https://www.insjournal.co.kr/news/articleView.html?idxno=34539",
-"t": "2026-12-17T18:06+09:00",
-"tok": [
-"10가지",
-"3차",
-"FAQ",
-"공개",
-"말아야",
-"알아두어야",
-"앞두고",
-"원칙",
-"자의적",
-"최종본",
-"해석"
-]
-},
-{
-"kind": "단독",
-"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ZUWgtbjJfd0RvTFZGdUg5NlV1eHh4ckkxYTZSYWlreXR1a1pSWFNGVU5IWWlSQ3VheFJlQ1gwalppUFUzMXJ2MVRaYWEtbEZ6bE1SMjVhazRQUQ?oc=5",
-"t": "2026-12-17T18:06+09:00",
-"tok": [
-"규제",
-"배당",
-"보험사",
-"완화",
-"족쇄",
-"해약준비금"
-]
-},
-{
-"kind": "주목",
-"link": "https://www.econovill.com/news/articleView.html?idxno=761296",
-"t": "2026-12-17T18:06+09:00",
-"tok": [
-"DB자산운용",
-"강화",
-"개소",
-"국민연금과",
-"소통",
-"전주사무소",
-"현장"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9DamgzMFRFODRUUnJwQ1NlWGlQRjh6V3huMGliUUJfTTl5NEhCTE1WczBoaFczY2V4Y0dfZFZob0RvRzVwS1pkdGQ4SXFIdHJUWlVNQ0JzaWzSAVhBVV95cUxPQ2poMzBURTg0VFJycENTZVhpUEY4eld4bjBpYlFCX005eTRIQkxNVnMwaGhXM2NleGNHX2RWaG9Eb0c1cEtaZHRkOElxSHRyVFpVTUNCc2ls?oc=5",
-"t": "2026-12-17T18:06+09:00",
-"tok": [
-"12월",
-"25bp",
-"기준금리",
-"긴축",
-"노하우",
-"연준",
-"예고",
-"인상",
-"추가",
-"투자"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBkRHU1LVNkNjUyR0ktbFJyNEEtTzR2NlRTLVptZDBaVjVwNWRWZkRrdTdFcG9KNHV2ZFMtOHRCQnk5NWJpMjl1bzBJSkx3bGExcHV1OTZKZUtfVFJSc3V4aA?oc=5",
-"t": "2026-12-17T18:06+09:00",
-"tok": [
-"962건",
-"구제",
-"뚜렷",
-"만에",
-"사각지대",
-"시행",
-"신청",
-"전세사기",
-"최소보장제",
-"피해",
-"효과"
-]
-},
 {
 "kind": "단독",
 "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE04OUFQYUwxbWpyNXBVN2xxREE1Q2ZxMkRHMjBuMEY1SzcwaVFJakh4cFQzX2E5SUhPU0V6QXQyWXB1X0FNbVdiVTg3U3Q3dEhiNF92X2ZDNldZRVlXQTZTa2J6c1NxSUVu0gFsQVVfeXFMTWR1YTgyT3U5VWtlZ3VZN2dGZHFCd01LTEg5WFZFaTZYOV9lMHM2amZGem5zNnlJZlRSQTlUQlo0ekpDYVpURlhQZjY5VGVhTmRPWjVrRDZwNU11TjlrSTZIWEg1ekFrWndhbE10?oc=5",
@@ -9585,6 +9490,62 @@
 "전기요금",
 "폭탄이",
 "한전"
+]
+},
+{
+"kind": "속보",
+"link": "https://news.jtbc.co.kr/article/NB12334835",
+"t": "2026-12-25T18:07+09:00",
+"tok": [
+"가용",
+"소방력",
+"송파구",
+"아파트",
+"지시",
+"총동원",
+"총리",
+"화재"
+],
+"g": "https://news.jtbc.co.kr/article/NB12334835"
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1DM05GX2w1V2xLTkZheUtSSzFVdGNDaHI5V2Z6LTlXTHE3Qk1EQThUUnUyTDdxR2VyQm9VcVBxSUZ2MDE0a0h3VGlFVThlQmVMWk41Q0I5SFFQczNQOVItVkhqMEtuQ2pILVhwS0RaMzPSAXRBVV95cUxOUWxjUE94RkR5WVJOelpONHVWbjI4ZTZSV2VsUFR0X3VaemNUdldwV3BNN2ZIbURfUnVtWXNZNzVSZDFyN2w0NjlHcXJ1QTR4T3ZIaWpRRGt2MEdEcWZ1RXhlOGV5bWVrZGhiZm5TdC1LYkltXw?oc=5",
+"t": "2026-12-25T18:07+09:00",
+"tok": [
+"건강보험심사평가원",
+"인사"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB3WEVDTm5TdHlvT2tCR0lJazVVZE5mb1BNSmN3LXhfN3hPQkp2UjNTZFVjUnlXM0xzYWpuY0dYRjVvUnRlMVJuMU5fcw?oc=5",
+"t": "2026-12-25T18:07+09:00",
+"tok": [
+"17",
+"2027년",
+"4원",
+"4월",
+"김성환",
+"시행",
+"인하",
+"전기료",
+"지역요금제",
+"최대"
+]
+},
+{
+"kind": "크게",
+"link": "https://news.jtbc.co.kr/article/NB12334828",
+"t": "2026-12-25T18:07+09:00",
+"tok": [
+"삼남매",
+"성탄절",
+"숨져",
+"장흥",
+"전남광주",
+"주택서",
+"초등생"
 ]
 }
 ]
