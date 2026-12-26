@@ -1,68 +1,6 @@
 {
-"updated": "2026-12-26T17:07+09:00",
+"updated": "2026-12-26T18:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://view.asiae.co.kr/article/2026121817292967581",
-"t": "2026-12-18T18:06+09:00",
-"tok": [
-"깊은",
-"대법원장",
-"서울남부지법",
-"소추에",
-"유감",
-"탄핵",
-"판사들"
-],
-"g": "https://www.newsis.com/view/NISX20261218_0003915544"
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMickFVX3lxTE83SEd5WVQtelJDd1Y4THlocWNBeVJLTTZjdm5lUzZqM2pPUml4QnhqdXA4NHhGUGo3X0FsQjh2OEtWU0RuaXVmUlVVbmNYTGhpNVhLUXdtaEJxTGVLVlAzRmoyRjZsTzliOWNrX01uOEt0Zw?oc=5",
-"t": "2026-12-18T18:06+09:00",
-"tok": [
-"개정안",
-"상임위",
-"서울시의회",
-"위한",
-"임차인",
-"전세피해",
-"조례",
-"지원",
-"통과",
-"확대"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBFZXdGNEtLWHN5bU96bTBQZUxMRG96b21QY0RKUlEyMk8wZElud1J3VF9hRzdwSS1zeUhiTFowWTBEUF9fM1E1OVJsd09LVWdLc0EwTmRlSUljQmxUWGxlMVhWUktMUjVjaHpFQTlmckxzMUNp?oc=5",
-"t": "2026-12-18T18:06+09:00",
-"tok": [
-"남구",
-"수도요금",
-"울산",
-"전기",
-"지원",
-"착한가격업소"
-]
-},
-{
-"kind": "크게",
-"link": "https://www.seoulfn.com/news/articleView.html?idxno=646243",
-"t": "2026-12-18T18:06+09:00",
-"tok": [
-"19",
-"1만가구",
-"5년간",
-"LH",
-"공급",
-"전세임대",
-"주거",
-"지원",
-"청년",
-"확대"
-]
-},
 {
 "kind": "속보",
 "link": "https://www.newsis.com/view/NISX20261218_0003915625",
@@ -8256,6 +8194,24 @@
 "인상",
 "최저",
 "한도"
+]
+},
+{
+"kind": "크게",
+"link": "https://www.khan.co.kr/article/202612261559001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+"t": "2026-12-26T18:06+09:00",
+"tok": [
+"42만2000",
+"기름",
+"선박",
+"선장",
+"앞바다",
+"유출",
+"입건",
+"진도",
+"추정",
+"충돌로",
+"항해사"
 ]
 }
 ]
