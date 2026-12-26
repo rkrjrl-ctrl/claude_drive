@@ -1,178 +1,6 @@
 {
-"updated": "2026-12-26T15:07+09:00",
+"updated": "2026-12-26T16:11+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://www.edaily.co.kr/News/Read?newsId=02145126645679832",
-"t": "2026-12-18T16:06+09:00",
-"tok": [
-"미국발",
-"반도체",
-"상승",
-"전환",
-"코스닥",
-"코스피",
-"훈풍에"
-],
-"m": 1,
-"g": "https://www.edaily.co.kr/News/Read?newsId=02145126645679832"
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1wOW5FS2RvQWR2LW80eXNlUktEQmNjNi10dnl1NVdHUG0yUnpXYWFJRVFCcGNhSV9DSzVLT3ZqemFfb0V4aTczS0ktUnVkeXNMNUZpeTV5MEQ5SDh0QTFNVmdfT0JRN0E?oc=5",
-"t": "2026-12-18T16:06+09:00",
-"tok": [
-"86",
-"상승",
-"전환",
-"출발",
-"코스닥",
-"코스피",
-"하락"
-],
-"m": 1,
-"g": "https://www.edaily.co.kr/News/Read?newsId=02145126645679832"
-},
-{
-"kind": "단독",
-"link": "https://biz.chosun.com/it-science/ict/2026/12/18/ZGSFXXYPFZHD7L5IR3Z65TVTUY/",
-"t": "2026-12-18T16:06+09:00",
-"tok": [
-"API",
-"개인정보",
-"다우기술",
-"사방넷",
-"유출",
-"인증키",
-"탈취당해"
-]
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcnZXSUczUEtkSWVxWUV5R1JIczFmbUxZVEZNQ1dQNjlqVnB2ZWhhWnFpQTlnLUx5YmNjdW10Vl9qSHNhdjl4UEhwVzVscDctdzdyLTBzX1VRWnZqMzJJS0Y4dGY1UUh3a0ZVbTBwVFBGMlpJeUphU214YWFZbGkwWg?oc=5",
-"t": "2026-12-18T16:06+09:00",
-"tok": [
-"강세",
-"끝에",
-"약보합",
-"코스닥은",
-"코스피",
-"혼조세"
-],
-"m": 1,
-"g": "https://www.edaily.co.kr/News/Read?newsId=02145126645679832"
-},
-{
-"kind": "속보",
-"link": "http://www.edaily.co.kr/news/newspath.asp?newsid=03309526645679832",
-"t": "2026-12-18T16:06+09:00",
-"tok": [
-"강세",
-"끝에",
-"반도체",
-"약보합",
-"코스닥",
-"코스피",
-"혼조세",
-"훈풍에도"
-],
-"m": 1,
-"g": "https://www.edaily.co.kr/News/Read?newsId=02145126645679832"
-},
-{
-"kind": "속보",
-"link": "https://www.newsis.com/view/NISX20261218_0003915301",
-"t": "2026-12-18T16:06+09:00",
-"tok": [
-"46포인트",
-"47",
-"746",
-"92에",
-"마감",
-"오른",
-"코스닥"
-],
-"m": 1,
-"g": "https://www.edaily.co.kr/News/Read?newsId=02145126645679832"
-},
-{
-"kind": "속보",
-"link": "https://www.newsis.com/view/NISX20261218_0003915298",
-"t": "2026-12-18T16:06+09:00",
-"tok": [
-"06",
-"48",
-"5150",
-"결국",
-"마감",
-"오를",
-"코스피",
-"하락"
-],
-"m": 1,
-"g": "https://www.edaily.co.kr/News/Read?newsId=02145126645679832"
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBZTm10dC15SGVCWVZ0VXhDaXRjUllTTDBUX2xaUmNjRTBDYjZ0YllZaGxPUGtfUmFRRlRJNHhhQXA4Smo3OHhsMnlBWndzU3cyaHh0SQ?oc=5",
-"t": "2026-12-18T16:06+09:00",
-"tok": [
-"46포인트",
-"47",
-"746",
-"92",
-"마감",
-"오른",
-"코스닥"
-],
-"m": 1,
-"g": "https://www.edaily.co.kr/News/Read?newsId=02145126645679832"
-},
-{
-"kind": "속보",
-"link": "https://www.newsis.com/view/NISX20261218_0003915304",
-"t": "2026-12-18T16:06+09:00",
-"tok": [
-"08",
-"50",
-"SK하이닉스",
-"마감",
-"삼성전자"
-],
-"g": "https://www.newsis.com/view/NISX20261218_0003915304"
-},
-{
-"kind": "단독",
-"link": "https://www.edaily.co.kr/News/Read?newsId=03342326645679832",
-"t": "2026-12-18T16:06+09:00",
-"tok": [
-"간다",
-"군간부들",
-"누설",
-"대법원",
-"명단",
-"불복",
-"실형",
-"전직",
-"정보사"
-]
-},
-{
-"kind": "크게",
-"link": "https://www.newsis.com/view/NISX20261218_0003914712",
-"t": "2026-12-18T16:06+09:00",
-"tok": [
-"20대",
-"구속",
-"담뱃불",
-"도망",
-"빌라",
-"서대문구",
-"실수",
-"염려",
-"화재"
-]
-},
 {
 "kind": "단독",
 "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5PSkg2UUVlV1RQX1BET19QeWVsd3kzRHcxUEo4ZWdUMnRpbDczTmlIMW5WdlFpMFRiUzY4OG9aMjk5ZmhURHV3UVJON0N4VFE2ZWhjWkZVUmtkZEpPNFktdFVRclZKY1dUVm96eQ?oc=5",
@@ -8478,6 +8306,36 @@
 "월세공제",
 "제도",
 "최저임금"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMickFVX3lxTE40bGN5SHJ5ZXNrNU9hQnNuZ3F6a3ZhZ1g4cHppdjVwblllb0wtQ1RaOFltTlN3dXVEZ25fRDF0R3B3UjlfN211ODlrWEJPWlQ4ZTB4bmZlQ3RKRkFpVHFoZFloZ1o4aGF3N0E4VFdWNVhrZ9IBdkFVX3lxTE9HSThmOWhBM214MVZLRmJsUS1hdzlQQjdHcFVaZk1XbWtDQVVoSjRWTUx1RV9zYWN2VDU1UVJROXhSMGlmWnFubm95dDVrMjd6b0JlNmZIRC1ReFMxRWFsWE45enVBYmpOZldmNTJyU0cyc1l6dUE?oc=5",
+"t": "2026-12-26T16:11+09:00",
+"tok": [
+"5년",
+"가닥",
+"만에",
+"실손보험료",
+"인상",
+"인하",
+"자동차보험은",
+"최대"
+]
+},
+{
+"kind": "주목",
+"link": "https://www.hani.co.kr/arti/politics/administration/1293757.html",
+"t": "2026-12-26T16:11+09:00",
+"tok": [
+"2시간",
+"거리",
+"국민연금",
+"김성주",
+"세종",
+"오지인가",
+"이사장",
+"전주가"
 ]
 }
 ]
