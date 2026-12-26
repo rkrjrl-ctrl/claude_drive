@@ -1,17 +1,22 @@
 {
- "금융위원회": {
+ "구글뉴스 세계": {
   "count": 1,
-  "since": "2026-12-27T00:05+09:00",
-  "reason": "URLError: <urlopen error timed out>"
+  "since": "2026-12-27T01:05+09:00",
+  "reason": "HTTPError: HTTP Error 429: Too Many Requests"
  },
- "보건복지부": {
+ "이데일리": {
   "count": 1,
-  "since": "2026-12-27T00:05+09:00",
-  "reason": "URLError: <urlopen error timed out>"
+  "since": "2026-12-27T01:05+09:00",
+  "reason": "받았지만 글이 0건"
  },
- "정책브리핑": {
+ "이데일리 글로벌": {
   "count": 1,
-  "since": "2026-12-27T00:05+09:00",
-  "reason": "URLError: <urlopen error timed out>"
+  "since": "2026-12-27T01:05+09:00",
+  "reason": "받았지만 글이 0건"
+ },
+ "이데일리 증권": {
+  "count": 1,
+  "since": "2026-12-27T01:05+09:00",
+  "reason": "받았지만 글이 0건"
  }
 }
