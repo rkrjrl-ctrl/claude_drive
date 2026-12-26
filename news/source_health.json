@@ -1,17 +1,32 @@
 {
- "서울경제 경제": {
+ "구글뉴스:FOMC": {
   "count": 1,
-  "since": "2026-12-26T14:05+09:00",
-  "reason": "HTTPError: HTTP Error 403: Forbidden"
+  "since": "2026-12-26T15:05+09:00",
+  "reason": "HTTPError: HTTP Error 429: Too Many Requests"
  },
- "서울경제 금융": {
+ "구글뉴스:보험사 실적": {
   "count": 1,
-  "since": "2026-12-26T14:05+09:00",
-  "reason": "HTTPError: HTTP Error 403: Forbidden"
+  "since": "2026-12-26T15:05+09:00",
+  "reason": "HTTPError: HTTP Error 429: Too Many Requests"
  },
- "서울경제 부동산": {
+ "구글뉴스:보험설계사": {
   "count": 1,
-  "since": "2026-12-26T14:05+09:00",
-  "reason": "HTTPError: HTTP Error 403: Forbidden"
+  "since": "2026-12-26T15:05+09:00",
+  "reason": "HTTPError: HTTP Error 429: Too Many Requests"
+ },
+ "아시아경제": {
+  "count": 1,
+  "since": "2026-12-26T15:05+09:00",
+  "reason": "URLError: <urlopen error timed out>"
+ },
+ "아시아경제 부동산": {
+  "count": 1,
+  "since": "2026-12-26T15:05+09:00",
+  "reason": "URLError: <urlopen error timed out>"
+ },
+ "아시아경제 증권": {
+  "count": 1,
+  "since": "2026-12-26T15:05+09:00",
+  "reason": "URLError: <urlopen error timed out>"
  }
 }
