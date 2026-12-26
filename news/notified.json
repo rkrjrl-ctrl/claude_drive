@@ -1,103 +1,6 @@
 {
-"updated": "2026-12-26T16:11+09:00",
+"updated": "2026-12-26T17:07+09:00",
 "items": [
-{
-"kind": "단독",
-"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5PSkg2UUVlV1RQX1BET19QeWVsd3kzRHcxUEo4ZWdUMnRpbDczTmlIMW5WdlFpMFRiUzY4OG9aMjk5ZmhURHV3UVJON0N4VFE2ZWhjWkZVUmtkZEpPNFktdFVRclZKY1dUVm96eQ?oc=5",
-"t": "2026-12-18T17:06+09:00",
-"tok": [
-"국내",
-"랜섬웨어",
-"반도체",
-"상장사",
-"장비기업",
-"조직",
-"주장",
-"진위",
-"코스닥",
-"킬린",
-"파악",
-"필요",
-"해킹"
-]
-},
-{
-"kind": "속보",
-"link": "https://www.yna.co.kr/view/AKR20261218141100073",
-"t": "2026-12-18T17:06+09:00",
-"tok": [
-"GDP",
-"방위",
-"비핵3원칙은",
-"유지",
-"일단",
-"지출"
-],
-"g": "https://www.yna.co.kr/view/AKR20261218141100073"
-},
-{
-"kind": "속보",
-"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008899923&plink=RSSLINK&cooper=RSSREADER",
-"t": "2026-12-18T17:06+09:00",
-"tok": [
-"GDP",
-"방위",
-"비핵3원칙은",
-"유지",
-"일단",
-"지출"
-],
-"g": "https://www.yna.co.kr/view/AKR20261218141100073"
-},
-{
-"kind": "단독",
-"link": "https://www.chosun.com/economy/realty/redevelop/2026/12/18/ME4TQZBQMRRWGYZXG43GGOLEGI/",
-"t": "2026-12-18T17:06+09:00",
-"tok": [
-"174억",
-"고분양가",
-"낮춰",
-"반발에",
-"반포124",
-"수수료",
-"절반으로",
-"책정"
-]
-},
-{
-"kind": "속보",
-"link": "https://www.newsis.com/view/NISX20261218_0003915544",
-"t": "2026-12-18T17:06+09:00",
-"tok": [
-"깊은",
-"대법원장",
-"독립",
-"사법권",
-"서울남부지법",
-"유감",
-"침해",
-"탄핵소추",
-"판사들"
-],
-"g": "https://www.newsis.com/view/NISX20261218_0003915544"
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ubFNRZC1rSDJRVVgyQnNfVl96SG8zNG9vR2hrRkxfcFFVYXlLc0llZjRuMVRRWnRZZU1MU0tGa084VHZlbUJoVGRvYmlJem1KNlBuQjNnRHJTb2p0eWRVRUJZZw?oc=5",
-"t": "2026-12-18T17:06+09:00",
-"tok": [
-"가격",
-"가중",
-"매매",
-"부담",
-"상승률",
-"서울",
-"아파트",
-"앞지른",
-"월세",
-"주거비"
-]
-},
 {
 "kind": "속보",
 "link": "https://view.asiae.co.kr/article/2026121817292967581",
@@ -8336,6 +8239,23 @@
 "오지인가",
 "이사장",
 "전주가"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9JVVpGanNLY19BbHBQMjdBd1R0c1VURUFIVzhMRGtuSjF6WDJRVEZwYjN4OXBUUzhDQ2JnVWpzbzRmNmtScGlIOHpqYWhqaGc?oc=5",
+"t": "2026-12-26T17:07+09:00",
+"tok": [
+"23만4천원",
+"5년",
+"84",
+"대학",
+"등록금",
+"만에",
+"사립대",
+"인상",
+"최저",
+"한도"
 ]
 }
 ]
