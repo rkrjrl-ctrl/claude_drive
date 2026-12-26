@@ -1,56 +1,6 @@
 {
-"updated": "2026-12-26T18:06+09:00",
+"updated": "2026-12-26T19:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://www.newsis.com/view/NISX20261218_0003915625",
-"t": "2026-12-18T19:06+09:00",
-"tok": [
-"남용",
-"대법원장",
-"서울북부지법",
-"유감",
-"탄핵소추",
-"탄핵소추권",
-"판사들"
-],
-"g": "https://www.newsis.com/view/NISX20261218_0003915544"
-},
-{
-"kind": "속보",
-"link": "https://www.khan.co.kr/article/202612181813011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
-"t": "2026-12-18T19:06+09:00",
-"tok": [
-"계기의",
-"깊은",
-"대법원장",
-"서울북부지법",
-"유감",
-"재판",
-"탄핵소추",
-"특정",
-"판사들"
-],
-"g": "https://www.newsis.com/view/NISX20261218_0003915544"
-},
-{
-"kind": "크게",
-"link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBvSUxCbUN2REJoRUlRTThxb2NKdVhDejItZ19vU3puT3IxN05lZ2pxTUdCU1czcmNjZ3RTQjdCQjg0MnUwdlBTdTZTVENJaGtiSkZZOG4zSDcyLUlGbGd1b1I3V0RFNzhVRkVUXy1HamRsOWgyelJwa9IBeEFVX3lxTE5QYnI5ZFhKVURlWnVXcVRlN09iYTFqeXpUWWJUbm1WRENwYmVZYnhBWUZLa2oycDNCazBHMDhJODdadHlNTGxWWHIzWjRTSDdiNG5TV3lsOFBjYnFobG41RWN1S0h1N0E0TTZObzNaSGgzVmNNTDRGcQ?oc=5",
-"t": "2026-12-18T19:06+09:00",
-"tok": [
-"21시간만",
-"2명",
-"고립자",
-"모두",
-"발견",
-"붕괴",
-"사고",
-"선반",
-"숨진",
-"창고",
-"평택"
-]
-},
 {
 "kind": "단독",
 "link": "https://news.jtbc.co.kr/article/NB12333770",
@@ -8212,6 +8162,19 @@
 "추정",
 "충돌로",
 "항해사"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4zaGZ4ZUMzSUVhODJXVm9vcUpDS1VyQkpsNHd4ZGJWeFVYVDJJOTdQcU1uOTZrTGgyMU8xdy16b0I5TjBlcEZ3MkRpMWthUUQ0ZUE?oc=5",
+"t": "2026-12-26T19:06+09:00",
+"tok": [
+"12월",
+"31일",
+"IRP",
+"연금저축",
+"전에",
+"채울까"
 ]
 }
 ]
