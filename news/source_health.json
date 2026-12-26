@@ -1,17 +1,17 @@
 {
- "아시아경제": {
+ "서울경제 경제": {
   "count": 1,
-  "since": "2026-12-26T10:05+09:00",
-  "reason": "URLError: <urlopen error timed out>"
+  "since": "2026-12-26T11:05+09:00",
+  "reason": "HTTPError: HTTP Error 403: Forbidden"
  },
- "아시아경제 부동산": {
+ "서울경제 금융": {
   "count": 1,
-  "since": "2026-12-26T10:05+09:00",
-  "reason": "URLError: <urlopen error timed out>"
+  "since": "2026-12-26T11:05+09:00",
+  "reason": "HTTPError: HTTP Error 403: Forbidden"
  },
- "아시아경제 증권": {
+ "서울경제 부동산": {
   "count": 1,
-  "since": "2026-12-26T10:05+09:00",
-  "reason": "URLError: <urlopen error timed out>"
+  "since": "2026-12-26T11:05+09:00",
+  "reason": "HTTPError: HTTP Error 403: Forbidden"
  }
 }
