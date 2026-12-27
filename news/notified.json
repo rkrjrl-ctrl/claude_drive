@@ -1,21 +1,6 @@
 {
-"updated": "2026-12-27T12:06+09:00",
+"updated": "2026-12-27T13:06+09:00",
 "items": [
-{
-"kind": "크게",
-"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5nOUt1VG8yc3c4bXdKd2ZBVDUtYkxSZGp2azBVeXNsOFhLam5kcEZpWExjMDJPSnNTSTRGaktfNXVmYzkxcFFTU01obzliNVBMYkNoVTFwU2pFdw?oc=5",
-"t": "2026-12-19T13:06+09:00",
-"tok": [
-"노골적",
-"되면",
-"무역적자",
-"압박",
-"주한미군",
-"철수",
-"트럼프",
-"해결"
-]
-},
 {
 "kind": "속보",
 "link": "https://www.mt.co.kr/politics/2026/12/19/2026121913475871346",
@@ -8062,6 +8047,52 @@
 "물가",
 "방점",
 "한은"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1SOEE3dHNFUW12Ul9vLTRud0JUZk5QcV9FTml4aElGZnZGamJadlBBdUoyeE1RQ3RrV192R2h0YUM3NFhhNUpLV3lDUml0NWJrWUl1Y0x3aF8wNzF2a2VTa0FxWU8?oc=5",
+"t": "2026-12-27T13:06+09:00",
+"tok": [
+"가계",
+"내년",
+"보험료",
+"실손"
+]
+},
+{
+"kind": "주목",
+"link": "https://www.yna.co.kr/view/AKR20261226048700002",
+"t": "2026-12-27T13:06+09:00",
+"tok": [
+"결정",
+"고려해",
+"금융안정",
+"기준금리",
+"내년",
+"물가",
+"성장",
+"한은"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA4OEFBLUVKUktQN2VZTjhoQ3lpczJFajZlVFhScGJXZlZtVVFnM3daM1hjcVNQU3JucVktLWNBaDBjMEJnaXVFZVllNjhNQ1VfMDJZN3Rn?oc=5",
+"t": "2026-12-27T13:06+09:00",
+"tok": [
+"AI",
+"금리",
+"기조",
+"기준금리",
+"긴축",
+"내년",
+"뚜렷",
+"물가",
+"변수로",
+"불확실성",
+"올해만",
+"인상",
+"차례"
 ]
 }
 ]
