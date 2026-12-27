@@ -1,39 +1,6 @@
 {
-"updated": "2026-12-27T10:06+09:00",
+"updated": "2026-12-27T11:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5XODZoMk5seGpFeFNJVkZJLVNsLWt4amFLdFlTc0lTSElzYl9INFZ5VDloVENIbE01SEFGS25TYkVxWDZmVngyWFZMREs3ZTVqOWVqNXZiYjFBZVVtUFdZcFFRS0x6R1oz?oc=5",
-"t": "2026-12-19T11:06+09:00",
-"tok": [
-"4만7천달러대",
-"5만",
-"관건",
-"달러",
-"비트코인",
-"여부가",
-"회복"
-],
-"g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5XODZoMk5seGpFeFNJVkZJLVNsLWt4amFLdFlTc0lTSElzYl9INFZ5VDloVENIbE01SEFGS25TYkVxWDZmVngyWFZMREs3ZTVqOWVqNXZiYjFBZVVtUFdZcFFRS0x6R1oz?oc=5"
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMickFVX3lxTE04RG1lVkJBMmE1eHBGankxSjcweHVuc19hdk9FNGNJWDJxcTc0WHFKeWNyd2ZQQUN2MHJqVEpMSXZORFUxam9EdklCaV9WbXlMc3NrV2ltVV9iMVBXcTR4NkNCNHBoSVNIbVkwSVMtc29nQQ?oc=5",
-"t": "2026-12-19T11:06+09:00",
-"tok": [
-"19",
-"2045",
-"2055년",
-"건보",
-"공론화",
-"보험료",
-"소득의",
-"시동",
-"의료혁신",
-"이대로면",
-"장기요양"
-]
-},
 {
 "kind": "속보",
 "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBFN2tjOEx4dnZWNm1pR202XzkydFplSFBDSk1EQWlUblVRQTE3U0lDZ0hnNVhmaHk2YU5XcU14OXJFMGZIWU9GMzh5MXA5VkpPYVpYQ3dleXB5bmxfcUVTY2pR?oc=5",
@@ -8054,6 +8021,37 @@
 "특교세",
 "피해지원금",
 "확보"
+]
+},
+{
+"kind": "단독",
+"link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9uekRBQkI5RldfQnNmbGhPMVM1V0otbGh3cGgyUEp4RzhyR1FNY2JzYlkzQlR4aW9naHBvYkFVUlRTNm5Ga1UweGhSbGxQRk9WRmVGRjlXZ0pTeVJ6c1l2dWs2QXZZbXBWU2d0bThn?oc=5",
+"t": "2026-12-27T11:06+09:00",
+"tok": [
+"28건",
+"같은",
+"답은",
+"되풀이",
+"문장",
+"반대",
+"받고도",
+"복지부",
+"의견"
+]
+},
+{
+"kind": "크게",
+"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE05ZEpyalRuUjZCUzFUZUpvX0wteVF0aXEybER0OUVwYWlOWFF6V3JQVUwxZ0NJY0ZHaEZWYng0dmdTRlhXX0N4TkhRN0NReDVvM1JJM2ZmTDJtaFctQnVlQXd2ZENiQ1NxUWNjUFJROU9NWm1ZV3fSAXZBVV95cUxNMmI2WWE5MDZJUDdmQ2QzTW9Ocmx4Vjd3aUUzbmRCdDkwRy1Sb2p2bmV5aFVBNFVzVGEtTGxYUlFEMjNtX3FCNmp3aWd0Yk9rVU5rcFdpRjNVX0FWQ21YelFkQW85T3R5RVJzWFB1c0ttNEFQQWx3?oc=5",
+"t": "2026-12-27T11:06+09:00",
+"tok": [
+"7세대",
+"8단",
+"HBM4E",
+"SK하이닉스",
+"개발",
+"개시",
+"양산",
+"완료"
 ]
 }
 ]
