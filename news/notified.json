@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T15:06+09:00",
+"updated": "2026-12-27T16:06+09:00",
 "items": [
 {
 "kind": "크게",
@@ -8050,6 +8050,56 @@
 "체감경기",
 "최고치",
 "하락"
+]
+},
+{
+"kind": "단독",
+"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE13YURCTU1VMUtTejlmZXdEX281LTJwWHpFUnQtSjhSanNGMW1FSmFRUFlDaUl2VUZGTl9WZlU0amlxbVNhLW5uVjJNenNCZ3RBUElMVm51UVMyN2k1NnFiSjNiVUphN0lfbFlr?oc=5",
+"t": "2026-12-27T16:06+09:00",
+"tok": [
+"10",
+"AI",
+"IMF",
+"거품",
+"급락",
+"로고프",
+"붕괴",
+"수석",
+"여전히",
+"원화",
+"이상",
+"저평가"
+]
+},
+{
+"kind": "단독",
+"link": "https://www.hani.co.kr/arti/economy/economy_general/1293821.html",
+"t": "2026-12-27T16:06+09:00",
+"tok": [
+"1600건",
+"개인정보",
+"사내",
+"삼성전자",
+"유출",
+"클라우드",
+"해킹"
+]
+},
+{
+"kind": "크게",
+"link": "https://news.jtbc.co.kr/article/NB12334987",
+"t": "2026-12-27T16:06+09:00",
+"tok": [
+"46",
+"고립",
+"고창",
+"눈길",
+"사고",
+"성탄절",
+"연휴",
+"잇따라",
+"폭설",
+"호남에"
 ]
 }
 ]
