@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T07:06+09:00",
+"updated": "2026-12-28T08:06+09:00",
 "items": [
 {
 "kind": "주목",
@@ -8300,6 +8300,51 @@
 "중국의",
 "트럼프"
 ]
+},
+{
+"kind": "속보",
+"link": "https://view.asiae.co.kr/article/2026122806383848708",
+"t": "2026-12-28T08:06+09:00",
+"tok": [
+"대중",
+"반도체",
+"서명",
+"수출통제법",
+"트럼프",
+"하겠다"
+],
+"g": "https://www.yna.co.kr/view/AKR20261228007700071"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9RSmtoenV0UGdCLS1aSFNfVXdOdGdHblZOd0xrcDZkUmFLb3pXMWtvV1dsdHJDMk0xa2xMaE40dmdLQm1ST2FlYXd3U1RvNDBXWWI2RlR2RnVMVVZtVDBuYmFvLWtYa1XSAVhBVV95cUxPZExuMXprMmdmR1hLTUgzaEUxenI4cm80SHU2NkpjR2s0ZHh3TTJkUVhPVzA3dDFsamVPLTM3enYyRTRhMjJiaU4yVFNaTGdpbHhTV1JtR2dt?oc=5",
+"t": "2026-12-28T08:06+09:00",
+"tok": [
+"대중",
+"미중관계",
+"서명",
+"수출통제법",
+"타격",
+"트럼프",
+"한다"
+],
+"g": "https://www.yna.co.kr/view/AKR20261228007700071"
+},
+{
+"kind": "속보",
+"link": "https://view.asiae.co.kr/article/2026122806515365146",
+"t": "2026-12-28T08:06+09:00",
+"tok": [
+"대중",
+"반도체",
+"발표",
+"서명",
+"수출통제법",
+"트럼프",
+"하지만",
+"허용"
+],
+"g": "https://www.yna.co.kr/view/AKR20261228007700071"
 }
 ]
 }
