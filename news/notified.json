@@ -1,64 +1,6 @@
 {
-"updated": "2026-12-27T16:06+09:00",
+"updated": "2026-12-27T17:06+09:00",
 "items": [
-{
-"kind": "크게",
-"link": "https://www.hani.co.kr/arti/society/society_general/1292742.html",
-"t": "2026-12-19T16:07+09:00",
-"tok": [
-"2명",
-"경찰",
-"연세대",
-"임의동행",
-"초소형",
-"카메라",
-"편입시험서도"
-]
-},
-{
-"kind": "크게",
-"link": "https://www.donga.com/news/Society/article/all/20261219/135230006/1",
-"t": "2026-12-19T16:07+09:00",
-"tok": [
-"20대",
-"끝내",
-"담뱃불",
-"빠진",
-"사망",
-"심정지",
-"여성",
-"화재로"
-]
-},
-{
-"kind": "단독",
-"link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5TbVk1aWFBWm5jTmtGSUljNFh4eEtlWlBSRXpXUDFLZS14ckJqcnkzQTRuel9EbWEwdE5FMUFwN2xFcDNMMFVNcGJUNTVyV0U2aVF5bVkxRUhyNnQ2TlZYTEU3OEg?oc=5",
-"t": "2026-12-19T17:03+09:00",
-"tok": [
-"대법원장",
-"요건",
-"이화여대",
-"재학생들",
-"추진",
-"충족",
-"탄핵",
-"학생총회"
-]
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJWGF5WFlpM0ZXSjdTOEtDc0NOelpoYnpSeTZFVzFpTVBNVV9XVXZ1YUFoU20wbkxBS2hjZnZxUWFfbWJ3WkpLQjVEZTlHUEkxLVVhV3dhSDhnQ3dEaXdwV0hUdUxCUTNvaVAybA?oc=5",
-"t": "2026-12-19T17:03+09:00",
-"tok": [
-"538조",
-"비트코인",
-"충격",
-"투자자",
-"평가손실",
-"폭락"
-],
-"g": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJWGF5WFlpM0ZXSjdTOEtDc0NOelpoYnpSeTZFVzFpTVBNVV9XVXZ1YUFoU20wbkxBS2hjZnZxUWFfbWJ3WkpLQjVEZTlHUEkxLVVhV3dhSDhnQ3dEaXdwV0hUdUxCUTNvaVAybA?oc=5"
-},
 {
 "kind": "주목",
 "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1oSlFCekxGUDhOQ2dueG5aSkxfcEFzekJKQjFrSHZ1b2hHOFpqdTdpTm10YXRGOUJ5WGhneFFveUNkSldfNXFXM1ZyRQ?oc=5",
@@ -8100,6 +8042,22 @@
 "잇따라",
 "폭설",
 "호남에"
+]
+},
+{
+"kind": "단독",
+"link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBKM091N2RGdVgta3RpWTJkT2hvMmFuVUVNN2RnbHJfZWZPSTNrMkZFNWRwbG1xWFp1NWttZDJ3emUtUXN2QVNJZGRvSGZVMGl3WjEtUGdCQ2pPR1dLalctS0ZkZ3ppYlk0ODg0WGo5RElKQQ?oc=5",
+"t": "2026-12-27T17:06+09:00",
+"tok": [
+"1625건",
+"개인정보",
+"뚫렸다",
+"반도체",
+"삼성전자도",
+"여파",
+"유출",
+"해킹",
+"협력사"
 ]
 }
 ]
