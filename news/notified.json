@@ -1,35 +1,6 @@
 {
-"updated": "2026-12-27T14:06+09:00",
+"updated": "2026-12-27T15:06+09:00",
 "items": [
-{
-"kind": "단독",
-"link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9BdUVkTkV6Z25nbEI0Z2NfUkJvaGpiMUd5QzlndmZyaUhQc2Exek5xQWd2c1lYazhLTm5VbmxOUElRdGJ6ZkZkV1J6bDhDTkpfVlNTaGJOb0xYTkRrVWhleHkzS0xNU3VWa3c?oc=5",
-"t": "2026-12-19T15:06+09:00",
-"tok": [
-"계획해",
-"로봇",
-"스스로",
-"알아듣고",
-"엔비디아",
-"출원",
-"특허",
-"행동하는"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9SNVhXRG5jdUtNRGkxbXVMSTZKMkVWYlFoUkdESmJ3ZjZuSmh0dEdFRTJaT2JvMml2cUtQWUp5WFZnMmUzbHJWRjdJTjVRbWN4Wlh4VGNXLS1Vd25RSGNGaXpaaC1uZG5Ba2tPQg?oc=5",
-"t": "2026-12-19T15:06+09:00",
-"tok": [
-"92",
-"AI주",
-"급등",
-"나스닥",
-"뉴욕증시",
-"랠리에",
-"엔비디아"
-]
-},
 {
 "kind": "크게",
 "link": "https://www.hani.co.kr/arti/society/society_general/1292742.html",
@@ -8034,6 +8005,51 @@
 "에어컨",
 "올인원",
 "출시"
+]
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5fQUgwT0Z2UmROVGF2WEZmWGxlVFlUc0RuTzRtdEUyNjlGYzlITjU5R24tSWVHanBPdFBHelFaQXM3dWM2ZmJ4dWw0ZkFOczJXRXFF?oc=5",
+"t": "2026-12-27T15:06+09:00",
+"tok": [
+"KB국민은행",
+"들어",
+"상승폭",
+"서울",
+"아파트값",
+"최저"
+],
+"g": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5fQUgwT0Z2UmROVGF2WEZmWGxlVFlUc0RuTzRtdEUyNjlGYzlITjU5R24tSWVHanBPdFBHelFaQXM3dWM2ZmJ4dWw0ZkFOczJXRXFF?oc=5"
+},
+{
+"kind": "단독",
+"link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBaN19uLXJiYXpBNXQ0d01pNWlDdmhiREhTSUpoQWlZNHk0czdxX0ZIMXVaOS1lbFBQd0JoODNZTGNNZ1p6TlpheEdKTElkcHNUSVE?oc=5",
+"t": "2026-12-27T15:06+09:00",
+"tok": [
+"긍정왕",
+"노무라의",
+"랠리는",
+"반도체",
+"변심",
+"새해",
+"어렵다"
+]
+},
+{
+"kind": "크게",
+"link": "https://www.econovill.com/news/articleView.html?idxno=762321",
+"t": "2026-12-27T15:06+09:00",
+"tok": [
+"1분기",
+"내년",
+"반도체",
+"분기",
+"연속",
+"전망",
+"제조업",
+"체감경기",
+"최고치",
+"하락"
 ]
 }
 ]

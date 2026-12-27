@@ -1,1 +1,12 @@
-{}
+{
+ "구글뉴스:4세대 실손": {
+  "count": 1,
+  "since": "2026-12-27T15:05+09:00",
+  "reason": "HTTPError: HTTP Error 429: Too Many Requests"
+ },
+ "구글뉴스:경상수지": {
+  "count": 1,
+  "since": "2026-12-27T15:05+09:00",
+  "reason": "HTTPError: HTTP Error 429: Too Many Requests"
+ }
+}
