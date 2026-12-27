@@ -1,79 +1,6 @@
 {
-"updated": "2026-12-27T13:06+09:00",
+"updated": "2026-12-27T14:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://www.mt.co.kr/politics/2026/12/19/2026121913475871346",
-"t": "2026-12-19T14:06+09:00",
-"tok": [
-"거론에",
-"구매",
-"기존",
-"대처",
-"무역적자",
-"반도체",
-"에너지",
-"이행으로",
-"투자",
-"트럼프",
-"포함",
-"한미합의"
-],
-"g": "https://www.mt.co.kr/politics/2026/12/19/2026121913475871346"
-},
-{
-"kind": "속보",
-"link": "https://www.mt.co.kr/politics/2026/12/19/2026121913501666041",
-"t": "2026-12-19T14:06+09:00",
-"tok": [
-"기본적으로",
-"대미",
-"미국",
-"반도체",
-"삼성",
-"입장",
-"최근",
-"투자에",
-"한미회담",
-"환영"
-],
-"g": "https://www.mt.co.kr/politics/2026/12/19/2026121913501666041"
-},
-{
-"kind": "속보",
-"link": "https://www.mt.co.kr/politics/2026/12/19/2026121913543316051",
-"t": "2026-12-19T14:06+09:00",
-"tok": [
-"계획도",
-"무역적자",
-"반도체",
-"신규",
-"이미",
-"주장에",
-"지속",
-"투자했고",
-"트럼프",
-"협의"
-],
-"g": "https://www.mt.co.kr/politics/2026/12/19/2026121913543316051"
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1va1hiZVhSWUladVVnb3JtUVlFbDdHalA0alRSTlpTU0ZHUDhpaE5KYkFCdGc5NzhfdE55N2h3OXVWVDFrWmlTa29sQUdjV2gxdUpad0RINUtYVkJqYnk2b3FzTldnMnk3a1JUU0xtTQ?oc=5",
-"t": "2026-12-19T14:06+09:00",
-"tok": [
-"301",
-"33",
-"46",
-"P500",
-"급등",
-"나스닥",
-"다우도",
-"동반",
-"마감",
-"상승"
-]
-},
 {
 "kind": "단독",
 "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9BdUVkTkV6Z25nbEI0Z2NfUkJvaGpiMUd5QzlndmZyaUhQc2Exek5xQWd2c1lYazhLTm5VbmxOUElRdGJ6ZkZkV1J6bDhDTkpfVlNTaGJOb0xYTkRrVWhleHkzS0xNU3VWa3c?oc=5",
@@ -8093,6 +8020,20 @@
 "올해만",
 "인상",
 "차례"
+]
+},
+{
+"kind": "크게",
+"link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBaZlY4dGtOZGVaamlYTTNzSUpKMkJGX2FkVFg0WnpldF9GR3dWNjhZbWN3Z0NhZGRBT0tsTTlWYXBURnJHOXBWd0J6bXV3YWhpWGJaYTBFUkZzNGVkT29XRjltRUZEYUN3a2xpb19oOS0?oc=5",
+"t": "2026-12-27T14:06+09:00",
+"tok": [
+"EHS",
+"국내",
+"보일러",
+"삼성전자",
+"에어컨",
+"올인원",
+"출시"
 ]
 }
 ]
