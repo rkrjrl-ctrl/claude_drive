@@ -1,56 +1,6 @@
 {
-"updated": "2026-12-28T09:06+09:00",
+"updated": "2026-12-28T10:06+09:00",
 "items": [
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85VlFfSGJZY01KZ0VGelVFOTVBWG83cjFrSWpxOVZ6Yno3NnZ0MGM4Q1djdm9PTE8wQ2d6TUE3MDJhVDhrODFTOXU4SHR5THQ0a19qcHctX0pGdms?oc=5",
-"t": "2026-12-20T09:07+09:00",
-"tok": [
-"2년",
-"내년",
-"실손보험료",
-"연속",
-"오를",
-"인상",
-"자동차보험료도",
-"촉각"
-]
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBmNmttLUZCWHBLSEk3OVBGNXJSTVBVTnVaTTBqSkFvR2JocWhzbWZyZEN3a3p1QXM5aTZXOVZfWExZVEJhdHVoQVlxZkJZS2pkOGtxNjBpdzFtX0oxazN0UE53?oc=5",
-"t": "2026-12-20T10:05+09:00",
-"tok": [
-"10조",
-"2년",
-"5년간",
-"내년",
-"보험료",
-"실손보험",
-"연속",
-"인상",
-"자동차보험료도",
-"적자",
-"전망",
-"추진"
-],
-"g": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBmNmttLUZCWHBLSEk3OVBGNXJSTVBVTnVaTTBqSkFvR2JocWhzbWZyZEN3a3p1QXM5aTZXOVZfWExZVEJhdHVoQVlxZkJZS2pkOGtxNjBpdzFtX0oxazN0UE53?oc=5"
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9PSXMya1FkeDNoV0xmT3QtQVRFbU1yLXpsellJSWtYVTFQcmtVMEZoWlNZbW44a2ZYdzd1VEhnOXdwN2xHV2VFTE55OA?oc=5",
-"t": "2026-12-20T10:05+09:00",
-"tok": [
-"1위",
-"교보생명",
-"구간",
-"보험업계",
-"선두",
-"수익률",
-"퇴직연금",
-"평가서"
-]
-},
 {
 "kind": "속보",
 "link": "https://www.mt.co.kr/politics/2026/12/20/2026122011122154481",
@@ -8483,6 +8433,63 @@
 "인천시",
 "전세사기",
 "피해자"
+]
+},
+{
+"kind": "gov",
+"link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795524",
+"t": "2026-12-28T10:06+09:00",
+"tok": [
+"개정",
+"소비자분쟁해결기준",
+"시행"
+]
+},
+{
+"kind": "gov",
+"link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795503",
+"t": "2026-12-28T10:06+09:00",
+"tok": [
+"200만",
+"23번째",
+"5명에",
+"나눔",
+"범죄피해자",
+"법망",
+"법무부",
+"스마일공익신탁",
+"지원"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBYSW1hR0hlTlBDZG03MkdQWXY3OGRFMFBldDlrSUNiMlp5anpHcEFsMFg3Tm9QRHBvSExIVUJybjlFZzlCVlFNaFRuQ2tDd0pHcDZmRDdNdU5oSkpHUVhWZ1JEeUVXcGE4RXMwVHRLMA?oc=5",
+"t": "2026-12-28T10:06+09:00",
+"tok": [
+"가입",
+"금감원",
+"당부",
+"생명보험",
+"알았는데",
+"유의",
+"유지",
+"저축상품인",
+"종신보험"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451426",
+"t": "2026-12-28T10:06+09:00",
+"tok": [
+"가장",
+"금리",
+"낮아야",
+"상보",
+"세계에서",
+"연준은",
+"최대의",
+"트럼프"
 ]
 }
 ]
