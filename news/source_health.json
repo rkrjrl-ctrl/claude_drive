@@ -1,1 +1,22 @@
-{}
+{
+ "경향 경제": {
+  "count": 1,
+  "since": "2026-12-29T00:05+09:00",
+  "reason": "받았지만 글이 0건"
+ },
+ "경향 사회": {
+  "count": 1,
+  "since": "2026-12-29T00:05+09:00",
+  "reason": "받았지만 글이 0건"
+ },
+ "구글뉴스:암 환자 지원": {
+  "count": 1,
+  "since": "2026-12-29T00:05+09:00",
+  "reason": "HTTPError: HTTP Error 429: Too Many Requests"
+ },
+ "구글뉴스:화재보험": {
+  "count": 1,
+  "since": "2026-12-29T00:05+09:00",
+  "reason": "HTTPError: HTTP Error 429: Too Many Requests"
+ }
+}
