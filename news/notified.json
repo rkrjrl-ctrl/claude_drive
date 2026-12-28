@@ -1,55 +1,6 @@
 {
-"updated": "2026-12-28T16:06+09:00",
+"updated": "2026-12-28T17:07+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://www.mt.co.kr/politics/2026/12/20/2026122015443084745",
-"t": "2026-12-20T17:06+09:00",
-"tok": [
-"개발",
-"고용으로",
-"김민석",
-"반도체",
-"소비와",
-"정책",
-"초과세수"
-],
-"g": "https://www.mt.co.kr/politics/2026/12/20/2026122015443084745"
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBEUjI1U1VlSGZUY2FJYlA4cExqaFExbnZ0VzRFNUs0TEVkRENSaUwwUVR5cDVHTnFacG1lWVpkNmpJVWJoRU1RLUp1dTB2Rk1xb0pjYVljN0cxbnRSdHlyd1ljNnQwVDVE?oc=5",
-"t": "2026-12-20T17:06+09:00",
-"tok": [
-"000원",
-"12월",
-"148만5",
-"31일",
-"900만원",
-"IRP",
-"넣으면",
-"돌려받는다",
-"마감",
-"세금",
-"연금저축"
-]
-},
-{
-"kind": "크게",
-"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901547&plink=RSSLINK&cooper=RSSREADER",
-"t": "2026-12-20T17:06+09:00",
-"tok": [
-"규탄",
-"논의",
-"대학가",
-"동참",
-"들끓자",
-"서울대도",
-"전전긍긍",
-"정치권",
-"탄핵"
-]
-},
 {
 "kind": "속보",
 "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1MNVZpWWUyYWhhWl9wdVhQenRaVWdKWHRJZTZ2a04tUm92QWFtR1Z6NnFNOHJON1A0ZV9mZFNVRXg0R2pfcUxXZ19CNi1mN0tvX0VyWGxkc3ZKaDlpdngzN3VhZ2JTNjDSAVhBVV95cUxNU2VYY1JmbGRNanZmaVlfcnlYUExVU3NuWDgzclNrYkdqNWJNN0ktQ0tVRXNLc3llUkU1a1M4VGhiejlodHo2dkpQLWd0V2Q4TDNQQVZVbVFH?oc=5",
@@ -8981,6 +8932,50 @@
 "출연",
 "투약한",
 "힙합"
+]
+},
+{
+"kind": "단독",
+"link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jdW5VUURBNUVkSzQ1TEFNbk82d1pIRWlUd3d3X3dFTl9aYlY2dDEyaE5GRmlMaHdCQnRzcC10YjAtT0F6RWVzcjAzVEJTOXdyOEtTXzRn?oc=5",
+"t": "2026-12-28T17:07+09:00",
+"tok": [
+"SK하이닉스",
+"반도체",
+"서린빌딩으로",
+"승부수",
+"최태원의",
+"핵심조직"
+]
+},
+{
+"kind": "단독",
+"link": "https://www.hankyung.com/article/202612286044i",
+"t": "2026-12-28T17:07+09:00",
+"tok": [
+"미팅",
+"반도체",
+"새해",
+"연다",
+"이재용",
+"직원들과",
+"출근일",
+"타운홀"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1Tbmp1SXVMWDNjTHUzeklIcld5RTV3R1ZQdDlZRTZ5R1gxR0tYNHFZandINjF0c1FUTm90QlR3OGFnUQ?oc=5",
+"t": "2026-12-28T17:07+09:00",
+"tok": [
+"8명",
+"과징금",
+"받고",
+"보험금",
+"보험료",
+"삼성생명",
+"임원",
+"제재",
+"지급"
 ]
 }
 ]

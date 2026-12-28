@@ -1,42 +1,17 @@
 {
- "구글뉴스:국민연금 개혁": {
+ "금융위원회": {
   "count": 1,
-  "since": "2026-12-28T16:05+09:00",
-  "reason": "HTTPError: HTTP Error 429: Too Many Requests"
+  "since": "2026-12-28T17:05+09:00",
+  "reason": "URLError: <urlopen error timed out>"
  },
- "구글뉴스:달러 강세": {
+ "보건복지부": {
   "count": 1,
-  "since": "2026-12-28T16:05+09:00",
-  "reason": "HTTPError: HTTP Error 429: Too Many Requests"
+  "since": "2026-12-28T17:05+09:00",
+  "reason": "URLError: <urlopen error timed out>"
  },
- "구글뉴스:변액보험": {
+ "정책브리핑": {
   "count": 1,
-  "since": "2026-12-28T16:05+09:00",
-  "reason": "HTTPError: HTTP Error 429: Too Many Requests"
- },
- "구글뉴스:신약 급여 등재": {
-  "count": 1,
-  "since": "2026-12-28T16:05+09:00",
-  "reason": "HTTPError: HTTP Error 429: Too Many Requests"
- },
- "구글뉴스:암 환자 지원": {
-  "count": 1,
-  "since": "2026-12-28T16:05+09:00",
-  "reason": "HTTPError: HTTP Error 429: Too Many Requests"
- },
- "구글뉴스:연준 금리 인하": {
-  "count": 1,
-  "since": "2026-12-28T16:05+09:00",
-  "reason": "HTTPError: HTTP Error 429: Too Many Requests"
- },
- "구글뉴스:종신보험": {
-  "count": 1,
-  "since": "2026-12-28T16:05+09:00",
-  "reason": "HTTPError: HTTP Error 429: Too Many Requests"
- },
- "구글뉴스:주택연금": {
-  "count": 1,
-  "since": "2026-12-28T16:05+09:00",
-  "reason": "HTTPError: HTTP Error 429: Too Many Requests"
+  "since": "2026-12-28T17:05+09:00",
+  "reason": "URLError: <urlopen error timed out>"
  }
 }
