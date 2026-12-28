@@ -1,39 +1,6 @@
 {
-"updated": "2026-12-29T06:06+09:00",
+"updated": "2026-12-29T07:07+09:00",
 "items": [
-{
-"kind": "단독",
-"link": "https://biz.chosun.com/stock/market_trend/2026/12/21/YSKP6ZQ7LZEKRF4BCORXAWXFUU/",
-"t": "2026-12-21T06:07+09:00",
-"tok": [
-"200원",
-"VIG",
-"내리자",
-"매각",
-"버티기",
-"에어프레미아",
-"인수",
-"중단",
-"협상",
-"환율"
-]
-},
-{
-"kind": "크게",
-"link": "http://www.edaily.co.kr/news/newspath.asp?newsid=01246406645680816",
-"t": "2026-12-21T07:06+09:00",
-"tok": [
-"AI칩",
-"강화",
-"반도체",
-"부과",
-"상원",
-"수출통제",
-"의무도",
-"첨단",
-"추적"
-]
-},
 {
 "kind": "속보",
 "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBUOUpVMVJjLVNBUk5UVjBxVTg3SkxHRUY3MloyN0tkYldwdndzUDFLT2hSb3ZjRWdndnBNa3FpY25wcTFMZFcyS2txVW53b2NKelV1YnFfd2xGNWJO?oc=5",
@@ -8958,6 +8925,25 @@
 "하락"
 ],
 "g": "https://news.google.com/rss/articles/CBMidEFVX3lxTE56bkx5TVA2R2F0dFBSQ0RTeE4xcDd0cWhHVWlPSlJlTGlxaFNqU1FERWRtM2VJQzdHRnNNdU5GZFh2eHZnamZ1UkExdkZPZVl2NHp1UTdGQy1EX1V3Xzg5TlVUWFpSLU1kRmFSNlNnUnFBZzcx?oc=5"
+},
+{
+"kind": "단독",
+"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE14NTlSckZBeVN2ZmlTeEJqdHBqZXVlOUhXOXJ2cDh2a1M0eVJYTkwycGZhTU1kX2tlbE93ZnVEVFdWVlFKMTVFR01tRVdNZUhkNk1SSGFiUlVmUQ?oc=5",
+"t": "2026-12-29T07:07+09:00",
+"tok": [
+"AI칩",
+"AX",
+"김주완의",
+"네이버의",
+"불필요",
+"삼성SDS",
+"소유권은",
+"엔비디아",
+"인사이드",
+"젠슨",
+"추적",
+"한국"
+]
 }
 ]
 }
