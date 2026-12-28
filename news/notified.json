@@ -1,147 +1,6 @@
 {
-"updated": "2026-12-28T19:06+09:00",
+"updated": "2026-12-28T20:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://www.fnnews.com/news/202612201857530646",
-"t": "2026-12-20T20:06+09:00",
-"tok": [
-"내년",
-"당정",
-"성장",
-"수출",
-"지속할",
-"투자"
-],
-"g": "https://www.fnnews.com/news/202612201857530646"
-},
-{
-"kind": "속보",
-"link": "https://www.newsis.com/view/NISX20261220_0003916570",
-"t": "2026-12-20T20:06+09:00",
-"tok": [
-"강구",
-"공공",
-"당정",
-"민간임대",
-"시장",
-"안정",
-"전월세",
-"정책",
-"활성화"
-],
-"g": "https://www.fnnews.com/news/202612201857530646"
-},
-{
-"kind": "속보",
-"link": "https://www.mt.co.kr/politics/2026/12/20/2026122019054632433",
-"t": "2026-12-20T20:06+09:00",
-"tok": [
-"고령층",
-"고용",
-"당정",
-"마련키로",
-"방향",
-"상생",
-"정년연장",
-"지원",
-"청년"
-],
-"g": "https://www.fnnews.com/news/202612201857530646"
-},
-{
-"kind": "속보",
-"link": "https://www.yna.co.kr/view/AKR20261220049200001",
-"t": "2026-12-20T20:06+09:00",
-"tok": [
-"고용추진단서",
-"당정",
-"마련",
-"상생",
-"상생지원책",
-"정년연장",
-"정부"
-],
-"g": "https://www.fnnews.com/news/202612201857530646"
-},
-{
-"kind": "속보",
-"link": "https://www.fnnews.com/news/202612201854096064",
-"t": "2026-12-20T20:06+09:00",
-"tok": [
-"구성해",
-"논의",
-"마련",
-"상생고용추진단",
-"상생지원대책",
-"정년연장",
-"정부"
-],
-"g": "https://www.fnnews.com/news/202612201857530646"
-},
-{
-"kind": "속보",
-"link": "https://www.mt.co.kr/politics/2026/12/20/2026122019073652263",
-"t": "2026-12-20T20:06+09:00",
-"tok": [
-"단장",
-"부총리가",
-"상생고용추진단",
-"이형일",
-"정년연장",
-"정부",
-"출범키로"
-],
-"g": "https://www.fnnews.com/news/202612201857530646"
-},
-{
-"kind": "속보",
-"link": "https://www.newsis.com/view/NISX20261220_0003916573",
-"t": "2026-12-20T20:06+09:00",
-"tok": [
-"가칭",
-"고용추진단",
-"당정",
-"대책",
-"마련",
-"상생",
-"상생지원",
-"정년연장",
-"정부"
-],
-"g": "https://www.fnnews.com/news/202612201857530646"
-},
-{
-"kind": "속보",
-"link": "https://view.asiae.co.kr/article/2026122019164038464",
-"t": "2026-12-20T20:06+09:00",
-"tok": [
-"고용추진단",
-"당정",
-"마련",
-"상생",
-"상생지원책",
-"정년연장"
-],
-"g": "https://www.fnnews.com/news/202612201857530646"
-},
-{
-"kind": "속보",
-"link": "https://www.fnnews.com/news/202612201918327660",
-"t": "2026-12-20T20:06+09:00",
-"tok": [
-"강구",
-"공공",
-"당정",
-"대책",
-"민간임대",
-"시장",
-"안정",
-"전월세",
-"활성화"
-],
-"g": "https://www.fnnews.com/news/202612201857530646"
-},
 {
 "kind": "속보",
 "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9zUWVIVTBJY2ZMVTdPeDZTQllSQzVaQUlheTMyMTFiMXp4R245R3gtOFR1LVVORXpMNFJWNU96b1J4Q2d1eXR0UWx1ZlZxcldBWnBVZkJLYXBHRGFo?oc=5",
@@ -9062,6 +8921,71 @@
 "탄핵심판",
 "헌재",
 "회피"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBDU0l2OXI4aFZJeGdYLVVMV1VpQ3E3OTQ5eXRJQXZnRzN1TWxaRXFWZ0Z2QjJiRjJDbjRLaDNwenJMQmUxSkg4c093RnB3Wk5mVkQ4Qlo4eEJIWE9mSEtfMWc1bmhYbHEwNUc4?oc=5",
+"t": "2026-12-28T20:06+09:00",
+"tok": [
+"10",
+"1400만원",
+"2027년",
+"공제",
+"국민연금",
+"보험료율",
+"부담과",
+"시기",
+"월세",
+"적용",
+"한도"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5XQnhuOXN3ZTBvb1hZTEJCcmhNNG4wbUhUVU1mNUstYzhNUnk5TWIyaTloWXptX0prc0xmaGozZTdUcVlDLTYyWjhad0lJRmZyMDhvbVlJNVlyenl1bHZRSU9qUi1HbWk4Tl9r0gFvQVVfeXFMTnQteDcweWFMeExFX1EyRWdoa0pBc1MyaHRkeld6bkNOZUdwMjAxRVE3SVNnRjIxdmxRNVdiVllvd2pFWFVyM2pOa0hZZS12dDB0S1ZhSVlmRUM2Z3N4aU9VRnVaWFFCTlNLcE56anhr?oc=5",
+"t": "2026-12-28T20:06+09:00",
+"tok": [
+"2027년",
+"가계부채",
+"고려",
+"기준금리",
+"물가",
+"상승",
+"신중",
+"압력",
+"운용",
+"한은"
+]
+},
+{
+"kind": "주목",
+"link": "https://www.mt.co.kr/future/2026/12/28/2026122811104429775",
+"t": "2026-12-28T20:06+09:00",
+"tok": [
+"10대",
+"개편",
+"국민성장펀드",
+"꼽은",
+"뉴스",
+"모두의창업",
+"벤처업계",
+"코스닥"
+]
+},
+{
+"kind": "크게",
+"link": "https://www.fnnews.com/news/202612281908355862",
+"t": "2026-12-28T20:06+09:00",
+"tok": [
+"5035억원",
+"계약",
+"규모",
+"기술이전",
+"신약",
+"알레르기",
+"유한양행에",
+"지아이이노베이션"
 ]
 }
 ]

@@ -1,17 +1,1 @@
-{
- "구글뉴스:금값 사상 최고": {
-  "count": 1,
-  "since": "2026-12-28T19:06+09:00",
-  "reason": "HTTPError: HTTP Error 429: Too Many Requests"
- },
- "구글뉴스:의대 정원": {
-  "count": 1,
-  "since": "2026-12-28T19:06+09:00",
-  "reason": "HTTPError: HTTP Error 429: Too Many Requests"
- },
- "구글뉴스:자동차보험": {
-  "count": 1,
-  "since": "2026-12-28T19:06+09:00",
-  "reason": "HTTPError: HTTP Error 429: Too Many Requests"
- }
-}
+{}
