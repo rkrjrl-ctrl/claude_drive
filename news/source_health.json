@@ -1,32 +1,17 @@
 {
- "JTBC 경제": {
+ "구글뉴스:금값 사상 최고": {
   "count": 1,
-  "since": "2026-12-28T18:06+09:00",
-  "reason": "URLError: <urlopen error timed out>"
- },
- "JTBC 사회": {
-  "count": 1,
-  "since": "2026-12-28T18:06+09:00",
-  "reason": "URLError: <urlopen error timed out>"
- },
- "구글뉴스:미국 국채금리": {
-  "count": 1,
-  "since": "2026-12-28T18:06+09:00",
+  "since": "2026-12-28T19:06+09:00",
   "reason": "HTTPError: HTTP Error 429: Too Many Requests"
  },
- "금융위원회": {
-  "count": 2,
-  "since": "2026-12-28T17:05+09:00",
-  "reason": "URLError: <urlopen error timed out>"
+ "구글뉴스:의대 정원": {
+  "count": 1,
+  "since": "2026-12-28T19:06+09:00",
+  "reason": "HTTPError: HTTP Error 429: Too Many Requests"
  },
- "보건복지부": {
-  "count": 2,
-  "since": "2026-12-28T17:05+09:00",
-  "reason": "URLError: <urlopen error timed out>"
- },
- "정책브리핑": {
-  "count": 2,
-  "since": "2026-12-28T17:05+09:00",
-  "reason": "URLError: <urlopen error timed out>"
+ "구글뉴스:자동차보험": {
+  "count": 1,
+  "since": "2026-12-28T19:06+09:00",
+  "reason": "HTTPError: HTTP Error 429: Too Many Requests"
  }
 }

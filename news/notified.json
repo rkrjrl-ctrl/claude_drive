@@ -1,54 +1,6 @@
 {
-"updated": "2026-12-28T18:07+09:00",
+"updated": "2026-12-28T19:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBjbWdZTG9WcDFlcUstNzFZQ2tpdXZyUEJkeGx0NUZYbl9HNGFXZ05fcGlpaFc5WS0wUWxMRVQwdGlqbFp2NXFLTHpLckRaSzJvSHlXLXI1UHdDQk0?oc=5",
-"t": "2026-12-20T19:06+09:00",
-"tok": [
-"내년",
-"실손보험료",
-"오를",
-"움직임",
-"인상",
-"자동차보험료도",
-"전망",
-"추가"
-],
-"g": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1MNVZpWWUyYWhhWl9wdVhQenRaVWdKWHRJZTZ2a04tUm92QWFtR1Z6NnFNOHJON1A0ZV9mZFNVRXg0R2pfcUxXZ19CNi1mN0tvX0VyWGxkc3ZKaDlpdngzN3VhZ2JTNjDSAVhBVV95cUxNU2VYY1JmbGRNanZmaVlfcnlYUExVU3NuWDgzclNrYkdqNWJNN0ktQ0tVRXNLc3llUkU1a1M4VGhiejlodHo2dkpQLWd0V2Q4TDNQQVZVbVFH?oc=5"
-},
-{
-"kind": "단독",
-"link": "https://www.hankyung.com/article/2026122013211",
-"t": "2026-12-20T19:06+09:00",
-"tok": [
-"LG",
-"가전",
-"경쟁력",
-"맞춤형",
-"먹거리로",
-"메타도",
-"반도체",
-"인정한"
-]
-},
-{
-"kind": "주목",
-"link": "https://www.donga.com/news/Economy/article/all/20261220/135232845/1",
-"t": "2026-12-20T19:06+09:00",
-"tok": [
-"5년간",
-"5조원",
-"개인",
-"개정",
-"늘어",
-"부담",
-"세금",
-"시행",
-"이상",
-"종부세법"
-]
-},
 {
 "kind": "속보",
 "link": "https://www.fnnews.com/news/202612201857530646",
@@ -9048,6 +9000,68 @@
 "이정현",
 "정부",
 "후보"
+]
+},
+{
+"kind": "단독",
+"link": "https://www.hankyung.com/article/2026122865471",
+"t": "2026-12-28T19:06+09:00",
+"tok": [
+"대박에도",
+"반도체",
+"사즉생",
+"외친",
+"이례적",
+"이재용",
+"행보"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNa1o1d0dTN1pHX3FPZEt4VVgtbHJmZlVhZVZqTTM3VV9kSWJrYTV1ZUswM2o0X0NCNWdicEZYT2ZUa3NrMUYxdUV5elhGUWJVLUFmX3hLcTFWLWZXdWlEUzQwRlkweGs5VFJUVWtRTE85NTN4bXNxV241U01nV0xPQmhqN0dTZERMZjNwZDVGOTMxbFg4MFBxbVlmc0hsTG1rZ2Q3ZGJSOFFWQlpwbFhPS2ZoNllYb0dWZDRkd1dkYmEwblVMSzZnN0RmMmF3SHJnbzNvVmZSOWFucVBsWl9uSXRPQV9YQjNGdGFfbElNSQ?oc=5",
+"t": "2026-12-28T19:06+09:00",
+"tok": [
+"2027년",
+"갱신",
+"보험의",
+"실손보험료",
+"인상",
+"주기와",
+"평균",
+"확인하는"
+]
+},
+{
+"kind": "크게",
+"link": "https://biz.chosun.com/industry/company/2026/12/28/27GNHJGRSBHNPGDXRRHUFHRTLY/",
+"t": "2026-12-28T19:06+09:00",
+"tok": [
+"기상도",
+"내년",
+"대한상의",
+"맑음",
+"반도체만",
+"발표",
+"산업",
+"석화",
+"자동차",
+"철강",
+"흐림"
+]
+},
+{
+"kind": "크게",
+"link": "https://www.newsis.com/view/NISX20261228_0003926552",
+"t": "2026-12-28T19:06+09:00",
+"tok": [
+"김상환",
+"없이",
+"오영준",
+"조희대",
+"진행하기로",
+"탄핵심판",
+"헌재",
+"회피"
 ]
 }
 ]
