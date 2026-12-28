@@ -1,74 +1,6 @@
 {
-"updated": "2026-12-28T14:06+09:00",
+"updated": "2026-12-28T15:07+09:00",
 "items": [
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9QNHppQVczZjgzOXhndWl5VmVYT1ZqSW5sbXdWcGp1ZmFVMXd2dGdrTEt6bmExV2MtTXVmcUgwYzZiUmhkT0YxWnF3?oc=5",
-"t": "2026-12-20T14:07+09:00",
-"tok": [
-"1월",
-"3월",
-"61",
-"골드만은",
-"금리",
-"마지막",
-"물가",
-"연준",
-"예측",
-"인상",
-"전망",
-"하루",
-"확률"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5HWG04SU1weUZDWlU3UHowUEdlaU0xcVZJaXRxUmE5QWVjUW1JNzlmbmU2QlhWZ21SaTZVWkZXWVBFM2c2RjF1NTJQb0V3cVUzaUpDVUJB?oc=5",
-"t": "2026-12-20T14:07+09:00",
-"tok": [
-"2026년경북도정",
-"결산",
-"국립의대",
-"보건",
-"복지",
-"분야",
-"안착",
-"통합돌봄",
-"확정"
-]
-},
-{
-"kind": "크게",
-"link": "https://www.seoulfn.com/news/articleView.html?idxno=646273",
-"t": "2026-12-20T14:07+09:00",
-"tok": [
-"17년",
-"1명은",
-"3명",
-"60세",
-"7배",
-"고령층",
-"받는",
-"수급자",
-"실업급여",
-"이상"
-]
-},
-{
-"kind": "크게",
-"link": "https://www.hani.co.kr/arti/politics/politics_general/1292770.html",
-"t": "2026-12-20T15:07+09:00",
-"tok": [
-"9명",
-"국회",
-"대리인단에",
-"서상범",
-"이금규",
-"조희대",
-"탄핵",
-"한동수"
-]
-},
 {
 "kind": "크게",
 "link": "http://www.fins.co.kr/news/articleView.html?idxno=111040",
@@ -8728,6 +8660,130 @@
 "보험대리점",
 "위험",
 "취약"
+]
+},
+{
+"kind": "gov",
+"link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795601",
+"t": "2026-12-28T15:07+09:00",
+"tok": [
+"가습기살균제",
+"공개",
+"마련",
+"발판",
+"세부기준",
+"손해배상",
+"유가족의",
+"피해",
+"피해자와",
+"회복"
+]
+},
+{
+"kind": "단독",
+"link": "https://www.fnnews.com/news/202612241726365634",
+"t": "2026-12-28T15:07+09:00",
+"tok": [
+"EBS",
+"VOD",
+"내년부터",
+"내도",
+"무료",
+"본다",
+"중단",
+"케이블TV서"
+]
+},
+{
+"kind": "단독",
+"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE52WUlwR3hfeno2bjBQdUhMU2pVWUN3aTMtdHRjUEFpaWFqajVTdWFMWGFHNjlXel94TkZ1MG9mWllkd252ankwT2JIUTMwMnJBVExNWmVoLXcyZw?oc=5",
+"t": "2026-12-28T15:07+09:00",
+"tok": [
+"3D",
+"HBM으로",
+"SK하이닉스",
+"낙점",
+"넥스트",
+"디램",
+"삼성과",
+"승부",
+"적층",
+"정면"
+]
+},
+{
+"kind": "주목",
+"link": "https://www.hani.co.kr/arti/economy/finance/1293963.html",
+"t": "2026-12-28T15:07+09:00",
+"tok": [
+"1년",
+"650억달러",
+"계약",
+"국민연금",
+"연장",
+"외환당국",
+"외환스와프"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5YNFduWmNBc2JodXl5dWV6SDgydDFqa1dJd0VUb2xteVFoblZkSUxWVW01aFFfcnlVdGNJU0pfSHhJRjRlQWhGZFJOWFM0SE05dU5vdGdBZ1V2RjdhUW41YjRfTnU?oc=5",
+"t": "2026-12-28T15:07+09:00",
+"tok": [
+"1788명",
+"간병지원",
+"건보공단",
+"덜어",
+"마무리",
+"부담",
+"시범사업",
+"요양병원"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5PbWhqLUhLdDM5WVoxaDEtSGt6TmFLRjM3enU2blFjZTlOLS1YSVhBX1FiVnBtQ2hEb2VrSmJaRllxVUNmSi1sQ005T2hUYXk3Y2h6R2o5VW9TZTlhdWlJUXltZF9mdU9SU3c?oc=5",
+"t": "2026-12-28T15:07+09:00",
+"tok": [
+"75",
+"8조원",
+"기준금리",
+"이자",
+"인상",
+"자영업자",
+"전망",
+"증가"
+]
+},
+{
+"kind": "주목",
+"link": "http://www.fins.co.kr/news/articleView.html?idxno=111154",
+"t": "2026-12-28T15:07+09:00",
+"tok": [
+"38",
+"8조원",
+"감소",
+"결산부터",
+"적용",
+"해약환급금준비금"
+]
+},
+{
+"kind": "크게",
+"link": "https://www.hani.co.kr/arti/economy/finance/1293947.html",
+"t": "2026-12-28T15:07+09:00",
+"tok": [
+"38",
+"8조",
+"기준",
+"늘까",
+"배당",
+"보험사",
+"생겨",
+"여력",
+"완화",
+"준비금",
+"해약환급금"
 ]
 }
 ]
