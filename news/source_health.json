@@ -1,17 +1,7 @@
 {
- "금융위원회": {
+ "구글뉴스:4세대 실손": {
   "count": 1,
-  "since": "2026-12-29T13:05+09:00",
-  "reason": "URLError: <urlopen error timed out>"
- },
- "보건복지부": {
-  "count": 1,
-  "since": "2026-12-29T13:05+09:00",
-  "reason": "URLError: <urlopen error timed out>"
- },
- "정책브리핑": {
-  "count": 1,
-  "since": "2026-12-29T13:05+09:00",
-  "reason": "URLError: <urlopen error timed out>"
+  "since": "2026-12-29T14:05+09:00",
+  "reason": "HTTPError: HTTP Error 429: Too Many Requests"
  }
 }
