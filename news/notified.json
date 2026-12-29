@@ -1,78 +1,6 @@
 {
-"updated": "2026-12-30T05:06+09:00",
+"updated": "2026-12-30T06:06+09:00",
 "items": [
-{
-"kind": "단독",
-"link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Tb0hsa0VmSDZyVWp3Sl9lTjliV3UxM21IM0p6dTlXVW9faWJxN0xNcWJ5RXphcVVKb2RqQjFqNDZKSDBWZU9aWmhYNTBMTUJrQWVlMmNib3BRTU0?oc=5",
-"t": "2026-12-22T05:07+09:00",
-"tok": [
-"Club",
-"Global",
-"Money",
-"되찾겠다",
-"복귀한",
-"사과",
-"신뢰",
-"엔비디아",
-"젠슨",
-"직원들에"
-]
-},
-{
-"kind": "단독",
-"link": "https://www.chosun.com/economy/economy_general/2026/12/22/7TUQA2KB5VB6BGL4ZPQQJ7EDAM/",
-"t": "2026-12-22T05:07+09:00",
-"tok": [
-"내년",
-"내리고",
-"보험료",
-"실손보험료는",
-"올라"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRUR3TmhuZU9uZk5PaEdCcy0tc1V2QUhGNTF5NXlhTTgzdjJyaFhSRnhqZlkwaFl5NUVpSzVjZDUwRWFKeG4yTHYyd29KSlVPVF9IYkh4Qkg5V2xvajdkLV9STW1SZjJSdF9GdmM0SVZZXzd6dzR2SEJ0a0lZUnV5NFRfMnBzNFVYSXJRSS1CQkk5Mmd0dEdhSA?oc=5",
-"t": "2026-12-22T05:07+09:00",
-"tok": [
-"25bp",
-"기준금리",
-"미국",
-"연준",
-"인상"
-]
-},
-{
-"kind": "속보",
-"link": "https://www.fnnews.com/news/202612220601362964",
-"t": "2026-12-22T06:06+09:00",
-"tok": [
-"3대",
-"뉴욕증시",
-"상승",
-"엔비디아",
-"지속",
-"지수"
-],
-"m": 1,
-"g": "https://www.fnnews.com/news/202612220601362964"
-},
-{
-"kind": "크게",
-"link": "https://www.yna.co.kr/view/AKR20261221149700002",
-"t": "2026-12-22T06:06+09:00",
-"tok": [
-"4개월",
-"만에",
-"물가",
-"상승",
-"생산자물가",
-"압력",
-"여전",
-"하락",
-"한은"
-]
-},
 {
 "kind": "속보",
 "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE03a2l6RlVadmVZSUU2UFF5TndoeEplbXJUWWVBNmYxX2pnWE50S25ueGxSOUR4RThnMmlLbUhuaXUzZllSalNFeWIyMlFlUjNzU3hhag?oc=5",
@@ -8482,6 +8410,52 @@
 "지니어스법",
 "팍소스"
 ]
+},
+{
+"kind": "gov",
+"link": "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&list_no=1493381&act=view",
+"t": "2026-12-30T06:06+09:00",
+"tok": [
+"2027년",
+"가입자와",
+"건강검진",
+"건강보험",
+"노인",
+"동일",
+"수급권자",
+"의료급여",
+"혜택",
+"확대로"
+]
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5qRXo0MTJId2tQSV9zb0pGRl9oaEJLWXN0V3poZVlpbVZONEQ3Y3c2YVROMVI0Q2pOV3BveVJlX284LUFhYlNOa1F0a2pfS29uWERVN0tIMWd2THFSRTd3SjRXLWh5VFRS?oc=5",
+"t": "2026-12-30T06:06+09:00",
+"tok": [
+"16",
+"79달러까지",
+"리플",
+"추락",
+"폭락"
+],
+"g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5qRXo0MTJId2tQSV9zb0pGRl9oaEJLWXN0V3poZVlpbVZONEQ3Y3c2YVROMVI0Q2pOV3BveVJlX284LUFhYlNOa1F0a2pfS29uWERVN0tIMWd2THFSRTd3SjRXLWh5VFRS?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://www.fnnews.com/news/202612300601024631",
+"t": "2026-12-30T06:06+09:00",
+"tok": [
+"국채",
+"뉴욕증시",
+"상승에",
+"속슬",
+"수익률",
+"이틀째",
+"하락"
+],
+"m": 1,
+"g": "https://www.fnnews.com/news/202612300601024631"
 }
 ]
 }

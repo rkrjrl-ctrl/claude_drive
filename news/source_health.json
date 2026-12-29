@@ -1,7 +1,7 @@
 {
- "구글뉴스:택배 배송": {
+ "구글뉴스:가계부채 DSR": {
   "count": 1,
-  "since": "2026-12-30T05:05+09:00",
+  "since": "2026-12-30T06:05+09:00",
   "reason": "HTTPError: HTTP Error 429: Too Many Requests"
  }
 }
