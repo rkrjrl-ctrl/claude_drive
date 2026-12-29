@@ -1,148 +1,6 @@
 {
-"updated": "2026-12-29T09:06+09:00",
+"updated": "2026-12-29T10:06+09:00",
 "items": [
-{
-"kind": "gov",
-"link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794657",
-"t": "2026-12-21T10:06+09:00",
-"tok": [
-"12",
-"22",
-"건강",
-"국민",
-"미세먼지",
-"부담낮춘다",
-"예보의",
-"의료비",
-"재발견",
-"조간",
-"지키고"
-]
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9ud29ianhLa1ZUa2JXMmVIU0tWcXlUYllnbVI2cU0yVDNqWGtQMndva3JocGlzQVltbFpJWlR1TlVINjVLeDUyV3kwVXdGbGptaUZFZ3AwZ3daWkMyWWI1aFdpT2VlWDBBMzJnOHBmRFhYQ0kxc2xNbkZhd9IBgAFBVV95cUxQOWF2SHpSQklJWE5fdGFOOE52QlZ2TkxRNENwTUFZSmtLV2ZfclV6RW9xb3JSQVNWMjhvRVBBZ1Blc19ndS1PNXNtVV9OSzJTamZRRm5yUHNPM2xHQ1VlSXpKUTVDRW82eFJoMVhKaV9RdFFDSUd6c3FucjR0NV9Idg?oc=5",
-"t": "2026-12-21T10:06+09:00",
-"tok": [
-"19분기째",
-"1분기",
-"5원",
-"h당",
-"내년",
-"동결",
-"연료비조정단가",
-"전기요금",
-"한전"
-],
-"g": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBUOUpVMVJjLVNBUk5UVjBxVTg3SkxHRUY3MloyN0tkYldwdndzUDFLT2hSb3ZjRWdndnBNa3FpY25wcTFMZFcyS2txVW53b2NKelV1YnFfd2xGNWJO?oc=5"
-},
-{
-"kind": "속보",
-"link": "https://view.asiae.co.kr/article/2026122109015795277",
-"t": "2026-12-21T10:06+09:00",
-"tok": [
-"12월",
-"20일",
-"789억달러",
-"83",
-"수출",
-"전년"
-],
-"g": "https://www.mt.co.kr/economy/2026/12/21/2026122108450326787"
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAzV08tNnI3VS1XZ2E3b0t6VFNXQlRGVF9Pcm55YTdXN0Y3a1poQndXMVNiYnQ4NWJtMzRuQkt4eWlrbWsxYnNwWkxOQWxXZ0thRmI2NEF1MXNPYXExN3RwNjdsWlRZelJx?oc=5",
-"t": "2026-12-21T10:06+09:00",
-"tok": [
-"139",
-"21일",
-"AI",
-"공모주",
-"기술",
-"눈길",
-"상장",
-"인터엑스",
-"자율제조",
-"주가",
-"코스닥"
-],
-"g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAzV08tNnI3VS1XZ2E3b0t6VFNXQlRGVF9Pcm55YTdXN0Y3a1poQndXMVNiYnQ4NWJtMzRuQkt4eWlrbWsxYnNwWkxOQWxXZ0thRmI2NEF1MXNPYXExN3RwNjdsWlRZelJx?oc=5"
-},
-{
-"kind": "속보",
-"link": "https://view.asiae.co.kr/article/2026122109033509709",
-"t": "2026-12-21T10:06+09:00",
-"tok": [
-"1조1307억달러",
-"20일까지",
-"65",
-"누적",
-"수출",
-"이달",
-"전년"
-],
-"g": "https://view.asiae.co.kr/article/2026122109033509709"
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE45dmdmSlZ3cGppRVU4Yk9CRDB2TjlITG85X1hQbC1YMTdCeHQ4ZEdxVFpLZWVKY0hGZGp1WFNQamF3R00tRzFjMWs5VnREU0loQTdYS0UxVWtzUWhfZ21rTmkwSHloUElKeXFZRmNJNmVYYTA?oc=5",
-"t": "2026-12-21T10:06+09:00",
-"tok": [
-"12월",
-"20일",
-"789억달러",
-"83",
-"수출",
-"증가"
-],
-"g": "https://www.mt.co.kr/economy/2026/12/21/2026122108450326787"
-},
-{
-"kind": "속보",
-"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008902126&plink=RSSLINK&cooper=RSSREADER",
-"t": "2026-12-21T10:06+09:00",
-"tok": [
-"12월",
-"20일",
-"789억",
-"83",
-"95",
-"달러",
-"수출",
-"일평균",
-"증가"
-],
-"g": "https://www.mt.co.kr/economy/2026/12/21/2026122108450326787"
-},
-{
-"kind": "속보",
-"link": "https://www.newsis.com/view/NISX20261221_0003917095",
-"t": "2026-12-21T10:06+09:00",
-"tok": [
-"19개월",
-"1년물",
-"5년물",
-"LPR",
-"기준금리",
-"동결",
-"연속"
-],
-"g": "https://www.newsis.com/view/NISX20261221_0003917095"
-},
-{
-"kind": "주목",
-"link": "https://biz.chosun.com/policy/policy_sub/2026/12/21/BVIT3YXRW5GPBNCRWK5YA4XHFA/",
-"t": "2026-12-21T10:06+09:00",
-"tok": [
-"19",
-"vs",
-"디폴트옵션",
-"수익률",
-"차이는",
-"퇴직연금"
-]
-},
 {
 "kind": "속보",
 "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=01886006645680816",
@@ -8846,6 +8704,98 @@
 "노령연금",
 "수급자격",
 "확인"
+]
+},
+{
+"kind": "속보",
+"link": "http://www.edaily.co.kr/news/newspath.asp?newsid=02735526645683440",
+"t": "2026-12-29T10:06+09:00",
+"tok": [
+"공습에도",
+"반도체법",
+"상승",
+"코스피",
+"쿠바"
+],
+"m": 1,
+"g": "http://www.edaily.co.kr/news/newspath.asp?newsid=02735526645683440"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1kWFhJTFItWFJ2M3VCY3NIM1FwM0Rlb2V2SFNWbzdHWGRkY0NIMmY5SnBTMUdXalZfZmF3TlJwMjJMN0NiTWhRUzFxZE83bXVxTEtxcDF0VzJRekZTUzN3bUFR?oc=5",
+"t": "2026-12-29T10:06+09:00",
+"tok": [
+"5만달러선",
+"공습에",
+"깨져",
+"다시",
+"비트코인",
+"살려",
+"쿠바",
+"털썩",
+"투자자"
+],
+"g": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1kWFhJTFItWFJ2M3VCY3NIM1FwM0Rlb2V2SFNWbzdHWGRkY0NIMmY5SnBTMUdXalZfZmF3TlJwMjJMN0NiTWhRUzFxZE83bXVxTEtxcDF0VzJRekZTUzN3bUFR?oc=5"
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE16bjFnWmxqQnYyM2FMWEFtWUp6R0xiclhBUXdSRDNscmdsU2dIbElBY3FxcHQ1ZllHU3lROEVKQmNCcHFaTk82c3pvOVV6MndDWUxfTWpvb3lSZE9JVTc0UWkyNXJ3Z21F?oc=5",
+"t": "2026-12-29T10:06+09:00",
+"tok": [
+"실손보험료",
+"인상",
+"인하",
+"자동차보험료는",
+"저울질"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5oRDd2dnJIY1E2dktiRG5nY0ZNRmlLS0Y3ZjkxMGZ0MC1QVno3S2JQTVhpYThfdDB4VWdBVHRSTXZKUGRXcUs1cUlqMHJ6TGhkbk5QVnBqV3BKcm84NS1iY284MGZPNFI1?oc=5",
+"t": "2026-12-29T10:06+09:00",
+"tok": [
+"AI",
+"스미싱",
+"안랩",
+"연말정산",
+"주의보",
+"피싱",
+"확인하세요",
+"환급금"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5OWm45VGV6RVRKWnN1ZkU4RUU2TFlnbGVFbFpSMkZLei01WnQyMEdDbUFDRkMzTkItV2VvOWNxUmQtVDgwSWczNFIzR3g3Y0ho?oc=5",
+"t": "2026-12-29T10:06+09:00",
+"tok": [
+"20만",
+"개정안",
+"국회의원",
+"문진석",
+"발의",
+"아동수당",
+"없어야",
+"인상",
+"차별",
+"출생연도"
+]
+},
+{
+"kind": "크게",
+"link": "https://www.fnnews.com/news/202612290922038853",
+"t": "2026-12-29T10:06+09:00",
+"tok": [
+"3100만원",
+"3번",
+"대법원",
+"반성문",
+"불복",
+"사기",
+"상고",
+"쓰더니",
+"장윤정이",
+"친모"
 ]
 }
 ]
