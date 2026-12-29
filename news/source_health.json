@@ -1,17 +1,7 @@
 {
- "아시아경제": {
+ "구글뉴스:연말정산": {
   "count": 1,
-  "since": "2026-12-29T18:06+09:00",
-  "reason": "URLError: <urlopen error timed out>"
- },
- "아시아경제 부동산": {
-  "count": 1,
-  "since": "2026-12-29T18:06+09:00",
-  "reason": "URLError: <urlopen error timed out>"
- },
- "아시아경제 증권": {
-  "count": 1,
-  "since": "2026-12-29T18:06+09:00",
-  "reason": "URLError: <urlopen error timed out>"
+  "since": "2026-12-29T19:06+09:00",
+  "reason": "HTTPError: HTTP Error 429: Too Many Requests"
  }
 }
