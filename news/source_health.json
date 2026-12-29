@@ -1,7 +1,7 @@
 {
- "구글뉴스:무역 관세": {
+ "구글뉴스:자동차보험": {
   "count": 1,
-  "since": "2026-12-29T23:05+09:00",
+  "since": "2026-12-30T00:05+09:00",
   "reason": "HTTPError: HTTP Error 429: Too Many Requests"
  }
 }
