@@ -1,168 +1,6 @@
 {
-"updated": "2026-12-29T08:06+09:00",
+"updated": "2026-12-29T09:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://www.sedaily.com/article/20129023",
-"t": "2026-12-21T09:06+09:00",
-"tok": [
-"1분기",
-"5원",
-"내년",
-"단가",
-"동결",
-"연료비",
-"유지",
-"전기료",
-"한전"
-],
-"g": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBUOUpVMVJjLVNBUk5UVjBxVTg3SkxHRUY3MloyN0tkYldwdndzUDFLT2hSb3ZjRWdndnBNa3FpY25wcTFMZFcyS2txVW53b2NKelV1YnFfd2xGNWJO?oc=5"
-},
-{
-"kind": "속보",
-"link": "https://www.edaily.co.kr/News/Read?newsId=01403846645680816",
-"t": "2026-12-21T09:06+09:00",
-"tok": [
-"19개",
-"1분기",
-"내년",
-"동결",
-"분기",
-"연속",
-"전기요금"
-],
-"g": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBUOUpVMVJjLVNBUk5UVjBxVTg3SkxHRUY3MloyN0tkYldwdndzUDFLT2hSb3ZjRWdndnBNa3FpY25wcTFMZFcyS2txVW53b2NKelV1YnFfd2xGNWJO?oc=5"
-},
-{
-"kind": "속보",
-"link": "https://www.fnnews.com/news/202612210830239535",
-"t": "2026-12-21T09:06+09:00",
-"tok": [
-"1분기",
-"5원",
-"kWh당",
-"내년",
-"동결",
-"연료비",
-"유지",
-"전기요금",
-"조정단가"
-],
-"g": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBUOUpVMVJjLVNBUk5UVjBxVTg3SkxHRUY3MloyN0tkYldwdndzUDFLT2hSb3ZjRWdndnBNa3FpY25wcTFMZFcyS2txVW53b2NKelV1YnFfd2xGNWJO?oc=5"
-},
-{
-"kind": "속보",
-"link": "https://www.mt.co.kr/economy/2026/12/21/2026122108450326787",
-"t": "2026-12-21T09:06+09:00",
-"tok": [
-"12월1",
-"1조1300억",
-"20일",
-"789억달러",
-"누적",
-"달러",
-"수출"
-],
-"g": "https://www.mt.co.kr/economy/2026/12/21/2026122108450326787"
-},
-{
-"kind": "속보",
-"link": "https://www.newsis.com/view/NISX20261221_0003916832",
-"t": "2026-12-21T09:06+09:00",
-"tok": [
-"33",
-"756",
-"89",
-"97포인트",
-"개장",
-"오른",
-"코스닥"
-],
-"m": 1,
-"g": "https://www.newsis.com/view/NISX20261221_0003916832"
-},
-{
-"kind": "속보",
-"link": "https://www.newsis.com/view/NISX20261221_0003916831",
-"t": "2026-12-21T09:06+09:00",
-"tok": [
-"21",
-"46포인트",
-"5212",
-"62",
-"94",
-"개장",
-"오른",
-"코스피"
-],
-"m": 1,
-"g": "https://www.newsis.com/view/NISX20261221_0003916832"
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1xSHdJb3VsYjhMNHlMZUkzUXZHZ09CZW10T3ZtM0VPc3Y2ZkJkTkR5LUV4eDZUY255elZtNFpiUjBWbUQ2cGRmNmI1UDh4X2YxejBNTUN0Z3hOTkxtb3lLQl95UXZNajg2MGZNYU1B?oc=5",
-"t": "2026-12-21T09:06+09:00",
-"tok": [
-"33",
-"756",
-"89",
-"97p",
-"개장",
-"오른",
-"코스닥"
-],
-"m": 1,
-"g": "https://www.newsis.com/view/NISX20261221_0003916832"
-},
-{
-"kind": "속보",
-"link": "http://www.edaily.co.kr/news/newspath.asp?newsid=01564566645680816",
-"t": "2026-12-21T09:06+09:00",
-"tok": [
-"12거래일",
-"만에",
-"사자",
-"상승",
-"외국인",
-"코스피"
-],
-"m": 1,
-"g": "https://www.newsis.com/view/NISX20261221_0003916832"
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Rb0xWTVA2bF9jOGtSSDBBZHBxZElQZVhEa3hVdU0tYldXVnRGQXpGSW83NkZZV2tRbXpTYS15OU5PdzdrVHVCcGdqMDMyaHpzcTlNYXpTZWNIUQ?oc=5",
-"t": "2026-12-21T09:06+09:00",
-"tok": [
-"21",
-"33",
-"46p",
-"5212",
-"62",
-"94",
-"오른",
-"출발",
-"코스닥",
-"코스피"
-],
-"m": 1,
-"g": "https://www.newsis.com/view/NISX20261221_0003916832"
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BWnFlZUxvRHFvZXM2dzRQbEZqYTVXOHRtWDdTTVhuQWxXV0VId2oycEhIQVJvUHdOVS0zaXlXaEgtU0RJX3VYQUVETnI5WmswX2NTZWhoTVFxd9IBWEFVX3lxTE9jVzhibVMyNF9vUTluY21tcUk1OWpWNWM4Skk0SUhoM2F4MkQxLUh1RF90VnBDZ3FTMEF4MkhqcE9LWXQ4ZnBwaklFMmVOaFpocno3LUNmUUo?oc=5",
-"t": "2026-12-21T09:06+09:00",
-"tok": [
-"21",
-"5212",
-"94",
-"상승한",
-"출발",
-"코스피"
-],
-"m": 1,
-"g": "https://www.newsis.com/view/NISX20261221_0003916832"
-},
 {
 "kind": "gov",
 "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794657",
@@ -8881,6 +8719,133 @@
 "젠슨",
 "추적",
 "한국"
+]
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5TN3huX3FZem5QclFxT3oxTHBQZl9QaU9xelNGVHRRbGUzQjVfM3Y2WHp5MEhCb0hYZmx1Y0tIdFJoZ19rbW90cHlHUTIxOF85V2tUT2RkdURmOHNCanNoQmdCZnlLaFB5OV9jZzA2RXFWSDJwcnBEQ29xZ9IBgAFBVV95cUxOMkJtSkdTTVRtTGZTSExPYjFxZzJ5VTBvQWxmNGdySFpwcHJmYnhsRGFoaVB3R3NoUXdyS29RdkY5RlM0alg2Zk5Wb0trWjVpOWcxQ0ZaanVjQk5pT2VTdmc1ZGpZclJXdTBfUDlRTURZOHVXc0lwbGZoN09KdElFMA?oc=5",
+"t": "2026-12-29T09:06+09:00",
+"tok": [
+"규제",
+"뉴욕증시",
+"대중",
+"반도체",
+"삼전닉스",
+"약보합",
+"약세",
+"이중고",
+"일제히",
+"쿠바",
+"타격",
+"프리장"
+],
+"g": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5TN3huX3FZem5QclFxT3oxTHBQZl9QaU9xelNGVHRRbGUzQjVfM3Y2WHp5MEhCb0hYZmx1Y0tIdFJoZ19rbW90cHlHUTIxOF85V2tUT2RkdURmOHNCanNoQmdCZnlLaFB5OV9jZzA2RXFWSDJwcnBEQ29xZ9IBgAFBVV95cUxOMkJtSkdTTVRtTGZTSExPYjFxZzJ5VTBvQWxmNGdySFpwcHJmYnhsRGFoaVB3R3NoUXdyS29RdkY5RlM0alg2Zk5Wb0trWjVpOWcxQ0ZaanVjQk5pT2VTdmc1ZGpZclJXdTBfUDlRTURZOHVXc0lwbGZoN09KdElFMA?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://www.newsis.com/view/NISX20261229_0003926978",
+"t": "2026-12-29T09:06+09:00",
+"tok": [
+"09포인트",
+"18",
+"42",
+"5181",
+"82",
+"개장",
+"오른",
+"코스피"
+],
+"m": 1,
+"g": "https://www.newsis.com/view/NISX20261229_0003926978"
+},
+{
+"kind": "속보",
+"link": "https://www.newsis.com/view/NISX20261229_0003926980",
+"t": "2026-12-29T09:06+09:00",
+"tok": [
+"52",
+"53",
+"741",
+"83포인트",
+"개장",
+"오른",
+"코스닥"
+],
+"m": 1,
+"g": "https://www.newsis.com/view/NISX20261229_0003926978"
+},
+{
+"kind": "속보",
+"link": "https://www.fnnews.com/news/202612290903524402",
+"t": "2026-12-29T09:06+09:00",
+"tok": [
+"18로",
+"5181",
+"82",
+"개장",
+"상승한",
+"코스피"
+],
+"m": 1,
+"g": "https://www.newsis.com/view/NISX20261229_0003926978"
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBBQ1I2Y1NybUdfeng5b3VldG56T2ZIQURxTC1aZ1J2eS0yMzFQVm5kWnNYNXdhXzYtX3J2UVdvUUdud3lEdktWMnFMMEYtbGg2NU9nSlliR0FZSUl5Z2hGV3ExNDNNZjRMa1dEVFFR?oc=5",
+"t": "2026-12-29T09:06+09:00",
+"tok": [
+"개선",
+"기대",
+"내년",
+"보험사",
+"실손보험료",
+"위험손해율",
+"인상",
+"전망"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5qYm9MemYtcHZjTC0yY3JVd2lsUW9ndmF4amsxeGV4NTA3MHpYNjE4ZExQTjRlSkRhNTJ2ZXhYcEtFakFVWUluU0xQYW9JMEhLbFBYaVFBLUEzUk1ZRXNKUGtGREp1MDNyM3UyYk80QjU?oc=5",
+"t": "2026-12-29T09:06+09:00",
+"tok": [
+"8689억원",
+"국민연금",
+"내년부터",
+"노령연금",
+"본격화",
+"자동지급",
+"주인",
+"찾았다"
+]
+},
+{
+"kind": "주목",
+"link": "https://www.insjournal.co.kr/news/articleView.html?idxno=34715",
+"t": "2026-12-29T09:06+09:00",
+"tok": [
+"148만",
+"5천원",
+"삼성생명",
+"세액공제",
+"연금계좌",
+"연말정산",
+"점검",
+"최대"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE40LU95UEkyeExraGhnNC1uNWNKZ3d6Nm9wWXJQODNfVGZyZGZQZ2djU3JITDRiV1dBLVo1UXBiVkFQV1Q2M1dNZUF2Zw?oc=5",
+"t": "2026-12-29T09:06+09:00",
+"tok": [
+"10년",
+"가입기간",
+"기준",
+"나이",
+"노령연금",
+"수급자격",
+"확인"
 ]
 }
 ]
