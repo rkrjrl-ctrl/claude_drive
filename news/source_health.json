@@ -1,27 +1,7 @@
 {
- "구글뉴스:국가암검진": {
+ "구글뉴스:실손보험": {
   "count": 1,
-  "since": "2026-12-30T14:05+09:00",
+  "since": "2026-12-30T15:06+09:00",
   "reason": "HTTPError: HTTP Error 429: Too Many Requests"
- },
- "구글뉴스:뉴욕증시 마감": {
-  "count": 1,
-  "since": "2026-12-30T14:05+09:00",
-  "reason": "HTTPError: HTTP Error 429: Too Many Requests"
- },
- "아시아경제": {
-  "count": 1,
-  "since": "2026-12-30T14:05+09:00",
-  "reason": "URLError: <urlopen error timed out>"
- },
- "아시아경제 부동산": {
-  "count": 1,
-  "since": "2026-12-30T14:05+09:00",
-  "reason": "URLError: <urlopen error timed out>"
- },
- "아시아경제 증권": {
-  "count": 1,
-  "since": "2026-12-30T14:05+09:00",
-  "reason": "URLError: <urlopen error timed out>"
  }
 }
