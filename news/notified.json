@@ -1,54 +1,6 @@
 {
-"updated": "2026-12-30T18:06+09:00",
+"updated": "2026-12-30T19:06+09:00",
 "items": [
-{
-"kind": "단독",
-"link": "https://www.hankyung.com/article/2026122261431",
-"t": "2026-12-22T19:06+09:00",
-"tok": [
-"건설로",
-"공세에",
-"공장",
-"기아",
-"돌파",
-"맞불",
-"분쟁",
-"브라질",
-"중국"
-]
-},
-{
-"kind": "주목",
-"link": "https://www.fnnews.com/news/202612221811391059",
-"t": "2026-12-22T19:06+09:00",
-"tok": [
-"AI성장세에",
-"경계까지",
-"금리",
-"내년",
-"물가",
-"연준",
-"인상",
-"차례"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQM00wNmkxUE5YbllFTjFMREhJQk5CbkQ3TmxJak5RNG0yN3REZFFVRDY1N0JaNFNjZjFwSkVIZkdNUk1lQWY5YWpFZWJVdHRyRjBKeC1oaEhkNVNTeVA1ZWE4WldtQnBnNTNLRFlyTDdFVkdIZ05QQ0JTRE96TWtaakYwQnZxZWtoR2F6dWxDWVNqRDY2RkRCWFNxbTlIcC1xTFZjekd6MkV2U1lJbzRQdDhGS182U2kwVU9vdXd2Q2gzR2FyOEZPSjdSOC0tSUZzZG5R?oc=5",
-"t": "2026-12-22T19:06+09:00",
-"tok": [
-"AI",
-"고평가",
-"금리",
-"다우존스",
-"상승",
-"선물",
-"연준",
-"우려와",
-"인상",
-"전망에도"
-]
-},
 {
 "kind": "주목",
 "link": "https://www.insnews.co.kr/news/articleView.html?idxno=94597",
@@ -8438,6 +8390,78 @@
 "도입",
 "반도체",
 "증산"
+]
+},
+{
+"kind": "단독",
+"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBZRlhnVHozTDN4T2tMazRDWkZELWlpbldjMlczUzdiVmFBc3FFVXNYeFRVRkF6TXNaY3lJLXZfMnVNWXYxUkRHNk4yNzQyZDBkb19ldEVuZk01dVVLZkw1WG45dzliRzBQWVlz?oc=5",
+"t": "2026-12-30T19:06+09:00",
+"tok": [
+"마련",
+"없다",
+"엔비디아",
+"인도네시아",
+"재수출",
+"통제"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPR0JudVBoS01ab2tIYXJ4c1FQQ2U0djV0R09vMnc2bVVmbS1wSVB6MUJTb3RqdlR3c1FibGZXNnRsSkJlSHVFc0x2dTd5RVc0dHdMdjRlUFZtU2tCN2JaWS0yaF9qbU9xUHpxc3pQZGFld2dIRDRyVUR1VmxOekJEdzVtblU3Z24tSE5hVjVJWHZETFpxd0kyRjNZTnVXLVoxVHZvak5sV0M3bDQxYk5MLVh5RTRrY1BEMlg1ekJzWEYxRlo4WnQtS3BHWlZ1WEFoTXRPZURTRU5BRE9ObF9WbVVCZ19QMEwyX3lyMTNwdGVaUnR3OWNBSGxiYWRmS2lyYTJXamJfS3BnYmJwRTBIeXFLVUE1aFJ2N1hfMWxlNk15eWc?oc=5",
+"t": "2026-12-30T19:06+09:00",
+"tok": [
+"내년",
+"내역",
+"달라지는",
+"미청구",
+"보험제도",
+"쉽게",
+"실손보험금",
+"약관은",
+"확인하고"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE00Z0dGSTNOcU5PbWxJaHNTLWJrT29mX1dONmhTbXl5WmxnWUU1SDFveUp4TFhFWGh1ZkJ5MVBVS0FrRERlV2daV01UOExQTGxoQ1MybU1FTUpQTHNkUjR0a0Jicw?oc=5",
+"t": "2026-12-30T19:06+09:00",
+"tok": [
+"거제시보건소",
+"무릎",
+"백내장",
+"수술",
+"의료비",
+"인공관절",
+"지원",
+"확대"
+]
+},
+{
+"kind": "주목",
+"link": "https://www.fnnews.com/news/202612301817201592",
+"t": "2026-12-30T19:06+09:00",
+"tok": [
+"수익률",
+"정량평가",
+"퇴직연금사업자",
+"확대"
+]
+},
+{
+"kind": "크게",
+"link": "https://www.hani.co.kr/arti/society/society_general/1294397.html",
+"t": "2026-12-30T19:06+09:00",
+"tok": [
+"검찰총장",
+"공소취소",
+"국민",
+"눈높이",
+"맞게",
+"법과",
+"원칙",
+"이정현",
+"판단",
+"후보자"
 ]
 }
 ]

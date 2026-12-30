@@ -1,12 +1,7 @@
 {
- "구글뉴스 비즈니스": {
+ "구글뉴스:재난적의료비": {
   "count": 1,
-  "since": "2026-12-30T18:05+09:00",
-  "reason": "HTTPError: HTTP Error 429: Too Many Requests"
- },
- "구글뉴스 세계": {
-  "count": 1,
-  "since": "2026-12-30T18:05+09:00",
+  "since": "2026-12-30T19:06+09:00",
   "reason": "HTTPError: HTTP Error 429: Too Many Requests"
  }
 }
