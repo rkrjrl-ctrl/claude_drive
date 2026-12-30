@@ -1,17 +1,27 @@
 {
- "금융위원회": {
+ "구글뉴스 비즈니스": {
   "count": 1,
-  "since": "2026-12-30T20:06+09:00",
-  "reason": "URLError: <urlopen error timed out>"
+  "since": "2026-12-30T21:06+09:00",
+  "reason": "HTTPError: HTTP Error 429: Too Many Requests"
  },
- "보건복지부": {
+ "구글뉴스:FOMC": {
   "count": 1,
-  "since": "2026-12-30T20:06+09:00",
-  "reason": "URLError: <urlopen error timed out>"
+  "since": "2026-12-30T21:06+09:00",
+  "reason": "HTTPError: HTTP Error 429: Too Many Requests"
  },
- "정책브리핑": {
+ "구글뉴스:보험사기": {
   "count": 1,
-  "since": "2026-12-30T20:06+09:00",
-  "reason": "URLError: <urlopen error timed out>"
+  "since": "2026-12-30T21:06+09:00",
+  "reason": "HTTPError: HTTP Error 429: Too Many Requests"
+ },
+ "구글뉴스:암보험": {
+  "count": 1,
+  "since": "2026-12-30T21:06+09:00",
+  "reason": "HTTPError: HTTP Error 429: Too Many Requests"
+ },
+ "구글뉴스:연준 금리 인하": {
+  "count": 1,
+  "since": "2026-12-30T21:06+09:00",
+  "reason": "HTTPError: HTTP Error 429: Too Many Requests"
  }
 }
