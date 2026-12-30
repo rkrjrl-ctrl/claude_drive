@@ -1,130 +1,6 @@
 {
-"updated": "2026-12-31T00:06+09:00",
+"updated": "2026-12-31T01:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://www.fnnews.com/news/202612221709246823",
-"t": "2026-12-23T01:06+09:00",
-"tok": [
-"2시부터",
-"교통통제",
-"규탄",
-"대법원장",
-"연세로",
-"오후",
-"조희대",
-"집회로",
-"초유의",
-"탄핵"
-],
-"g": "https://www.fnnews.com/news/202612221709246823"
-},
-{
-"kind": "속보",
-"link": "https://www.newsis.com/view/NISX20261222_0003919812",
-"t": "2026-12-23T01:06+09:00",
-"tok": [
-"10년",
-"규탄",
-"논의",
-"대법원장",
-"만에",
-"서강대",
-"성사",
-"탄핵",
-"학생총회"
-],
-"g": "https://www.newsis.com/view/NISX20261222_0003919812"
-},
-{
-"kind": "속보",
-"link": "https://news.jtbc.co.kr/article/NB12334358",
-"t": "2026-12-23T01:06+09:00",
-"tok": [
-"10년",
-"규탄",
-"논의",
-"대법원장",
-"서강대",
-"성사",
-"탄핵",
-"학생총회"
-],
-"g": "https://www.newsis.com/view/NISX20261222_0003919812"
-},
-{
-"kind": "속보",
-"link": "https://www.fnnews.com/news/202612222129552471",
-"t": "2026-12-23T01:06+09:00",
-"tok": [
-"10년",
-"개의",
-"대법원장",
-"만에",
-"서강대",
-"정족수",
-"조희대",
-"초유의",
-"충족",
-"탄핵",
-"학생총회"
-],
-"g": "https://www.fnnews.com/news/202612221709246823"
-},
-{
-"kind": "속보",
-"link": "https://www.fnnews.com/news/202612230010534315",
-"t": "2026-12-23T01:06+09:00",
-"tok": [
-"5시간",
-"개회",
-"논의",
-"대법원장",
-"만에",
-"소집",
-"이화여대",
-"조희대",
-"초유의",
-"탄핵",
-"학생총회"
-],
-"g": "https://www.fnnews.com/news/202612221709246823"
-},
-{
-"kind": "속보",
-"link": "https://www.fnnews.com/news/202612222319577045",
-"t": "2026-12-23T01:06+09:00",
-"tok": [
-"개회",
-"경희대",
-"규탄",
-"논의",
-"대법원장",
-"예정",
-"정족수",
-"조희대",
-"채워",
-"초유의",
-"탄핵",
-"탄핵소추",
-"학생총회"
-],
-"g": "https://www.fnnews.com/news/202612221709246823"
-},
-{
-"kind": "크게",
-"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008905561&plink=RSSLINK&cooper=RSSREADER",
-"t": "2026-12-23T01:06+09:00",
-"tok": [
-"규모",
-"기상청",
-"동쪽서",
-"발생",
-"서천",
-"지진",
-"충남"
-]
-},
 {
 "kind": "속보",
 "link": "https://www.yna.co.kr/view/AKR20261222186800004",
@@ -8528,6 +8404,36 @@
 "인상",
 "전용"
 ]
+},
+{
+"kind": "단독",
+"link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jaEgyZ0JGcTlqRXhCV25aUFd6bTE2emVVdVhETlVDczhZMVB6cl9iNTQtQm9TUGh2UTV3S0dDTm5ucWUyN3ZwZENyMGhJeldsaDZWNndyMjhNZkE?oc=5",
+"t": "2026-12-31T01:06+09:00",
+"tok": [
+"Club",
+"Global",
+"ICE",
+"Money",
+"개설",
+"고용",
+"된다",
+"맞히면",
+"물가",
+"선물시장",
+"숫자만",
+"추진"
+]
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Fd3FYQnZSUmJqWW9NYnRWQkVjZDFBdW5yODFGaFpWUG5JNDhQU08yMDdUWkk3bUp3MzdWd044NG5NRjBhdl9PLTk4cjB2bDJtOUVEak9tdWc?oc=5",
+"t": "2026-12-31T01:06+09:00",
+"tok": [
+"4만9000달러선",
+"반납",
+"비트코인"
+],
+"g": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Fd3FYQnZSUmJqWW9NYnRWQkVjZDFBdW5yODFGaFpWUG5JNDhQU08yMDdUWkk3bUp3MzdWd044NG5NRjBhdl9PLTk4cjB2bDJtOUVEak9tdWc?oc=5"
 }
 ]
 }
