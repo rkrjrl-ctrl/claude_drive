@@ -1,50 +1,6 @@
 {
-"updated": "2026-12-30T21:06+09:00",
+"updated": "2026-12-30T22:06+09:00",
 "items": [
-{
-"kind": "주목",
-"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008905364&plink=RSSLINK&cooper=RSSREADER",
-"t": "2026-12-22T21:07+09:00",
-"tok": [
-"100만",
-"내년부터",
-"혼인신고하면",
-"혼인지원금"
-]
-},
-{
-"kind": "크게",
-"link": "https://biz.chosun.com/science-chosun/medicine-health/2026/12/22/BQYVN2FXVZDSBKVM33V2JCM5PM/",
-"t": "2026-12-22T21:07+09:00",
-"tok": [
-"권고",
-"사망",
-"수개월",
-"시기",
-"연명의료",
-"임종",
-"전으로",
-"중단",
-"직전서",
-"확대"
-]
-},
-{
-"kind": "크게",
-"link": "https://www.khan.co.kr/article/202612221530001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
-"t": "2026-12-22T22:06+09:00",
-"tok": [
-"MBK",
-"검찰총장",
-"기소",
-"김병주",
-"대행",
-"사건",
-"의견",
-"존중해",
-"처리하라"
-]
-},
 {
 "kind": "속보",
 "link": "https://www.newsis.com/view/NISX20261222_0003920185",
@@ -8488,6 +8444,22 @@
 "보험료",
 "지원",
 "청년"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE02SHF4b01JUzlvUU93ZWlFbmdVVmZSYk1pd0NoelFtUUVpR3pZXzh1YjdSbk5Ld0NpT2ZIb3ptSmxFMTZSaTBubE1ydTZCY09zeEZTWWU5SFFWN21FU2dEank5NA?oc=5",
+"t": "2026-12-30T22:06+09:00",
+"tok": [
+"120가구",
+"52억",
+"대구",
+"모았는데",
+"어렵게",
+"전세사기",
+"청년",
+"푼씩",
+"피해"
 ]
 }
 ]

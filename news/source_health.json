@@ -1,27 +1,12 @@
 {
- "구글뉴스 비즈니스": {
+ "구글뉴스:보험금 분쟁": {
   "count": 1,
-  "since": "2026-12-30T21:06+09:00",
+  "since": "2026-12-30T22:05+09:00",
   "reason": "HTTPError: HTTP Error 429: Too Many Requests"
  },
- "구글뉴스:FOMC": {
+ "구글뉴스:산정특례": {
   "count": 1,
-  "since": "2026-12-30T21:06+09:00",
-  "reason": "HTTPError: HTTP Error 429: Too Many Requests"
- },
- "구글뉴스:보험사기": {
-  "count": 1,
-  "since": "2026-12-30T21:06+09:00",
-  "reason": "HTTPError: HTTP Error 429: Too Many Requests"
- },
- "구글뉴스:암보험": {
-  "count": 1,
-  "since": "2026-12-30T21:06+09:00",
-  "reason": "HTTPError: HTTP Error 429: Too Many Requests"
- },
- "구글뉴스:연준 금리 인하": {
-  "count": 1,
-  "since": "2026-12-30T21:06+09:00",
+  "since": "2026-12-30T22:05+09:00",
   "reason": "HTTPError: HTTP Error 429: Too Many Requests"
  }
 }
