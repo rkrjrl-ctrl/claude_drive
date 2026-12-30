@@ -1,171 +1,6 @@
 {
-"updated": "2026-12-30T13:06+09:00",
+"updated": "2026-12-30T14:07+09:00",
 "items": [
-{
-"kind": "gov",
-"link": "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&list_no=1493144&act=view",
-"t": "2026-12-22T14:06+09:00",
-"tok": [
-"9994",
-"내년도",
-"대비",
-"안정성",
-"장기요양보험료율",
-"재정",
-"초고령사회",
-"확보",
-"확정"
-]
-},
-{
-"kind": "gov",
-"link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794941",
-"t": "2026-12-22T14:06+09:00",
-"tok": [
-"200억",
-"8명",
-"검거부터",
-"경찰관",
-"공무원상",
-"구조까지",
-"국민",
-"대한민국",
-"사기조직",
-"수상",
-"안전",
-"원대",
-"지킨",
-"화재"
-]
-},
-{
-"kind": "단독",
-"link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBsOENoQXJmaXc0VTI3OEpDRXcyTEE4X2FIa0RhNUtZbm9Da2s2a0duMEFjbU5BVjhZd0tGZ2VTYUM2dThaYVJIVUEzXzl2Vko0eE9Lbkdn?oc=5",
-"t": "2026-12-22T14:06+09:00",
-"tok": [
-"국힘",
-"당대표들",
-"대법원장",
-"모인다",
-"뭉치나",
-"전직",
-"탄핵에도",
-"한자리"
-]
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1zYTNPMmcybFVZVmUyTEZ6X3Z5YzVJbHlGaUNUTHRBRzBMUDR1NWRBMlQ3RFdKaUhqRV9GQllQRGRialZDZEc2MEFjc0ZWMFVlZUFVYw?oc=5",
-"t": "2026-12-22T14:06+09:00",
-"tok": [
-"내년",
-"상향",
-"성장률",
-"전망",
-"정부",
-"포인트"
-],
-"g": "https://www.newsis.com/view/NISX20261222_0003918795"
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcFZETEpRaGFSU3ZjQTVRLWllbURQMTBWVW1tZ2lWV25nbDJOcmthQ0FiWDlhNmtLS2wtaXRQYXZ6bXFKaTFEbS1lQkhPMWVuaTlYRjBMRXVXN1BiWEMzUlJUVHFOWlNQaEIwbkdZWXA4M203cjFaLUdZVjdwT2pMN3UtTElyQXhEMjJwYzRTeHFqVVE?oc=5",
-"t": "2026-12-22T14:06+09:00",
-"tok": [
-"내년",
-"대전환의",
-"민생",
-"상향",
-"서막",
-"성장률",
-"전망"
-],
-"g": "https://www.newsis.com/view/NISX20261222_0003918795"
-},
-{
-"kind": "단독",
-"link": "https://www.chosun.com/economy/tech_it/2026/12/22/6WH5IFFUD5EY5HVOE7WRQVSQC4/",
-"t": "2026-12-22T14:06+09:00",
-"tok": [
-"AI",
-"SK하이닉스",
-"검증",
-"구축",
-"데이터센터에서",
-"메모리",
-"실밸에",
-"차세대",
-"테스트베드"
-]
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1oYUViT0JvZXpWY1NfbGswd2xTZkwtaENnWTVaUVVtckxEWC1qbmZPMGNGQWFjTlNxdTZHUzdJc0g5Tzd1ZUZ1X3JXY0JqZjZxbTctc3FxcVpuSC14RVRiOXp3?oc=5",
-"t": "2026-12-22T14:06+09:00",
-"tok": [
-"100만원",
-"1월",
-"1인당",
-"1일부터",
-"50만원",
-"내년",
-"부부",
-"지원금",
-"혼인신고하면"
-],
-"g": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1oYUViT0JvZXpWY1NfbGswd2xTZkwtaENnWTVaUVVtckxEWC1qbmZPMGNGQWFjTlNxdTZHUzdJc0g5Tzd1ZUZ1X3JXY0JqZjZxbTctc3FxcVpuSC14RVRiOXp3?oc=5"
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1jaGZLLU9FNlRseTZnOUprS0YtQURkX0ZocWVfRG9xbldxYlgyMDAtTWkyUnJwcFBKV0ZIWVZtOTluTWZKLVRwM0hpcGdpZVMyUWxxRV9qM25DVlM2ZDBkdFBGZU1zUjRfR2E0V0pIS2hzLW1TV1FiM0F3ZDQ?oc=5",
-"t": "2026-12-22T14:06+09:00",
-"tok": [
-"100인",
-"2조",
-"가입",
-"공공",
-"기금형",
-"대상",
-"돌파",
-"미만",
-"적립금",
-"퇴직연금",
-"푸른씨앗",
-"확대"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ic2xoYnRUOC00YXZNYlRZdDVJX2t1blA1QkxmUkpLbUxqbHdyTFpiLV9Fb0lvdkFIUEtxT1lVdUx2ZXRkYzMyRjM2X09WenVCSUFHRUI3R2liT1QwUnNVU0prVTBmVzRubGlqME13?oc=5",
-"t": "2026-12-22T14:06+09:00",
-"tok": [
-"2배",
-"공무원",
-"사망조위금도",
-"산재",
-"수준으로",
-"순직",
-"위험직무",
-"유족연금",
-"인상"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE45TEVndmRiYUtKOXBhWnVlcG94NU1rZ0U5UExvR0lSWkdLVzN5YzVVNC1WdjBsbm55ZFRrMVN5LXpnaWFxXzJJSjFnY3JZMTNubnJ1UG1lTlZib1RQVkxXZEppQ2p5cGpnNHVGTnp5VjQ?oc=5",
-"t": "2026-12-22T14:06+09:00",
-"tok": [
-"강성삼",
-"경기도의원",
-"반환",
-"부담금",
-"신혼부부",
-"전세사기",
-"전액",
-"피해",
-"환영"
-]
-},
 {
 "kind": "gov",
 "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794958",
@@ -8431,6 +8266,95 @@
 "이탈",
 "추미애",
 "혐의없음"
+]
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Bb2YwRnRNREU1V0ZKTGh2MlRhSzM1MmU3UmVPX3JHQ0djVzAya3F0UU9JSzh4bV82c2JRcndKY3M1c1VYY2JYdGxMOVJlTDdWTjg0bTRwUjhMd9IBX0FVX3lxTFBCLUxyYTZTSnNxd25WSnh6VHhNd1d0NHNFaDZnb0w1REhYLUFBeFNfVTB6dUZENURhejNsYzFBNExuRmFXU3dOVzdhMk1Wd0pxVmozY2lZbEl0M3RWeDA0?oc=5",
+"t": "2026-12-30T14:07+09:00",
+"tok": [
+"가상자산",
+"간편결제",
+"공룡",
+"공정위",
+"기업",
+"기업결합",
+"네이버",
+"두나무",
+"무산",
+"불허",
+"탄생"
+],
+"g": "https://www.newsis.com/view/NISX20261230_0003929265"
+},
+{
+"kind": "단독",
+"link": "https://www.insjournal.co.kr/news/articleView.html?idxno=34769",
+"t": "2026-12-30T14:07+09:00",
+"tok": [
+"1월",
+"4년",
+"6가지",
+"GA별",
+"나왔다",
+"내년",
+"달라",
+"분급",
+"수수료테이블",
+"유불리",
+"지급방식만"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBQLV9oYUp1QmhhbldmNVlRYzBfNE1vQjdvYzZab3BWeV9RelU3eXltNVNnOVpVUy01T0I1R2Q1aHpEOXY2WHhmSHJzLVBMNWtmYTJIVDhKQ2xNcWxlX2FuMmVHUHJGWnJqNGlYMUJ0VDVzX0V1aTFmLU9HTQ?oc=5",
+"t": "2026-12-30T14:07+09:00",
+"tok": [
+"2028년",
+"공개",
+"수익률",
+"순위",
+"유지율",
+"전체",
+"중심으로",
+"퇴직연금",
+"평가"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBER2RIX2o5ckhYcWZqY0NKdzE0Tk42WnRWb08zM0tJazR0bno2MDhETWRwZ1RpdkNsOGU2b2JYMUVlX05sSGdsQlJhZ2ZNMGNxRUhxWkJrM3Q?oc=5",
+"t": "2026-12-30T14:07+09:00",
+"tok": [
+"1분기",
+"공모주",
+"내년",
+"순차",
+"이용료",
+"준다",
+"증권업계",
+"청약증거금도",
+"추진"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB2TWxoZEd5Uk5BbndSbFJxbERidU91TF8xZUFUbHp4cktaNlpEMXV3UC1FWEpkaGVpWVFDY2tFRDNGbUE2M210N0gwOXF6V2lpNXpPeVF6ZU1IM2k0VWZWaGFxUE1jbjdSMElXc1dETQ?oc=5",
+"t": "2026-12-30T14:07+09:00",
+"tok": [
+"12",
+"121",
+"130원",
+"2027년",
+"990원",
+"경기도교육청",
+"대비",
+"생활임금",
+"수준",
+"인상",
+"전년",
+"최저임금의",
+"확정"
 ]
 }
 ]
