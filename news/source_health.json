@@ -1,17 +1,12 @@
 {
- "구글뉴스:건강보험료 인상": {
+ "구글뉴스 비즈니스": {
   "count": 1,
-  "since": "2026-12-30T17:05+09:00",
+  "since": "2026-12-30T18:05+09:00",
   "reason": "HTTPError: HTTP Error 429: Too Many Requests"
  },
- "구글뉴스:미국 CPI": {
+ "구글뉴스 세계": {
   "count": 1,
-  "since": "2026-12-30T17:05+09:00",
-  "reason": "HTTPError: HTTP Error 429: Too Many Requests"
- },
- "구글뉴스:연금보험": {
-  "count": 1,
-  "since": "2026-12-30T17:05+09:00",
+  "since": "2026-12-30T18:05+09:00",
   "reason": "HTTPError: HTTP Error 429: Too Many Requests"
  }
 }
