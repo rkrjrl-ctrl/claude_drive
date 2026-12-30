@@ -1,6 +1,6 @@
 # 경제·보험·생활 뉴스 요약 (자동 생성 — 직접 수정 금지)
 
-- 갱신: 2026-12-31 01:05 KST  /  최근 7일 31079건 (보험·의료 4511 · 투자·경제 11919 · 생활·사회 14190)  /  이번 신규 335건
+- 갱신: 2026-12-31 02:05 KST  /  최근 7일 31102건 (보험·의료 4510 · 투자·경제 11929 · 생활·사회 14204)  /  이번 신규 325건
 - 소스 78곳 + 구글뉴스 키워드 110개(보험·의료 45 · 투자·경제 45 · 생활 20)  /  네이버 미사용
 - 제목·링크만 저장한다. **소재 후보**이며 근거 자료가 아니다. 영상에 쓰기 전 1차 출처로 확인한다.
 - 같은 소식은 표현이 달라도 한 줄로 묶고, **다룬 매체 수 순**으로 보인다. 대표 기사는 주요 매체의 직접 주소를 먼저 고른다. 홍보성 기사·행사 보도자료는 뺀다.
@@ -8,40 +8,40 @@
 
 ## 오늘의 큰 뉴스 (최근 24시간, 분야 상관없이 여러 매체가 다룬 순)
 
-- [투자·경제] 12-30 뉴시스 국제 — [뉴욕증시, 美 국채 금리 상승에 하락…나스닥 0.62% ↓](https://www.newsis.com/view/NISX20261230_0003928514) — **60개 매체**·73건
+- [투자·경제] 12-30 이데일리 글로벌 — [AI 우려·국채금리 상승…뉴욕증시 연말 투심 위축 [월스트리트in]](http://www.edaily.co.kr/news/newspath.asp?newsid=02194326645683768) — **60개 매체**·73건
 - [투자·경제] 12-30 경향 경제 — [두나무 주가, 네이버와 합병 무산 위기에 급락…52주 최저가 추락](https://www.khan.co.kr/article/202612301902001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news) — **50개 매체**·73건
-- [투자·경제] 12-30 뉴시스 금융 — ['아듀 2026 증시' 코스피, 5100선 하락 마감…코스닥은 2%대 상승](https://www.newsis.com/view/NISX20261230_0003929857) — **35개 매체**·41건
+- [투자·경제] 12-30 인포맥스 — [코스피, 2년째 G20 주가 상승률 1위…반도체 파워에 22.9% 올라](https://news.einfomax.co.kr/news/articleView.html?idxno=4451970) — **40개 매체**·49건
+- [투자·경제] 12-30 아시아경제 증권 — [[굿모닝 증시]美 국채금리 상승·반도체주 부진에…코스피 하락 출발](https://view.asiae.co.kr/article/2026123008193524852) — **35개 매체**·47건
+- [보험·의료] 12-30 보험저널 — [[4년 분급 준비 이모저모] 시행 D-2, 수수료·시책도 모르고 새해 영업할 판…보험사·GA 우왕좌왕](https://www.insjournal.co.kr/news/articleView.html?idxno=34775) — **35개 매체**·38건
+- [투자·경제] 12-30 JTBC 경제 — [상반기 두 배 뛰고 하반기 39% 급락…'롤러코스터' 코스피 5177.80에 올해 마감](https://news.jtbc.co.kr/article/NB12335506) — **31개 매체**·41건
 - [보험·의료] 12-30 한겨레 사회 — [새해부터 18살 청년에 첫 국민연금 보험료 지원…군 복무도 인정](https://www.hani.co.kr/arti/society/rights/1294299.html) — **29개 매체**·32건
-- [투자·경제] 12-30 JTBC 경제 — [상반기 두 배 뛰고 하반기 39% 급락…'롤러코스터' 코스피 5177.80에 올해 마감](https://news.jtbc.co.kr/article/NB12335506) — **28개 매체**·39건
-- [보험·의료] 12-30 인포맥스 — [내년부터 판매수수료 분급제 시행…실손24서 미청구 보험금도 조회](https://news.einfomax.co.kr/news/articleView.html?idxno=4451840) — **26개 매체**·28건
 - [생활·사회] 12-30 아시아경제 — [경기교육청, 내년 생활임금 1만2990원…올해보다 130원 인상](https://view.asiae.co.kr/article/2026123012093689154) — **24개 매체**·25건
 - [보험·의료] 12-30 보험매일 — [자동차보험 도수치료 집중심사 대상에…진료비 관리 강화](http://www.fins.co.kr/news/articleView.html?idxno=111194) — **24개 매체**
 - [보험·의료] 12-30 메디파나 — [도수치료 관리급여 기준 개선…새 수술·골절 시 횟수 재산정](https://www.medipana.com/news/articleView.html?idxno=425446) — **24개 매체**
-- [투자·경제] 12-30 머니투데이 — [美 뉴욕증시 약세 여파…코스피·코스닥 장초반 약세](https://www.mt.co.kr/stock/2026/12/30/2026123009150883398) — **22개 매체**·31건
 - [보험·의료] 12-30 한겨레 사회 — [의료급여 노인 건강검진도 건보와 같게…소변검사 등 5개 추가](https://www.hani.co.kr/arti/society/health/1294272.html) — **21개 매체**·22건
-- [생활·사회] 12-30 경향 경제 — [대기업 대표이사 올해 자사주 7652억원 취득…사주 일가는 ‘증여’, 전문경영인은 ‘주식 보상·상여금’](https://www.khan.co.kr/article/202612301130001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news) — **17개 매체**·18건
+- [생활·사회] 12-30 SBS 정치 — [첫 검찰총장 후보에 이정현…공소취소 논란 재점화하나](https://news.sbs.co.kr/news/endPage.do?news_id=N1008917076&plink=RSSLINK&cooper=RSSREADER) — **17개 매체**·39건
 
 ## [보험·의료] 최근 7일 — 주제별 상위 사건 (다룬 매체 수 순)
 
-**실손·비급여** (사건 88개)
+**실손·비급여** (사건 87개)
 - 12-27 머니투데이 — [보험료 반값할인에…초기 실손보험 가입자, 5세대 갈아타기 23%↑](https://www.mt.co.kr/finance/2026/12/27/2026122713381781746) — **35개 매체**·45건
-- 12-30 인포맥스 — [내년부터 판매수수료 분급제 시행…실손24서 미청구 보험금도 조회](https://news.einfomax.co.kr/news/articleView.html?idxno=4451840) — **30개 매체**·35건
 - 12-30 보험매일 — [자동차보험 도수치료 집중심사 대상에…진료비 관리 강화](http://www.fins.co.kr/news/articleView.html?idxno=111194) — **30개 매체**
 - 12-30 메디파나 — [도수치료 관리급여 기준 개선…새 수술·골절 시 횟수 재산정](https://www.medipana.com/news/articleView.html?idxno=425446) — **25개 매체**
+- 12-24 보험매일 — [실손보험료 5년 만에 최대폭 인상…5세대 전환 속도 붙을까](http://www.fins.co.kr/news/articleView.html?idxno=111106) — **20개 매체**·21건
 
-**암·질병 보장 상품** (사건 101개)
+**암·질병 보장 상품** (사건 100개)
 - 12-28 뉴시스 사회 — [건보공단, 요양병원 간병지원 시범사업 마무리…1788명 지원](https://www.newsis.com/view/NISX20261228_0003926170) — **21개 매체**·22건
 - 12-28 보험저널 — [저축상품인 줄 알았는데 종신보험…금감원, 생명보험 가입·유지 유의 당부](https://news.google.com/rss/articles/CBMib0FVX3lxTFBYSW1hR0hlTlBDZG03MkdQWXY3OGRFMFBldDlrSUNiMlp5anpHcEFsMFg3Tm9QRHBvSExIVUJybjlFZzlCVlFNaFRuQ2tDd0pHcDZmRDdNdU5oSkpHUVhWZ1JEeUVXcGE4RXMwVHRLMA?oc=5) — **17개 매체**·20건
 - 12-28 보험저널 — [‘목돈 마련’이라더니 종신보험…보험료 버겁자 ‘대출 납입’까지 권했다](https://www.insjournal.co.kr/news/articleView.html?idxno=34689) — **13개 매체**·15건
 - 12-27 파이낸셜뉴스 전체 — ["비과세 1억 만들기" 저축 아닌 생보사 '종신보험'이었다...금감원 '경보'](https://www.fnnews.com/news/202612271511072013) — **11개 매체**·12건
 
-**건강보험·의료제도** (사건 374개)
+**건강보험·의료제도** (사건 373개)
 - 12-29 의협신문 — [건보공단, 인건비 5192억 초과 집행…4292억은 보험재정서 부담](https://www.doctorsnews.co.kr/news/articleView.html?idxno=200811) — **34개 매체**·41건
 - 12-29 머니투데이 — [한국MSD, 항암제 '키트루다 피하주사' 건강보험 급여 적용](https://www.mt.co.kr/thebio/2026/12/29/2026122911065423929) — **29개 매체**·36건
 - 12-30 한겨레 사회 — [의료급여 노인 건강검진도 건보와 같게…소변검사 등 5개 추가](https://www.hani.co.kr/arti/society/health/1294272.html) — **24개 매체**·25건
 - 12-29 메디파나 — [만성질환 진료비 97.3조원…건보 진료비의 81.1%](https://www.medipana.com/news/articleView.html?idxno=425343) — **18개 매체**·21건
 
-**국민연금·퇴직연금** (사건 222개)
+**국민연금·퇴직연금** (사건 223개)
 - 12-30 한겨레 사회 — [새해부터 18살 청년에 첫 국민연금 보험료 지원…군 복무도 인정](https://www.hani.co.kr/arti/society/rights/1294299.html) — **31개 매체**·36건
 - 12-29 조선 경제 — [국민연금 650억달러 ‘외환 스와프’ 1년 연장](https://www.chosun.com/economy/economy_general/2026/12/29/KC5IQVH3ZJGP3I554EPHGKF2PE/) — **30개 매체**·32건
 - 12-29 한국보험신문 — [삼성생명, 연금계좌 활용 최대 148만5000원 세액공제](https://www.insweek.co.kr/news/articleView.html?idxno=73583) — **29개 매체**·30건
@@ -53,11 +53,11 @@
 - 12-30 이데일리 — [안창국 금감원 수석부원장, 내달 6일 직원들과 첫 대면](https://www.edaily.co.kr/News/Read?newsId=04857686645683768) — **25개 매체**·45건
 - 12-29 이데일리 — [조희대 대법원장 탄핵심판 첫 변론준비기일 시작](https://www.edaily.co.kr/News/Read?newsId=03975366645683440) — **22개 매체**·53건
 
-**보험업계·상품 출시** (사건 398개)
+**보험업계·상품 출시** (사건 397개)
+- 12-30 보험저널 — [[4년 분급 준비 이모저모] 시행 D-2, 수수료·시책도 모르고 새해 영업할 판…보험사·GA 우왕좌왕](https://www.insjournal.co.kr/news/articleView.html?idxno=34775) — **38개 매체**·43건
 - 12-30 노컷뉴스 경제 — [NH농협손해보험 차기 대표이사에 김철회 부사장 내정](https://www.nocutnews.co.kr/news/6629113) — **15개 매체**·17건
+- 12-24 보험신보 — [박성훈 의원, 보험 불완전판매 방지 법안 발의… GA 설명의무 법제화 추진](https://www.insnews.co.kr/news/articleView.html?idxno=94649) — **14개 매체**
 - 12-25 연합뉴스 마켓 — [잇단 해킹에 달라진 기업들…사이버보험료 작년 연간 추월](https://www.yna.co.kr/view/AKR20261224157700002) — **13개 매체**·14건
-- 12-24 보험신보 — [박성훈 의원, 보험 불완전판매 방지 법안 발의… GA 설명의무 법제화 추진](https://www.insnews.co.kr/news/articleView.html?idxno=94649) — **13개 매체**
-- 12-24 연합뉴스 최신 — [KB손해보험, '보이 공백' 딛고 삼성화재 제압…4연패 탈출](https://www.yna.co.kr/view/AKR20261224173100007) — **11개 매체**·16건
 
 
 ### [보험·의료] 기관 보도자료 (생활 관련만)
@@ -85,61 +85,61 @@
 
 ## [투자·경제] 최근 7일 — 주제별 상위 사건 (다룬 매체 수 순)
 
-**가상자산** (사건 591개)
+**가상자산** (사건 598개)
 - 12-30 경향 경제 — [두나무 주가, 네이버와 합병 무산 위기에 급락…52주 최저가 추락](https://www.khan.co.kr/article/202612301902001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news) — **44개 매체**·55건
-- 12-29 아시아경제 — [[美쿠바공습]비트코인·금값 동반 하락…뉴욕증시는 '덤덤'](https://view.asiae.co.kr/article/2026122909100792685) — **38개 매체**·75건
+- 12-29 아시아경제 — [[美쿠바공습]비트코인·금값 동반 하락…뉴욕증시는 '덤덤'](https://view.asiae.co.kr/article/2026122909100792685) — **39개 매체**·76건
 - 12-28 머니투데이 — ["의료 관광 외국인 잡아라"…헥토이노베이션, 스테이블코인 인프라 준비](https://www.mt.co.kr/tech/2026/12/28/2026122813184168941) — **22개 매체**·23건
-- 12-28 블록미디어 — [블랙록 비트코인 ETF 공매도 ‘역대 최대’…비트코인 5만달러 회복 시험대](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1BNWFSeVhfNGcweVFuMEpTUldFWVBmQ3ZTdnZjRDljVkVENnZlSXEzYkFaZmg1dTFHTjB3b1pBXzBYLVhvNUwyVXFtSDdoUW4tLTVDLWJnc0g?oc=5) — **20개 매체**·56건
+- 12-28 블록미디어 — [블랙록 비트코인 ETF 공매도 ‘역대 최대’…비트코인 5만달러 회복 시험대](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1BNWFSeVhfNGcweVFuMEpTUldFWVBmQ3ZTdnZjRDljVkVENnZlSXEzYkFaZmg1dTFHTjB3b1pBXzBYLVhvNUwyVXFtSDdoUW4tLTVDLWJnc0g?oc=5) — **20개 매체**·54건
 
-**미국·해외 증시** (사건 436개)
-- 12-30 이데일리 글로벌 — [AI 우려·국채금리 상승…뉴욕증시 연말 투심 위축 [월스트리트in]](http://www.edaily.co.kr/news/newspath.asp?newsid=02194326645683768) — **66개 매체**·84건
-- 12-29 연합뉴스 마켓 — [뉴욕증시, 美쿠바 공습·반도체 규제에 하락…나스닥 0.4%↓(종합)](https://www.yna.co.kr/view/AKR20261229010351072) — **57개 매체**·68건
+**미국·해외 증시** (사건 427개)
+- 12-30 이데일리 글로벌 — [AI 우려·국채금리 상승…뉴욕증시 연말 투심 위축 [월스트리트in]](http://www.edaily.co.kr/news/newspath.asp?newsid=02194326645683768) — **65개 매체**·86건
+- 12-29 연합뉴스 마켓 — [뉴욕증시, 美쿠바 공습·반도체 규제에 하락…나스닥 0.4%↓(종합)](https://www.yna.co.kr/view/AKR20261229010351072) — **57개 매체**·67건
 - 12-27 조선비즈 — [“내년 엔비디아 HBM 점유율, 50% 아래로”… 삼성전자·SK하이닉스 주도권 경쟁 격화](https://biz.chosun.com/it-science/ict/2026/12/27/WRTAXPVFRBBD5DX5LO7MUB7FSA/) — **48개 매체**·53건
-- 12-24 인포맥스 — [S&P500 선물, 미·중 무역 휴전 연장에 상승세…美 국채금리↑](https://news.einfomax.co.kr/news/articleView.html?idxno=4451172) — **45개 매체**·63건
+- 12-24 인포맥스 — [S&P500 선물, 미·중 무역 휴전 연장에 상승세…美 국채금리↑](https://news.einfomax.co.kr/news/articleView.html?idxno=4451172) — **47개 매체**·65건
 
 **국내 증시** (사건 751개)
-- 12-30 아시아경제 증권 — [[굿모닝 증시]美 국채금리 상승·반도체주 부진에…코스피 하락 출발](https://view.asiae.co.kr/article/2026123008193524852) — **63개 매체**·100건
+- 12-30 아시아경제 증권 — [[굿모닝 증시]美 국채금리 상승·반도체주 부진에…코스피 하락 출발](https://view.asiae.co.kr/article/2026123008193524852) — **61개 매체**·105건
 - 12-29 파이낸셜뉴스 증권 — [코스닥 IPO 한파에 신규 상장 19곳 감소…AI·방산은 약진](https://www.fnnews.com/news/202612290942282909) — **54개 매체**·57건
 - 12-28 이데일리 증권 — [[美특징주]SK하이닉스, HBM4E 개발 완료·양산 돌입…개장 전 주가는↓](http://www.edaily.co.kr/news/newspath.asp?newsid=04644486645683112) — **47개 매체**·53건
-- 12-30 인포맥스 — [코스피, 2년째 G20 주가 상승률 1위…반도체 파워에 22.9% 올라](https://news.einfomax.co.kr/news/articleView.html?idxno=4451970) — **44개 매체**·60건
+- 12-27 뉴시스 금융 — [외국인 '팔자' 행진에…코스피 보유 비중 8개월 만에 최저](https://www.newsis.com/view/NISX20261227_0003924701) — **44개 매체**·50건
 
-**금리·중앙은행** (사건 256개)
-- 12-29 경향 경제 — [트럼프 “중·러 아닌 연준이 가장 위험한 적”···또 금리 인하 압박](https://www.khan.co.kr/article/202612291356001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news) — **37개 매체**·44건
+**금리·중앙은행** (사건 260개)
 - 12-27 노컷뉴스 경제 — [한은 "내년 기준금리, 물가·성장·금융안정 상황 종합해 결정"](https://www.nocutnews.co.kr/news/6627467) — **36개 매체**·39건
-- 12-24 머니투데이 — ["美 내년 1분기 이후 금리 인하…2년물 국채 금리 1%P 이상 급락"](https://www.mt.co.kr/world/2026/12/24/2026122410183168490) — **29개 매체**·51건
-- 12-30 연합뉴스 마켓 — [노무라 "반도체 호황에도 소비 부진…한은 금리 인상 끝났다"](https://www.yna.co.kr/view/AKR20261230121400008) — **29개 매체**·42건
+- 12-30 연합뉴스 마켓 — [노무라 "반도체 호황에도 소비 부진…한은 금리 인상 끝났다"](https://www.yna.co.kr/view/AKR20261230121400008) — **29개 매체**·39건
+- 12-30 뉴시스 국제 — [美 기준금리 더 오르나…내년 1분기 두 차례 인상 전망](https://www.newsis.com/view/NISX20261230_0003928664) — **25개 매체**·29건
+- 12-29 경향 경제 — [트럼프 “중·러 아닌 연준이 가장 위험한 적”···또 금리 인하 압박](https://www.khan.co.kr/article/202612291356001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news) — **24개 매체**·27건
 
-**환율·달러** (사건 333개)
-- 12-24 뉴시스 금융 — [원·달러 환율, 3.5원 내린 1335.4원 마감(종합)](https://www.newsis.com/view/NISX20261224_0003923369) — **37개 매체**·42건
-- 12-30 파이낸셜뉴스 국제 — [[국제유가] 이란 강경 태도에도 하락 지속…브렌트유, 90달러 밑으로](https://www.fnnews.com/news/202612300629178706) — **29개 매체**·41건
+**환율·달러** (사건 332개)
+- 12-24 뉴시스 금융 — [원·달러 환율, 3.5원 내린 1335.4원 마감(종합)](https://www.newsis.com/view/NISX20261224_0003923369) — **37개 매체**·44건
+- 12-30 파이낸셜뉴스 국제 — [[국제유가] 이란 강경 태도에도 하락 지속…브렌트유, 90달러 밑으로](https://www.fnnews.com/news/202612300629178706) — **29개 매체**·40건
+- 12-24 이데일리 글로벌 — [美달러화 올해 8% 넘게 상승…4년 만에 최대 강세](http://www.edaily.co.kr/news/newspath.asp?newsid=04273846645681800) — **22개 매체**·28건
 - 12-28 뉴시스 사회 — [강남구 중소기업 10곳, 중국서 1800만 달러 수출 상담](https://www.newsis.com/view/NISX20261228_0003925959) — **21개 매체**·23건
-- 12-30 파이낸셜뉴스 국제 — ['달러 독주' 끝나나..美 경기둔화에 엔화값 150엔 초반 전망도](https://www.fnnews.com/news/202612301434274497) — **18개 매체**·33건
 
-**원자재·금·유가** (사건 89개)
-- 12-24 인포맥스 — [[뉴욕유가] "이란 관련 당장 계획 無" 트럼프 발언에 급락…WTI 3.6%↓](https://news.einfomax.co.kr/news/articleView.html?idxno=4451120) — **28개 매체**·33건
-- 12-29 뉴시스 금융 — [쿠바 공습에 2차전지 급등…유가 하락에 항공株↑·정유주株 혼조](https://www.newsis.com/view/NISX20261229_0003927040) — **11개 매체**
+**원자재·금·유가** (사건 90개)
+- 12-24 인포맥스 — [[뉴욕유가] "이란 관련 당장 계획 無" 트럼프 발언에 급락…WTI 3.6%↓](https://news.einfomax.co.kr/news/articleView.html?idxno=4451120) — **27개 매체**·29건
+- 12-29 파이낸셜뉴스 국제 — [[국제유가] 쿠바 공습에도 초반 급등 딛고 하락 마감](https://www.fnnews.com/news/202612290636487546) — **13개 매체**·18건
+- 12-29 뉴시스 금융 — [쿠바 공습에 2차전지 급등…유가 하락에 항공株↑·정유주株 혼조](https://www.newsis.com/view/NISX20261229_0003927040) — **10개 매체**
 - 12-24 연합뉴스 최신 — [석유 최고가, 2주 더 동결…국제유가 보며 단계적 종료 수순](https://www.yna.co.kr/view/AKR20261224116100003) — **9개 매체**
-- 12-28 연합뉴스 마켓 — [국제유가, 중동긴장 악화 속 2주 상승 후 보합세](https://www.yna.co.kr/view/AKR20261228111000009) — **7개 매체**·8건
 
-**채권·ETF·배당** (사건 328개)
-- 12-29 연합뉴스 마켓 — [美 쿠바 공습에 방산 ETF 급등세…상승률 1·2위 차지](https://www.yna.co.kr/view/AKR20261229113400008) — **52개 매체**·72건
+**채권·ETF·배당** (사건 331개)
+- 12-29 연합뉴스 마켓 — [美 쿠바 공습에 방산 ETF 급등세…상승률 1·2위 차지](https://www.yna.co.kr/view/AKR20261229113400008) — **51개 매체**·71건
 - 12-29 파이낸셜뉴스 증권 — [미래에셋운용, 연말 투자 대기자금 몰려…머니마켓 ETF 순자산 5조원 넘어](https://www.fnnews.com/news/202612291050592584) — **35개 매체**·42건
 - 12-28 파이낸셜뉴스 증권 — ['ETF 아버지' 배재규 한투운용 사장 5연임](https://www.fnnews.com/news/202612281739133654) — **20개 매체**·21건
 - 12-24 파이낸셜뉴스 전체 — [내년 개인투자용 국채 3조+α 푼다… 1월 2800억원 발행](https://www.fnnews.com/news/202612241257108050) — **16개 매체**
 
-**부동산·가계부채** (사건 309개)
+**부동산·가계부채** (사건 310개)
 - 12-25 연합뉴스TV 경제 — [서울 아파트 매매수급 균형 근접…전세는 공급 부족](https://www.yonhapnewstv.co.kr/news/MYH20261225115044vJp) — **69개 매체**·108건
 - 12-24 파이낸셜뉴스 전체 — [3분기 건설계약 77.1조원, 28% 증가…반도체·주택이 견인](https://www.fnnews.com/news/202612231550057358) — **13개 매체**·16건
 - 12-27 동아 사회 — [시흥 아파트서 화재…10대 여고생 사망](https://www.donga.com/news/Society/article/all/20261227/135269772/2) — **11개 매체**·14건
 - 12-30 한국경제 부동산 — [전세난 숨통 트일까…'든든전세주택' 900가구 오늘부터 모집](https://www.hankyung.com/article/202612309963i) — **11개 매체**·13건
 
-**거시지표·무역** (사건 384개)
-- 12-28 아시아경제 — [반도체 수출통제법 서명 않겠다는 트럼프](https://view.asiae.co.kr/article/2026122809102626438) — **44개 매체**·79건
+**거시지표·무역** (사건 387개)
 - 12-30 SBS 사회 — [관세사 수석 남편도 'AI 부정행위' 적발](https://news.sbs.co.kr/news/endPage.do?news_id=N1008915434&plink=RSSLINK&cooper=RSSREADER) — **19개 매체**·39건
-- 12-28 뉴시스 금융 — [희토류株, 美 반도체 수출 규제 강화 가능성에 급등…유니온머티리얼 상한가](https://www.newsis.com/view/NISX20261228_0003925402) — **17개 매체**·22건
+- 12-28 뉴시스 금융 — [희토류株, 美 반도체 수출 규제 강화 가능성에 급등…유니온머티리얼 상한가](https://www.newsis.com/view/NISX20261228_0003925402) — **16개 매체**·20건
 - 12-28 이데일리 — [대한상의 “내년 반도체·조선 호조…車·철강·기계는 수출 역성장 우려”](https://www.edaily.co.kr/News/Read?newsId=02742086645683112) — **16개 매체**·18건
+- 12-24 한국경제 국제 — [관세 총성 멎었지만 기술전쟁은 격화…美·中의 불안한 공존 [차이나 워치]](https://www.hankyung.com/article/202612240742i) — **14개 매체**·15건
 
-**기타** (사건 539개)
+**기타** (사건 541개)
 - 12-27 아시아경제 — [전남광주 올해의 정책 1위 '반도체 클러스터'](https://view.asiae.co.kr/article/2026122712275540802) — **13개 매체**
 - 12-27 머니투데이 — [크리스마스날 편의점서 쓰러진 외국인…점주가 살리고 고객이 도왔다](https://www.mt.co.kr/living/2026/12/27/2026122709595749805) — **10개 매체**
 - 12-30 파이낸셜뉴스 전체 — ['2시간 만에 2.2억' 벌었다던 유명 주식 강사...알고보니 8년간 주가 조작해 94억 '꿀꺽'](https://www.fnnews.com/news/202612300650010473) — **8개 매체**·9건
@@ -155,13 +155,13 @@
 
 ## [생활·사회] 최근 7일 — 주제별 상위 사건 (다룬 매체 수 순)
 
-**요금·물가** (사건 268개)
+**요금·물가** (사건 271개)
 - 12-27 뉴시스 정치 — [李대통령 "정부, 집값 경착륙해도 개입 않을 것…시장가격 왜곡되기 때문"](https://www.newsis.com/view/NISX20261227_0003924934) — **15개 매체**·19건
 - 12-28 오마이뉴스 경제 — [예산 산업용 전기요금, 2027년 4월부터 6% 내려간다](https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003297973) — **14개 매체**·15건
 - 12-28 머니투데이 — [예약한 숙소인데 "BTS 온다" 가격 쑥, 일방 취소..."요금 200% 배상"](https://www.mt.co.kr/economy/2026/12/28/2026122808440743935) — **13개 매체**·16건
 - 12-27 경향 사회 — [“산간지역 택배 배송 사각지대 해소”···인제군 내년 1월부터 산간지역 택배 배송비용 지원](https://www.khan.co.kr/article/202612271031001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news) — **13개 매체**
 
-**세금·지원금** (사건 285개)
+**세금·지원금** (사건 286개)
 - 12-28 아시아경제 — [창녕군, 지역사랑상품권·고유가 피해지원금 평가 우수 … 특별교부세 3억 원 확보](https://view.asiae.co.kr/article/2026122811291174459) — **41개 매체**·46건
 - 12-28 보험매일 — [해약환급금준비금 38.8조원 감소…올해 결산부터 적용](http://www.fins.co.kr/news/articleView.html?idxno=111154) — **33개 매체**·38건
 - 12-30 연합뉴스 최신 — [울산 중구 '고유가 피해지원금 집행' 최고등급…1억5천만원 확보](https://www.yna.co.kr/view/AKR20261230085700057) — **25개 매체**·28건
@@ -175,17 +175,17 @@
 
 **집·주거** (사건 197개)
 - 12-28 SBS 경제 — [서울 아파트 월세 물건 20% 급증…세제개편에 집주인 '월세 전환'](https://news.sbs.co.kr/news/endPage.do?news_id=N1008912079&plink=RSSLINK&cooper=RSSREADER) — **16개 매체**
-- 12-27 뉴시스 — [AI 부동산 권리분석 월세까지 확대…새해 달라지는 경기도](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1QS0pwRWM1d3ZVQjFWcy1VVkEyN183TWdidFpNZkZkd2ZGTlNSQ0tSNklYVVFyLUIwWFBqQjhtczc3UWZSeG9adFdUYjE1Vkdaa2Qxc2VfT2pDRHBOTGRBd9IBeEFVX3lxTE5GMF9ES25Ed1FKTmt6TmdCTFBmN0V5SFBHcVZrV2xWLUVZVnlIX214M1lJVTNYMzhlcktSMTdZX0ppVk43MGpWTWl3b3RhTldrekpCblhFM29pVnRFc3h1MXpJT1laOGpkSWdmXzdmZ2g3NnNrTXFpaQ?oc=5) — **8개 매체**
+- 12-27 뉴시스 — [AI 부동산 권리분석 월세까지 확대…새해 달라지는 경기도](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1QS0pwRWM1d3ZVQjFWcy1VVkEyN183TWdidFpNZkZkd2ZGTlNSQ0tSNklYVVFyLUIwWFBqQjhtczc3UWZSeG9adFdUYjE1Vkdaa2Qxc2VfT2pDRHBOTGRBd9IBeEFVX3lxTE5GMF9ES25Ed1FKTmt6TmdCTFBmN0V5SFBHcVZrV2xWLUVZVnlIX214M1lJVTNYMzhlcktSMTdZX0ppVk43MGpWTWl3b3RhTldrekpCblhFM29pVnRFc3h1MXpJT1laOGpkSWdmXzdmZ2g3NnNrTXFpaQ?oc=5) — **12개 매체**
 - 12-29 파이낸셜뉴스 전체 — [지방세특례법 개정안 본회의 통과...농어민·전세사기피해자·청년 세액공제 연장](https://www.fnnews.com/news/202612291446201437) — **7개 매체**
 - 12-29 한국경제 부동산 — [서울 원룸 전·월세 6개월 만에 동반 상승](https://www.hankyung.com/article/2026122990241) — **7개 매체**
 
-**사기·피해·배상** (사건 228개)
+**사기·피해·배상** (사건 230개)
 - 12-24 파이낸셜뉴스 전체 — [웰컴저축은행, 금융사기 보상 보험 무료 지원...금융취약계층 대상](https://www.fnnews.com/news/202612241003299179) — **16개 매체**
 - 12-28 연합뉴스 최신 — ['건축왕' 공범 몰렸다가 무죄 확정된 2명에 9천만원 형사보상](https://www.yna.co.kr/view/AKR20261224051500065) — **10개 매체**
 - 12-28 파이낸셜뉴스 전체 — [예가람저축銀, 해킹 피해 고객에 금리 혜택 검토...금융권 보상책 고심](https://www.fnnews.com/news/202612252144172336) — **9개 매체**·13건
 - 12-27 연합뉴스 최신 — [제주 성탄절부터 강풍·폭설…17명 병원행·시설물 피해(종합)](https://www.yna.co.kr/view/AKR20261227019451056) — **7개 매체**·11건
 
-**교육·육아·의료** (사건 247개)
+**교육·육아·의료** (사건 245개)
 - 12-28 동아 사회 — [‘조석래 사망 의혹’ 前서울대병원 의사 2명 내사](https://www.donga.com/news/Society/article/all/20261227/135273194/2) — **15개 매체**·27건
 - 12-29 아시아경제 — [2030년까지 노인·장애인 113만명 통합돌봄…집에서 재활부터 임종까지](https://view.asiae.co.kr/article/2026122913340265642) — **13개 매체**·14건
 - 12-25 동아 사회 — [강남세브란스-이대목동 상급종합병원 탈락](https://www.donga.com/news/Society/article/all/20261224/135264791/2) — **11개 매체**·14건
@@ -227,6 +227,9 @@
 
 ## 해외 원문 헤드라인 (영문, 참고용)
 
+- 12-31 MarketWatch — [How far is the Fed willing to go to smother inflation? Meeting minutes may offer more clues about the December vote — and the next one.](https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories)
+- 12-31 MarketWatch — [How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.](https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories)
+- 12-31 MarketWatch — [Internet access is an ‘essential tool for life’ — but the cost is keeping older people offline and putting them at risk](https://www.marketwatch.com/story/internet-access-is-an-essential-tool-for-life-but-the-cost-is-keeping-older-people-offline-and-putting-them-at-risk-a2c3bf86?mod=mw_rss_topstories)
 - 12-31 MarketWatch — [The secret to value stocks’ blowout success in 2026 came from an unlikely source](https://www.marketwatch.com/story/the-secret-to-value-stocks-blowout-success-in-2026-came-from-an-unlikely-source-4b4ef36a?mod=mw_rss_topstories)
 - 12-31 MarketWatch — [Learn how to moneymaxx in the new year](https://www.marketwatch.com/story/moneymaxxing-in-the-new-year-a148260e?mod=mw_rss_topstories)
 - 12-30 CNBC — [Restaurant bankruptcies hit record high in 2026](https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html)
@@ -236,10 +239,7 @@
 - 12-30 MarketWatch — [The SpaceX ‘safety net’ is gone. Now Tesla has to turn hype into reality.](https://www.marketwatch.com/story/the-spacex-safety-net-is-gone-now-tesla-has-to-turn-hype-into-reality-e88ab099?mod=mw_rss_topstories)
 - 12-30 MarketWatch — [The Fed may be finished hiking sooner than markets think. Why this strategist sees a dovish pivot coming.](https://www.marketwatch.com/story/the-fed-may-be-finished-hiking-sooner-than-markets-think-why-this-strategist-sees-a-dovish-pivot-coming-ef6173a3?mod=mw_rss_topstories)
 - 12-30 MarketWatch — [The Fed may be finished hiking rates sooner than markets think. Why this strategist sees a dovish pivot coming.](https://www.marketwatch.com/story/the-fed-may-be-finished-hiking-sooner-than-markets-think-why-this-strategist-sees-a-dovish-pivot-coming-ef6173a3?mod=mw_rss_topstories)
-- 12-30 MarketWatch — [‘I found him researching a trip to Japan’: My husband, 62, wants to retire. Is it selfish to ask him to wait?](https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories)
-- 12-30 MarketWatch — [How NFL star Rob Gronkowski built this $13 million real estate portfolio after frugal lifestyle in his rookie years](https://www.marketwatch.com/story/how-nfl-star-rob-gronkowski-built-this-13-million-real-estate-portfolio-after-frugal-lifestyle-in-his-rookie-years-8c405eff?mod=mw_rss_topstories)
-- 12-30 MarketWatch — [AI’s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.](https://www.marketwatch.com/story/ais-top-ceos-to-face-off-with-new-democratic-led-congress-why-more-safety-rules-could-benefit-big-tech-4a8c995d?mod=mw_rss_topstories)
 
 ## 언론사별 건수 상위 15
 
-연합뉴스 최신 4881, 뉴시스 사회 1402, 동아 사회 849, 머니투데이 598, SBS 사회 520, 뉴시스 정치 517, 재경일보 448, 경향 사회 423, 조선비즈 394, 파이낸셜뉴스 전체 392, 이데일리 375, 토큰포스트 330, JTBC 사회 316, 한겨레 315, 조선일보 315
+연합뉴스 최신 4883, 뉴시스 사회 1405, 동아 사회 849, 머니투데이 598, SBS 사회 520, 뉴시스 정치 517, 재경일보 449, 경향 사회 423, 조선비즈 394, 파이낸셜뉴스 전체 392, 이데일리 375, 토큰포스트 329, JTBC 사회 316, 한겨레 314, 조선일보 313
