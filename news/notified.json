@@ -1,296 +1,6 @@
 {
-"updated": "2026-12-30T10:56+09:00",
+"updated": "2026-12-30T12:11+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://www.newsis.com/view/NISX20261222_0003918916",
-"t": "2026-12-22T11:07+09:00",
-"tok": [
-"5200선",
-"깨져",
-"내리며",
-"코스피"
-],
-"m": 1,
-"g": "https://www.newsis.com/view/NISX20261222_0003918916"
-},
-{
-"kind": "단독",
-"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeVozdk4waTN5ZTMxT3pjYlhGWXNXXzB3M0U0S3BJR1A5ZjhUS0RPVEVfUmdSTUpZMm10N1JTdE9ZaEJMaHJWTHBGYlV4enNPVlZ4TDRsQlFycDQ5R1p3UmQteVB1RjMyaWVYV3dONmR0UkdPbWpwSXVweHFfay0wbQ?oc=5",
-"t": "2026-12-22T11:07+09:00",
-"tok": [
-"개정",
-"대신",
-"별도",
-"원화스테이블코인",
-"유통법",
-"전금법",
-"제정"
-]
-},
-{
-"kind": "속보",
-"link": "https://www.newsis.com/view/NISX20261222_0003918970",
-"t": "2026-12-22T11:07+09:00",
-"tok": [
-"AI",
-"대체불가",
-"대통령",
-"독자성",
-"모두의",
-"상품으로",
-"수출",
-"안보자산",
-"키울",
-"확보"
-],
-"g": "https://www.newsis.com/view/NISX20261222_0003918970"
-},
-{
-"kind": "속보",
-"link": "https://www.newsis.com/view/NISX20261222_0003918795",
-"t": "2026-12-22T11:07+09:00",
-"tok": [
-"경제성장률",
-"내년",
-"물가상승률",
-"전망",
-"정부"
-],
-"g": "https://www.newsis.com/view/NISX20261222_0003918795"
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5uVU8yZXVKRmJjczVkQ0R6Z3FIQ0JYSV9ydlN0NGpFc2lNbU0wNEpnazNRQnFBeWVNcG1OTGpWbTMxcFBhTFZYZXVVVGVQOTV6VWVmYjdTdk5mSzZHd3J2YWM5ZFU5RXprVVhHZXpxa9IBc0FVX3lxTE9YQkItNVUzQ21FTFZwWDVyX1RTTks4WjdIT3Blbm5HR0Z0UlRFaXY2Rk41X2tBSGN3UklkT01CWHFYWms5RWVaMktmbnJRYWRPSkIwR3U4d01iaGdScFRSZTc2a0ZTMk4taEZIemFwbFZkYzg?oc=5",
-"t": "2026-12-22T11:07+09:00",
-"tok": [
-"39세까지",
-"3대",
-"50조",
-"대출",
-"민생",
-"이주",
-"주택연금",
-"지방",
-"청년",
-"푸는",
-"프로젝트",
-"허용"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBua3pMc2xUSE1adjRHSHRvWkxzYkF0Q2ZNSFl2enVNblE3NnRDYWtacEdKQmc2aGtmQ2xwamxqRzFuNGdBbFBEWktCSjRYVGpBZlFLT3Vn?oc=5",
-"t": "2026-12-22T11:07+09:00",
-"tok": [
-"12",
-"1분기",
-"9원",
-"내년",
-"동결",
-"물가",
-"사수",
-"압박에도",
-"우선",
-"인상",
-"전기요금"
-]
-},
-{
-"kind": "주목",
-"link": "https://www.newsis.com/view/NISX20261221_0003917026",
-"t": "2026-12-22T11:07+09:00",
-"tok": [
-"2027",
-"경제정책",
-"단계적",
-"보조금으로",
-"석유",
-"유류세",
-"줄인다",
-"최고가격제",
-"충격",
-"해제"
-]
-},
-{
-"kind": "크게",
-"link": "https://biz.chosun.com/it-science/ict/2026/12/22/VKLJQ53NG5BCNMFT3E7SIAA5X4/",
-"t": "2026-12-22T11:07+09:00",
-"tok": [
-"AI",
-"CES",
-"공개",
-"노태문",
-"사장",
-"삼성전자",
-"선택권",
-"신뢰",
-"앞두고",
-"전략",
-"중요"
-]
-},
-{
-"kind": "gov",
-"link": "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&list_no=1493140&act=view",
-"t": "2026-12-22T12:06+09:00",
-"tok": [
-"강화",
-"공개",
-"대응",
-"불공정행위",
-"산후조리원",
-"엄중",
-"이용요금"
-]
-},
-{
-"kind": "gov",
-"link": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250614&menuNo=200218&pageIndex=1",
-"t": "2026-12-22T12:06+09:00",
-"tok": [
-"가동하여",
-"가정관리의",
-"감독하겠습니다",
-"계리감리",
-"보험사",
-"본격",
-"상시감시",
-"운영체계를",
-"적정성을",
-"촘촘히"
-]
-},
-{
-"kind": "gov",
-"link": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250613&menuNo=200218&pageIndex=1",
-"t": "2026-12-22T12:06+09:00",
-"tok": [
-"IFRS",
-"대비하여",
-"사례를",
-"시행에",
-"실무",
-"안내합니다",
-"자료와",
-"적용지원",
-"제1118호",
-"주석공시"
-]
-},
-{
-"kind": "gov",
-"link": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250615&menuNo=200218&pageIndex=1",
-"t": "2026-12-22T12:06+09:00",
-"tok": [
-"가입자께서는",
-"높은",
-"다양한",
-"보험료",
-"보험료가",
-"부담되는",
-"실손보험",
-"적극",
-"절감제도를",
-"활용하세요"
-]
-},
-{
-"kind": "gov",
-"link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794892",
-"t": "2026-12-22T12:06+09:00",
-"tok": [
-"19개소로",
-"9개소에서",
-"강화",
-"민간고용평등상담실",
-"성차별",
-"성희롱",
-"지원",
-"직장",
-"피해",
-"확대"
-]
-},
-{
-"kind": "gov",
-"link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794883",
-"t": "2026-12-22T12:06+09:00",
-"tok": [
-"000만",
-"기업",
-"농축산용",
-"누적",
-"달러",
-"돌파",
-"미생물",
-"수출"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE11dFpJQkh3Rk04Q0JtQ0xPQ21FMG9odlZGbGwyblYwMW5PVnlxRS04eTE3NDByZngyYXFVM2lsUHNucUJULTFvLUJQUmJTcFEzNVRkMkxsNnMxWXhRbkQ0MzEyNndBZVRPSE92bkp2UQ?oc=5",
-"t": "2026-12-22T12:06+09:00",
-"tok": [
-"NH농협은행",
-"NH올원뱅크서",
-"불필요",
-"서류",
-"실손보험",
-"종이",
-"청구"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9oUUpSWUY4N2VhTXBwaFFEeTF1eTFjTzZpMGRfWThIQ0FHSW9IbzZsbTZzQl9ORERPc1VKUHFuZW1scEtndUVOeDZtWWFjdEox?oc=5",
-"t": "2026-12-22T12:06+09:00",
-"tok": [
-"내년",
-"디지털자산법",
-"스테이블코인",
-"외환거래",
-"정부",
-"제도화",
-"제정",
-"추진",
-"하반기"
-]
-},
-{
-"kind": "크게",
-"link": "http://www.edaily.co.kr/news/newspath.asp?newsid=03663766645681144",
-"t": "2026-12-22T12:06+09:00",
-"tok": [
-"100",
-"15",
-"관세",
-"무연탄",
-"상한",
-"수입품에",
-"트럼프",
-"한국은"
-]
-},
-{
-"kind": "크게",
-"link": "https://www.khan.co.kr/article/202612221132001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
-"t": "2026-12-22T12:06+09:00",
-"tok": [
-"2주에",
-"436만원",
-"강화한다",
-"공개",
-"무슨",
-"받는지도",
-"산후조리원",
-"서비스",
-"안내",
-"안해",
-"요금"
-]
-},
 {
 "kind": "속보",
 "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBvazFwTHV0UF82RW14bjh1Zmp6WHUzZmhtMlpJZHNLUTJZQ3g2Zm5SMVRRT3drdl9aN2hZU0hmSmV3MUFmZ2NpS2ctRlNKcVNleTlrLW5ScW_SAVhBVV95cUxQb2sxcEx1dFBfNkVteG44dWZqelh1M2ZobTJaSWRzS1EyWUN4NmZuUjFUUU93a3ZfWjdoWVNIZkpldzFBZmdjaUtnLUZTSnFTZXk5ay1uUnFv?oc=5",
@@ -8456,6 +8166,149 @@
 "초유의",
 "총학생회장",
 "탄핵"
+]
+},
+{
+"kind": "gov",
+"link": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250723&menuNo=200218&pageIndex=1",
+"t": "2026-12-30T12:11+09:00",
+"tok": [
+"1일부터",
+"27",
+"강화되도록",
+"보험계약을",
+"분급제가",
+"시행됩니다",
+"유인이",
+"유지할",
+"장기간",
+"판매수수료"
+]
+},
+{
+"kind": "속보",
+"link": "https://www.yna.co.kr/view/AKR20261230091000030",
+"t": "2026-12-30T12:11+09:00",
+"tok": [
+"개인정보",
+"노란우산",
+"외국인등록번호",
+"유출",
+"주민번호",
+"추가"
+],
+"g": "https://www.yna.co.kr/view/AKR20261230091000030"
+},
+{
+"kind": "단독",
+"link": "http://www.fins.co.kr/news/articleView.html?idxno=111190",
+"t": "2026-12-30T12:11+09:00",
+"tok": [
+"금융당국",
+"내달",
+"보험사",
+"전수조사",
+"판매수수료"
+]
+},
+{
+"kind": "속보",
+"link": "https://www.newsis.com/view/NISX20261230_0003929265",
+"t": "2026-12-30T12:11+09:00",
+"tok": [
+"결합시",
+"공정위",
+"네이버",
+"두나무",
+"선점",
+"스테이블코인",
+"시장",
+"우려",
+"원화"
+],
+"g": "https://www.newsis.com/view/NISX20261230_0003929265"
+},
+{
+"kind": "속보",
+"link": "https://www.khan.co.kr/article/202612301200001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+"t": "2026-12-30T12:11+09:00",
+"tok": [
+"가상자산",
+"간편결제",
+"공룡",
+"공정위",
+"기업",
+"기업결합",
+"네이버",
+"두나무",
+"무산",
+"불허",
+"탄생"
+],
+"g": "https://www.newsis.com/view/NISX20261230_0003929265"
+},
+{
+"kind": "주목",
+"link": "https://www.medipana.com/news/articleView.html?idxno=425446",
+"t": "2026-12-30T12:11+09:00",
+"tok": [
+"개선",
+"골절",
+"관리급여",
+"기준",
+"도수치료",
+"수술",
+"재산정",
+"횟수"
+]
+},
+{
+"kind": "주목",
+"link": "https://www.yna.co.kr/view/AKR20261230052200002",
+"t": "2026-12-30T12:11+09:00",
+"tok": [
+"16억원",
+"6개사",
+"과징금",
+"달바",
+"부풀렸다",
+"할인율",
+"화장품"
+]
+},
+{
+"kind": "크게",
+"link": "https://www.mt.co.kr/finance/2026/12/30/2026123009015615733",
+"t": "2026-12-30T12:11+09:00",
+"tok": [
+"4년",
+"계약",
+"나눠",
+"내년부터",
+"몰아준",
+"보험",
+"지급",
+"초기에",
+"최대",
+"판매수수료"
+]
+},
+{
+"kind": "크게",
+"link": "https://view.asiae.co.kr/article/2026123009113650950",
+"t": "2026-12-30T12:11+09:00",
+"tok": [
+"90",
+"900가구",
+"공모",
+"든든전세",
+"매입",
+"모집",
+"미분양",
+"비규제",
+"수도권",
+"시세",
+"악성"
 ]
 }
 ]
