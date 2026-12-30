@@ -1,134 +1,6 @@
 {
-"updated": "2026-12-30T08:06+09:00",
+"updated": "2026-12-30T09:06+09:00",
 "items": [
-{
-"kind": "gov",
-"link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794834",
-"t": "2026-12-22T09:06+09:00",
-"tok": [
-"2년",
-"60",
-"넘게",
-"민원",
-"민원주의보",
-"발령",
-"배송",
-"연말연시",
-"증가해",
-"택배"
-]
-},
-{
-"kind": "속보",
-"link": "https://www.newsis.com/view/NISX20261222_0003918659",
-"t": "2026-12-22T09:06+09:00",
-"tok": [
-"5261",
-"54",
-"63",
-"개장",
-"내린",
-"코스피"
-],
-"m": 1,
-"g": "https://www.newsis.com/view/NISX20261222_0003918659"
-},
-{
-"kind": "속보",
-"link": "https://www.fnnews.com/news/202612220854254026",
-"t": "2026-12-22T09:06+09:00",
-"tok": [
-"05",
-"5261",
-"54",
-"56",
-"63",
-"759",
-"개장",
-"내린",
-"오른",
-"코스닥은",
-"코스피"
-],
-"m": 1,
-"g": "https://www.newsis.com/view/NISX20261222_0003918659"
-},
-{
-"kind": "속보",
-"link": "https://www.newsis.com/view/NISX20261222_0003918664",
-"t": "2026-12-22T09:06+09:00",
-"tok": [
-"SK하이닉스",
-"개장",
-"나란히",
-"삼성전자",
-"약보합"
-],
-"g": "https://www.newsis.com/view/NISX20261222_0003918664"
-},
-{
-"kind": "속보",
-"link": "https://www.newsis.com/view/NISX20261222_0003918662",
-"t": "2026-12-22T09:06+09:00",
-"tok": [
-"05",
-"37포인트",
-"56에",
-"759",
-"거래",
-"시작",
-"오른",
-"코스닥"
-],
-"m": 1,
-"g": "https://www.newsis.com/view/NISX20261222_0003918659"
-},
-{
-"kind": "속보",
-"link": "http://www.edaily.co.kr/news/newspath.asp?newsid=02807686645681144",
-"t": "2026-12-22T09:06+09:00",
-"tok": [
-"강화",
-"대중",
-"반도체",
-"수출통제",
-"약보합",
-"코스피"
-],
-"g": "http://www.edaily.co.kr/news/newspath.asp?newsid=02807686645681144"
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAyS0x5QjNTU1E5VDRaQTc1MVAyWTFhTkZ5bGV4MGhEbFh6TmVvRkU2Y0I3OUFuakpfUTBsdHczczZSblpDbmlldzBhVFJwSk5mMHAyaExVc0tndW41QWEzdHR2bmdZejBaS0FrRnJQb2tQOWpQaHo4bWZjd2o?oc=5",
-"t": "2026-12-22T09:06+09:00",
-"tok": [
-"ELB",
-"공정위",
-"여파에",
-"연말",
-"자금",
-"조사",
-"중단",
-"촉각",
-"퇴직연금",
-"한투증권",
-"향방"
-]
-},
-{
-"kind": "주목",
-"link": "https://view.asiae.co.kr/article/2026122208445016644",
-"t": "2026-12-22T09:06+09:00",
-"tok": [
-"5억원",
-"가족돌봄청소년",
-"삼양그룹",
-"성북구",
-"수당재단",
-"장학금",
-"저소득"
-]
-},
 {
 "kind": "속보",
 "link": "https://www.mt.co.kr/politics/2026/12/22/2026122209170052742",
@@ -8405,6 +8277,99 @@
 "하반기"
 ],
 "g": "https://www.khan.co.kr/article/202612300800001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBGcTFicXR0UVViZ3hqRllrS25Kd3lEdEljNjJHR0ZYUm9XZDJXLTNjS2kwU2JhQUJTSC16MHA4SVdmaVB4YkdsOFpfRVUxQzIwTEYxR2FONFRaUHZDc2p1SmxoWmN4bkRuTkRWdzN0QW80UTFZUGZCcFVmMNIBgAFBVV95cUxObnFOdm5NSjRBNlMzekYzREMtQ2h1UllpUkxQdWY0c2dRU01HT2FqNUR5WHM0MGx6Z1I4Z3JBVF9YbFoxSHVMdTZoRlVLamNJZE5Yaml0VDF5TFVuV3hhVWVuZDAwZ1U2QXgyOVN0bjF2RTFvT05TcnE0Sk5IU3c3bw?oc=5",
+"t": "2026-12-30T09:06+09:00",
+"tok": [
+"AI",
+"SK하이닉스",
+"금리",
+"삼성전자",
+"상승까지",
+"우려에",
+"프리마켓"
+],
+"g": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBGcTFicXR0UVViZ3hqRllrS25Kd3lEdEljNjJHR0ZYUm9XZDJXLTNjS2kwU2JhQUJTSC16MHA4SVdmaVB4YkdsOFpfRVUxQzIwTEYxR2FONFRaUHZDc2p1SmxoWmN4bkRuTkRWdzN0QW80UTFZUGZCcFVmMNIBgAFBVV95cUxObnFOdm5NSjRBNlMzekYzREMtQ2h1UllpUkxQdWY0c2dRU01HT2FqNUR5WHM0MGx6Z1I4Z3JBVF9YbFoxSHVMdTZoRlVLamNJZE5Yaml0VDF5TFVuV3hhVWVuZDAwZ1U2QXgyOVN0bjF2RTFvT05TcnE0Sk5IU3c3bw?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://www.newsis.com/view/NISX20261230_0003928730",
+"t": "2026-12-30T09:06+09:00",
+"tok": [
+"49",
+"5160",
+"62",
+"77",
+"82포인트",
+"내린",
+"출발",
+"코스피",
+"폐장일"
+],
+"m": 1,
+"g": "https://www.newsis.com/view/NISX20261230_0003928730"
+},
+{
+"kind": "속보",
+"link": "https://www.newsis.com/view/NISX20261230_0003928732",
+"t": "2026-12-30T09:06+09:00",
+"tok": [
+"39",
+"758",
+"84",
+"96포인트",
+"내린",
+"출발",
+"코스닥"
+],
+"m": 1,
+"g": "https://www.newsis.com/view/NISX20261230_0003928730"
+},
+{
+"kind": "속보",
+"link": "https://www.fnnews.com/news/202612300903130448",
+"t": "2026-12-30T09:06+09:00",
+"tok": [
+"5100선으로",
+"다시",
+"출발",
+"코스피",
+"하락"
+],
+"m": 1,
+"g": "https://www.newsis.com/view/NISX20261230_0003928730"
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1lbk16STEtT3RkeGt2OE5XV1kzQnA2dmsxUWZPTGdlTmRPQm9MSTlMdlZZUVJUbVVTMVVvNWZIQzhuLTdRWVVlLXQyaTl1ODRSQzNVb3ZPeHotY21yNFRoZVRNVDhLVlF4a2Y4?oc=5",
+"t": "2026-12-30T09:06+09:00",
+"tok": [
+"3000원",
+"300만원이면",
+"고용보험료",
+"내년",
+"낸다",
+"월급",
+"인상"
+]
+},
+{
+"kind": "크게",
+"link": "https://www.newsis.com/view/NISX20261230_0003928636",
+"t": "2026-12-30T09:06+09:00",
+"tok": [
+"37",
+"SK하이닉스",
+"가격",
+"낮췄지만",
+"메모리",
+"목표가",
+"상승세",
+"신한",
+"이어질"
+]
 }
 ]
 }
