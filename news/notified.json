@@ -1,20 +1,6 @@
 {
-"updated": "2026-12-31T04:06+09:00",
+"updated": "2026-12-31T05:07+09:00",
 "items": [
-{
-"kind": "단독",
-"link": "https://www.chosun.com/economy/tech_it/2026/12/23/FGJDDVIMDJHA7NNDFTCQY43ISI/",
-"t": "2026-12-23T05:06+09:00",
-"tok": [
-"AI용",
-"검증",
-"구축한다",
-"반도체",
-"시설",
-"실리콘밸리에",
-"하이닉스"
-]
-},
 {
 "kind": "속보",
 "link": "https://www.fnnews.com/news/202612230601234166",
@@ -8259,6 +8245,58 @@
 "책임",
 "처리하겠다",
 "체납"
+]
+},
+{
+"kind": "속보",
+"link": "https://www.newsis.com/view/NISX20261231_0003930354",
+"t": "2026-12-31T05:07+09:00",
+"tok": [
+"FOMC",
+"거의",
+"금리",
+"언급도",
+"의사록",
+"전원",
+"지지",
+"추가인상"
+],
+"g": "https://www.newsis.com/view/NISX20261231_0003930354"
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5GSU1MaFdVTkNqbmF5NV9vS19SNDNwUDFBcGctbEJ4TUdKbnVzbGxJVjBuSlo0Z0V3dmI5WDU0ZTN0a185dGhZcGNMN3hKRDBjQWRqRWFWOG1HTEZkNEU2Umhtcm1JZk5pUVBPODBOcTcyNDQ?oc=5",
+"t": "2026-12-31T05:07+09:00",
+"tok": [
+"85",
+"AI",
+"금리",
+"반도체",
+"성장주",
+"연준",
+"인상",
+"추가",
+"확률",
+"흔들리나"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0zdE1SNlhieU8yUVR5YWp4azNjRTMxN0FXRTFYczNOcGh2T3JkX3plYzF6S2d6U1JjNWxTOERyZlhSemZ2MWdZYUlTazl3cUItWU1IMWJEdWllS25tOUk1a0xUNmFFaFA4TXlwVzVn?oc=5",
+"t": "2026-12-31T05:07+09:00",
+"tok": [
+"12월",
+"31일",
+"마감",
+"무료",
+"보신각",
+"신청",
+"안내",
+"에너지바우처",
+"오늘의",
+"전시",
+"제야의",
+"행사"
 ]
 }
 ]
