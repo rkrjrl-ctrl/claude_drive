@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T16:06+09:00",
+"updated": "2026-12-30T17:06+09:00",
 "items": [
 {
 "kind": "속보",
@@ -8505,6 +8505,88 @@
 "집행",
 "피해",
 "행정"
+]
+},
+{
+"kind": "속보",
+"link": "https://www.yna.co.kr/view/AKR20261230144000004",
+"t": "2026-12-30T17:06+09:00",
+"tok": [
+"210명",
+"경찰청",
+"관세청",
+"마약제로",
+"중수청",
+"출범",
+"합수본"
+],
+"g": "https://www.yna.co.kr/view/AKR20261230144000004"
+},
+{
+"kind": "속보",
+"link": "https://www.mt.co.kr/society/2026/12/30/2026123016312116370",
+"t": "2026-12-30T17:06+09:00",
+"tok": [
+"210명",
+"경찰청",
+"관세청",
+"규모",
+"마약제로",
+"중수청",
+"출범",
+"합수본"
+],
+"g": "https://www.yna.co.kr/view/AKR20261230144000004"
+},
+{
+"kind": "속보",
+"link": "https://www.khan.co.kr/article/202612301702001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+"t": "2026-12-30T17:06+09:00",
+"tok": [
+"대법관",
+"대법원",
+"배당",
+"사건",
+"서경환",
+"엄상필",
+"재판취소",
+"주심"
+],
+"g": "https://www.khan.co.kr/article/202612301702001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news"
+},
+{
+"kind": "주목",
+"link": "https://biz.chosun.com/stock/stock_general/2026/12/30/VHXUISDKARHT3J2BIESIXSFG3Q/",
+"t": "2026-12-30T17:06+09:00",
+"tok": [
+"20명",
+"AI",
+"공개채용",
+"국민연금",
+"기금운용",
+"기준",
+"방지",
+"부정행위",
+"적용",
+"전문가"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE13Y0ltZjNyR19vVXlDR3JucXNHYTM0anl3clg5NVdhUERtZHJxR05NM09jZ1F5blVfbGJBRGVJckdmek95VThSWXFMazN3S1hNaHZIN3U4dDczQ0pPaU1XYjU4NmVHekJKV0NMY2FBWQ?oc=5",
+"t": "2026-12-30T17:06+09:00",
+"tok": [
+"52억",
+"고소",
+"대구",
+"방송",
+"이상",
+"임대인",
+"전세사기",
+"집단",
+"출연",
+"피해액",
+"피해자들"
 ]
 }
 ]

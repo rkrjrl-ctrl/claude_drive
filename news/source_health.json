@@ -1,7 +1,17 @@
 {
- "구글뉴스:킥스 지급여력": {
+ "구글뉴스:건강보험료 인상": {
   "count": 1,
-  "since": "2026-12-30T16:05+09:00",
+  "since": "2026-12-30T17:05+09:00",
+  "reason": "HTTPError: HTTP Error 429: Too Many Requests"
+ },
+ "구글뉴스:미국 CPI": {
+  "count": 1,
+  "since": "2026-12-30T17:05+09:00",
+  "reason": "HTTPError: HTTP Error 429: Too Many Requests"
+ },
+ "구글뉴스:연금보험": {
+  "count": 1,
+  "since": "2026-12-30T17:05+09:00",
   "reason": "HTTPError: HTTP Error 429: Too Many Requests"
  }
 }
