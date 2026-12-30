@@ -1,7 +1,7 @@
 {
- "구글뉴스:실손보험": {
+ "구글뉴스:킥스 지급여력": {
   "count": 1,
-  "since": "2026-12-30T15:06+09:00",
+  "since": "2026-12-30T16:05+09:00",
   "reason": "HTTPError: HTTP Error 429: Too Many Requests"
  }
 }
