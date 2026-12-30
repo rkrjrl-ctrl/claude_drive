@@ -1,7 +1,17 @@
 {
- "구글뉴스:재난적의료비": {
+ "금융위원회": {
   "count": 1,
-  "since": "2026-12-30T19:06+09:00",
-  "reason": "HTTPError: HTTP Error 429: Too Many Requests"
+  "since": "2026-12-30T20:06+09:00",
+  "reason": "URLError: <urlopen error timed out>"
+ },
+ "보건복지부": {
+  "count": 1,
+  "since": "2026-12-30T20:06+09:00",
+  "reason": "URLError: <urlopen error timed out>"
+ },
+ "정책브리핑": {
+  "count": 1,
+  "since": "2026-12-30T20:06+09:00",
+  "reason": "URLError: <urlopen error timed out>"
  }
 }
