@@ -1,85 +1,6 @@
 {
-"updated": "2026-12-30T12:11+09:00",
+"updated": "2026-12-30T13:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBvazFwTHV0UF82RW14bjh1Zmp6WHUzZmhtMlpJZHNLUTJZQ3g2Zm5SMVRRT3drdl9aN2hZU0hmSmV3MUFmZ2NpS2ctRlNKcVNleTlrLW5ScW_SAVhBVV95cUxQb2sxcEx1dFBfNkVteG44dWZqelh1M2ZobTJaSWRzS1EyWUN4NmZuUjFUUU93a3ZfWjdoWVNIZkpldzFBZmdjaUtnLUZTSnFTZXk5ay1uUnFv?oc=5",
-"t": "2026-12-22T13:06+09:00",
-"tok": [
-"1천만원",
-"2027",
-"30",
-"경제정책",
-"기초연금",
-"소득하위",
-"첫째",
-"추가지원",
-"출산에"
-],
-"g": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBvazFwTHV0UF82RW14bjh1Zmp6WHUzZmhtMlpJZHNLUTJZQ3g2Zm5SMVRRT3drdl9aN2hZU0hmSmV3MUFmZ2NpS2ctRlNKcVNleTlrLW5ScW_SAVhBVV95cUxQb2sxcEx1dFBfNkVteG44dWZqelh1M2ZobTJaSWRzS1EyWUN4NmZuUjFUUU93a3ZfWjdoWVNIZkpldzFBZmdjaUtnLUZTSnFTZXk5ay1uUnFv?oc=5"
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBUVjIzZzRSX05pbEdSX2lNdndfa1p3bHJxNHVrVFZkTVF5UEhZUW5DS01pMUcxVVQzUjZiRHpkUFh0cjZ3SnQ1Mm1RVHdId0diMy1xRnJsdlBNa1NlMkN5VHJsOXZfVmpV?oc=5",
-"t": "2026-12-22T13:06+09:00",
-"tok": [
-"내년",
-"들썩",
-"실손보험료",
-"인상",
-"자동차보험도",
-"전망"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBCOU5peDc1ZGFkSVpwY3BnSXV0R183WHBsdDEzVFVDbmR3LUpDZlF6UmpnZnFRb3lUSGFpTW1vUnZnNEZkVU90Skp5d1RUZnNkczN3SHh3TEZydw?oc=5",
-"t": "2026-12-22T13:06+09:00",
-"tok": [
-"5조원",
-"누가",
-"부담하나",
-"비용은",
-"산업용",
-"인하",
-"전기료",
-"지역별",
-"차등",
-"할인"
-]
-},
-{
-"kind": "주목",
-"link": "https://view.asiae.co.kr/article/2026122208582696649",
-"t": "2026-12-22T13:06+09:00",
-"tok": [
-"4월",
-"내년",
-"멀수록",
-"산업용",
-"수도권서",
-"시행",
-"싸진다",
-"전기료",
-"지역요금제"
-]
-},
-{
-"kind": "크게",
-"link": "https://www.newsis.com/view/NISX20261222_0003919246",
-"t": "2026-12-22T13:06+09:00",
-"tok": [
-"기술유출",
-"수사",
-"압수수색",
-"의혹",
-"인지",
-"자체",
-"중수청",
-"직원",
-"한화오션"
-]
-},
 {
 "kind": "gov",
 "link": "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&list_no=1493144&act=view",
@@ -8309,6 +8230,207 @@
 "수도권",
 "시세",
 "악성"
+]
+},
+{
+"kind": "gov",
+"link": "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&list_no=1493404&act=view",
+"t": "2026-12-30T13:06+09:00",
+"tok": [
+"2027년부터",
+"2개",
+"어르신에게도",
+"없는",
+"임플란트",
+"지원",
+"치아"
+]
+},
+{
+"kind": "gov",
+"link": "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&list_no=1493389&act=view",
+"t": "2026-12-30T13:06+09:00",
+"tok": [
+"2027년부터",
+"국민연금",
+"노후",
+"달라지는",
+"든든하게",
+"보장합니다",
+"제도",
+"준비부터",
+"청년의"
+]
+},
+{
+"kind": "gov",
+"link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796000",
+"t": "2026-12-30T13:06+09:00",
+"tok": [
+"개편",
+"전면",
+"퇴직연금사업자",
+"평가"
+]
+},
+{
+"kind": "주목",
+"link": "https://www.yna.co.kr/view/AKR20261230059000530",
+"t": "2026-12-30T13:06+09:00",
+"tok": [
+"내년",
+"도수치료",
+"선별집중심사",
+"심평원",
+"자동차보험",
+"추나요법"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1RcW5uQUtCLUNlbTBwMV9lbVB6M09zd1FZUEdacXBNU1R0MW94VElwQnVXTkVJQm1DdkZ0WjB2eEVGZmlRWTNGcTBWZjlDemkwNlViQzJqMGlhX19WcW9nTkp0OXdNeGM?oc=5",
+"t": "2026-12-30T13:06+09:00",
+"tok": [
+"14만명",
+"병역",
+"보험료",
+"사전",
+"신청",
+"연금",
+"지원",
+"청년",
+"출산",
+"크레딧",
+"확대"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1iN09KQ09jVng3RVV6WlU3QTJZUnRrWW9PX1FydVo5d2R6WUJBT3JULUROWEQ3OHpNemFLaEJpekllbF90d1N0ZnJJT3hYMkZYRFBERWJsZXMwcnBoR1c5cVBQQkJ1RVN1cTdtN09R0gFyQVVfeXFMUHdlZ0FPeXpsb09Va2FaYlVVc3pMUWY5a3YzZ1BadC1Nd0lzanllSlVCWDY0MkZfTjZWaTZVVTlMMlUyN3dwLTdfT29lekZRNTlWSkJnUUlnZk14aE8xR1FKazFLNUZFTWQ2WE1Pc09GWERR?oc=5",
+"t": "2026-12-30T13:06+09:00",
+"tok": [
+"000선",
+"25",
+"42",
+"ADR",
+"AI",
+"P500",
+"SK하이닉스",
+"경고음",
+"구글",
+"급락",
+"나스닥",
+"뉴욕증시",
+"데드크로스",
+"반납",
+"코드",
+"탈취"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBWNUVMa2JsbWI1ZE82QkVlM1c2Z0E5TGJlOW00UlFQSklnQkhCRzBtOVBsMEpTTURKU0g1eDhiS1ZBNnRzZXdhdG12S01YYnR3T3RSN0x5WVpDLXhHRXQ3NFRqLVhKUjFpMkZtdg?oc=5",
+"t": "2026-12-30T13:06+09:00",
+"tok": [
+"1분기",
+"공모주",
+"내년",
+"붙는다",
+"수조원",
+"시행",
+"이르면",
+"이자",
+"청약증거금에"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9hVzVrZkRFMFJUdmNvTi1wdElOR0xGNnY0VlNKZkJ0UVRZdDlyaG9GcXJjZUoyX21wdG5RelhEX0NNb2JVSmczWnNKOWduUksyRkhnZU9QN1dldzJuNldEMVVvUQ?oc=5",
+"t": "2026-12-30T13:06+09:00",
+"tok": [
+"2027년",
+"25",
+"농식품바우처",
+"문턱",
+"수산물",
+"신청",
+"완화",
+"이월",
+"인상",
+"임실군",
+"접수",
+"지원금",
+"추가"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9DSzhnSWhPQ2E3Sks1dlgzd3ljTXFSdmFPQkdCTGpHa2NVbzRCaHFNQnJWV3BVTWw0MVQ4NjluRFBKZmVsT3RpT013WVFfVkFkRlBFMFA2aElsbHRPWEM5RnJLQlFfbWREczJBOFdxaDlEZw?oc=5",
+"t": "2026-12-30T13:06+09:00",
+"tok": [
+"가정용",
+"계획",
+"기후장관",
+"없다",
+"인상",
+"전기요금",
+"현재로선"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1hMzJGMGhQUXpPQWJBZnBpWmtLYkZzRDZGWUczdUphclptYXVNZmY2eWRoTm1oVVZnRHFCUjB2Y3h6bnNmdmNEWllhUmNHTjhtUXBaWk0waVFFdmdhR2c3ajFPSmp5YlB1ZG9B?oc=5",
+"t": "2026-12-30T13:06+09:00",
+"tok": [
+"4월",
+"광양",
+"내년",
+"산업용",
+"여수",
+"인하",
+"전기요금"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE02SE01RmMxRzJuTEQ5cTRrTGdkdE1BdUx4eWlNVkltV2hHSk9TLU5xVjFraXBCbzNEUlI3XzZ0UlhlQVI1cWtRVzdOcE9HOTl0M0ktSnBRcXR1OHBrSk9MbmxFR2ljdVUySXc?oc=5",
+"t": "2026-12-30T13:06+09:00",
+"tok": [
+"공정수당",
+"구미시",
+"기간제근로자",
+"도입",
+"적정임금"
+]
+},
+{
+"kind": "크게",
+"link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045928",
+"t": "2026-12-30T13:06+09:00",
+"tok": [
+"AI",
+"구축",
+"내년",
+"상반기",
+"신약개발",
+"유니버스",
+"유한양행",
+"플랫폼"
+]
+},
+{
+"kind": "크게",
+"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1VTEVJN1lFYm5lN2o1QW1aTkltallDQXFCcjJEeHM0aHZZZGtBbk9Dd2hLXzN6eVZkVWlobUdXVDVZaDFKaFhqTUpmZGR1TjhSRmZ0V202RmtURmJFeGxUUmZJdTl3Zw?oc=5",
+"t": "2026-12-30T13:06+09:00",
+"tok": [
+"결론",
+"공소청",
+"군무",
+"아들",
+"의혹",
+"이탈",
+"추미애",
+"혐의없음"
 ]
 }
 ]
