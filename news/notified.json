@@ -1,52 +1,6 @@
 {
-"updated": "2026-12-31T22:07+09:00",
+"updated": "2026-12-31T23:12+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://www.yna.co.kr/view/AKR20261223183000072",
-"t": "2026-12-23T23:06+09:00",
-"tok": [
-"11월",
-"PCE",
-"대비",
-"물가",
-"상회",
-"예상치",
-"전년"
-],
-"g": "https://www.yna.co.kr/view/AKR20261223183000072"
-},
-{
-"kind": "속보",
-"link": "https://www.newsis.com/view/NISX20261223_0003922085",
-"t": "2026-12-23T23:06+09:00",
-"tok": [
-"11월",
-"PCE",
-"높아",
-"대비",
-"물가",
-"상승",
-"예상치보다",
-"전년"
-],
-"g": "https://www.yna.co.kr/view/AKR20261223183000072"
-},
-{
-"kind": "속보",
-"link": "https://www.newsis.com/view/NISX20261223_0003922089",
-"t": "2026-12-23T23:06+09:00",
-"tok": [
-"국회",
-"대법원장",
-"대학생집회",
-"마무리",
-"종료",
-"충돌없이",
-"탄핵규탄"
-],
-"g": "https://www.newsis.com/view/NISX20261223_0003922089"
-},
 {
 "kind": "속보",
 "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBvZ09uSVZHRzgyOFl5Q2JHbDRhV2I5Z0ZyS0V0LWYwWDY3eTU3dVhNbWI3MmZyRVZLbENrOFJ1aUJ0eWwzMmN1enlRYlZDa0M1UHZiQW14djQ?oc=5",
@@ -8007,6 +7961,21 @@
 "필리버스터",
 "합의"
 ]
+},
+{
+"kind": "속보",
+"link": "https://www.newsis.com/view/NISX20261231_0003932005",
+"t": "2026-12-31T23:12+09:00",
+"tok": [
+"18만8000건",
+"부합",
+"시장",
+"신규",
+"실업수당",
+"예상치",
+"청구"
+],
+"g": "https://www.newsis.com/view/NISX20261231_0003932005"
 }
 ]
 }
