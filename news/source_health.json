@@ -1,17 +1,17 @@
 {
- "구글뉴스:S&P500": {
+ "구글뉴스:개인투자자 순매수": {
   "count": 1,
-  "since": "2027-01-01T03:05+09:00",
+  "since": "2027-01-01T04:05+09:00",
   "reason": "HTTPError: HTTP Error 429: Too Many Requests"
  },
- "구글뉴스:달러 강세": {
+ "구글뉴스:리츠": {
   "count": 1,
-  "since": "2027-01-01T03:05+09:00",
+  "since": "2027-01-01T04:05+09:00",
   "reason": "HTTPError: HTTP Error 429: Too Many Requests"
  },
- "구글뉴스:보험사기": {
+ "구글뉴스:보험설계사": {
   "count": 1,
-  "since": "2027-01-01T03:05+09:00",
+  "since": "2027-01-01T04:05+09:00",
   "reason": "HTTPError: HTTP Error 429: Too Many Requests"
  }
 }
