@@ -1,54 +1,6 @@
 {
-"updated": "2026-12-31T19:06+09:00",
+"updated": "2026-12-31T20:06+09:00",
 "items": [
-{
-"kind": "단독",
-"link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9YcXQ3bzNpOWlONzZUcTFJX2RnQUNPWk8yejdfbnVTaWpENnEtanJOLVd1T3h0dE5vWngwekEwelBheDI2S1prNXo2Ylc?oc=5",
-"t": "2026-12-23T20:06+09:00",
-"tok": [
-"20억",
-"강남",
-"강제",
-"경매행",
-"날리나",
-"아파트",
-"이승기",
-"차가원"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1pV3BNY2lDSWhPUGU0OWQ1eXNOMGhkdXIwRFdERVdVZVJTRGxHNTdhdjdrVHFETEd4NmF4MTQwX0VNMmJ5Ul9adkdrWE02WlExRDdiZWpJMnI2TXJVSGJtaXNTcWk5N0tV?oc=5",
-"t": "2026-12-23T20:06+09:00",
-"tok": [
-"15년",
-"2028년부터",
-"기금형",
-"도입",
-"만의",
-"사외적립",
-"의무",
-"일원화",
-"전부개정",
-"퇴직급여법",
-"퇴직연금"
-]
-},
-{
-"kind": "크게",
-"link": "https://www.hani.co.kr/arti/politics/assembly/1293419.html",
-"t": "2026-12-23T20:06+09:00",
-"tok": [
-"논의",
-"대책회의",
-"대통령",
-"부동산",
-"부동산감독원",
-"불법투기",
-"설립",
-"주재"
-]
-},
 {
 "kind": "속보",
 "link": "https://www.newsis.com/view/NISX20261223_0003922015",
@@ -8107,6 +8059,21 @@
 "한파",
 "해돋이"
 ]
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1vYXpicGJ4bWdUdlN6Z2RpX205R3pjOE1PTEJkNW9GTTF2YV8tVkt3c3RQY09aU2FGOVhEa3k1dlcyd2dveXpIdTI2Wm4?oc=5",
+"t": "2026-12-31T20:06+09:00",
+"tok": [
+"1월",
+"1일부로",
+"안정",
+"유가",
+"최고가격제",
+"해제",
+"휘발유"
+],
+"g": "https://www.newsis.com/view/NISX20261231_0003931248"
 }
 ]
 }
