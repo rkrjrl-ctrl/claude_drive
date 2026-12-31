@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T06:06+09:00",
+"updated": "2027-01-01T06:57+09:00",
 "items": [
 {
 "kind": "속보",
@@ -7929,6 +7929,33 @@
 "확대"
 ],
 "g": "https://www.mt.co.kr/politics/2027/01/01/2027010100454467152"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUVhjcFJySkxGeEJQanlna2ltWTI4dlhJOVd2WVN1X2tNTzJrTzhqOU1xTm1mZjYwczRNR0VGVXQ0UFNKVlJZSm1CNE9BY0JER0NtOWxOcGtISkdoOXNPQWM1TDhEUEJsaXhmN0RLZDhNcElkT29vNEU3UHMxN0M4WQ?oc=5",
+"t": "2027-01-01T06:57+09:00",
+"tok": [
+"국채금리",
+"유가",
+"이란",
+"재공습설에",
+"증시"
+],
+"g": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUVhjcFJySkxGeEJQanlna2ltWTI4dlhJOVd2WVN1X2tNTzJrTzhqOU1xTm1mZjYwczRNR0VGVXQ0UFNKVlJZSm1CNE9BY0JER0NtOWxOcGtISkdoOXNPQWM1TDhEUEJsaXhmN0RLZDhNcElkT29vNEU3UHMxN0M4WQ?oc=5"
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1NUTRfME54S1VxTUlzcDBLWEV4VTdvaHF2WmFTR3dxX0VIZGhfMEhhdEdKdEF4bF80SWtiaVhJYUJFbzF4RUZQeG9Baw?oc=5",
+"t": "2027-01-01T06:57+09:00",
+"tok": [
+"2027년",
+"경로",
+"기준금리",
+"연준",
+"인상",
+"제시",
+"추가"
+]
 }
 ]
 }
