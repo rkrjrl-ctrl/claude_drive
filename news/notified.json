@@ -1,31 +1,6 @@
 {
-"updated": "2026-12-31T08:06+09:00",
+"updated": "2026-12-31T09:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1TNFFMb0QzcFV5ZTl3VnZ2SXo4aVdVSnJPeW45QlJ5dWF6X2FkckF2dU1zeG9XWks4dXkxdWV4WU0wRE5ONUt3Q2w4N0IyN1NHeVlWRUw3b1Y3Y0VHcFI3RzBqNWgxM2dmUjdlZXhsYnU3SHg1?oc=5",
-"t": "2026-12-23T08:07+09:00",
-"tok": [
-"WTI",
-"격화에",
-"공습",
-"국제유가",
-"상승",
-"중동"
-],
-"g": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1TNFFMb0QzcFV5ZTl3VnZ2SXo4aVdVSnJPeW45QlJ5dWF6X2FkckF2dU1zeG9XWks4dXkxdWV4WU0wRE5ONUt3Q2w4N0IyN1NHeVlWRUw3b1Y3Y0VHcFI3RzBqNWgxM2dmUjdlZXhsYnU3SHg1?oc=5"
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5RVWRlUG1HWjRZcGF2ek5qVHRiRXlBQnZSRzZrem1hOThVMEtrRER5ZGN0TGxYZ1dxYzlqeV9GN0txZFd2cm8zQlFmT2FqYXFDUVQxbGkyVjc?oc=5",
-"t": "2026-12-23T08:07+09:00",
-"tok": [
-"4만9000달러",
-"돌파",
-"비트코인"
-],
-"g": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5RVWRlUG1HWjRZcGF2ek5qVHRiRXlBQnZSRzZrem1hOThVMEtrRER5ZGN0TGxYZ1dxYzlqeV9GN0txZFd2cm8zQlFmT2FqYXFDUVQxbGkyVjc?oc=5"
-},
 {
 "kind": "속보",
 "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0tLXdXUU1xanFWSHNFRF9oRy1iZlZIR0RLZkpaR0VMUWlrRjE0dXVsWEJ3Y0lsU0tDeEh0QkpITWZzSF9FY2VLMnJJTDJxNjZIUGlqVVNmT0hzdUtlcTEtQkJLbk1laEtkRU83WlVHZzdTUFBGUmJqN2gxQdIBgAFBVV95cUxQMnJYTF9WLUZpekNxbGhaeFRZcnFnZzJCRzljbmhIalhDcktOd0NVNjl1QTh3X1Z5cWNqWm96YnIySURwNzFXRzdRWDk3b3IzcHJxZmxFcDFBbE43YmIzckZ3RUtpUy1NaExxeWZFOG5wZ2RQZERkcVhRbUFFbHREZg?oc=5",
@@ -8474,6 +8449,62 @@
 "연준",
 "올린다",
 "잡은"
+]
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBhUUxmc1ZLSWV0VjdnbUJDcnRObTNKVVhPczc5OVRoSWo5MHVrN3VPQThfdkFQcTVrVXJmazFCWTVpdzFBdVloUEhQWnZxaTdYQTE2UFpsUmpkM1lfandRQkF0U2Z0bVVpa01kWDAwcw?oc=5",
+"t": "2026-12-31T09:06+09:00",
+"tok": [
+"12월",
+"상승",
+"소비자물가",
+"연간"
+],
+"g": "https://www.sedaily.com/article/20132927"
+},
+{
+"kind": "속보",
+"link": "https://www.khan.co.kr/article/202612310817011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+"t": "2026-12-31T09:06+09:00",
+"tok": [
+"3년",
+"만에",
+"상승률",
+"소비자물가",
+"최고"
+],
+"g": "https://www.sedaily.com/article/20132927"
+},
+{
+"kind": "속보",
+"link": "https://www.khan.co.kr/article/202612310817001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+"t": "2026-12-31T09:06+09:00",
+"tok": [
+"4년",
+"고유가에",
+"만에",
+"상승",
+"상승폭",
+"소비자물가",
+"확대"
+],
+"g": "https://www.sedaily.com/article/20132927"
+},
+{
+"kind": "주목",
+"link": "https://www.khan.co.kr/article/202612310807001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+"t": "2026-12-31T09:06+09:00",
+"tok": [
+"70",
+"80",
+"급감",
+"서울",
+"월세",
+"인허가",
+"임대차",
+"전국",
+"주택"
 ]
 }
 ]
