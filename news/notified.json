@@ -1,133 +1,6 @@
 {
-"updated": "2026-12-31T11:06+09:00",
+"updated": "2026-12-31T12:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5rc1NxQnhMSXpqMHN1OVk0S2lDZERlSUlMcElXMzFVVkpyVzFNb21LVk8wUWhhcy11dHJ2S25uOFlZMkszdDdyMnB6NGtTNFhOYkJDdk1SU293RkZNWVJsUjdwUjdHUDRY?oc=5",
-"t": "2026-12-23T11:07+09:00",
-"tok": [
-"107",
-"간편식",
-"넘어",
-"상장",
-"샐러드",
-"엠디에스코리아",
-"주가",
-"코스닥",
-"해외시장으로"
-],
-"g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5rc1NxQnhMSXpqMHN1OVk0S2lDZERlSUlMcElXMzFVVkpyVzFNb21LVk8wUWhhcy11dHJ2S25uOFlZMkszdDdyMnB6NGtTNFhOYkJDdk1SU293RkZNWVJsUjdwUjdHUDRY?oc=5"
-},
-{
-"kind": "속보",
-"link": "https://www.yna.co.kr/view/AKR20261223051100001",
-"t": "2026-12-23T11:07+09:00",
-"tok": [
-"3대",
-"국책은행",
-"금감원",
-"기은",
-"산은",
-"서울",
-"수은",
-"잔류"
-],
-"g": "https://www.newsis.com/view/NISX20261223_0003920425"
-},
-{
-"kind": "속보",
-"link": "https://view.asiae.co.kr/article/2026122310020618523",
-"t": "2026-12-23T11:07+09:00",
-"tok": [
-"3대",
-"국책은행",
-"금감원",
-"서울",
-"세종",
-"이전",
-"잔류",
-"한국은행"
-],
-"g": "https://www.newsis.com/view/NISX20261223_0003920425"
-},
-{
-"kind": "속보",
-"link": "https://www.yna.co.kr/view/AKR20261223053300001",
-"t": "2026-12-23T11:07+09:00",
-"tok": [
-"공급",
-"신설",
-"이전수당",
-"이주종사자",
-"임대주택",
-"전용",
-"정부"
-],
-"g": "https://www.yna.co.kr/view/AKR20261223053300001"
-},
-{
-"kind": "속보",
-"link": "https://view.asiae.co.kr/article/2026122310052939587",
-"t": "2026-12-23T11:07+09:00",
-"tok": [
-"공급",
-"신설",
-"이전수당",
-"이주",
-"임대주택",
-"전용",
-"정부",
-"종사자",
-"지방"
-],
-"g": "https://www.yna.co.kr/view/AKR20261223053300001"
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9FUDFPNXVNS0NzbXpwdlVldlkySUdRY0hGcUVsUmtoc0pBaGpoTV9sWTU1SHNlZkJickZnQ2R5aFYySi1ucEhvWEEyR3MycTJua0lnMndremE5UmdWams2YlZPN3prUWhKemlzU1owVjlqMWdENG5tMC1R0gF6QVVfeXFMTlNvNGVXNUNDQllrVlYxRWMwNDRBY3lyRkRYSzhRRVZXNVZMMHVWNlFXNW9URkhmRFh1dGVNWlAwZmdiNkNiVm9BMWRPX0dGTlBGY0hOWmUxTFUzeWtwcS1xcVh3bDdweTQ4NWplcXlvLUUwcVRuSks3ZHc?oc=5",
-"t": "2026-12-23T11:07+09:00",
-"tok": [
-"5곳",
-"금융기관",
-"세종",
-"예금보험공사",
-"이전",
-"한국은행"
-],
-"g": "https://www.newsis.com/view/NISX20261223_0003920425"
-},
-{
-"kind": "단독",
-"link": "https://www.sedaily.com/article/20130132",
-"t": "2026-12-23T11:07+09:00",
-"tok": [
-"경영독립성도",
-"국가신용등급",
-"기준",
-"변수로",
-"이전",
-"평가",
-"한은"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE52dktyczZoSDZTYnItVVIyZXlsZkk0eGNxT0FqdlJRVXlrTG83aEhEd2stWVBaV1VWXzI5VVpXRmFFMzRycHNoZ3M0WEowTUpVa2NJZWdZZEFsQQ?oc=5",
-"t": "2026-12-23T11:07+09:00",
-"tok": [
-"11",
-"75",
-"기준금리",
-"긴축",
-"서울",
-"아파트값",
-"인상",
-"점검",
-"하락",
-"한은",
-"효과"
-]
-},
 {
 "kind": "단독",
 "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFB1TEJYM3NZQmpUTTdLWTFGUjVVUGFIYXhMUVBJb0RPeHpEYy1lMGxRclo3RTVwcVlhT1dFX1l5MnZQaFlm?oc=5",
@@ -8568,6 +8441,104 @@
 "전망",
 "지속",
 "한은"
+]
+},
+{
+"kind": "gov",
+"link": "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&list_no=1493446&act=view",
+"t": "2026-12-31T12:06+09:00",
+"tok": [
+"건강보험",
+"겪던",
+"대장암",
+"부담으로",
+"비용",
+"적용",
+"전이성",
+"중단",
+"중증",
+"치료",
+"치료제",
+"확대",
+"희귀질환"
+]
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE94MjI3VVhsVjZRYThsRUtxWDQzMDFMSXlJMXVNRzlnazZkcTdGWWlETU0yVHpsNldrRF9uMUltMWFoRnlmaEVHMGFZeUVWWUhNQlhSeUNCQk1LWE0?oc=5",
+"t": "2026-12-31T12:06+09:00",
+"tok": [
+"0원",
+"100만원",
+"2027년",
+"결혼하면",
+"달라지는",
+"대학",
+"등록금은",
+"역대급",
+"지원금"
+],
+"g": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE94MjI3VVhsVjZRYThsRUtxWDQzMDFMSXlJMXVNRzlnazZkcTdGWWlETU0yVHpsNldrRF9uMUltMWFoRnlmaEVHMGFZeUVWWUhNQlhSeUNCQk1LWE0?oc=5"
+},
+{
+"kind": "주목",
+"link": "https://www.medipana.com/news/articleView.html?idxno=425530",
+"t": "2026-12-31T12:06+09:00",
+"tok": [
+"77개",
+"급여",
+"내년부터",
+"부담",
+"산정특례",
+"진료비",
+"확대",
+"희귀질환"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBRT1dFRm1oLWV2dFNzTFRjdklZTEhwekVVT0JtWlhXV2VRQTZQckRZa3VNMk9BYlBmWTMwQVE4ajJaeWNsRzluWjU0Q04xejE2QjNhVGN3d3pLTURTZDB6ajJPMjNPYTJjcFU4Z2haaG9aSjjSAXdBVV95cUxNcnNEWWJwZERzSjQyaVk0TDYtUFpQRUQ1dmVnQXp1Z0RWY0daeWtZaWZJbnY0NTdNRFl4UnVmQ1NVWUVWaVJ5c1pzemFCTjlOVlhYa0J1bWdGcXpDQmg0TFJGT2pvblBjNkRQd1JyWWtlM2dZaXhUZw?oc=5",
+"t": "2026-12-31T12:06+09:00",
+"tok": [
+"1연금",
+"1인",
+"국민연금",
+"무소득",
+"배우자도",
+"전환",
+"지역가입",
+"추진"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE54UHMwM3A5SXJWVUE4TWVndTlpOE1FbmdBMmctNkF6VXNMWVB0M2Z6OXhRRExocWhkNFVlQUZ1UHBGNTFEUkhXN0tWRkZqWkRibVZDUFFzSVVGYlNRWTlpT2VLaXJOUXdXdkFsLXN3?oc=5",
+"t": "2026-12-31T12:06+09:00",
+"tok": [
+"2027년",
+"개편",
+"고용보험",
+"국민연금",
+"달라지는",
+"민생제도",
+"세제"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917782&plink=RSSLINK&cooper=RSSREADER",
+"t": "2026-12-31T12:06+09:00",
+"tok": [
+"52억",
+"구해줘",
+"길바닥",
+"나앉을",
+"믿었는데",
+"자막뉴스",
+"전세사기",
+"터졌다",
+"폭탄",
+"홈즈"
 ]
 }
 ]
