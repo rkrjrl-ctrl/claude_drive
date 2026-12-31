@@ -1,1 +1,1 @@
-{"date": "2026-12-31", "problems": ["wti: HTTPError HTTP Error 403: Forbidden"]}
+{"date": "2027-01-01", "problems": ["treasury: HTTPError HTTP Error 404: Not Found", "wti: HTTPError HTTP Error 403: Forbidden"]}
