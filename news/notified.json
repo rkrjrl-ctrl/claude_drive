@@ -1,86 +1,6 @@
 {
-"updated": "2026-12-31T12:06+09:00",
+"updated": "2026-12-31T13:06+09:00",
 "items": [
-{
-"kind": "단독",
-"link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFB1TEJYM3NZQmpUTTdLWTFGUjVVUGFIYXhMUVBJb0RPeHpEYy1lMGxRclo3RTVwcVlhT1dFX1l5MnZQaFlm?oc=5",
-"t": "2026-12-23T12:07+09:00",
-"tok": [
-"5년",
-"계약",
-"국산",
-"다음",
-"렉라자",
-"번째",
-"신약으로",
-"위험분담제"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1EUElGcHRzZ2hxdzB3bHZjeTNtcW5hb1FZT0ItVGdXYlBmXzRQSWl6WFByTlBORVFKaFM2dUd5NlRUMU04OE1BaWI5eU5lX0I5WFpZQWE1QQ?oc=5",
-"t": "2026-12-23T12:07+09:00",
-"tok": [
-"13월의",
-"국세청",
-"맞춤",
-"사회",
-"안내",
-"연말정산",
-"월급",
-"절세법",
-"초년생"
-]
-},
-{
-"kind": "크게",
-"link": "https://www.yonhapnewstv.co.kr/news/AKR20261223103655Pa8",
-"t": "2026-12-23T12:07+09:00",
-"tok": [
-"내년",
-"상승",
-"서울",
-"우려",
-"전망",
-"전월세난",
-"주산연",
-"집값"
-]
-},
-{
-"kind": "gov",
-"link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795124",
-"t": "2026-12-23T13:06+09:00",
-"tok": [
-"736억",
-"AI",
-"기술",
-"미래",
-"바이오",
-"선점에",
-"신약부터",
-"인터페이스까지",
-"컴퓨터",
-"투자"
-]
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9hcTVhYXVDOUVubl9CeEh6cHJESUU2eGdaTDJNZmdONlNBd1R6MTQ3aVd4aDJSRmNxNm9RRjF3cWYyclllaS1ub1RmVm9IYXZNWTZtX0s3RmRfdTlYRDZFX2t3?oc=5",
-"t": "2026-12-23T13:06+09:00",
-"tok": [
-"9000",
-"간다",
-"내년",
-"발표",
-"전망",
-"주요",
-"증권사",
-"최대",
-"코스피"
-],
-"g": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9hcTVhYXVDOUVubl9CeEh6cHJESUU2eGdaTDJNZmdONlNBd1R6MTQ3aVd4aDJSRmNxNm9RRjF3cWYyclllaS1ub1RmVm9IYXZNWTZtX0s3RmRfdTlYRDZFX2t3?oc=5"
-},
 {
 "kind": "gov",
 "link": "https://www.klia.or.kr/board/2/list.do",
@@ -8539,6 +8459,70 @@
 "터졌다",
 "폭탄",
 "홈즈"
+]
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5NOU5QcW1FS0NUN3dqMTllUWhSaVE1dW9LaFRqTmVORGlFeDdsWFk0dUpYMGZhMGhTVkVRVHMyTGdqendKdURwWE9BLXloc294d0J1Ng?oc=5",
+"t": "2026-12-31T13:06+09:00",
+"tok": [
+"100만원",
+"국립대",
+"등록금",
+"무료",
+"부부에",
+"새해",
+"신입생",
+"지방",
+"혼인신고"
+],
+"g": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5NOU5QcW1FS0NUN3dqMTllUWhSaVE1dW9LaFRqTmVORGlFeDdsWFk0dUpYMGZhMGhTVkVRVHMyTGdqendKdURwWE9BLXloc294d0J1Ng?oc=5"
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5naTUzcmdjNE9BdUtBUENFSmRnTmpGdlRQVmhtR1M2eGpOX05fdktTcmVBMHV3aEFiYWQyc1UwRnk4WHhONkJTa0VidmFBTlUzU0pocjI1eHVMMTE3MXc?oc=5",
+"t": "2026-12-31T13:06+09:00",
+"tok": [
+"AI",
+"고려",
+"기준금리",
+"나와",
+"물가",
+"미국",
+"빅스텝",
+"새해에도",
+"시사",
+"언급도",
+"연준",
+"인상"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBSTEdKNGFINmtTNklncnZxYlh5VE85eVA4QWRVMDF2Y2l1WF9NLTdkV3J6a0NMREFsVVZTaTY1X1ViM1BQSjFBbDcyOENHcUpIamsxNVRQYkxDYzNIMjdaOQ?oc=5",
+"t": "2026-12-31T13:06+09:00",
+"tok": [
+"100만원",
+"신설",
+"육아수당",
+"프리랜서",
+"혼인지원금"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBwOERnZldiclkyTUxpQnljTUhxYnN5dmRidTRlMTh6anN4ZVNkc2tPRFVJZ2NmWW80cUZFZl9ucDNMTWl5ajdqcWdpQlluWmRLV0VlRVNwbFI?oc=5",
+"t": "2026-12-31T13:06+09:00",
+"tok": [
+"150만원",
+"1천만원",
+"낳으면",
+"새해",
+"아이맞이지원금",
+"육아수당",
+"자영업자",
+"첫째",
+"프리랜서도"
 ]
 }
 ]
