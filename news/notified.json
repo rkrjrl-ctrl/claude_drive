@@ -1,54 +1,6 @@
 {
-"updated": "2026-12-31T20:06+09:00",
+"updated": "2026-12-31T21:11+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://www.newsis.com/view/NISX20261223_0003922015",
-"t": "2026-12-23T21:06+09:00",
-"tok": [
-"AA",
-"국가신용등급",
-"내년",
-"성장률",
-"유지",
-"전망",
-"피치"
-],
-"g": "https://www.newsis.com/view/NISX20261223_0003922015"
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBmV2IxNnZwYUhvZmg1WThib2RVVzVGSTYyTUpXMHJnTFdBbnZHWncwSmpPUk92ZVFCaHNiMVA5a0N2MGVYejRGbDV3R1k3YXdvRmR1ZGFR?oc=5",
-"t": "2026-12-23T21:06+09:00",
-"tok": [
-"AA",
-"내년",
-"성장률",
-"신용등급",
-"안정적",
-"유지",
-"전망",
-"피치"
-],
-"g": "https://www.newsis.com/view/NISX20261223_0003922015"
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5qQ2I5TWhLNEVZS0xOUzNFLWpzTDJWZnR5MFVaWXhuQ2lNVXhfU01yNkNhY0JlVzFkcHVSNV9OaGFJTXdXQVBLTUNrSU5OUy1MVTU0?oc=5",
-"t": "2026-12-23T21:06+09:00",
-"tok": [
-"1만",
-"2027년",
-"223만",
-"300원",
-"700원",
-"계산",
-"시급",
-"월급",
-"주휴수당",
-"최저임금"
-]
-},
 {
 "kind": "속보",
 "link": "https://www.hankyung.com/article/2026122390927",
