@@ -1,1 +1,12 @@
-{}
+{
+ "구글뉴스:암 치료비": {
+  "count": 1,
+  "since": "2026-12-31T16:05+09:00",
+  "reason": "HTTPError: HTTP Error 429: Too Many Requests"
+ },
+ "구글뉴스:화재보험": {
+  "count": 1,
+  "since": "2026-12-31T16:05+09:00",
+  "reason": "HTTPError: HTTP Error 429: Too Many Requests"
+ }
+}
