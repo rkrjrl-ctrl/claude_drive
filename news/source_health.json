@@ -1,21 +1,11 @@
 {
- "아시아경제": {
+ "구글뉴스:도수치료 비급여": {
   "count": 1,
-  "since": "2027-01-01T19:05+09:00",
-  "reason": "URLError: <urlopen error timed out>"
- },
- "아시아경제 부동산": {
-  "count": 1,
-  "since": "2027-01-01T19:05+09:00",
-  "reason": "URLError: <urlopen error timed out>"
- },
- "아시아경제 증권": {
-  "count": 1,
-  "since": "2027-01-01T19:05+09:00",
-  "reason": "URLError: <urlopen error timed out>"
+  "since": "2027-01-01T20:05+09:00",
+  "reason": "HTTPError: HTTP Error 429: Too Many Requests"
  },
  "파이낸셜뉴스 금융": {
-  "count": 2,
+  "count": 3,
   "since": "2027-01-01T18:06+09:00",
   "reason": "받았지만 글이 0건"
  }
