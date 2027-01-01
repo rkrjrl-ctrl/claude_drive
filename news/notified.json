@@ -1,201 +1,6 @@
 {
-"updated": "2027-01-01T10:06+09:00",
+"updated": "2027-01-01T11:06+09:00",
 "items": [
-{
-"kind": "gov",
-"link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795314",
-"t": "2026-12-24T11:06+09:00",
-"tok": [
-"400만",
-"6억",
-"개인정보위",
-"과징금",
-"델인터내셔널에",
-"부과",
-"안전조치",
-"위반한",
-"의무"
-]
-},
-{
-"kind": "gov",
-"link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795316",
-"t": "2026-12-24T11:06+09:00",
-"tok": [
-"2027학년도",
-"공고",
-"대학",
-"대학원",
-"등록금",
-"보도참고자료",
-"산정방법",
-"인상률"
-]
-},
-{
-"kind": "속보",
-"link": "https://www.yna.co.kr/view/AKR20261224052000004",
-"t": "2026-12-24T11:06+09:00",
-"tok": [
-"가처분은",
-"결론",
-"대법원장",
-"조희대",
-"직무정지",
-"추후"
-],
-"g": "https://www.yna.co.kr/view/AKR20261224052000004"
-},
-{
-"kind": "단독",
-"link": "https://www.econovill.com/news/articleView.html?idxno=762141",
-"t": "2026-12-24T11:06+09:00",
-"tok": [
-"낙인",
-"더스윙",
-"모녀",
-"보험사도",
-"사고",
-"송도",
-"없는",
-"유발자",
-"인천",
-"잊었나",
-"킥라니"
-]
-},
-{
-"kind": "단독",
-"link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBIazlSdmtHS1pHMmVBYjlLaDlXUXBoM1hNX3pYNk1oNjVKSVV2Q2ZWQUxSNTZuWmY4V0FKbFhIaUxTSC1zcEtCb0hzOENaMURzOTZseG9nZw?oc=5",
-"t": "2026-12-24T11:06+09:00",
-"tok": [
-"5년간",
-"7000만원",
-"과징금",
-"내과원장",
-"당혹",
-"믿고",
-"심평원",
-"안내",
-"처분에",
-"청구했는데"
-]
-},
-{
-"kind": "속보",
-"link": "https://www.mt.co.kr/society/2026/12/24/2026122410222116996",
-"t": "2026-12-24T11:06+09:00",
-"tok": [
-"9440억",
-"기각",
-"노소영",
-"대법원",
-"상고",
-"재산분할",
-"최태원",
-"확정"
-],
-"g": "https://www.mt.co.kr/society/2026/12/24/2026122410222116996"
-},
-{
-"kind": "속보",
-"link": "https://www.khan.co.kr/article/202612241024001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
-"t": "2026-12-24T11:06+09:00",
-"tok": [
-"9440억원",
-"9년",
-"노소영에",
-"다툼",
-"대법원",
-"마무리",
-"법정",
-"지급",
-"최태원",
-"확정"
-],
-"g": "https://www.mt.co.kr/society/2026/12/24/2026122410222116996"
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1yQm5fdnR6OXpLT3hVUzJCVmFNbjdGS0hKNXRVZll0SUJ4b3hiOUw5Z1dBTmtTNDdHMlFYYlpvemRXSExXLUE5OWJMODU2cUhMczRWcGFsMjRwVUppdVNaM1NUYld0a3Z5QmI5NXlKcHV3QWM?oc=5",
-"t": "2026-12-24T11:06+09:00",
-"tok": [
-"OCC",
-"검토",
-"규제",
-"발행사",
-"스테이블코인",
-"시행",
-"앞두고",
-"완화",
-"지니어스법"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNaXotcG91V3JfYjdSV1pXVllVTjhtXzFTYkFpcnhPQlk1LXNkeVdhM2JtS0JMZlltWWI0RE9jUUVrMFE3TWFjMDZwQ2xjbmJQRURDN2hXRkV4NVB2dzQ4WS1UY3BFV1dBMnVfbnZ2dFljMXdmcEgwTE96LURkanBLLVJCV2pRNTRLRXJ6THpOQ2s4VmhmOGVkQ29Ha3U5V1FGRExIQzNnbzFOaDA4VlI5SnMwcU9mWjNLWllsWmxPYUtTWks3QVZOMzNLejY3bEZISHJpMnpsLTUzR0h5ZlZhTGM1Nmp3VnEyZVhEbHZGNUtWMU55Q21raGQ5MTJfQThNOUtncGxsTkVJX3hKTmVtSkxtRE1KcUhoc3NFd3RfeFVIWU0?oc=5",
-"t": "2026-12-24T11:06+09:00",
-"tok": [
-"금융",
-"무료",
-"보상",
-"보험",
-"사기",
-"웰컴저축은행",
-"지원",
-"취약계층에",
-"피해"
-]
-},
-{
-"kind": "크게",
-"link": "https://www.hani.co.kr/arti/society/society_general/1293482.html",
-"t": "2026-12-24T11:06+09:00",
-"tok": [
-"2명",
-"대학가",
-"방화",
-"사망",
-"실화",
-"아닌",
-"적용",
-"혐의",
-"화재"
-]
-},
-{
-"kind": "크게",
-"link": "https://www.mt.co.kr/thebio/2026/12/24/2026122411034722212",
-"t": "2026-12-24T11:06+09:00",
-"tok": [
-"대원제약",
-"도전",
-"번째",
-"신약",
-"신청",
-"위식도역류질환",
-"치료제",
-"파도원",
-"허가"
-]
-},
-{
-"kind": "크게",
-"link": "https://www.fnnews.com/news/202612240726084474",
-"t": "2026-12-24T11:06+09:00",
-"tok": [
-"559명",
-"5시",
-"규탄",
-"대법원장",
-"새벽",
-"제주대생",
-"조희대",
-"초유의",
-"탄핵",
-"탄핵소추"
-]
-},
 {
 "kind": "속보",
 "link": "https://www.newsis.com/view/NISX20261224_0003922760",
@@ -8127,6 +7932,24 @@
 "캐나다산",
 "트럼프"
 ]
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE03RUt3NTEyaU00cHB5aFJNZW1DUzVPdXZVWENzUVU4ZDZPc0FQV2hLWVByZnR5NU9PSkFPM2xBUURzNy1QZGV6Tms4RmFaUkVabG9lWERpMlM1a0FkRndadTVIaWZFaHVfQ0xUNllSM2lMa0J1?oc=5",
+"t": "2027-01-01T11:06+09:00",
+"tok": [
+"1931억",
+"1조",
+"68",
+"달러로",
+"수출",
+"역대",
+"연간",
+"작년",
+"증가",
+"최대"
+],
+"g": "https://www.fnnews.com/news/202701010858261354"
 }
 ]
 }
