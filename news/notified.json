@@ -1,110 +1,6 @@
 {
-"updated": "2027-01-01T11:50+09:00",
+"updated": "2027-01-01T13:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://www.newsis.com/view/NISX20261224_0003922760",
-"t": "2026-12-24T12:07+09:00",
-"tok": [
-"대법원",
-"명태균",
-"무상",
-"무죄",
-"여론조사",
-"확정"
-],
-"g": "https://www.mt.co.kr/society/2026/12/24/2026122410222116996"
-},
-{
-"kind": "속보",
-"link": "https://www.mt.co.kr/society/2026/12/24/2026122411004379371",
-"t": "2026-12-24T12:07+09:00",
-"tok": [
-"대법원",
-"명태균",
-"무죄",
-"여론조사",
-"위반",
-"윤석열",
-"정치자금법",
-"확정"
-],
-"g": "https://www.mt.co.kr/society/2026/12/24/2026122410222116996"
-},
-{
-"kind": "크게",
-"link": "https://www.khan.co.kr/article/202612240814001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-"t": "2026-12-24T12:07+09:00",
-"tok": [
-"20개월만에",
-"9개월만에",
-"기대는",
-"달째",
-"상승",
-"소비심리",
-"일자리",
-"전망",
-"집값",
-"최대폭",
-"최저",
-"하락",
-"후퇴"
-]
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kaEVuRTRMd29mUjctOHlVUEkwcVpjNGVMeUlaMG5qbTU0blRORWJjYjA3SFJxSllNd0ZGREhONGdXZG5WckJTS2U5cTJGOEctRlVnczRxbFN6UdIBX0FVX3lxTE5TV1RHR1M4SGdoNnJsaHVFTDZJYW90bUpVcVBqY2FzV3k1MndHN0ZGLTJHNXRjUFZmWkpNd180cmxPS0hzU2FFSlBxSDhCRmhSRF9PTFhnUFBFMENFTDU4?oc=5",
-"t": "2026-12-24T13:06+09:00",
-"tok": [
-"9440억원",
-"9년",
-"노소영에",
-"다툼",
-"대법원",
-"마무리",
-"법정",
-"지급",
-"최태원",
-"확정"
-],
-"g": "https://www.mt.co.kr/society/2026/12/24/2026122410222116996"
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oaDBZYXJBbUJOZjFYTnhZbFBtRlEtZHpTSlc4TEFiUndMZEZBSjh6Mk9oVjRXLWFRdExRUjIzSDl1blNzczJwWFE0ZmdzRk82cEZSWE1tQkZZZEpsbjYw?oc=5",
-"t": "2026-12-24T13:06+09:00",
-"tok": [
-"172",
-"8개",
-"구서",
-"산업용",
-"역설",
-"인천",
-"인하",
-"전국",
-"전기료",
-"전기요금의",
-"전력자급률",
-"절반",
-"평균",
-"폭은"
-]
-},
-{
-"kind": "크게",
-"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008908356&plink=RSSLINK&cooper=RSSREADER",
-"t": "2026-12-24T13:06+09:00",
-"tok": [
-"당원권",
-"무효소송",
-"배현진",
-"사퇴해야",
-"승소",
-"정지",
-"지도부",
-"징계"
-]
-},
 {
 "kind": "gov",
 "link": "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&list_no=1493303&act=view",
@@ -8002,6 +7898,32 @@
 "소상공인",
 "시대",
 "최저임금"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9vTjUzSWRqWFBoREExYS1tMnpXS0tSVzR6OS1mQUQyUkhUTDRXTnR2RTAxaU1ZSkVFVnlzTE5FYzc4VWVsVW13dTNOQWk0elVtMHh6R0hkQUlsd0w2UXRZQ0lCSQ?oc=5",
+"t": "2027-01-01T13:06+09:00",
+"tok": [
+"도수치료",
+"심사",
+"의과",
+"자동차보험",
+"진료비",
+"타깃"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4wZjJtVS1vbHFldjVoTzN1TGRtaGU0NEh0ZUd1M2kxQkFMbkhhZTF3ZEp6MVNhNXBuRXJsT2ZUN0p3a2RkbUNZUEpxRUlNSkxOa193UHE3MkhsaHQyMU5n?oc=5",
+"t": "2027-01-01T13:06+09:00",
+"tok": [
+"공정수당",
+"구미시",
+"기간제근로자",
+"새해부터",
+"시행",
+"적정임금"
 ]
 }
 ]
