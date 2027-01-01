@@ -1,259 +1,6 @@
 {
-"updated": "2027-01-01T15:06+09:00",
+"updated": "2027-01-01T16:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBJYm5Qc0x6MWg4emVNMDVJRlRXeFI2ZUxTTnBYWEZ2NkFBUGJlcUZXZU9KSkVYQmlsb0gzdjRTYmo1ZWF0S1h1bDNaRFhFUXlaa0l4MHg5ZEs?oc=5",
-"t": "2026-12-24T15:07+09:00",
-"tok": [
-"4주째",
-"꺾였다",
-"서울",
-"아파트값",
-"양천",
-"영등포도",
-"하락"
-],
-"g": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBJYm5Qc0x6MWg4emVNMDVJRlRXeFI2ZUxTTnBYWEZ2NkFBUGJlcUZXZU9KSkVYQmlsb0gzdjRTYmo1ZWF0S1h1bDNaRFhFUXlaa0l4MHg5ZEs?oc=5"
-},
-{
-"kind": "단독",
-"link": "https://www.fnnews.com/news/202612221458260264",
-"t": "2026-12-24T15:07+09:00",
-"tok": [
-"10년째",
-"꿈틀",
-"물류단지",
-"시장정비사업",
-"시흥유통상가",
-"아파트",
-"지지부진",
-"짓자"
-]
-},
-{
-"kind": "속보",
-"link": "https://www.mt.co.kr/society/2026/12/24/2026122414131360140",
-"t": "2026-12-24T15:07+09:00",
-"tok": [
-"기존",
-"대법",
-"대법관",
-"배당",
-"배제",
-"예정",
-"재판소원",
-"주심",
-"취소사건"
-],
-"g": "https://www.mt.co.kr/society/2026/12/24/2026122414131360140"
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5qT1puVk5zWDVieF9ob1RBS2ZvdC1FY1g5VF9scVg0UjNXVVpxazVnNGxMZXJJdVkzZkxxTURaWkpHbUNKNDRFeG5TTkFQQTllUzVKclJuMFJGNjZCYUY1RWJkbE5QVlV4RmhtWUhkYmdvdw?oc=5",
-"t": "2026-12-24T15:07+09:00",
-"tok": [
-"2027년",
-"30",
-"38만원",
-"기초연금",
-"달라진다",
-"받나",
-"부부",
-"소득",
-"수령액도",
-"인상",
-"하위"
-]
-},
-{
-"kind": "주목",
-"link": "https://www.edaily.co.kr/News/Read?newsId=03995046645681800",
-"t": "2026-12-24T15:07+09:00",
-"tok": [
-"국민연금공단",
-"본부",
-"부서장",
-"인사",
-"전보"
-]
-},
-{
-"kind": "주목",
-"link": "https://www.edaily.co.kr/News/Read?newsId=03998326645681800",
-"t": "2026-12-24T15:07+09:00",
-"tok": [
-"노사",
-"인상",
-"임금",
-"임단협",
-"체결",
-"총파업",
-"최종",
-"코레일",
-"피한"
-]
-},
-{
-"kind": "gov",
-"link": "https://www.fsc.go.kr/no010101/88463",
-"t": "2026-12-24T16:06+09:00",
-"tok": [
-"1조원",
-"3개",
-"게시글",
-"규모",
-"금일",
-"대부업권",
-"대형",
-"등록된",
-"매각의사",
-"매입채권추심업체",
-"사각지대를",
-"새도약기금",
-"지원의",
-"참여를",
-"채권",
-"표명",
-"해소하겠습니다",
-"확대하여"
-]
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1aQU16RUxYcWRLNUdjdFk2bVhaMmFpb3hxUlhXcS1LazRsUWh5LXNvUWt0VGptOVlHOTBVMmQwMEwwb09kaFA1MWFYR3JocW5mZnNkRGxLaFVPcldwTlRNLTJoZjJucnF1?oc=5",
-"t": "2026-12-24T16:06+09:00",
-"tok": [
-"24시간",
-"4만7천달러대",
-"5종",
-"리플",
-"반등",
-"비트코인",
-"상승",
-"일제히",
-"주요"
-],
-"g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1aQU16RUxYcWRLNUdjdFk2bVhaMmFpb3hxUlhXcS1LazRsUWh5LXNvUWt0VGptOVlHOTBVMmQwMEwwb09kaFA1MWFYR3JocW5mZnNkRGxLaFVPcldwTlRNLTJoZjJucnF1?oc=5"
-},
-{
-"kind": "단독",
-"link": "https://www.insjournal.co.kr/news/articleView.html?idxno=34673",
-"t": "2026-12-24T16:06+09:00",
-"tok": [
-"1월",
-"6일",
-"IBK기업은행",
-"KDB생명",
-"공식",
-"내년",
-"발표",
-"방식",
-"예정",
-"인수",
-"주체",
-"촉각"
-]
-},
-{
-"kind": "속보",
-"link": "https://www.newsis.com/view/NISX20261224_0003923306",
-"t": "2026-12-24T16:06+09:00",
-"tok": [
-"23",
-"30포인트",
-"45",
-"737",
-"내린",
-"마감",
-"코스닥"
-],
-"m": 1,
-"g": "https://www.newsis.com/view/NISX20261224_0003923306"
-},
-{
-"kind": "속보",
-"link": "https://www.newsis.com/view/NISX20261224_0003923304",
-"t": "2026-12-24T16:06+09:00",
-"tok": [
-"22",
-"43",
-"44",
-"5246",
-"99포인트",
-"마감",
-"오른",
-"코스피"
-],
-"m": 1,
-"g": "https://www.newsis.com/view/NISX20261224_0003923306"
-},
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA4eW9fMTB4YVo4YnNPVml4UG8zTDZZOHMxallyQlpSSEZORUFFSzNHcDRxaTVlUFdxLVk1dUFuS0ZfdFcxNjBFcmFJYk5nYzRTRG1jQw?oc=5",
-"t": "2026-12-24T16:06+09:00",
-"tok": [
-"23",
-"30p",
-"45",
-"737",
-"내린",
-"마감",
-"코스닥"
-],
-"m": 1,
-"g": "https://www.newsis.com/view/NISX20261224_0003923306"
-},
-{
-"kind": "속보",
-"link": "http://www.edaily.co.kr/news/newspath.asp?newsid=04063926645681800",
-"t": "2026-12-24T16:06+09:00",
-"tok": [
-"44",
-"그쳐",
-"기대",
-"무색",
-"산타랠리",
-"상승",
-"코스피"
-],
-"m": 1,
-"g": "https://www.newsis.com/view/NISX20261224_0003923306"
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9SOXhESWk1OC1JWWU0VlpQSlo2bERUREU3SFlIUW9Wd1NlWHFHY1ZTc3hDYkVveGJIRm10NG13dGNnMDJKUzZRYzNFM05QdWJ4ZHJ1TWwzNThKWkhhR3g5RHAyWVZoOWVGaWIxYg?oc=5",
-"t": "2026-12-24T16:06+09:00",
-"tok": [
-"4세대",
-"5년",
-"가입자",
-"뉴스",
-"만에",
-"모두",
-"부담",
-"실손보험료",
-"인상",
-"최대",
-"커진다"
-]
-},
-{
-"kind": "크게",
-"link": "https://www.khan.co.kr/article/202612241516001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-"t": "2026-12-24T16:06+09:00",
-"tok": [
-"3년8개월",
-"4주",
-"낙폭",
-"만에",
-"서울",
-"아파트값",
-"연속",
-"최대",
-"하락"
-]
-},
 {
 "kind": "단독",
 "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9zdHk4WWRnaFBWMUFSQ1Vidi1vdjh5cXpiN3dqOFd3cXZQd080a0dxQ3VoRGZscmxSQkcxcFFkZWU2NzUyQlo2dHdXT3BtUkZnMWNxRmtCRnZiN29COHpacll5M0xxWnd1WDZUa3Vn?oc=5",
@@ -7893,6 +7640,35 @@
 "진화",
 "한림항서",
 "화재"
+]
+},
+{
+"kind": "단독",
+"link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE91d2xIcmFnRWFWZjdqSkhmTy1xbV9JVFN5RmdUYldNU3ZlVG1wVGxlbUlzSnNmOGRJSHo5U0JTVUFkcWsyeFNic3ZieDY4Uk1KQXc?oc=5",
+"t": "2027-01-01T16:06+09:00",
+"tok": [
+"10년",
+"검토",
+"광역상수도",
+"꿈틀",
+"동결됐던",
+"요금도",
+"인상",
+"정부"
+]
+},
+{
+"kind": "주목",
+"link": "https://www.sedaily.com/article/20133279",
+"t": "2027-01-01T16:06+09:00",
+"tok": [
+"1조",
+"깜빡한",
+"보험으로",
+"사고도",
+"실손보험금",
+"찾아준다",
+"키즈풀"
 ]
 }
 ]

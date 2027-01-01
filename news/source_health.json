@@ -1,12 +1,17 @@
 {
- "구글뉴스:보험사 실적": {
+ "구글뉴스:국제 유가": {
   "count": 1,
-  "since": "2027-01-01T15:05+09:00",
+  "since": "2027-01-01T16:05+09:00",
   "reason": "HTTPError: HTTP Error 429: Too Many Requests"
  },
- "구글뉴스:퇴직연금 수익률": {
+ "구글뉴스:배당주": {
   "count": 1,
-  "since": "2027-01-01T15:05+09:00",
+  "since": "2027-01-01T16:05+09:00",
+  "reason": "HTTPError: HTTP Error 429: Too Many Requests"
+ },
+ "구글뉴스:코스피 전망": {
+  "count": 1,
+  "since": "2027-01-01T16:05+09:00",
   "reason": "HTTPError: HTTP Error 429: Too Many Requests"
  }
 }
