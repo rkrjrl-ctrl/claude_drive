@@ -1,11 +1,6 @@
 {
- "구글뉴스:도수치료 비급여": {
-  "count": 1,
-  "since": "2027-01-01T20:05+09:00",
-  "reason": "HTTPError: HTTP Error 429: Too Many Requests"
- },
  "파이낸셜뉴스 금융": {
-  "count": 3,
+  "count": 4,
   "since": "2027-01-01T18:06+09:00",
   "reason": "받았지만 글이 0건"
  }
