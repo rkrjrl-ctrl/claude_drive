@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T00:06+09:00",
+"updated": "2027-01-02T01:06+09:00",
 "items": [
 {
 "kind": "속보",
@@ -7475,6 +7475,41 @@
 "차종만",
 "최대",
 "테슬라"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE85d1NrZFlBM2hTZzk0VzhhRFV5MW0zSURnanNiVkRWbE9pb0FQVjBnUFZab1pVYTlxSzU1c1FraUZMUjlxZFhNTWNvLTZBMHpWclVvbTFPZ0tFamlKTHpHdw?oc=5",
+"t": "2027-01-02T01:06+09:00",
+"tok": [
+"10",
+"319만원",
+"7980원",
+"국민연금",
+"늘어",
+"보험료율",
+"본인",
+"부담",
+"쇼츠",
+"자치의정브리핑",
+"직장인"
+]
+},
+{
+"kind": "주목",
+"link": "https://www.khan.co.kr/article/202612311519001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+"t": "2027-01-02T01:06+09:00",
+"tok": [
+"50",
+"교통비",
+"모두의카드",
+"새벽",
+"새해부터",
+"첫차",
+"타면",
+"혜택",
+"확대",
+"환급"
 ]
 }
 ]

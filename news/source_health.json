@@ -1,21 +1,21 @@
 {
  "서울경제 경제": {
-  "count": 1,
+  "count": 2,
   "since": "2027-01-02T00:06+09:00",
   "reason": "HTTPError: HTTP Error 403: Forbidden"
  },
  "서울경제 금융": {
-  "count": 1,
+  "count": 2,
   "since": "2027-01-02T00:06+09:00",
   "reason": "HTTPError: HTTP Error 403: Forbidden"
  },
  "서울경제 부동산": {
-  "count": 1,
+  "count": 2,
   "since": "2027-01-02T00:06+09:00",
   "reason": "HTTPError: HTTP Error 403: Forbidden"
  },
  "파이낸셜뉴스 금융": {
-  "count": 7,
+  "count": 8,
   "since": "2027-01-01T18:06+09:00",
   "reason": "받았지만 글이 0건"
  }
