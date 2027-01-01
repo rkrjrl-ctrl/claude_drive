@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T11:06+09:00",
+"updated": "2027-01-01T11:50+09:00",
 "items": [
 {
 "kind": "속보",
@@ -7950,6 +7950,59 @@
 "최대"
 ],
 "g": "https://www.fnnews.com/news/202701010858261354"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE81dmp6M0NnaXc1c0czeUNSRUNEMlFocWt2bEdCcHlnOUN2Y2dOYkpTZld2UnlJNEwzTGpuYUdobFFXZzJseXRZZ3ZoQlFZNDQzY2c?oc=5",
+"t": "2027-01-01T11:50+09:00",
+"tok": [
+"12월",
+"700달러",
+"745억달러",
+"돌파",
+"반도체",
+"수출",
+"월간"
+],
+"g": "https://www.fnnews.com/news/202701010858261354"
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE90bXhlYzltb3E2QlQxWURBNnpPQmNIRlVQSkJUdTM1cHRKVTJiYUw0b3VXYi1wVjlTbjZiTl9UM1pocEtQQ0pEU2dHTXlvRHphTDNSZkF4UU9WUmtfN2dGTUh5dDJOZw?oc=5",
+"t": "2027-01-01T11:50+09:00",
+"tok": [
+"4년",
+"놓친",
+"달라지나",
+"뭐가",
+"보험",
+"분급",
+"새해",
+"설계사",
+"수수료는",
+"실손보험금",
+"찾아주고"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Vd01xdGlid1hsTEhCamRraEdkNVlFN3JUUmdhZGFGTUNiWUtEY0dQZDVGSW9teGsyeWVtcnllX0pJeVFiNEJCTWpHN1pGQlNWdGkxSXE1TmdvUUVKMFZHMEFpYjdCcjlSMWMyNGthWWs?oc=5",
+"t": "2027-01-01T11:50+09:00",
+"tok": [
+"1만700원",
+"가중",
+"개막",
+"개선",
+"고용",
+"근로자",
+"기대",
+"노동",
+"부담",
+"소득",
+"소상공인",
+"시대",
+"최저임금"
+]
 }
 ]
 }
