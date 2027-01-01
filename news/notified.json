@@ -1,82 +1,6 @@
 {
-"updated": "2027-01-01T13:06+09:00",
+"updated": "2027-01-01T14:06+09:00",
 "items": [
-{
-"kind": "gov",
-"link": "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&list_no=1493303&act=view",
-"t": "2026-12-24T14:06+09:00",
-"tok": [
-"27년",
-"개편",
-"건강보험",
-"검체검사",
-"만에",
-"수탁",
-"제도"
-]
-},
-{
-"kind": "속보",
-"link": "https://www.chosun.com/economy/realty/apartment_sales/2026/12/24/G44TKZJYHA3TSMTFHFTDMY3GGA/",
-"t": "2026-12-24T14:06+09:00",
-"tok": [
-"1월4일부터",
-"디에이치반포124",
-"승인",
-"입주자모집공고",
-"접수",
-"청약",
-"최종"
-],
-"g": "https://www.chosun.com/economy/realty/apartment_sales/2026/12/24/G44TKZJYHA3TSMTFHFTDMY3GGA/"
-},
-{
-"kind": "단독",
-"link": "https://biz.chosun.com/stock/finance/2026/12/24/45TIQN4GCJEBPBAEIE6KCT5VI4/",
-"t": "2026-12-24T14:06+09:00",
-"tok": [
-"AI",
-"개발",
-"검사",
-"검증",
-"금감원",
-"내년",
-"보험약관",
-"추진",
-"투입"
-]
-},
-{
-"kind": "단독",
-"link": "https://www.edaily.co.kr/News/Read?newsId=03772006645681800",
-"t": "2026-12-24T14:06+09:00",
-"tok": [
-"가세",
-"배송비",
-"번개장터도",
-"전쟁",
-"중고거래",
-"택배",
-"편의점보다"
-]
-},
-{
-"kind": "크게",
-"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1nTWVnMDB3RjlVX1ZUTzBCYmJRTGVoVHA4NGUwYlVJMzN6WDYwMl9NbXhJdUZnQzAxdFh1WXk2bWxPaHhtYWs5VUF3cGU1d3Vnczk2d2FGUFJ1dw?oc=5",
-"t": "2026-12-24T14:06+09:00",
-"tok": [
-"6개월의",
-"가까스로",
-"갈등",
-"무역",
-"수출통제",
-"연장",
-"있을까",
-"지켜질",
-"평화",
-"휴전"
-]
-},
 {
 "kind": "속보",
 "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBJYm5Qc0x6MWg4emVNMDVJRlRXeFI2ZUxTTnBYWEZ2NkFBUGJlcUZXZU9KSkVYQmlsb0gzdjRTYmo1ZWF0S1h1bDNaRFhFUXlaa0l4MHg5ZEs?oc=5",
@@ -7924,6 +7848,22 @@
 "새해부터",
 "시행",
 "적정임금"
+]
+},
+{
+"kind": "크게",
+"link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6Q1Q1MjJwMEpiTWVMeGJlTE5MT1p1VFBnMWpZVUtfREJLNUNCUnZOb05ydFdKemh1a0IxY0d4N3NhU0NRYnBFUGNKenZGOWNXam1kb1c2dVpBTkU?oc=5",
+"t": "2027-01-01T14:06+09:00",
+"tok": [
+"개인정보",
+"긴급",
+"보안",
+"서울대",
+"유출",
+"이메일",
+"이용자",
+"조치",
+"진행"
 ]
 }
 ]
