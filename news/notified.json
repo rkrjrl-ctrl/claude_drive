@@ -1,62 +1,6 @@
 {
-"updated": "2027-01-01T21:06+09:00",
+"updated": "2027-01-01T22:07+09:00",
 "items": [
-{
-"kind": "gov",
-"link": "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&list_no=1493314&act=view",
-"t": "2026-12-24T21:07+09:00",
-"tok": [
-"개최",
-"국민연금기금운용위원회",
-"제9차"
-]
-},
-{
-"kind": "주목",
-"link": "https://www.fnnews.com/news/202612242046085714",
-"t": "2026-12-24T21:07+09:00",
-"tok": [
-"국내주식",
-"국민연금",
-"내년",
-"수급",
-"영향",
-"줄인다",
-"증시",
-"촉각",
-"투자",
-"허용"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeTlPZ3JrbGFXTDd0QzRHVDl2aEg4LVhzVDdONXFQbUlyWkdOOTlJYXh5T2VLU1RhQ3VmSS12dzVyWGZWSFV4MmtYZnhqSThIblViLW9IOEJNTkNzS1hVWGptZXdYbGF6UmYzMlVtRjg3aFVoUXdkSmItTGNlVy00ZGMtY0lkbWE3UVprME82eGVvWmtVWlFJaEJRTm1Ib3BXb240M1FaTGFQQUFBOWN2aTBYa1N1aGxn?oc=5",
-"t": "2026-12-24T21:07+09:00",
-"tok": [
-"검토",
-"결제",
-"도입",
-"동대문종합시장",
-"스테이블코인",
-"정산",
-"카카오페이"
-]
-},
-{
-"kind": "크게",
-"link": "https://view.asiae.co.kr/article/2026122420502668218",
-"t": "2026-12-24T21:07+09:00",
-"tok": [
-"AI",
-"경찰",
-"관세사",
-"부정행위",
-"수사",
-"수석",
-"의혹",
-"합격자"
-]
-},
 {
 "kind": "속보",
 "link": "https://www.newsis.com/view/NISX20261224_0003923825",
@@ -7515,6 +7459,36 @@
 "시작",
 "신청",
 "지원"
+]
+},
+{
+"kind": "단독",
+"link": "https://news.jtbc.co.kr/article/NB12335890",
+"t": "2027-01-01T22:07+09:00",
+"tok": [
+"갈게요",
+"건물",
+"끄고",
+"배송",
+"살린",
+"완료",
+"택배기사",
+"하나"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcVRhQW9Ua1lGeE5DdkE5Umdhd2FrYXFuQnQ5d1czUklfY1NzMDBjYlpMTm5RWXRaQVNacXBIMzZuWU9DSnl6RDhqWERQRFhnVE80SVJKc3Y1UTBFaGh6OEREcEItSzJyVkpJeHliY2N0cWVYUTVNREdzbjVOU1NkWjVKOGVsZzVJU29ucVlhQVJQZWdZU3FIQ2plbGI1VkdYaVE?oc=5",
+"t": "2027-01-01T22:07+09:00",
+"tok": [
+"2027년",
+"강세와",
+"금리",
+"뉴스",
+"달러",
+"연준",
+"전망",
+"통계"
 ]
 }
 ]
