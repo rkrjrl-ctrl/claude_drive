@@ -1,20 +1,6 @@
 {
-"updated": "2027-01-02T09:49+09:00",
+"updated": "2027-01-02T11:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBsZ3FaQ2VOcGpqRUVaTmhFN3hnUjg1R3JqQ2FEb3UxLXBDUGtsVWNJcV9DTUViNlZQRzJFeEhONnBvV1YwWHFiTUZOd3M1S2NWN2FpZUtyZjM?oc=5",
-"t": "2026-12-25T10:06+09:00",
-"tok": [
-"49K",
-"랠리",
-"비트코인",
-"산타",
-"시동거나",
-"재돌파"
-],
-"g": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBsZ3FaQ2VOcGpqRUVaTmhFN3hnUjg1R3JqQ2FEb3UxLXBDUGtsVWNJcV9DTUViNlZQRzJFeEhONnBvV1YwWHFiTUZOd3M1S2NWN2FpZUtyZjM?oc=5"
-},
 {
 "kind": "주목",
 "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpZEpMREx3TzM4cktjMGtMU180aDdLZlNVQ0MzcmxPZ1RJUHZrMzV4b3hxQTcxLXplTmhsdFc0M1FiTlZwVGhlX05xZmpIS3hUaFl3RTczWEJrcDVSeVBDTUtDM0FBRm1iUHc?oc=5",
@@ -7389,6 +7375,22 @@
 "트럼프"
 ],
 "g": "https://www.newsis.com/view/NISX20270102_0003932528"
+},
+{
+"kind": "속보",
+"link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE40emwzNFNPdHUtREJnTnc1S2sxMExjRUR0ci13d0pSampYS2NPUmE5aE9TbFI3TFVGWnEycTlrSFJQdjJIYlpMT0tOb3dXYXJic3ZLSDcwR24?oc=5",
+"t": "2027-01-02T11:06+09:00",
+"tok": [
+"47K",
+"7일",
+"CNN",
+"공습",
+"밑으로",
+"비트코인",
+"이란",
+"지속될"
+],
+"g": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE40emwzNFNPdHUtREJnTnc1S2sxMExjRUR0ci13d0pSampYS2NPUmE5aE9TbFI3TFVGWnEycTlrSFJQdjJIYlpMT0tOb3dXYXJic3ZLSDcwR24?oc=5"
 }
 ]
 }
