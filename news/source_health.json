@@ -1,1 +1,7 @@
-{}
+{
+ "구글뉴스 세계": {
+  "count": 1,
+  "since": "2027-01-03T02:05+09:00",
+  "reason": "HTTPError: HTTP Error 429: Too Many Requests"
+ }
+}
