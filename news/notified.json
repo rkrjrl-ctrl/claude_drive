@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-03T02:06+09:00",
+"updated": "2027-01-03T03:06+09:00",
 "items": [
 {
 "kind": "속보",
@@ -7460,6 +7460,20 @@
 "확대"
 ],
 "g": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1oM210TXBIdl9wY3ZUOVZVNUZiVTB5bnNTeFEweFZxa3ktV3dzdGp1YnVQbE1ocEpTbVNZSzVTajBrNTlOdk9QV0prMTl1dnpIa29OblM2VlA?oc=5"
+},
+{
+"kind": "크게",
+"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008920561&plink=RSSLINK&cooper=RSSREADER",
+"t": "2027-01-03T03:06+09:00",
+"tok": [
+"2단계",
+"대구",
+"대응",
+"발령",
+"서구",
+"섬유공장서",
+"화재"
+]
 }
 ]
 }
