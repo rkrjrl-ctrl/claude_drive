@@ -1,7 +1,7 @@
 {
- "구글뉴스:연준 금리 인하": {
+ "구글뉴스 비즈니스": {
   "count": 1,
-  "since": "2027-01-02T08:05+09:00",
+  "since": "2027-01-02T09:05+09:00",
   "reason": "HTTPError: HTTP Error 429: Too Many Requests"
  }
 }
