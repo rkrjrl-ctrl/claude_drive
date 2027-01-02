@@ -1,24 +1,6 @@
 {
-"updated": "2027-01-02T11:06+09:00",
+"updated": "2027-01-02T12:06+09:00",
 "items": [
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpZEpMREx3TzM4cktjMGtMU180aDdLZlNVQ0MzcmxPZ1RJUHZrMzV4b3hxQTcxLXplTmhsdFc0M1FiTlZwVGhlX05xZmpIS3hUaFl3RTczWEJrcDVSeVBDTUtDM0FBRm1iUHc?oc=5",
-"t": "2026-12-25T12:06+09:00",
-"tok": [
-"1월",
-"21개월",
-"고점권",
-"금리",
-"내년",
-"뉴욕",
-"달러",
-"물가",
-"상승에",
-"연준",
-"올리나"
-]
-},
 {
 "kind": "속보",
 "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1xbVZ5TzBLYWtxc3hxNjBzdnhTUS1mdmM1VkhOVEF5SnRVT1NFV0ZwZGp1c0xHTFhIUkhVM2k5eEhGV2FTVS02d1VCVkdKZGx6MDNtcl9RVWdyUTBRcXlRczZBcGVQWHJ2MG9NZFlwSQ?oc=5",
@@ -7391,6 +7373,21 @@
 "지속될"
 ],
 "g": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE40emwzNFNPdHUtREJnTnc1S2sxMExjRUR0ci13d0pSampYS2NPUmE5aE9TbFI3TFVGWnEycTlrSFJQdjJIYlpMT0tOb3dXYXJic3ZLSDcwR24?oc=5"
+},
+{
+"kind": "속보",
+"link": "https://www.fnnews.com/news/202701021118009544",
+"t": "2027-01-02T12:06+09:00",
+"tok": [
+"공습에",
+"사망",
+"사이드",
+"안보수장",
+"이란",
+"이스라엘",
+"잘릴리"
+],
+"g": "https://www.fnnews.com/news/202701021118009544"
 }
 ]
 }
