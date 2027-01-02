@@ -1,17 +1,6 @@
 {
-"updated": "2027-01-02T19:07+09:00",
+"updated": "2027-01-02T20:06+09:00",
 "items": [
-{
-"kind": "단독",
-"link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5oQjExQ2prejNmeUlBNmJEd0Z6NnVFRDZhbXVoV2J4WU13Sm9MS3Q1c2U0aTUwNTZ4RWxDck5oQXBtTnB2YkR6bWNVLWtqM1JaUXFNSzNB?oc=5",
-"t": "2026-12-25T20:06+09:00",
-"tok": [
-"5년경력",
-"버리고",
-"신입으로",
-"하이닉스"
-]
-},
 {
 "kind": "속보",
 "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5GZXQ5T29iWk1ndGRZbUxJUmxLNmItakt2azZPdEUtVUZoTGt3b2lTRWt6OGJGNGt0RjRaMEMwTm1MRWtCUnVidTc1Z2NVdFVFQmtfMG03eVNpaVEzUTlEeEVacFBqSERS?oc=5",
@@ -7450,6 +7439,18 @@
 "집행",
 "초과",
 "충당"
+]
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1WYnVjTlJSWDFkZWN4WWlPZERxbXlSbEExcmpkVHFsNXYxaXFIMHJuTWI2LXBrNXFvc3ZxbDEzTXoyV3hnVDdpVUNwTQ?oc=5",
+"t": "2027-01-02T20:06+09:00",
+"tok": [
+"2027년",
+"국민연금",
+"보험료",
+"지원받는다",
+"청년"
 ]
 }
 ]
