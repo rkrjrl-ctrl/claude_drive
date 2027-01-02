@@ -1,12 +1,17 @@
 {
- "구글뉴스:도수치료 비급여": {
+ "서울경제 경제": {
   "count": 1,
-  "since": "2027-01-02T15:05+09:00",
-  "reason": "HTTPError: HTTP Error 429: Too Many Requests"
+  "since": "2027-01-02T16:05+09:00",
+  "reason": "HTTPError: HTTP Error 403: Forbidden"
  },
- "구글뉴스:퇴직연금 의무화": {
+ "서울경제 금융": {
   "count": 1,
-  "since": "2027-01-02T15:05+09:00",
-  "reason": "HTTPError: HTTP Error 429: Too Many Requests"
+  "since": "2027-01-02T16:05+09:00",
+  "reason": "HTTPError: HTTP Error 403: Forbidden"
+ },
+ "서울경제 부동산": {
+  "count": 1,
+  "since": "2027-01-02T16:05+09:00",
+  "reason": "HTTPError: HTTP Error 403: Forbidden"
  }
 }
