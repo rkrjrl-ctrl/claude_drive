@@ -1,7 +1,12 @@
 {
- "구글뉴스:암 치료비": {
+ "구글뉴스:도수치료 비급여": {
   "count": 1,
-  "since": "2027-01-02T14:05+09:00",
+  "since": "2027-01-02T15:05+09:00",
+  "reason": "HTTPError: HTTP Error 429: Too Many Requests"
+ },
+ "구글뉴스:퇴직연금 의무화": {
+  "count": 1,
+  "since": "2027-01-02T15:05+09:00",
   "reason": "HTTPError: HTTP Error 429: Too Many Requests"
  }
 }

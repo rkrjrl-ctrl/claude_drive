@@ -1,68 +1,6 @@
 {
-"updated": "2027-01-02T14:06+09:00",
+"updated": "2027-01-02T15:06+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://www.yna.co.kr/view/AKR20261225038000002",
-"t": "2026-12-25T15:06+09:00",
-"tok": [
-"86만명",
-"AI해킹",
-"관세청",
-"세관신고",
-"여행자",
-"유출",
-"정보",
-"추정"
-],
-"g": "https://www.yna.co.kr/view/AKR20261225038000002"
-},
-{
-"kind": "속보",
-"link": "https://www.donga.com/news/Economy/article/all/20261225/135266474/1",
-"t": "2026-12-25T15:06+09:00",
-"tok": [
-"86만명",
-"AI",
-"관세청도",
-"당했다",
-"세관신고",
-"유출",
-"정보",
-"해킹에"
-],
-"g": "https://www.yna.co.kr/view/AKR20261225038000002"
-},
-{
-"kind": "속보",
-"link": "https://www.yonhapnewstv.co.kr/news/AKR20261225144801hxM",
-"t": "2026-12-25T15:06+09:00",
-"tok": [
-"86만",
-"관세청",
-"세관신고",
-"여행자",
-"유출",
-"정보",
-"추정",
-"해킹"
-],
-"g": "https://www.yna.co.kr/view/AKR20261225038000002"
-},
-{
-"kind": "크게",
-"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909725&plink=RSSLINK&cooper=RSSREADER",
-"t": "2026-12-25T15:06+09:00",
-"tok": [
-"동거차도",
-"벙커C유",
-"유출",
-"진도",
-"충돌",
-"해상서",
-"화물선끼리"
-]
-},
 {
 "kind": "주목",
 "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9CUjd5R2Y4Rk1ONHVrT0ZXMDBPM0FCM3p0d2FBZWU3QzFfdGp6dzJiajJGcjNqZVIySmZGNlhNVjBCNFdVdkxSaHdDaDd4Ulk1bnltQzVuUzlnS3dsdXJiclpZV1NPRmxs?oc=5",
@@ -7386,6 +7324,21 @@
 "채권액",
 "파산",
 "헝다"
+]
+},
+{
+"kind": "단독",
+"link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxNbGxSenNlWE9GVEFBVnBoY2xzTkdQd1ZvcUgza1hMUmVGUTdNdWVPMWJ0VWZaZjM3WkZwa1JYYXZpcWlvaENmZmRiUjBvdHFQYnFvSVlNc3VqaFFWNnFob081YWtTUGJMY3VIOEhKTHZ6S0FMXzB1SjBVN3djODh0RHdMcS15SlVvcUVfSFBXMkNpM216Y0h3RWlMM2ZDbHY2UTQ0cVR0SEs5NEJrUzBoNGFWQlJGb3NjM2VoaHhnLUhEWGlCM040Qk92OTJScFIzNzF2dTg5WDdZdU9SYmNIdGZWbmF5VUZYTDVDS1JEMnp3MW9qSEQzZktOMU9GaENrU1V0aUhReGpISW5ncUhTS29YQ0o4MjJOT1JuX1ZyOVVBVVJYUE1vS1J5VEcwZjJ0UFlaRDlGOTJSMDhiNk45aUhsWjlSd2VlZF9zSVRQWm1fcnVKbXc?oc=5",
+"t": "2027-01-02T15:06+09:00",
+"tok": [
+"네오클라우드",
+"베테랑",
+"생존의",
+"월가",
+"자금",
+"저금리",
+"조달",
+"핵심은"
 ]
 }
 ]
