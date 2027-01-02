@@ -1,12 +1,7 @@
 {
- "구글뉴스:보험설계사": {
+ "구글뉴스 세계": {
   "count": 1,
-  "since": "2027-01-03T03:05+09:00",
-  "reason": "HTTPError: HTTP Error 429: Too Many Requests"
- },
- "구글뉴스:증시 폭락": {
-  "count": 1,
-  "since": "2027-01-03T03:05+09:00",
+  "since": "2027-01-03T04:05+09:00",
   "reason": "HTTPError: HTTP Error 429: Too Many Requests"
  }
 }
