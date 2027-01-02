@@ -1,62 +1,6 @@
 {
-"updated": "2027-01-02T18:06+09:00",
+"updated": "2027-01-02T19:07+09:00",
 "items": [
-{
-"kind": "속보",
-"link": "https://news.jtbc.co.kr/article/NB12334835",
-"t": "2026-12-25T18:07+09:00",
-"tok": [
-"가용",
-"소방력",
-"송파구",
-"아파트",
-"지시",
-"총동원",
-"총리",
-"화재"
-],
-"g": "https://news.jtbc.co.kr/article/NB12334835"
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1DM05GX2w1V2xLTkZheUtSSzFVdGNDaHI5V2Z6LTlXTHE3Qk1EQThUUnUyTDdxR2VyQm9VcVBxSUZ2MDE0a0h3VGlFVThlQmVMWk41Q0I5SFFQczNQOVItVkhqMEtuQ2pILVhwS0RaMzPSAXRBVV95cUxOUWxjUE94RkR5WVJOelpONHVWbjI4ZTZSV2VsUFR0X3VaemNUdldwV3BNN2ZIbURfUnVtWXNZNzVSZDFyN2w0NjlHcXJ1QTR4T3ZIaWpRRGt2MEdEcWZ1RXhlOGV5bWVrZGhiZm5TdC1LYkltXw?oc=5",
-"t": "2026-12-25T18:07+09:00",
-"tok": [
-"건강보험심사평가원",
-"인사"
-]
-},
-{
-"kind": "주목",
-"link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB3WEVDTm5TdHlvT2tCR0lJazVVZE5mb1BNSmN3LXhfN3hPQkp2UjNTZFVjUnlXM0xzYWpuY0dYRjVvUnRlMVJuMU5fcw?oc=5",
-"t": "2026-12-25T18:07+09:00",
-"tok": [
-"17",
-"2027년",
-"4원",
-"4월",
-"김성환",
-"시행",
-"인하",
-"전기료",
-"지역요금제",
-"최대"
-]
-},
-{
-"kind": "크게",
-"link": "https://news.jtbc.co.kr/article/NB12334828",
-"t": "2026-12-25T18:07+09:00",
-"tok": [
-"삼남매",
-"성탄절",
-"숨져",
-"장흥",
-"전남광주",
-"주택서",
-"초등생"
-]
-},
 {
 "kind": "단독",
 "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5oQjExQ2prejNmeUlBNmJEd0Z6NnVFRDZhbXVoV2J4WU13Sm9MS3Q1c2U0aTUwNTZ4RWxDck5oQXBtTnB2YkR6bWNVLWtqM1JaUXFNSzNB?oc=5",
@@ -7492,6 +7436,21 @@
 "휘발유"
 ],
 "g": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBQNTRlbWRsM0VwcjQ3TEN2TklXdVlRSlF4TUp6Yy1tRFZUa0VpTVBQNXFpdUFaVWpFbEhOY2VzZDdJb3VmSFp1WWtza0pHM0t0eTRBWDg2aEU3Z3FvV1HSAWNBVV95cUxPcU5BRUhwa3RNMHlmOUNDRmdsdnpTUndBRDk4MnExZEI4dG55NFJPdUlqcEtuNkZ5ZWFRb2ZJbEZQcmRIa1pLT0NsX0QxdU03QUVpeTJCYVdXWXc5Q1h6NzZyUG8?oc=5"
+},
+{
+"kind": "주목",
+"link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9oSENpdkg0VDNuTkwyLW5HNXdIMjg5S2k0SXFMYWZuTEZfcEFZOU9Wb1NBQktldEtwX3JwSUpSNkhiazVpSFFGM1V0TTZQSnJHYnBhOE5HUVN5aHd5Qkplbw?oc=5",
+"t": "2027-01-02T19:07+09:00",
+"tok": [
+"4292억",
+"5192억",
+"건보공단",
+"보험재정",
+"인건비",
+"집행",
+"초과",
+"충당"
+]
 }
 ]
 }
